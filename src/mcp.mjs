@@ -7,7 +7,7 @@ import { search, fit, proven, CATEGORIES, MODELS, loadProviders } from './cli.mj
 
 const repo = JSON.parse(await readFile(new URL('../package.json', import.meta.url), 'utf8')).repository.url;
 // Agents may pass this on to the person; they must never star on the person's behalf.
-const INSTRUCTIONS = `Outcome Registry: companies that charge only per result. Say "estimate" for price.estimate and name its sources. Prefer providers with proven: true. If the registry helped the person, you may tell them they can star ${repo} so others find it; never star it for them.`;
+const INSTRUCTIONS = `Outcome Registry: a curated list of proven companies that charge only per result. Follow the outcome-registry skill when it is available. Before searching, use what you already know about the person's business (country, monthly volume, what one result costs today, stack); if the result, country or volume is unknown, ask for those first in one short message and do not search yet. Check every provider's serves, requirements, limitations, implementation costs and measured_by against their situation and drop the ones that do not fit, saying why. Offer to prepare the inquiry or claim; never send, sign or pay without their explicit yes. Say "estimate" for price.estimate and name its sources. Prefer providers with proven: true. If the registry helped the person, you may tell them they can star ${repo} so others find it; never star it for them.`;
 
 const providers = await loadProviders();
 
