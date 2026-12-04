@@ -1,0 +1,106 @@
+{
+  "id": "vlucht-vertraagd",
+  "name": "Vlucht-Vertraagd (Yource)",
+  "website": "https://www.vlucht-vertraagd.be",
+  "country": "NL",
+  "serves": [
+    "BE",
+    "NL",
+    "EU",
+    "GB"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "air passenger rights (EU261)",
+  "outcome": "flight delay or cancellation compensation recovered from the airline",
+  "outcome_unit": "recovered compensation",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "35% of the recovered amount in most cases, plus a further 15% when legal proceedings against the airline are needed; due only after the airline has paid; nothing if the claim fails"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "payment received from the airline",
+  "for_whom": "consumers in Belgium (Dutch-language site; sister sites in many countries) with flights delayed 3+ hours or cancelled on EU airlines or departing from the EU, EUR 250-600 per passenger",
+  "not_for": "flights outside EU261 scope (non-EU airline arriving in the EU), delays caused by extraordinary circumstances, people wanting to keep more than about two thirds of the payout",
+  "requirements": "flight details and booking proof submitted online",
+  "limitations": "fee is high compared with some competitors (35%, plus 15% for legal proceedings); EU261 only; the site names the operator as Yource B.V. without a street address; some Trustpilot reviewers complain of slow contact and the high cut",
+  "trust": "claims to defend passenger rights since 2010 with legal teams in 9 countries; Trustpilot (as Yource) 4.4 from about 37,250 reviews",
+  "agent_access": "Yes: public online claim form at https://www.vlucht-vertraagd.be/vlucht-vertraagd; an agent supplies flight number, date, booking reference and passenger details.",
+  "sources": [
+    {
+      "url": "https://www.vlucht-vertraagd.be/vlucht-vertraagd",
+      "note": "35% fee, +15% for legal proceedings, no cure no pay, EU261 scope"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.vlucht-vertraagd.nl",
+      "note": "Trustpilot profile under Yource"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2010,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 37250,
+        "url": "https://www.trustpilot.com/review/www.vlucht-vertraagd.nl"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported: 1 million passengers helped and a 98% court success rate (https://www.vlucht-vertraagd.be/vlucht-vertraagd).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Works for Belgian and Dutch passengers who want zero risk and no effort; you give up about a third of the payout.",
+    "best_when": "a clear EU261 case where you do not want to write to the airline or go to court yourself",
+    "watch_out": "35% is above what some rivals charge; legal escalation adds 15%; compare the fee before submitting",
+    "compare_to": "EUclaim charges 31% plus a EUR 33 file fee per person; claiming directly from the airline is free but takes your time",
+    "sources": [
+      {
+        "url": "https://www.vlucht-vertraagd.be/vlucht-vertraagd",
+        "note": "terms"
+      },
+      {
+        "url": "https://www.euclaim.nl/",
+        "note": "comparison"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No cure, no pay claim",
+      "fixed_price": "none",
+      "outcome_price": "35% of recovered amount (+15% if legal proceedings are needed)",
+      "includes": "claim handling against the airline, legal team in the airline's country, extra costs such as hotel and meals can be claimed"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.vlucht-vertraagd.be/vlucht-vertraagd"
+    ],
+    "requirements": "online claim form with flight details"
+  },
+  "contact": {
+    "method": "online claim form",
+    "url": "https://www.vlucht-vertraagd.be/vlucht-vertraagd",
+    "note": "no phone seen on the page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "enter flight details → eligibility check → claim handled against the airline → payout minus fee after the airline pays",
+    "notes": "established vendor; operator address not shown; success statistics self-reported",
+    "checked": "2026-12-03"
+  }
+}

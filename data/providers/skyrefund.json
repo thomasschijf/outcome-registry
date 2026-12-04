@@ -1,0 +1,115 @@
+{
+  "category": "claims-and-disputes",
+  "sector": "air passenger rights",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "outcome": "flight delay and cancellation compensation",
+  "outcome_unit": "compensation paid",
+  "measured_by": "airline payment",
+  "agent_access": "An agent can fill the public online claim form at https://skyrefund.com (flight details, passenger data, signed assignment); no API.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "skyrefund",
+  "name": "SkyRefund",
+  "website": "https://skyrefund.com",
+  "country": "unknown, enrich",
+  "serves": [
+    "EU",
+    "GB",
+    "SA",
+    "US"
+  ],
+  "price": {
+    "public": true,
+    "text": "35% (VAT included) of the airline's payment; plus 15% (VAT included) legal action fee if court is needed; no fees unless compensation is won"
+  },
+  "done_definition": "the airline has paid compensation to SkyRefund and the remainder is transferred to the passenger",
+  "for_whom": "Passengers with delayed, cancelled or overbooked flights under EU261, UK261 or Saudi GACA rules, including flights leaving Saudi airports on any airline and arrivals on Saudi carriers; individuals",
+  "not_for": "Extraordinary-circumstance cases (severe weather, security threats); passengers wanting a low fee (35% is above ClaimFlights and Trouble Flight)",
+  "requirements": "flight and booking details in an online claim tool; authorisation",
+  "limitations": "35% fee is high and the legal action fee adds 15%; payouts in EUR and bank transfer costs borne by the client; some reviews report slow payouts (6+ months) and weak communication; legal entity and country not stated on pages checked",
+  "trust": "Trustpilot about 4.5 from roughly 4,200 reviews; part of the Association of Passenger Rights Advocates according to its site",
+  "sources": [
+    {
+      "url": "https://skyrefund.com/en/price-policy",
+      "note": "fees: 35% and 15% legal action"
+    },
+    {
+      "url": "https://skyrefund.com/en/gaca-saudi-arabia",
+      "note": "Saudi GACA coverage, no win no fee"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 4329,
+        "url": "https://www.trustpilot.com/review/skyrefund.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "About 4,300 Trustpilot reviews at TrustScore 4.4 (checked via Bowmark 2026-12-03); complaints about slow payouts and communication; one review alleges a claim filed without consent.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Usable for GACA and EU261 claims, but the fee is the highest of the flight-claim firms in this registry.",
+    "best_when": "you want a hands-off GACA or EU claim and accept 35%",
+    "watch_out": "15% extra if litigated; slow payouts reported",
+    "compare_to": "Trouble Flight 25%+VAT, ClaimFlights 25%; filing directly with the airline or GACA is free",
+    "sources": [
+      {
+        "url": "https://skyrefund.com/en/price-policy",
+        "note": "fees"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/skyrefund.com",
+        "note": "reviews"
+      }
+    ]
+  },
+  "contact": {
+    "method": "online claim form",
+    "url": "https://skyrefund.com",
+    "note": "claim tool checks eligibility"
+  },
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://skyrefund.com/en/price-policy",
+        "note": "no upfront costs"
+      }
+    ],
+    "requirements": "online claim form"
+  },
+  "packages": [
+    {
+      "name": "Standard",
+      "fixed_price": "0",
+      "outcome_price": "35% incl. VAT",
+      "includes": "claim handling"
+    },
+    {
+      "name": "Legal action",
+      "fixed_price": "0",
+      "outcome_price": "35% + 15% incl. VAT",
+      "includes": "court route"
+    }
+  ],
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "enter flight → eligibility → authorise → SkyRefund claims → fee deducted",
+    "notes": "fee on a separate policy page; legal entity not shown",
+    "checked": "2026-12-03"
+  }
+}

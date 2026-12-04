@@ -1,0 +1,114 @@
+{
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "fintus",
+  "name": "Fintus",
+  "website": "https://fintus.nl",
+  "country": "NL",
+  "category": "deals-and-financing",
+  "sector": "business financing intermediary",
+  "outcome": "business financing granted",
+  "outcome_unit": "financing arranged",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No cure, no pay: a success fee is due only if the financing is granted; otherwise the hours are free. No percentage published.",
+    "estimate": {
+      "text": "unknown, enrich (intermediary success fees are typically a percentage of the financed amount; Fintus publishes none)",
+      "sources": [
+        "https://fintus.nl"
+      ]
+    }
+  },
+  "done_definition": "financing approved and granted to the client",
+  "measured_by": "lender decision",
+  "for_whom": "Dutch SMEs registered at the KvK with a business account, at least one year in business, current financials and (for most products) annual revenue of EUR 100,000+, seeking working capital, equipment or growth financing, including alternative finance; compares 150+ lenders",
+  "not_for": "companies that can only get bank credit in the usual way; amounts and minimum size unknown, enrich",
+  "requirements": "free first meeting, then KvK registration, business bank account, 1+ year of operation and current financial data (as stated on the site)",
+  "limitations": "success fee amount not published; whether lenders also pay commission unknown; Netherlands only; minimum revenue about EUR 100,000 and 1 year in business; no independent reviews; \"granted\" (offer vs payout) not defined",
+  "trust": "self-published testimonials; no independent rating found",
+  "agent_access": "Partly: request form \"Gesprek Aanvragen\" (https://fintus.nl/gesprek-aanvragen/) and phone 085 060 3349; email is hidden. The agent supplies company name, KvK, financing need and contact details; underwriting then needs a human intake call.",
+  "sources": [
+    {
+      "url": "https://fintus.nl",
+      "note": "fee model, testimonials, eligibility"
+    },
+    {
+      "url": "https://fintus.nl/gesprek-aanvragen/",
+      "note": "request form"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "The Good Roll",
+        "url": "https://thegoodroll.nl"
+      },
+      {
+        "name": "StroomSimpel",
+        "url": "https://stroomsimpel.nl"
+      },
+      {
+        "name": "Mendon Uitzendbureau",
+        "url": "https://mendon.nl"
+      }
+    ],
+    "track_record": "Homepage testimonials from named people at named companies, confirmed as real businesses: The Good Roll (bamboo tissue seller), StroomSimpel (home batteries and solar), Mendon (Amsterdam staffing); also Aurus and Offerte.nl; no independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free first meeting for Dutch SMEs needing financing: nothing is paid unless financing is granted, but the fee level is not public.",
+    "best_when": "you need alternative or growth financing and do not want to compare lenders yourself.",
+    "watch_out": "ask for the success fee and whether the lender also pays a commission; check what 'granted' means (signed offer versus paid out).",
+    "compare_to": "approaching banks directly, or other Dutch financing intermediaries",
+    "sources": [
+      {
+        "url": "https://fintus.nl",
+        "note": "no cure no pay"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free first meeting → Fintus compares lenders → application → fee only if financing is granted",
+    "notes": "fee percentage missing; testimonials not tied to amounts",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://fintus.nl/gesprek-aanvragen/",
+    "note": "free first meeting; phone 085 060 3349; Vijzelstraat 68-78, Amsterdam"
+  },
+  "packages": [
+    {
+      "name": "Financing intermediation",
+      "fixed_price": "none stated",
+      "outcome_price": "unknown, enrich (success fee on granted financing)",
+      "includes": "lender comparison and application support"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://fintus.nl",
+        "note": "hours free if financing is not granted"
+      }
+    ],
+    "requirements": "company financials"
+  },
+  "serves": [
+    "NL"
+  ]
+}

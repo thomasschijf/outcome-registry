@@ -1,0 +1,110 @@
+{
+  "id": "van-loon-incasso",
+  "name": "Van Loon Incasso Advocaten",
+  "website": "https://www.incassoadvocaten.nl",
+  "country": "NL",
+  "serves": [
+    "NL"
+  ],
+  "category": "debt-collection",
+  "sector": "B2B debt collection law firm",
+  "outcome": "collection of an unpaid, undisputed business invoice",
+  "outcome_unit": "collected claim",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No cure no pay in the out-of-court phase: no file or subscription fees; the firm tries to recover its costs from the debtor, its costs plus disbursements never exceed what was collected in the file, and nothing is owed when nothing is collected. Exact rates are in downloadable 2026 tariff PDFs (not read)."
+  },
+  "done_definition": "payment received from the debtor in the out-of-court phase (partial payment counts as a result)",
+  "measured_by": "payment received from the debtor",
+  "for_whom": "Dutch SMEs and freelancers with due, undisputed B2B invoices against debtors in the Netherlands; the firm's lawyers can also litigate above the EUR 25,000 limit that applies to collection agencies",
+  "not_for": "disputed invoices, working-relationship disputes and damage claims (handled at an hourly rate), consumers",
+  "requirements": "submit the claim online in about five minutes; invoice must have been sent and be due",
+  "limitations": "no cure no pay covers only the extrajudicial phase; court action, attachment and bankruptcy filings carry extra cost and start only with approval; if the debtor pays only the principal and you drop the remaining costs, those costs are billed to you; Dutch debtors only as far as the page shows; payments are applied first to costs, then interest, then principal; fee percentages are only in the tariff page https://www.incassoadvocaten.nl/tarieven/",
+  "trust": "Veenendaal law firm (KVK 30277814); Feedback Company 9.2/10 from 96 reviews",
+  "agent_access": "Yes: the online claim form at https://www.incassoadvocaten.nl/incasso-starten/ (about 5 minutes) or email info@incassoadvocaten.nl; an agent must supply creditor, debtor, invoice and due date.",
+  "implementation": {
+    "setup_cost": "none (no file fees)",
+    "recurring_fixed_cost": "none (no subscription)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.incassoadvocaten.nl/diensten/no-cure-no-pay-incasso/",
+        "note": "vendor page"
+      }
+    ],
+    "requirements": "claim and invoice uploaded online"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay collection",
+      "fixed_price": "none",
+      "outcome_price": "costs recovered from the debtor, capped at the amount collected; rates in the 2026 tariff PDFs",
+      "includes": "reminders, formal demand and out-of-court collection with online file access"
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://www.incassoadvocaten.nl/diensten/no-cure-no-pay-incasso/",
+      "note": "pricing, conditions, named reviewers"
+    },
+    {
+      "url": "https://www.feedbackcompany.com/nl-nl/reviews/incasso-advocaten/",
+      "note": "9.2/10 from 96 reviews"
+    },
+    {
+      "url": "https://www.incassoadvocaten.nl/tarieven/",
+      "note": "tariffs"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Feedback Company",
+        "rating": 4.6,
+        "count": 96,
+        "url": "https://www.feedbackcompany.com/nl-nl/reviews/incasso-advocaten/"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Feedback Company 9.2/10 from 96 reviews (shown as 4.6/5); first review Feb 2016. Some Google reviews complain of high costs for little work.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for Dutch SMEs with clean, undisputed invoices: nothing owed if nothing is collected and fees come mostly from the debtor.",
+    "best_when": "you have due invoices against Dutch companies and want a law firm that can escalate to court later.",
+    "watch_out": "Once litigation starts you pay at normal rates; partial payments are split so you may get less than the principal.",
+    "compare_to": "Bierens charges a small base fee even without recovery but covers 19 countries.",
+    "sources": [
+      {
+        "url": "https://www.incassoadvocaten.nl/diensten/no-cure-no-pay-incasso/",
+        "note": "vendor terms"
+      },
+      {
+        "url": "https://www.feedbackcompany.com/nl-nl/reviews/incasso-advocaten/",
+        "note": "reviews"
+      }
+    ]
+  },
+  "contact": {
+    "method": "online claim form",
+    "url": "https://www.incassoadvocaten.nl/incasso-starten/",
+    "note": "phone 0318 514 813, info@incassoadvocaten.nl"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "submit claim online → reminder and formal demand → out-of-court collection → advice on next steps if nothing is collected",
+    "notes": "percentages only in PDFs; founding year not stated; the 92% success claim is unexplained",
+    "checked": "2026-12-03"
+  }
+}

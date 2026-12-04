@@ -1,0 +1,108 @@
+{
+  "category": "debt-collection",
+  "sector": "construction and commercial debt recovery",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Email contact@glwood.co.uk or phone 0141 465 9016; the site links 'Instruct us' pages for debt recovery and retention collection. An agent can email the debtor and invoice details; no API.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "glenwood-debt-recovery",
+  "name": "Glenwood Debt Recovery",
+  "website": "https://www.glenwoodconstruction.co.uk",
+  "country": "GB",
+  "serves": [
+    "GB",
+    "IE"
+  ],
+  "outcome": "overdue construction and commercial invoices and retentions collected",
+  "outcome_unit": "collected debt",
+  "price": {
+    "public": true,
+    "text": "\"No collection, no fee\" / \"no win no fee\": nothing is owed unless money is recovered. The commission rate is not published; the site only claims the lowest fees in the UK and says some costs may be payable by the debtor."
+  },
+  "done_definition": "debtor pays the invoice or retention",
+  "measured_by": "payment received",
+  "for_whom": "UK and Irish contractors, subcontractors, plant and skip hire firms and builders merchants with overdue invoices or unpaid retentions, from small debts (from GBP 50) up to GBP 1m",
+  "not_for": "consumer debts owed by individuals",
+  "requirements": "invoices, contract or purchase order and debtor details",
+  "limitations": "commission rate not published, ask for it in writing; the site does not say who pays tracing or legal costs, so read the Terms of Business; strongest in construction, the commercial arm is newer; Trustpilot notes the firm has not recently invited reviews",
+  "trust": "offices in Glasgow, Leeds and Dublin; claims 3000+ clients; Trustpilot 4.7 from 89 reviews",
+  "sources": [
+    {
+      "url": "https://www.glenwoodconstruction.co.uk/services",
+      "note": "no-collection-no-fee, countries, offices"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/glwood.co.uk",
+      "note": "4.7 from 89 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 89,
+        "url": "https://www.trustpilot.com/review/glwood.co.uk"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Caxton Builders (testimonial on vendor site)",
+        "url": "https://www.glenwoodconstruction.co.uk/services"
+      }
+    ],
+    "track_record": "Self-reported 97.4% pre-legal collection rate and 3000+ clients (https://www.glenwoodconstruction.co.uk/services).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for construction-sector firms that chase unpaid invoices and retentions and want no upfront cost.",
+    "best_when": "overdue B2B construction debts that your own reminders have not resolved.",
+    "watch_out": "commission and cost allocation are not public; get both in writing before instructing.",
+    "compare_to": "Compared with Taurus Collections it is more specialised in construction; a solicitor's letter costs money upfront.",
+    "sources": [
+      {
+        "url": "https://www.glenwoodconstruction.co.uk/services",
+        "note": "fee model and scope"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No collection no fee",
+      "fixed_price": "GBP 0",
+      "outcome_price": "commission on recovered amount (not published)",
+      "includes": "demand letters, negotiation, legal action support if needed, portal and weekly reports"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "GBP 0",
+    "recurring_fixed_cost": "GBP 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.glenwoodconstruction.co.uk/services",
+        "note": "no upfront fee"
+      }
+    ],
+    "requirements": "invoice and debtor data"
+  },
+  "contact": {
+    "method": "email, phone or instruct pages",
+    "url": "https://www.glenwoodconstruction.co.uk/services",
+    "note": "contact@glwood.co.uk, 0141 465 9016; offices Glasgow, Leeds, Dublin; supply invoice, debtor and contract details"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "submit debt via Instruct form → demand letters and negotiation → legal action if needed → commission on money recovered",
+    "notes": "rate not shown; costs allocation unclear",
+    "checked": "2026-12-03"
+  }
+}

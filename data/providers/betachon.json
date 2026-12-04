@@ -1,0 +1,113 @@
+{
+  "id": "betachon",
+  "name": "Betachon",
+  "website": "https://betachon.com",
+  "country": "US",
+  "category": "revenue-recovery",
+  "sector": "logistics (parcel audit)",
+  "outcome": "refunds and credits from UPS, FedEx and DHL for billing errors, late deliveries and lost or damaged parcels",
+  "outcome_unit": "carrier refund",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "50% of the savings recovered; no monthly fee, prepayment or credit card; nothing in a month with no savings; no charge when the carrier refunds on its own"
+  },
+  "done_definition": "carrier credit applied to the shipper account",
+  "measured_by": "carrier credits shown on the monthly invoice per tracking number",
+  "for_whom": "businesses of any size shipping small parcels with UPS, FedEx or DHL in the US and Canada, including those with carrier discounts or another auditor",
+  "not_for": "shippers using European carriers (DPD, GLS, PostNL, bpost); freight (LTL) shippers",
+  "requirements": "create an account and sync carrier accounts; or send 10+ recent invoices as CSV for a trial review",
+  "limitations": "carriers limited to UPS, FedEx and DHL in the US and Canada; 50% fee is high and no cap is stated; audit is largely automated with no stated human review; terms and conditions page not checked",
+  "trust": "Capterra 4.9 from 33 reviews; founded 2008 or 2009 (vendor and Capterra differ)",
+  "agent_access": "Self-serve free sign-up at https://audit.betachon.com/signup (also email, phone, WhatsApp); an agent can create the account if it has access to the shipper carrier accounts.",
+  "serves": [
+    "US",
+    "CA"
+  ],
+  "sources": [
+    {
+      "url": "https://betachon.com/freight-audit-recovery-services/",
+      "note": "vendor page: 50% fee, contingency terms, carriers, steps"
+    },
+    {
+      "url": "https://www.capterra.com/p/197428/Freight-Auditing/reviews/",
+      "note": "Capterra 4.9 from 33 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2008,
+    "reviews": [
+      {
+        "platform": "Capterra",
+        "rating": 4.9,
+        "count": 33,
+        "url": "https://www.capterra.com/p/197428/Freight-Auditing/reviews/"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 4.1,
+        "count": 5,
+        "url": "https://www.trustpilot.com/review/betachon.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Vendor testimonial: over $12,000 recovered in 2 months for a shipper (https://betachon.com/freight-audit-recovery-services/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth trying for US parcel shippers with no audit in place: zero cost if nothing is found, but half of each recovery goes to the vendor.",
+    "best_when": "you ship thousands of UPS, FedEx or DHL parcels a month and nobody checks guarantee refunds and billing errors.",
+    "watch_out": "50% share is steep against subscription auditors that let you keep 100%; carriers sometimes refund automatically, which Betachon says it does not charge for.",
+    "compare_to": "Refund Retriever charges up to 50% and LateShipment about 35% (third-party comparison); subscription tools such as Sifted let you keep all refunds.",
+    "sources": [
+      {
+        "url": "https://betachon.com/freight-audit-recovery-services/",
+        "note": "50% fee"
+      },
+      {
+        "url": "https://rocketfuelrecharge.com/blog/parcel-audit-companies",
+        "note": "market fee comparison"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Contingency audit",
+      "fixed_price": "$0",
+      "outcome_price": "50% of savings recovered",
+      "includes": "40-point automated audit, claim filing, dashboard, monthly invoice per credit"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "$0",
+    "recurring_fixed_cost": "$0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://betachon.com/freight-audit-recovery-services/",
+        "note": "no monthly fee or prepayment"
+      }
+    ],
+    "requirements": "carrier account sync or CSV invoices"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://audit.betachon.com/signup",
+    "note": "free account, no card; works with UPS, FedEx and DHL in the US and Canada"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "create free account → sync UPS, FedEx or DHL accounts (or send 10 invoices as CSV) → automated audit and claims → credits appear on carrier account and monthly invoice",
+    "notes": "no customer companies named; rely on Capterra for proof; no European carrier coverage",
+    "checked": "2026-12-03"
+  }
+}

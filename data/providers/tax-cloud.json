@@ -1,0 +1,112 @@
+{
+  "id": "tax-cloud",
+  "name": "Tax Cloud",
+  "website": "https://taxcloud.ie",
+  "country": "IE",
+  "category": "tax-and-grants",
+  "sector": "R&D tax credits",
+  "outcome": "R&D tax credit claim prepared and filed with Irish Revenue",
+  "outcome_unit": "claim submitted to Revenue",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "10% of the tax saving up to EUR 200,000 and 5% above that, with a minimum fee of EUR 2,750 + VAT per claim (a fixed EUR 2,750 for claims up to EUR 27,500 saving); no upfront fees; nothing is charged if the company is ineligible"
+  },
+  "done_definition": "claim submitted to Revenue (fee falls due on submission, not on receipt of the credit)",
+  "measured_by": "submission to Revenue",
+  "for_whom": "Irish limited companies (software, medtech and other tech firms) that run qualifying R&D and want an R&D tax credit claim prepared; works through a portal that connects to Xero and with the company's accountant",
+  "not_for": "companies with very small credits where the EUR 2,750 minimum is a large share of the saving; companies outside Ireland",
+  "requirements": "enter projects and costs in the portal (Xero integration), work with own accountant for submission",
+  "limitations": "fee falls due when the claim is submitted to Revenue, not when the credit is paid, and the site does not say what happens if Revenue later reduces the claim; minimum fee EUR 2,750 + VAT per claim; Ireland only; AI use is not described on the site, the service is consultants plus a portal",
+  "trust": "powered by Myriad, an innovation funding consultancy; named client case studies on the site",
+  "agent_access": "Self-serve registration at https://portal.taxcloud.ie/client/register (company name and project details), then staff call to verify; phone +353 1 566 2001. No API.",
+  "sources": [
+    {
+      "url": "https://taxcloud.ie",
+      "note": "rates, minimum fee, no fee if ineligible, process"
+    },
+    {
+      "url": "https://taxcloud.ie/pricing/",
+      "note": "pricing page, fixed fee for small claims"
+    },
+    {
+      "url": "https://taxcloud.ie/resources/case-studies/",
+      "note": "client case studies"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Solidatus",
+        "url": "https://www.solidatus.com"
+      },
+      {
+        "name": "FlowForma",
+        "url": "https://www.flowforma.com"
+      },
+      {
+        "name": "Vision RT",
+        "url": "https://www.visionrt.com"
+      }
+    ],
+    "track_record": "Case study pages on taxcloud.ie for Solidatus, Vision RT, RedCloud, FlowForma, Ailuna and TheVirtuLab; homepage logos of Interrog8, Vimma, Mycake and others; FlowForma CTO says all claims since 2022 were accepted (self-reported).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Irish tech companies with a sizeable R&D spend who want no upfront cost; the minimum fee makes it poor value on small claims.",
+    "best_when": "a credit of roughly EUR 27,500 or more, a Xero-based bookkeeping set-up and no in-house tax specialist",
+    "watch_out": "fee is due at submission, so a later Revenue reduction may not lower it; check the engagement terms",
+    "compare_to": "hourly-billed accountants or other contingency R&D advisers in Ireland; rates elsewhere are unknown, enrich",
+    "sources": [
+      {
+        "url": "https://taxcloud.ie/pricing/",
+        "note": "fee structure"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "sign up → enter projects and costs (Xero) → claim report generated and reviewed by experts → submitted to Revenue with your accountant → credit received",
+    "notes": "pricing is clear and public; what happens to the fee if Revenue reduces the claim is not stated",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://portal.taxcloud.ie/client/register",
+    "note": "self-serve client registration; phone +353 1 566 2001"
+  },
+  "packages": [
+    {
+      "name": "Standard claim",
+      "fixed_price": "none",
+      "outcome_price": "10% of saving up to EUR 200,000, 5% above; minimum EUR 2,750 + VAT",
+      "includes": "claim report, expert review, submission, support during a Revenue compliance check at no extra cost, CT1 preparation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://taxcloud.ie",
+        "note": "no upfront fees, no minimum contract period"
+      }
+    ],
+    "requirements": "Xero or cost data, accountant"
+  },
+  "serves": [
+    "IE"
+  ]
+}

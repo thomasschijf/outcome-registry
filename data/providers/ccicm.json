@@ -1,0 +1,109 @@
+{
+  "id": "ccicm",
+  "name": "CCI Credit Management (CCICM)",
+  "website": "https://www.ccicm.com",
+  "country": "GB",
+  "serves": [
+    "GB",
+    "GR",
+    "EU",
+    "GLOBAL"
+  ],
+  "category": "debt-collection",
+  "sector": "B2B and international debt collection",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "outcome": "overdue commercial invoices collected, in the UK and abroad including Greece",
+  "outcome_unit": "collected debt",
+  "price": {
+    "public": true,
+    "text": "No up-front fees; a percentage of the money recovered, nothing if nothing is collected. The rate is not published: it varies with debt type, age, debtor location, sector and value/volume (the page's example uses 10%, illustrative only)."
+  },
+  "done_definition": "debtor pays the debt (pre-legal collection); payments cover the fee first, then the debt",
+  "measured_by": "payment received",
+  "for_whom": "Businesses with overdue B2B invoices owed by debtors in the UK, Greece (local partner in Athens) and other countries; volume and minimum not published.",
+  "not_for": "Buyers who want a published rate card or a fixed legal-cost quote before instructing.",
+  "requirements": "Invoice, contract and debtor details; legal action starts only with the client's approval.",
+  "limitations": "Rate not published (quote per case); litigation and litigation funding are separate services with their own terms; Greek cases run through a local partner; fee can be added to commercial debts but may be removed under local rules abroad.",
+  "trust": "Trustpilot 4.7 from 58 reviews; ISO 9001 and ISO 27001 claimed; Trustpilot notes few recent review invitations.",
+  "agent_access": "Contact form, email or phone at https://www.ccicm.com; no API.",
+  "sources": [
+    {
+      "url": "https://www.ccicm.com/greece/",
+      "note": "no collection no fee, no upfront costs, Athens partner"
+    },
+    {
+      "url": "https://www.ccicm.com/charges/",
+      "note": "percentage of recoveries, rate variable, no upfront fees"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/ccicm.com",
+      "note": "4.7 from 58 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 58,
+        "url": "https://www.trustpilot.com/review/ccicm.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported network of 90 partner offices in 130 countries; Greek partner ICE Greece (Athens, since 2012).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for B2B debts in Greece and other countries where a UK agency with a local partner is easier than finding a Greek bureau.",
+    "best_when": "The debtor is a business abroad and you want zero upfront cost.",
+    "watch_out": "Unpublished commission and legal costs; get both in writing before instructing.",
+    "compare_to": "A local Greek law firm or bureau may be cheaper for domestic debts.",
+    "sources": [
+      {
+        "url": "https://www.ccicm.com/charges/",
+        "note": "fee terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No collection, no fee",
+      "fixed_price": "EUR 0",
+      "outcome_price": "percentage of money recovered (not published)",
+      "includes": "amicable recovery; legal action only with client approval"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.ccicm.com/charges/",
+        "note": "no up-front fees"
+      }
+    ],
+    "requirements": "invoice and debtor data"
+  },
+  "contact": {
+    "method": "contact form, phone",
+    "url": "https://www.ccicm.com",
+    "note": "+44 1766 772288"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact → submit debt → amicable recovery → legal action if you approve → commission on payment",
+    "notes": "rate and legal costs not published; no named clients on the pages read",
+    "checked": "2026-12-04"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": "oconnor-property-tax",
+  "name": "O'Connor & Associates",
+  "website": "https://www.poconnor.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "cost-reduction",
+  "sector": "property tax appeals (residential and commercial)",
+  "outcome": "Lower assessed value and property tax bill through yearly protests and appeals",
+  "outcome_unit": "property tax saved",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "50% of the first-year property tax savings; no fee unless taxes are reduced; no enrollment or flat fees; court costs, appraisals, expert witnesses and legal fees included"
+  },
+  "done_definition": "the appraisal district, review board or court lowers the assessed value and the resulting tax is lower than before, calculated with last year's tax rate",
+  "measured_by": "appraisal district or review board decision; fee calculated by vendor",
+  "for_whom": "homeowners in Texas, Illinois, Georgia and New York, and commercial property owners in 45 US states, who want their assessment protested every year without doing it themselves",
+  "not_for": "owners outside the served states; owners who can win their own protest easily (the fee takes half the first-year saving); owners who dislike auto-renewal",
+  "requirements": "signed agreement and appointment of agent form; property details",
+  "limitations": "enrollment renews automatically each year until cancelled; the fee is based on estimated savings and BBB complaints describe invoices before the final tax bill arrives and interest charged on them; residential service only in TX, IL, GA and NY; the 50% rate is higher than some newer competitors (Ownwell charges 25%); BBB rating C+, not accredited, 41+ complaints in 3 years",
+  "trust": "in business since 1974 (BBB lists the current entity from 1983); based in Houston; Google 4.8 from 8,000+ reviews; BBB C+",
+  "agent_access": "Partly: online enrollment (address search, then name, email, phone, mailing address, property type, protest year, then e-signed agreement and agent appointment) is built for the owner; an agent could pre-fill it but the owner must sign. Phone 713.290.9700.",
+  "packages": [
+    {
+      "name": "Residential and commercial property tax protest",
+      "fixed_price": "none",
+      "outcome_price": "50% of first-year tax savings",
+      "includes": "informal hearing, appraisal review board, appeals and litigation where appropriate, homestead exemption help"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.poconnor.com"
+    ],
+    "requirements": "agent appointment form"
+  },
+  "contact": {
+    "method": "online enrollment",
+    "url": "https://www.poconnor.com",
+    "note": "2-3 minutes; residential in TX, IL, GA, NY; commercial in 45 states; protests filed yearly"
+  },
+  "sources": [
+    {
+      "url": "https://www.poconnor.com",
+      "note": "vendor home page: fee, no-reduction-no-fee, states"
+    },
+    {
+      "url": "https://www.trustindex.io/reviews/www.poconnor.com-1",
+      "note": "aggregated Google reviews 4.8 from 8,681"
+    },
+    {
+      "url": "https://www.bbb.org/us/tx/houston/profile/property-tax-consultants/patrick-oconnor-associates-lp-0915-22001427",
+      "note": "BBB C+ rating and complaints"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1974,
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4.8,
+        "count": 8679,
+        "url": "https://www.trustindex.io/reviews/www.poconnor.com-1"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "vendor claims $213 million saved for clients in 2025; BBB C+ with 41+ complaints in 3 years",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Convenient for owners who want hands-off yearly protests in Texas and a few other states, but the 50% fee is on the high end.",
+    "best_when": "your property is likely over-assessed and you do not want to prepare evidence or attend hearings.",
+    "watch_out": "auto-renewal and invoices based on estimated savings before the final tax bill.",
+    "compare_to": "Ownwell charges 25% of savings in more states; filing your own protest costs nothing but time."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "enroll online and sign agent appointment → O'Connor files protest and attends hearings → invoice for 50% of first-year saving",
+    "notes": "fee and exclusions stated clearly; billing timing not explained on the home page",
+    "checked": "2026-12-03"
+  }
+}

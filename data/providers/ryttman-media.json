@@ -1,0 +1,103 @@
+{
+  "id": "ryttman-media",
+  "name": "Ryttman Media",
+  "website": "https://ryttmanmedia.com",
+  "country": "SE",
+  "category": "marketing",
+  "sector": "lead generation for construction and groundwork firms",
+  "outcome": "signed customer contracts from Google Ads campaigns for building trades",
+  "outcome_unit": "signed contract",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Pay only per signed contract the agency generates; no setup fee, no monthly fee, no lock-in. The amount per contract is not published."
+  },
+  "done_definition": "a customer signs a contract that came from the agency's Google Ads leads (the site does not define how this is verified)",
+  "measured_by": "unknown, enrich",
+  "for_whom": "Swedish construction, groundwork, roofing, sheet-metal, carpentry and inspection firms with a working website or landing page that want a steady flow of signed jobs from Google Ads",
+  "not_for": "firms without a website or landing page (the agency can help build one); companies outside the building trades",
+  "requirements": "a working website or landing page; a free strategy call to start",
+  "limitations": "price per signed contract is not published and who pays the Google Ads budget is not stated (ask before signing); the site does not define a signed contract or how it is verified; Sweden and building trades only; one-person style agency, no company register data checked",
+  "trust": "13 Trustpilot reviews averaging 4.5 (all five-star, some marked uninvited); Google Partner and 100+ building firms claimed by the vendor",
+  "agent_access": "Book a free strategy call through the form on the site or email; no API or self-serve sign-up.",
+  "sources": [
+    {
+      "url": "https://ryttmanmedia.com/",
+      "note": "pay per signed contract, no setup or monthly fee, no lock-in, website required"
+    },
+    {
+      "url": "https://se.trustpilot.com/review/ryttmanmedia.com",
+      "note": "13 reviews, TrustScore 4.5 (via search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 13,
+        "url": "https://se.trustpilot.com/review/ryttmanmedia.com",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported case results on the vendor site, e.g. LDE Group SEK 1.38M in 24 days and Wallmarks SEK 1.1M in 40 days; not independently verified.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible low-risk way for a building firm to buy Google Ads leads, but the real price is unknown until you ask.",
+    "best_when": "you run a Swedish roofing, groundwork or construction firm, close deals well from inquiries and want zero upfront cost.",
+    "watch_out": "no public price per contract, no definition of a signed contract, unclear who funds ad spend; all Trustpilot reviews are five-star and few.",
+    "compare_to": "A normal Google Ads agency charges a monthly retainer plus ad spend whatever the result; here you pay only when a contract is signed, likely at a higher per-result price.",
+    "sources": [
+      {
+        "url": "https://ryttmanmedia.com/",
+        "note": "pricing claims"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 2,
+    "value": 1,
+    "steps": "free strategy call → analysis → ads run → qualified leads (usually in 2-4 weeks) → you close deals and pay per signed contract",
+    "notes": "price, contract definition and ad-budget funding are not stated; case results are self-reported",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://ryttmanmedia.com/",
+    "note": "free strategy call via form (reply within 24 hours) or email mans@ryttmanmedia.com"
+  },
+  "packages": [
+    {
+      "name": "Performance",
+      "fixed_price": "none stated",
+      "outcome_price": "unknown, enrich (per signed contract)",
+      "includes": "Google Ads setup and management, lead delivery"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated; ad budget funding unclear",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://ryttmanmedia.com/",
+        "note": "no setup fee, no monthly cost"
+      }
+    ],
+    "requirements": "working website or landing page"
+  },
+  "serves": [
+    "SE"
+  ]
+}

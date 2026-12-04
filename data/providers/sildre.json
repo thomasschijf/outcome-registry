@@ -1,0 +1,118 @@
+{
+  "id": "sildre",
+  "name": "Sildre",
+  "website": "https://sildre.as",
+  "country": "NO",
+  "serves": [
+    "NO"
+  ],
+  "category": "tax-and-grants",
+  "sector": "Norwegian R&D tax deduction (SkatteFUNN) and grants",
+  "outcome": "SkatteFUNN application approved and support received by the client",
+  "outcome_unit": "approved SkatteFUNN application",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "Fee is a share of the support received; percentage not published. Norwegian market sources describe no-cure-no-pay SkatteFUNN advisers as charging a percentage of the grant (typically 15-25%, per a competitor's comparison).",
+      "sources": [
+        "https://skattefunnguide.no/pris",
+        "https://bizbot.no/verktoy/sildre/"
+      ]
+    }
+  },
+  "done_definition": "SkatteFUNN support is received by the client (\"no payment before you receive the support\")",
+  "measured_by": "Research Council approval and payout to the client",
+  "for_whom": "Norwegian companies with R&D projects that want SkatteFUNN, new applications or appeals of rejected ones, with no upfront cost",
+  "not_for": "companies outside Norway; companies without a qualifying R&D project",
+  "requirements": "project description and R&D cost data from the client",
+  "limitations": "fee percentage not published, get it in writing; terms beyond the headline (scope, rejected cases) not on the site; Norway only; also helps with other Norwegian grants, priced separately (unknown, enrich)",
+  "trust": "Sildre AS, org. nr. 928 702 502; founders claim 25 years combined grant experience and 100% approval on SkatteFUNN applications (own claim)",
+  "agent_access": "Phone and email contact only (hanne@sildre.as); no booking API.",
+  "sources": [
+    {
+      "url": "https://sildre.as/skattefunn-soknad/",
+      "note": "no cure no pay, testimonials"
+    },
+    {
+      "url": "https://sildre.as/",
+      "note": "offer, org number, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Fiken",
+        "url": "https://fiken.no"
+      },
+      {
+        "name": "Pistachio",
+        "url": "https://pistachioapp.com"
+      },
+      {
+        "name": "Loopfront",
+        "url": "https://www.loopfront.com"
+      },
+      {
+        "name": "Newcode.ai",
+        "url": "https://newcode.ai"
+      }
+    ],
+    "track_record": "Four named client CEOs give testimonials on sildre.as; no independent rating platform found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote for Norwegian companies that want zero upfront cost on SkatteFUNN.",
+    "best_when": "R&D project exists but nobody has time to write the application, or a first application was rejected.",
+    "watch_out": "percentage and invoice moment are not public; confirm whether it is due at approval or at payout.",
+    "compare_to": "Fixed-fee tools like SkatteFUNNguide (NOK 30,000, only if approved) or in-house writing.",
+    "sources": [
+      {
+        "url": "https://skattefunnguide.no/pris",
+        "note": "alternative pricing"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "SkatteFUNN application",
+      "fixed_price": "NOK 0",
+      "outcome_price": "share of support received (not published)",
+      "includes": "new application or appeal of rejection"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "NOK 0",
+    "recurring_fixed_cost": "NOK 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://sildre.as/skattefunn-soknad/",
+        "note": "no payment before support is received, no binding"
+      }
+    ],
+    "requirements": "project and cost information"
+  },
+  "contact": {
+    "method": "email or phone",
+    "url": "https://sildre.as/kontakt-oss/",
+    "note": "hanne@sildre.as, +47 415 63 505"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact → application written → approval → payout → fee",
+    "notes": "no price or percentage on the site; strong approval claims without source",
+    "checked": "2026-12-04"
+  }
+}

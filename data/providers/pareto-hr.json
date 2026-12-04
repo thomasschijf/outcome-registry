@@ -1,0 +1,121 @@
+{
+  "category": "recruiting",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "signed employment contract (and start of work)",
+  "agent_access": "Yes: public quote form and email; the agent supplies the vacancy and salary range.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "pareto-hr",
+  "name": "Pareto HR",
+  "website": "https://pareto-hr.be",
+  "country": "BE",
+  "serves": [
+    "BE"
+  ],
+  "sector": "permanent recruitment (blue and white collar, technical, construction, industry)",
+  "outcome": "a permanent hire placed",
+  "outcome_unit": "placed hire",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "15-25% of gross annual salary is the usual Belgian no-cure-no-pay range; Pareto HR quotes a percentage or a fixed fee per hire on request",
+      "sources": [
+        {
+          "url": "https://recruitrlab.be/no-cure-no-pay-raas-of-interim.html",
+          "note": "Belgian no-cure-no-pay range 15-25%"
+        }
+      ]
+    },
+    "text": "Percentage of gross annual salary or a fixed fee per hire, quoted per vacancy; nothing is paid before the hire signs; free restart or replacement if the placement ends unexpectedly."
+  },
+  "done_definition": "hire signs the contract; free restart or replacement if the collaboration ends unexpectedly",
+  "for_whom": "Belgian companies, especially in Flanders, hiring workers and employees in technical, industrial and construction roles; first shortlist promised within two weeks",
+  "not_for": "hires outside Belgium; companies wanting a published price",
+  "requirements": "vacancy brief and quote request; exclusivity optional for better terms",
+  "limitations": "no fee amounts published; replacement guarantee period not stated; no independent review score found",
+  "trust": "eight named client testimonials (Mourik Belgium, ibens, Comme Chez Nous, others); founding year not stated",
+  "sources": [
+    {
+      "url": "https://pareto-hr.be/voor-bedrijven/recruitment-no-cure-no-pay/",
+      "note": "no cure no pay, pay at signing, replacement guarantee"
+    },
+    {
+      "url": "https://pareto-hr.be/",
+      "note": "client testimonials"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Mourik Belgium",
+        "url": "https://www.mourik.com"
+      },
+      {
+        "name": "ibens",
+        "url": "https://www.ibens.be"
+      },
+      {
+        "name": "De Peuter Aannemingen",
+        "url": "https://www.depeuter.be"
+      },
+      {
+        "name": "Comme Chez Nous",
+        "url": "https://commecheznous.shop"
+      }
+    ],
+    "track_record": "Named testimonials on pareto-hr.be from Mourik Belgium (CEO), ibens nv (co-CEOs), Comme Chez Nous (founder), Groep JB, Houben, De Peuter Aannemingen and Imtech Buildings Wommelgem; no independent review platform score found.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Flemish companies that want a pay-on-hire agency for operational and technical roles, but ask for the percentage in writing first.",
+    "best_when": "you need several blue or white collar hires in Belgium and want zero startup cost.",
+    "watch_out": "no price on the site; guarantee period unstated.",
+    "compare_to": "HR.chitects (HR roles) or Unique (large network) on no cure no pay; RaaS from about 2,500 EUR a month for high volume.",
+    "sources": [
+      {
+        "url": "https://recruitrlab.be/no-cure-no-pay-raas-of-interim.html",
+        "note": "Belgian fee range and RaaS alternative"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "request quote → intake → screened candidates within two weeks → hire signed → fee",
+    "notes": "no price or percentage; footer links partly broken; value shown only by testimonials",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "quote request form, meeting booking, email or phone",
+    "url": "https://pareto-hr.be/vraag-een-offerte/",
+    "note": "info@pareto-hr.be, 03 349 33 10; also https://pareto-hr.be/plan-een-afspraak/"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "none",
+      "outcome_price": "percentage of gross annual salary or fixed fee per hire (quoted)",
+      "includes": "sourcing, screening, free restart or replacement"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://pareto-hr.be/voor-bedrijven/recruitment-no-cure-no-pay/",
+        "note": "zero startup costs"
+      }
+    ],
+    "requirements": "vacancy brief"
+  }
+}

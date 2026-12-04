@@ -1,0 +1,109 @@
+{
+  "id": "rva-surveyors",
+  "name": "RVA Surveyors",
+  "website": "https://www.rvasurveyors.com",
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "cost-reduction",
+  "sector": "business rates reduction (England and Wales)",
+  "outcome": "Lower business rates liability through Check, Challenge, Appeal, plus backdated refunds",
+  "outcome_unit": "rates reduction secured",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "vendor says you only pay if it achieves a reduction; fee is a percentage of the savings secured, percentage not published",
+    "estimate": {
+      "text": "percentage of savings, figure not published; unknown, enrich",
+      "sources": [
+        "https://www.rvasurveyors.com/suffolk-business-rates/"
+      ]
+    }
+  },
+  "done_definition": "rateable value or liability reduced by the Valuation Office or tribunal and a saving or refund confirmed",
+  "measured_by": "Valuation Office decision, vendor invoices the agreed percentage of the saving",
+  "for_whom": "owners and tenants of commercial property (retail, hospitality, offices, industrial, pubs, hotels) in England and Wales who are billed business rates and have no in-house rating surveyor",
+  "not_for": "Scotland or Northern Ireland premises; buyers who want to know the fee percentage and contract length before the first call",
+  "requirements": "rates bill and property details; written authority to act as your agent with the Valuation Office; a site visit by a surveyor",
+  "limitations": "fee percentage and contract length not published on the site; Trustpilot reviewers complain about payment demands after a win and unclear contract length; a challenge can raise rateable value in some cases; England and Wales only",
+  "trust": "Trustpilot about 4.3 to 4.5 from roughly 650 to 670 reviews; claims 85% success rate and in business since 2008 (self-reported)",
+  "agent_access": "Public enquiry form and email (info@rvauk.com): an agent can submit name, company, phone, email and the latest business rates bill. Fee percentage is not published and is agreed afterwards.",
+  "packages": [
+    {
+      "name": "No reduction, no fee",
+      "fixed_price": "none",
+      "outcome_price": "agreed percentage of savings (not published)",
+      "includes": "check, challenge and appeal handling, surveyor inspection, rates account audit"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.rvasurveyors.com/suffolk-business-rates/"
+    ],
+    "requirements": "rates bill and property details; written authority to act as your agent with the Valuation Office; a site visit by a surveyor"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.rvasurveyors.com/",
+    "note": "enquiry form (name, company, phone, email, optional upload of the latest rates bill), info@rvauk.com, 0330 055 3234 (Mon-Thu 08:45-17:30, Fri 08:45-15:55)"
+  },
+  "sources": [
+    {
+      "url": "https://www.rvasurveyors.com/suffolk-business-rates/",
+      "note": "no reduction, no fee guarantee"
+    },
+    {
+      "url": "https://www.rvasurveyors.com/",
+      "note": "process and claims"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.rvasurveyors.com",
+      "note": "reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2008,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.3,
+        "count": 671,
+        "url": "https://www.trustpilot.com/review/www.rvasurveyors.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported 85% success rate at check, challenge and appeal; Trustpilot 78% five-star in a 657-review snapshot (https://www.trustpilot.com/review/www.rvasurveyors.com).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for multi-property or higher-rated premises in England and Wales where you do not want to run Check, Challenge, Appeal yourself; ask for the percentage and term in writing first.",
+    "best_when": "you pay rates on several sites or one with a rateable value you suspect is high and want zero upfront cost.",
+    "watch_out": "fee percentage and how long it runs are not on the site; Trustpilot reviewers report surprise invoices; you can file Check, Challenge, Appeal yourself for free.",
+    "compare_to": "doing the VOA Check, Challenge, Appeal yourself (free, but without surveyor comparable evidence) or a fixed-fee rating surveyor.",
+    "sources": [
+      {
+        "url": "https://www.trustpilot.com/review/www.rvasurveyors.com",
+        "note": "praise and fee complaints"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free assessment → appoint RVA as agent on the Valuation Office gateway → surveyor inspects and gathers comparables → check or challenge lodged → reduction invoiced as percentage of saving",
+    "notes": "fee percentage and term missing from site; no named clients on the pages read; strong third-party review volume",
+    "checked": "2026-12-03"
+  }
+}

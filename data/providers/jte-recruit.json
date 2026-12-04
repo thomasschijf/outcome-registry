@@ -1,0 +1,115 @@
+{
+  "id": "jte-recruit",
+  "name": "JTE Recruit",
+  "website": "https://jte.com.sg",
+  "country": "SG",
+  "serves": [
+    "SG"
+  ],
+  "category": "recruiting",
+  "sector": "recruiting",
+  "outcome": "A permanent hire placed with the employer",
+  "outcome_unit": "permanent hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Permanent placements are success-fee only (\"no hire, no fee\", no upfront cost); the percentage is agreed per search before it starts and is not published.",
+    "estimate": {
+      "text": "Singapore contingency fees are typically 15-25% of first-year salary plus 9% GST.",
+      "sources": [
+        "https://blog.9cv9.com/how-much-do-recruitment-agencies-charge-in-singapore-in-2026/",
+        "https://jte.com.sg/blog/recruitment-agency-cost-singapore/"
+      ]
+    }
+  },
+  "done_definition": "Candidate hired by the employer (fee due on a successful permanent placement)",
+  "measured_by": "customer (hire made)",
+  "for_whom": "Singapore employers hiring permanent staff across sectors (IT, commercial, support, finance); no minimum volume stated. Contract and project hiring is quoted per assignment, not success-only.",
+  "not_for": "Employers who want a published price or who hire outside Singapore; contract or outsourced staffing.",
+  "requirements": "Contact form or phone, agree the fee percentage and replacement guarantee before the search starts.",
+  "limitations": "Fee percentage and guarantee length are not public; GST is added on top (market norm 9%); contract, outsourced and project hiring is priced by quote.",
+  "trust": "JTE Recruit Pte Ltd, UEN 201417026C, MOM Employment Agency Licence 14C7215; in business since 2014.",
+  "agent_access": "no: contact form and phone",
+  "sources": [
+    {
+      "url": "https://jte.com.sg/employers/",
+      "note": "vendor employer page"
+    },
+    {
+      "url": "https://jte.com.sg/blog/recruitment-agency-cost-singapore/",
+      "note": "vendor pricing explainer"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2014,
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4.8,
+        "count": 338,
+        "url": "https://jte.com.sg/"
+      },
+      {
+        "platform": "Google (third-party directory listing)",
+        "rating": 4.8,
+        "count": 322,
+        "url": "https://bestofsingapore.co/directory/jte-recruit-pte-ltd/"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Claims 21,000+ placements for 500+ clients since 2014; Google count is shown on its own site and corroborated by a directory. Glassdoor (employee view) 4.2 from 28 reviews, with one abusive-management complaint; no scam complaints found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "A standard no-hire-no-fee Singapore agency with a strong Google rating; the fee is only known after asking.",
+    "best_when": "You hire permanent staff in Singapore occasionally and want no upfront cost.",
+    "watch_out": "Get the percentage, the fee base (base salary vs total package), the guarantee length and GST in writing before the search.",
+    "compare_to": "Most Singapore agencies work contingency at 15-25% of first-year salary, so this is a market-standard deal rather than a cheaper one.",
+    "sources": [
+      {
+        "url": "https://blog.9cv9.com/how-much-do-recruitment-agencies-charge-in-singapore-in-2026/",
+        "note": "market range"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Permanent placement",
+      "fixed_price": "none",
+      "outcome_price": "percentage of first-year salary, agreed per search (not public)",
+      "includes": "search, shortlist, replacement guarantee agreed upfront"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://jte.com.sg/employers/",
+        "note": "no upfront cost"
+      }
+    ],
+    "requirements": "Agree terms before the search starts."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact form or call → agree fee and guarantee → shortlist → hire → fee",
+    "notes": "Established agency, but no percentage or guarantee length on the site.",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://jte.com.sg/employers/",
+    "note": "phone +65 6715 7450"
+  }
+}

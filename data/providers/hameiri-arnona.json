@@ -1,0 +1,117 @@
+{
+  "id": "hameiri-arnona",
+  "name": "A. Hameiri Municipal Taxation",
+  "website": "https://hameiri.com",
+  "country": "IL",
+  "category": "cost-reduction",
+  "sector": "municipal property tax (arnona) reduction",
+  "outcome": "lower municipal property tax and building levies for a business property",
+  "outcome_unit": "tax saved",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Works on a success-only basis: no saving, no payment (tagline: if we did not save, you did not pay); share of the saving not published",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://hameiri.com/",
+          "note": "success-only claim, no percentage"
+        }
+      ]
+    }
+  },
+  "done_definition": "reduction or cancellation of the municipal charge confirmed by the municipality",
+  "measured_by": "municipality assessment",
+  "for_whom": "Israeli businesses and institutions with large monthly arnona bills (the lead form asks whether the monthly charge is above NIS 10,000), including retroactive charges and development levies",
+  "not_for": "small premises with low municipal bills; non-Israeli properties",
+  "requirements": "municipal tax bills and property details",
+  "limitations": "Israel only; Hebrew-only site; fee percentage not published; savings counters on the site are placeholders; lead form screens for monthly charges above about NIS 10,000",
+  "trust": "named testimonials on own site; founding year left blank on the page",
+  "agent_access": "Yes: Hebrew lead form on https://hameiri.com/ (name, phone, email, whether the monthly charge exceeds NIS 10,000), email gilad@hameiri.com, phone 03-6243770; an agent supplies the property, municipality and bill amount.",
+  "sources": [
+    {
+      "url": "https://www.hameiri.com/",
+      "note": "success-only model"
+    },
+    {
+      "url": "https://www.hameiri.com/success/",
+      "note": "client testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Wingate Institute",
+        "url": "https://wingate.org.il"
+      },
+      {
+        "name": "Ariel University",
+        "url": "https://www.ariel.ac.il"
+      },
+      {
+        "name": "BBC (Jerusalem bureau)",
+        "url": "https://www.bbc.com"
+      }
+    ],
+    "track_record": "12 testimonials on the success page, 8 naming a person and organisation (Wingate Institute CEO, Ariel University Center CFO, BBC Jerusalem bureau manager, IDI Ventures VP Finance, Mr.ICE CEO, Focus Publishing CEO); Wingate confirmed as a real institute; no independent reviews.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free review if your Israeli business pays a large arnona bill.",
+    "best_when": "mid-size and large businesses or institutions with high property tax or a retroactive charge",
+    "watch_out": "get the fee percentage in writing before signing",
+    "compare_to": "hourly municipal tax consultants or lawyers",
+    "sources": [
+      {
+        "url": "https://www.hameiri.com/success/",
+        "note": "testimonials"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 0,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact form or phone → review of bills → application to municipality",
+    "notes": "Hebrew only; no fee percentage; placeholder savings counter on home page",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://www.hameiri.com/",
+    "note": "gilad@hameiri.com, 03-6243770, 65 Yigal Alon St, Tel Aviv; Hebrew only"
+  },
+  "packages": [
+    {
+      "name": "Arnona reduction",
+      "fixed_price": "$0",
+      "outcome_price": "unknown, enrich",
+      "includes": "review, filing and negotiation with the municipality"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.hameiri.com/",
+        "note": "success-only"
+      }
+    ],
+    "requirements": "municipal tax bills"
+  },
+  "serves": [
+    "IL"
+  ]
+}

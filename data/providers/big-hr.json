@@ -1,0 +1,116 @@
+{
+  "id": "big-hr",
+  "name": "Big HR",
+  "website": "https://www.bighr.cz",
+  "country": "CZ",
+  "serves": [
+    "CZ",
+    "SK"
+  ],
+  "category": "recruiting",
+  "sector": "executive and specialist headhunting",
+  "outcome": "a placed manager or senior specialist who completes probation",
+  "outcome_unit": "successful placement",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "2+1 monthly salaries of the hired position: two due when the candidate starts, the third only after probation is completed; no retainer, nothing upfront",
+    "sources": [
+      "https://www.bighr.cz/headhunting"
+    ]
+  },
+  "done_definition": "candidate starts; third salary only after the probation period is completed",
+  "measured_by": "employer",
+  "for_whom": "Czech and Slovak companies hiring directors (CEO, CFO, COO, sales, production, HR, IT), plant managers and senior specialists who want passive candidates approached directly without a public ad",
+  "not_for": "mass or entry-level hiring; buyers who want AI-driven sourcing",
+  "requirements": "intake on the role; contract with Big HR management s.r.o.",
+  "limitations": "geography CZ and SK; fee is a multiple of monthly salary, not capped; replacement search (not refund) if the hire leaves in probation, with no stated guarantee length beyond probation; founding year not stated",
+  "trust": "five client names on its own site; no independent reviews found",
+  "agent_access": "Email info@bighr.cz or phone +420 777 302 254; a role brief can be sent by email.",
+  "sources": [
+    {
+      "url": "https://www.bighr.cz/headhunting",
+      "note": "2+1 fee model, no retainer, clients, channels"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "BMW",
+        "url": "https://www.bmw.cz"
+      },
+      {
+        "name": "Rohlik.cz",
+        "url": "https://www.rohlik.cz"
+      },
+      {
+        "name": "Magna",
+        "url": "https://www.magna.com"
+      },
+      {
+        "name": "Dermacol",
+        "url": "https://www.dermacol.cz"
+      },
+      {
+        "name": "Grammer",
+        "url": "https://www.grammer.com"
+      }
+    ],
+    "track_record": "Five named clients listed on bighr.cz/headhunting (client logos, own website for each); no independent reviews found on Firmy.cz, Google or Clutch via search.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Clear no-retainer terms for senior hires in CZ/SK; proof rests on self-listed clients only.",
+    "best_when": "you hire a director or scarce specialist and want to pay only once the person has started and passed probation.",
+    "watch_out": "2+1 salaries is roughly 20-25% of annual pay, in line with the Czech market; confirm the replacement terms in the contract.",
+    "compare_to": "Czech agencies commonly charge 2-3 monthly salaries on success (https://www.axial.cz/faq/kolik-si-uctuje-personalni-agentura-za-zprostredkovani-zamestnance).",
+    "sources": [
+      {
+        "url": "https://www.bighr.cz/headhunting",
+        "note": "terms"
+      }
+    ]
+  },
+  "contact": {
+    "method": "email or phone",
+    "url": "https://www.bighr.cz/headhunting",
+    "note": "info@bighr.cz, +420 777 302 254; Praha 10"
+  },
+  "packages": [
+    {
+      "name": "Headhunting 2+1",
+      "fixed_price": "none",
+      "outcome_price": "2 monthly salaries at start plus 1 after probation",
+      "includes": "direct approach of passive candidates, replacement if probation fails"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none (no retainer)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.bighr.cz/headhunting",
+        "note": "no retainer, pay after result"
+      }
+    ],
+    "requirements": "intake"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact → intake → direct approach of candidates → pay at start and after probation",
+    "notes": "fee model is explicit; no case studies or ratings",
+    "checked": "2026-12-04"
+  }
+}

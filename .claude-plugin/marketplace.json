@@ -1,0 +1,15 @@
+{
+  "name": "outcome-registry",
+  "description": "Curated, proven companies that charge only per result.",
+  "owner": {
+    "name": "thomasschijf",
+    "url": "https://github.com/thomasschijf"
+  },
+  "plugins": [
+    {
+      "name": "outcome-registry",
+      "source": "./",
+      "description": "Curated, proven companies that charge only per result, matched to your business by your agent."
+    }
+  ]
+}

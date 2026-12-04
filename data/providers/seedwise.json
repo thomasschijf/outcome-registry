@@ -1,0 +1,88 @@
+{
+  "id": "seedwise",
+  "name": "Seedwise",
+  "website": "https://www.seedwise.de",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "category": "tax-and-grants",
+  "sector": "German research allowance (Forschungszulage)",
+  "outcome": "approved and paid-out German research allowance (Forschungszulage) for the client's R&D projects",
+  "outcome_unit": "paid-out research allowance",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Share of the allowance actually paid out; rate not published; no retainer or fixed costs (vendor site)"
+  },
+  "done_definition": "research allowance paid out by the tax office",
+  "measured_by": "tax office payout",
+  "for_whom": "German companies (startups to mid-size) with software, AI, engineering, medtech, chemistry or construction R&D who have not yet claimed the Forschungszulage; vendor cites an average of about EUR 500,000 per company and a client effort of at most about 6 hours",
+  "not_for": "companies without qualifying R&D in Germany; buyers who need the fee rate before a first call",
+  "requirements": "free 20-minute analysis, then project documentation input from the client team (vendor says max about 6 hours); application goes to the certification body, then the tax office",
+  "limitations": "Germany only; fee rate not published; 6-8 months from start to payout and certification decision after about 4.5 months (vendor figures); 98% success rate and averages are self-reported",
+  "trust": "100+ companies served and named client logos on its own site (self-reported); no independent review platform found",
+  "agent_access": "Only a booking link for a free 20-minute call (German-language); no public email, form or API found, so an agent can book the call but a person must run it.",
+  "sources": [
+    {
+      "url": "https://www.seedwise.de/",
+      "note": "vendor home: purely success-based, process, client logos"
+    },
+    {
+      "url": "https://www.seedwise.de/forschungszulage-beratung",
+      "note": "no fixed costs, no retainer, share of payout"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Superchat",
+        "url": "https://superchat.com"
+      },
+      {
+        "name": "SevenSenders",
+        "url": "https://www.sevensenders.com"
+      },
+      {
+        "name": "Plunet",
+        "url": "https://www.plunet.com"
+      }
+    ],
+    "track_record": "Self-reported: 100+ companies, 98% success rate, EUR 500,000 average per company; testimonials with amounts (e.g. Palabra EUR 447,367) are on the vendor's own site. No independent review platform found in web search.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Plausibly worth it for German R&D companies that would otherwise not file: no fixed cost and payment only from a paid-out allowance; the rate is the thing to ask for first.",
+    "best_when": "you have 2022+ R&D spend and no in-house grants expertise",
+    "watch_out": "rate not public; get it in writing, plus what happens if the certification body or tax office reduces the allowance; success figures are self-reported",
+    "compare_to": "Other German grant consultants (for example Novaris) take part of the fee at certification, before payout; Seedwise states payment only from the payout.",
+    "sources": [
+      {
+        "url": "https://www.seedwise.de/forschungszulage-beratung",
+        "note": "model and process"
+      }
+    ]
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.seedwise.de/",
+    "note": "free 20-minute call booked from the site; no email or phone on the home page; client portal projekt.seedwise.de"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "free 20-min analysis → application prep → submit to certification body → tax office claim → payout",
+    "notes": "Rate hidden; proof is only self-published testimonials.",
+    "checked": "2026-12-03"
+  }
+}

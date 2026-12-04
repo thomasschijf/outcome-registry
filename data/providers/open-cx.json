@@ -1,0 +1,119 @@
+{
+  "id": "open-cx",
+  "name": "Open",
+  "website": "https://www.open.cx",
+  "country": "US",
+  "serves": [
+    "GLOBAL"
+  ],
+  "category": "customer-support",
+  "sector": "customer support (AI agent across voice, chat, email, WhatsApp)",
+  "outcome": "AI agent resolves customer support tickets end to end",
+  "outcome_unit": "resolved ticket",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "USD 0.75-0.90 per resolved ticket depending on monthly volume, custom above 100k resolutions; no setup, monthly or seat fees; handoffs free; carrier costs passed through"
+  },
+  "done_definition": "Open closes the ticket without a human teammate stepping in and the customer confirms or does not reopen it; exact definition agreed in writing at onboarding",
+  "measured_by": "vendor, per the written definition",
+  "for_whom": "B2C and fintech/marketplace support teams with thousands of tickets a month on Zendesk, Salesforce, Intercom, HubSpot, Freshdesk or Twilio Flex, including Arabic and English speaking markets that need WhatsApp and voice",
+  "not_for": "teams wanting a fixed monthly bill; very low volumes where add-on prices may dominate",
+  "requirements": "helpdesk connection and knowledge sources (Notion, Confluence, Google Drive and others); API access for agent actions",
+  "limitations": "add-ons (channels, helpdesk, voice/telephony, outbound, workflows, implementation) priced separately and not published; carrier costs extra (typically under USD 0.10 per resolution); young company (founded 2024, about 22 staff); languages supported not listed on the pricing page",
+  "trust": "Y Combinator W24, legal entity OpenChat, Inc. (Delaware); YC lists Amman, Jordan, and the team also works from Amsterdam; SOC 2 Type I/II, ISO 27001, GDPR claimed; USD 2M refund guarantee for first 120 days",
+  "agent_access": "Partly: no self-serve; the /demo form is public so an agent can submit company, helpdesk and volume, but onboarding is a sales and written-agreement step.",
+  "packages": [
+    {
+      "name": "Per-resolution",
+      "fixed_price": "none (add-ons quoted separately)",
+      "outcome_price": "USD 0.75-0.90 per resolved ticket",
+      "includes": "AI agent across voice, chat, email, WhatsApp, SMS, Slack, Teams; free handoffs"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated; implementation/support listed as a paid add-on without price",
+    "recurring_fixed_cost": "none stated; add-ons not priced publicly",
+    "is_estimate": false,
+    "sources": [
+      "https://www.open.cx/pricing"
+    ],
+    "requirements": "helpdesk and knowledge-base access"
+  },
+  "contact": {
+    "method": "book a demo (form)",
+    "url": "https://www.open.cx/demo",
+    "note": "no self-serve signup; rate locked in writing before go-live"
+  },
+  "sources": [
+    {
+      "url": "https://www.open.cx/pricing",
+      "note": "vendor pricing, resolution definition, customers"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/open",
+      "note": "YC profile: founded 2024, Amman, customers"
+    },
+    {
+      "url": "https://www.open.cx/blog/arabic-ai-chatbot-customer-support",
+      "note": "vendor blog: Arabic support, MENA customers"
+    },
+    {
+      "url": "https://www.open.cx/privacy-policy",
+      "note": "Legal entity OpenChat, Inc., Wilmington, Delaware"
+    },
+    {
+      "url": "https://www.open.cx/terms",
+      "note": "Terms governed by Delaware law"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2024,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Mollie",
+        "url": "https://www.mollie.com"
+      },
+      {
+        "name": "FareHarbor",
+        "url": "https://fareharbor.com"
+      },
+      {
+        "name": "TicketSwap",
+        "url": "https://www.ticketswap.com"
+      },
+      {
+        "name": "MoneyGram",
+        "url": "https://www.moneygram.com"
+      },
+      {
+        "name": "Viva.com",
+        "url": "https://www.viva.com"
+      }
+    ],
+    "track_record": "Customers named on vendor pricing page and YC profile; YC W24, USD 1.52M pre-seed (Jan 2025).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good per-resolution deal with no base fee, cheaper per resolution than Fin; check add-on costs before signing.",
+    "best_when": "you run multi-channel support (WhatsApp, voice) at volume and want to pay only for closed tickets.",
+    "watch_out": "add-on prices are not public; the vendor counts resolutions, so ask for ticket-level exports.",
+    "compare_to": "Intercom Fin at USD 0.99 per resolution; Pluno at EUR 0.90 plus a platform fee."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "demo → rate and resolution definition locked in writing → connect helpdesk and knowledge → go live, billed per resolution",
+    "notes": "clear unit price and resolution rule; add-on pricing opaque",
+    "checked": "2026-12-03"
+  }
+}

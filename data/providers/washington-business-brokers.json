@@ -1,0 +1,98 @@
+{
+  "category": "deals-and-financing",
+  "sector": "sell-side business brokerage",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Partly: booking page https://wabusinessbrokers.com/appointments/ (free consult) or phone (206) 703-3555; an agent needs the owner's business details and financials, and a person must take the call.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "washington-business-brokers",
+  "name": "Washington Business Brokers",
+  "website": "https://wabusinessbrokers.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "outcome": "owner's business sold to a buyer",
+  "outcome_unit": "closed business sale",
+  "price": {
+    "public": true,
+    "text": "100% performance-based, no upfront fees: a success fee paid only at closing when funds are wired from escrow. The fee percentage declines as the deal grows; a standard scale applies up to USD 5m and a custom quote above that. Percentages are not published."
+  },
+  "done_definition": "sale closes and funds are wired",
+  "measured_by": "closing and wire from escrow or law firm",
+  "for_whom": "owners of profitable Washington and Oregon businesses with USD 2m to 30m revenue and 10+ employees who want to sell, typically over 6 to 8 months",
+  "not_for": "unprofitable or pre-revenue businesses, sole proprietorships, minority or 50/50 partners, single-customer-dependent businesses",
+  "requirements": "financial statements and tax returns for valuation and marketing materials",
+  "limitations": "fee percentages, minimum fee, exclusivity and tail terms are not on the site, ask in writing; fastest sale about 4 months, longest 12; success-only brokers have an incentive to close rather than to maximise price; Washington and Oregon focus",
+  "trust": "Seattle; named lead advisor with CPA, CBI and CBA credentials; Google 4.9 from 31 reviews",
+  "sources": [
+    {
+      "url": "https://wabusinessbrokers.com/selling/sell-a-south-king-county-business/",
+      "note": "performance-based fee, no upfront fees, target clients, Google rating"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4.9,
+        "count": 31,
+        "url": "https://www.google.com/maps/place//data=!4m7!3m6!1s0x549015c03e8f81b5:0x24bbff6719153697!8m2!3d47.6399131!4d-122.3990518!9m1!1b1"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Named sold businesses on the site (Anderson Roofing, Green Garden Landscaping, Skydive Snohomish), all SBA-financed (https://wabusinessbrokers.com/selling/sell-a-south-king-county-business/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for owners of mid-size Pacific Northwest businesses who want a broker that is paid only at closing.",
+    "best_when": "a profitable business with clean books, selling in WA or OR.",
+    "watch_out": "get the fee scale, tail period and exclusivity in writing before signing.",
+    "compare_to": "Retainer-based M&A advisers charge USD 5k to 15k a month; listing portals leave the selling work to you.",
+    "sources": [
+      {
+        "url": "https://wabusinessbrokers.com/selling/sell-a-south-king-county-business/",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Sell-side brokerage, success fee only",
+      "fixed_price": "USD 0",
+      "outcome_price": "percentage of sale price, declining with deal size (not published)",
+      "includes": "valuation, marketing materials, buyer vetting, negotiation, diligence support, closing"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "USD 0",
+    "recurring_fixed_cost": "USD 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://wabusinessbrokers.com/selling/sell-a-south-king-county-business/",
+        "note": "no upfront fees"
+      }
+    ],
+    "requirements": "financials and tax returns"
+  },
+  "contact": {
+    "method": "book an appointment or phone",
+    "url": "https://wabusinessbrokers.com/appointments/",
+    "note": "free initial consult; (206) 703-3555"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "free consult → valuation and marketing materials → buyer vetting and negotiation → diligence → closing and fee at wire",
+    "notes": "percentages missing",
+    "checked": "2026-12-03"
+  }
+}

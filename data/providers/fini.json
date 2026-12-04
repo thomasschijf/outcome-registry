@@ -1,0 +1,136 @@
+{
+  "id": "fini",
+  "name": "Fini",
+  "website": "https://www.usefini.com",
+  "country": "US",
+  "serves": [
+    "US",
+    "EU",
+    "GB"
+  ],
+  "category": "customer-support",
+  "sector": "customer support (fintech, healthcare and e-commerce tickets, chat, email, voice)",
+  "outcome": "AI agent resolves customer support conversations end to end, including actions such as refunds and account updates",
+  "outcome_unit": "resolved conversation",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "$0.89 per resolution (Growth, allowance up to 3,000 tickets), $0.69 (Scale, up to 10,000), $0.49 (Enterprise, unlimited); allowance billed upfront, escalations, greetings, spam and abandoned sessions not billed; voice billed per answered call ($0.35-0.89) whether resolved or not"
+  },
+  "done_definition": "the customer's issue is solved end to end with no human handover; a conversation reopened within 72 hours is not billed twice",
+  "measured_by": "vendor",
+  "for_whom": "fintech, healthcare and e-commerce companies handling roughly 1,000 to 10,000+ support tickets a month on Zendesk, Intercom, Salesforce or similar helpdesks, that want an AI agent which also takes actions (refunds, account changes); needs SOC 2, PCI DSS or HIPAA coverage; budget from about $2,670 upfront for the smallest plan",
+  "not_for": "teams with a few hundred tickets a month (the smallest plan prepays 3,000 resolutions); buyers who want pure pay-as-you-go with nothing upfront; voice-heavy support, since every answered call is charged",
+  "requirements": "helpdesk and knowledge base access; API access for action-taking workflows",
+  "limitations": "plan allowance is billed upfront and unused resolutions only carry over one month; voice is charged per answered call even when transferred or unresolved, so voice is not outcome-priced; per-conversation pricing is offered as an alternative, only the per-resolution option counts here; the vendor decides what counts as resolved; small team (about 14 people per a 2026 third-party guide); AppSumo rating 3.78 from 9 reviews is weaker than its G2 score",
+  "trust": "Fini Technologies Inc., Y Combinator S22, founded 2022 in Amsterdam; seed round led by Matrix Partners; claims SOC 2 Type II, ISO 27001, PCI DSS Level 1, HIPAA",
+  "agent_access": "none known (demo request)",
+  "packages": [
+    {
+      "name": "Growth",
+      "fixed_price": "allowance prepaid: $2,670 for 3,000 resolutions",
+      "outcome_price": "$0.89 per resolution",
+      "includes": "core AI agent, implementation, shared customer success"
+    },
+    {
+      "name": "Scale",
+      "fixed_price": "allowance prepaid for up to 10,000 resolutions",
+      "outcome_price": "$0.69 per resolution",
+      "includes": "white-glove onboarding, dedicated AI engineer, multi-language, Slack agent and SSO"
+    },
+    {
+      "name": "Enterprise",
+      "fixed_price": "contact sales",
+      "outcome_price": "$0.49 per resolution",
+      "includes": "90-day money-back guarantee, dedicated engineer pod, custom helpdesk integration, audit logs"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none, implementation included in every plan",
+    "recurring_fixed_cost": "prepaid resolution allowance per plan (Growth example $2,670 for 3,000); annual billing gives two months free",
+    "is_estimate": false,
+    "sources": [
+      "https://www.usefini.com/pricing"
+    ],
+    "requirements": "helpdesk integration and knowledge sources"
+  },
+  "contact": {
+    "method": "book a demo",
+    "url": "https://www.usefini.com/company/contact",
+    "note": "Enterprise plan carries a 90-day money-back guarantee"
+  },
+  "sources": [
+    {
+      "url": "https://www.usefini.com/pricing",
+      "note": "vendor pricing page, resolution definition and plan terms"
+    },
+    {
+      "url": "https://www.usefini.com/company/about-us",
+      "note": "company facts, founding, G2 claim"
+    },
+    {
+      "url": "https://www.ycombinator.com/companies/fini",
+      "note": "YC profile"
+    },
+    {
+      "url": "https://www.eesel.ai/blog/fini-ai-pricing",
+      "note": "third-party count of 13 G2 reviews at 4.9"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/fini-ai-complete-guide",
+      "note": "third-party guide: team size, AppSumo rating"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-02",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2022,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.9,
+        "count": 13,
+        "url": "https://www.g2.com/sellers/fini"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Wefunder",
+        "url": "https://wefunder.com"
+      },
+      {
+        "name": "Qogita",
+        "url": "https://www.qogita.com"
+      },
+      {
+        "name": "TrainingPeaks (Peaksware)",
+        "url": "https://www.trainingpeaks.com"
+      },
+      {
+        "name": "Atlas",
+        "url": "https://www.usefini.com/pricing"
+      }
+    ],
+    "track_record": "case studies on vendor site (Atlas, Wefunder, Peaksware, Qogita); G2 count of 13 comes from a third-party recount in 2026, most reviews seller-invited",
+    "checked": "2026-12-02"
+  },
+  "worth_it": {
+    "verdict": "Good value per resolution for mid-volume teams that accept a prepaid allowance; one of the cheapest public per-resolution rates.",
+    "best_when": "you have several thousand repetitive tickets a month and want the agent to perform account actions, not only answer.",
+    "watch_out": "the allowance is paid upfront and expires after a month of carry-over; voice calls are charged whether resolved or not.",
+    "compare_to": "Intercom Fin charges $0.99 per resolution pay-as-you-go without a prepaid block; Fini is cheaper per resolution but commits you to a block."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "book a demo → connect helpdesk and knowledge sources (implementation included) → go live, billed against the prepaid resolution allowance",
+    "notes": "pricing page is detailed (resolution definition, carry-over, discounts); stray numbers on plan cards and inconsistent G2 claims across pages (4.8, 4.9, 5.0)",
+    "checked": "2026-12-02"
+  }
+}

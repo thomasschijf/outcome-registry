@@ -1,0 +1,104 @@
+{
+  "category": "debt-collection",
+  "sector": "international B2B debt collection",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "An agent can submit debt details through the contact form at https://tauruscollections.com/contact-us/ or email enquiries@tauruscollections.com (invoice, debtor name and address, amount); no portal or API.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "taurus-collections",
+  "name": "Taurus Collections",
+  "website": "https://tauruscollections.com",
+  "country": "GB",
+  "serves": [
+    "GB",
+    "EU",
+    "AE"
+  ],
+  "outcome": "overdue commercial debts collected in the UK and abroad",
+  "outcome_unit": "collected debt",
+  "price": {
+    "public": true,
+    "text": "No upfront fees and no fee if nothing is collected (\"No Collection - No Fee\"). Commission is a percentage of the balance collected (rate not published; the page implies the client keeps about 85% or more when costs cannot be recovered from the debtor)."
+  },
+  "done_definition": "debtor pays the commercial debt",
+  "measured_by": "payment received",
+  "for_whom": "businesses with overdue B2B invoices, including cross-border debts owed by customers in Europe and the UAE",
+  "not_for": "regulated consumer debts owed by individuals",
+  "requirements": "invoice, contract and debtor details",
+  "limitations": "commission percentage not published; legal route costs via a lawyer panel are discussed case by case; the asterisk on \"No Collection - No Fee\" has no footnote on the page; listed foreign offices have email addresses only; one Trustpilot reviewer warned to be careful",
+  "trust": "UK-based (Derby), since 2010; Trustpilot 4.3 from 55 reviews",
+  "sources": [
+    {
+      "url": "https://tauruscollections.com/no-cure-no-pay-debt-collection/",
+      "note": "no upfront costs, commission only"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/tauruscollections.com",
+      "note": "Trustpilot 4.3 to 4.5 from 55 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2010,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 56,
+        "url": "https://www.trustpilot.com/review/tauruscollections.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported 91.5% recovery rate and 2026 CICM award (https://tauruscollections.com/no-cure-no-pay-debt-collection/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for cross-border B2B debts in Europe and the Gulf where local agencies are hard to find.",
+    "best_when": "a business debtor abroad and no local bureau.",
+    "watch_out": "unknown commission and legal costs; confirm in writing.",
+    "compare_to": "Local bureaus are cheaper for domestic debts; Debitura-style marketplaces are out of scope.",
+    "sources": [
+      {
+        "url": "https://tauruscollections.com/no-cure-no-pay-debt-collection/",
+        "note": "terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No cure no pay international collection",
+      "fixed_price": "EUR 0",
+      "outcome_price": "percentage commission on collected balance (not published)",
+      "includes": "free credit check, collection, lawyer panel if needed"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://tauruscollections.com/no-cure-no-pay-debt-collection/",
+        "note": "no upfront costs"
+      }
+    ],
+    "requirements": "invoice and debtor data"
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://tauruscollections.com/contact-us/",
+    "note": "enquiries@tauruscollections.com, +44 1332 565 350; send debt details (invoice, debtor data)"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free credit check → submit debt → collection → commission on payment",
+    "notes": "rate not shown; no named clients, only sectors",
+    "checked": "2026-12-03"
+  }
+}

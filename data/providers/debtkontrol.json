@@ -1,0 +1,122 @@
+{
+  "id": "debtkontrol",
+  "name": "Debt Kontrol",
+  "website": "https://debtkontrol.com",
+  "country": "US",
+  "category": "debt-collection",
+  "sector": "B2B debt recovery",
+  "outcome": "recovered overdue commercial invoices",
+  "outcome_unit": "recovered amount",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No Recovery, No Fee: fee only on funds recovered, rate agreed in writing per placement",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://debtkontrol.com/",
+          "note": "no recovery, no fee; rates agreed in writing"
+        }
+      ]
+    }
+  },
+  "done_definition": "funds recovered and remitted",
+  "measured_by": "collections remitted to the creditor",
+  "for_whom": "businesses with overdue B2B invoices in the US or abroad, from a single invoice to recurring placements",
+  "not_for": "consumer debt creditors; buyers wanting a published rate card",
+  "requirements": "submit the claim via the upload form with invoices and contract",
+  "limitations": "rate not published (agreed in writing per placement); only eligible third-party placements are contingency; international recovery through local partners; recovery not guaranteed; no founding year, registration number or independent reviews found; near-identical country pages look template-built",
+  "trust": "Denver, CO address; logos of Cogent, VistaJet, Speedcast, SIXT on own site; no independent reviews, no testimonials shown on the page fetched",
+  "agent_access": "Yes: public claim upload form (https://debtkontrol.com/upload-claim), email sales@debtkontrol.com, phone +1 343 296 1235. An agent supplies creditor details, debtor, invoices and contract; written terms follow at onboarding.",
+  "sources": [
+    {
+      "url": "https://debtkontrol.com/",
+      "note": "no recovery no fee, customer logos"
+    },
+    {
+      "url": "https://debtkontrol.com/upload-claim",
+      "note": "claim form"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Cogent Communications",
+        "url": "https://www.cogentco.com"
+      },
+      {
+        "name": "VistaJet",
+        "url": "https://www.vistajet.com"
+      },
+      {
+        "name": "SIXT",
+        "url": "https://www.sixt.com"
+      },
+      {
+        "name": "Speedcast",
+        "url": "https://www.speedcast.com"
+      }
+    ],
+    "track_record": "Customer logos on own site (Cogent, VistaJet, Speedcast, SIXT confirmed as real companies; that they are real clients is only claimed by the vendor); case studies anonymised; web search found no independent reviews, complaints or registry traces.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible no-recovery-no-fee option, but proof is thin (logos only).",
+    "best_when": "overdue US B2B invoices where you want zero upfront cost",
+    "watch_out": "ask for the written rate and partner fees before placing international claims",
+    "compare_to": "other no-cure-no-pay agencies in the registry with published rates",
+    "sources": [
+      {
+        "url": "https://debtkontrol.com/",
+        "note": "no recovery no fee, customer logos"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 0,
+    "steps": "submit claim online → written terms → recovery",
+    "notes": "no rate, no testimonials, no founding year; client voices section empty; looks young",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://debtkontrol.com/upload-claim",
+    "note": "creditors: sales@debtkontrol.com, +1 343 296 1235; 1500 N Grant St, Denver CO"
+  },
+  "packages": [
+    {
+      "name": "Third-party placement",
+      "fixed_price": "$0",
+      "outcome_price": "unknown, enrich (agreed in writing)",
+      "includes": "collection of overdue B2B invoices"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://debtkontrol.com/",
+        "note": "no recovery no fee, customer logos"
+      }
+    ],
+    "requirements": "submit the claim via the upload form with invoices and contract"
+  },
+  "serves": [
+    "US",
+    "GLOBAL"
+  ]
+}

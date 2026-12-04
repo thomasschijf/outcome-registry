@@ -1,0 +1,118 @@
+{
+  "id": "venture-beyond",
+  "name": "Venture Beyond",
+  "website": "https://www.theventurebeyond.com",
+  "country": "GB",
+  "serves": [
+    "GLOBAL"
+  ],
+  "category": "marketing",
+  "sector": "DTC e-commerce paid social",
+  "outcome": "sales attributed to the agency's own paid ads, with the agency paying the ad spend",
+  "outcome_unit": "attributed sale",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Affiliate offer: the agency pays the ad spend and the brand pays either a pre-agreed flat fee per attributed sale (page example: $100 per transaction) or a revenue share (page example: 70% of first-order revenue). No retainer, no percentage-of-ad-spend fee, no long contract, cancel any time. Exact rates are set per client."
+  },
+  "done_definition": "a transaction attributed to Venture Beyond's ads (attribution method and window not stated on the page)",
+  "measured_by": "attribution on the brand's store, set in the agreement",
+  "for_whom": "DTC e-commerce brands with at least $1M annual turnover and capacity for 300+ extra orders a day, AOV about $50-$200, payout at or above breakeven CAC, agency as exclusive affiliate; preferred verticals health, beauty, gadgets, home improvement",
+  "not_for": "local lead generation, founder-led coaching, alcohol, gambling, small shops without the turnover or order capacity",
+  "requirements": "brand store with trackable sales; bookings are reviewed and may be declined; Slack communication",
+  "limitations": "rates not public and set per client; attribution method and window not defined on the page; the agency's other services (ads management, creative, CRO) are billed separately and not covered by this entry; qualification thresholds are high; UK-based but sells to brands in the US and Europe",
+  "trust": "50+ brands and $200M+ tracked revenue claimed by the vendor; no independent review platform found",
+  "agent_access": "Booking via the vendor site; reviewed manually.",
+  "sources": [
+    {
+      "url": "https://www.theventurebeyond.com/affiliate",
+      "note": "per-sale or revenue-share terms, no retainer, qualification thresholds"
+    },
+    {
+      "url": "https://www.theventurebeyond.com/case-study/stox-energy",
+      "note": "STOX Energy case study"
+    },
+    {
+      "url": "https://www.theventurebeyond.com/case-study/larsson-jennings",
+      "note": "Larsson & Jennings case study"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Larsson & Jennings",
+        "url": "https://larssonandjennings.com"
+      },
+      {
+        "name": "STOX Energy",
+        "url": "https://stoxenergy.com"
+      },
+      {
+        "name": "Cheflix",
+        "url": "https://cheflix.com"
+      }
+    ],
+    "track_record": "Case studies on the vendor site: STOX Energy ROAS 1 to 2.35 in 5 months; Larsson & Jennings US share of sales 16% to 60%. No independent review platform found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for established DTC brands that want paid-social growth with no media budget or fee at risk.",
+    "best_when": "your payout per sale sits at or above breakeven CAC and you can fulfil 300+ extra orders a day.",
+    "watch_out": "attribution rules decide what you pay; fixed per-sale fees are not public; exclusivity as affiliate is preferred.",
+    "compare_to": "A normal paid-social agency retainer (often 10-20% of ad spend or a monthly fee) with you funding the media; here the agency funds the media and takes the performance risk.",
+    "sources": [
+      {
+        "url": "https://www.theventurebeyond.com/affiliate",
+        "note": "terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "book a call → agree CPA/ROAS target and per-sale fee or revenue share → agency launches ads on its own spend → pay per attributed sale",
+    "notes": "model and thresholds are clear; actual rates and attribution window are not published",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.theventurebeyond.com/affiliate",
+    "note": "bookings reviewed and may be declined; info@theventurebeyond.com"
+  },
+  "packages": [
+    {
+      "name": "Per sale",
+      "fixed_price": "$0",
+      "outcome_price": "flat fee per attributed transaction (example $100)",
+      "includes": "agency pays ad spend, creative and media buying"
+    },
+    {
+      "name": "Revenue share",
+      "fixed_price": "$0",
+      "outcome_price": "share of attributed first-order revenue (example 70%)",
+      "includes": "same, for fluctuating order values"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.theventurebeyond.com/affiliate",
+        "note": "no retainers or ad-spend fees"
+      }
+    ],
+    "requirements": "trackable store sales, volume capacity"
+  }
+}

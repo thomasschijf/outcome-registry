@@ -1,0 +1,97 @@
+{
+  "id": "meetlane",
+  "name": "Meetlane",
+  "website": "https://meetlane.ai",
+  "country": "FR",
+  "serves": [
+    "FR"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B outbound prospecting (AI email agent)",
+  "outcome": "AI agent finds, contacts and follows up prospects until one asks for a meeting, callback or quote",
+  "outcome_unit": "qualified lead",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "EUR 99 excl. VAT per qualified lead (tiered down to EUR 69.30 above 50 leads a month from 1 Dec 2026), at most 5 billed leads (EUR 495) per agent per month, extra leads free; EUR 198 setup credited against the first leads"
+  },
+  "done_definition": "a prospect asks for a meeting, callback or quote, or shows concrete interest beyond a brochure request; the prospect's verbatim reply is attached; each prospect billed once; unreachable, existing-client or competitor leads can be disputed within the process and credited",
+  "measured_by": "vendor, with the prospect's written reply as proof and a buyer dispute route (answer within 72 hours)",
+  "for_whom": "French-speaking B2B companies (SMEs, agencies, software and service firms) that sell high-value offers and want inbound-style replies from cold email without hiring SDRs; budget up to about EUR 495 a month per agent",
+  "not_for": "buyers needing phone outreach (listed as coming soon), non-French markets, or held-meeting guarantees: Meetlane bills on an interested reply, not on an attended meeting",
+  "requirements": "ICP or targeting criteria, a calendar link, approval of messages (optional); Meetlane sets up the sending domain and mailboxes",
+  "limitations": "bills per interested reply, not per held meeting, while the headline says paid per meeting; email first, LinkedIn and postal mail optional (post billed per item), phone not yet available; site and messaging in French, countries served not stated; FAQ mentions a 90-day initial commitment per agent despite 'no commitment' marketing; vendor decides what qualifies, with dispute only for unreachable, client or competitor leads; serves only stated by language and EUR billing (company KRAFTECH, Nantes): buyers in the Netherlands are not a target",
+  "trust": "run by KRAFTECH (Vertou/Nantes, France), the team behind Manuscry; Trustpilot 4.3 from 7 reviews",
+  "agent_access": "Yes: self-serve registration at https://meetlane.ai/register and a free simulation from a website URL; API, Zapier and Make integrations listed; agent supplies company website, ICP, calendar link.",
+  "packages": [
+    {
+      "name": "Pay per qualified lead (per agent)",
+      "fixed_price": "EUR 198 one-off setup, credited against the first lead invoices",
+      "outcome_price": "EUR 99 per qualified lead, volume tiers down to EUR 69.30; capped at 5 billed leads per agent per month",
+      "includes": "targeting and contact data, 3 warmed dedicated mailboxes, AI-written sequences and follow-ups, reply handling and calendar booking"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 198 excl. VAT (EUR 178.20 if activated within 72 hours), credited against first leads",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://meetlane.ai/tarifs"
+    ],
+    "requirements": "ICP, calendar link; optional LinkedIn account connection"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://meetlane.ai/register",
+    "note": "free 3-minute simulation from your website URL; demo bookable at https://meetlane.ai/demo"
+  },
+  "sources": [
+    {
+      "url": "https://meetlane.ai/",
+      "note": "vendor homepage: how the agent works, case studies"
+    },
+    {
+      "url": "https://meetlane.ai/tarifs",
+      "note": "vendor pricing: per-lead price, tiers, cap, setup credit, lead definition, disputes"
+    },
+    {
+      "url": "https://fr.trustpilot.com/review/meetlane.ai",
+      "note": "Trustpilot 4.3 from 7 reviews (search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.3,
+        "count": 7,
+        "url": "https://fr.trustpilot.com/review/meetlane.ai"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Case studies on vendor site (e.g. solar carport firm with EUR 500k pipeline from 17 meetings); logo wall appears to belong to sister company Manuscry, so not counted. Trustpilot figures from search snippet; Trustpilot notes invited reviews. Trustpilot 4.3/7 re-read 2026-12-03 via Bowmark (7 reviews, invited): barely above the 5-review minimum.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "A low-risk way for French B2B sellers to test AI cold email: the monthly cap keeps spend at or below EUR 495 per agent.",
+    "best_when": "one closed deal is worth well over EUR 500 and your team can convert interested replies into meetings.",
+    "watch_out": "a 'qualified lead' is an interested reply, not a held meeting; check the 90-day commitment in the FAQ.",
+    "compare_to": "French pay-per-meeting agencies charge EUR 120-490 per held meeting (e.g. LeadsRivals, Clozup); Meetlane is cheaper per result but the result is earlier in the funnel."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free simulation from your URL → register and describe ICP → review test prospects → mailbox warm-up and team check → agent sends and follows up → interested leads delivered or booked into calendar",
+    "notes": "headline says paid per meeting but billing is per interested reply; commitment wording conflicts between pricing copy and FAQ; countries served not stated",
+    "checked": "2026-12-03"
+  }
+}

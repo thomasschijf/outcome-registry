@@ -1,0 +1,147 @@
+{
+  "id": "revenueflow",
+  "name": "RevenueFlow",
+  "website": "https://www.revenueflow.com",
+  "country": "US",
+  "category": "sales-and-leads",
+  "serves": [
+    "US",
+    "GB",
+    "CA"
+  ],
+  "sector": "B2B outbound and appointment setting",
+  "outcome": "AI-native outbound agency runs cold email and LinkedIn campaigns end to end and books qualified sales meetings on the buyer's calendar",
+  "outcome_unit": "qualified meeting that was attended and accepted",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "USD 750 to 2,500 per accepted meeting, quoted per engagement before launch (earlier published tiers: USD 750, 1,000, 1,250 or 1,750 by size of the company met); no retainer, no setup fee, no minimum; a refundable deposit on signature is credited against the first accepted meeting and refunded if no qualifying meeting happens within 90 days of launch"
+  },
+  "done_definition": "the meeting is with a pre-approved ICP account, a person with responsibility for or influence over the relevant area, who agreed to a business conversation, attended and took part, and was not an existing customer, open opportunity or suppressed account; it is accepted unless the buyer rejects it within two business days citing a missed criterion",
+  "measured_by": "vendor and buyer: written definition agreed upfront; buyer can reject within two business days, otherwise billed",
+  "for_whom": "B2B companies in the US, UK and Canada (mostly services, SaaS and advisory firms) whose closed deal is worth well above USD 750-2,500 per first meeting and who want outbound pipeline without hiring SDRs or buying a tool stack",
+  "not_for": "companies with low deal values where USD 750+ per meeting does not pay back; buyers who need phone outreach or a volume guarantee; buyers who want to run outreach themselves",
+  "requirements": "written ICP, qualified-meeting definition, exclusion list of customers and open opportunities, calendar for bookings, refundable deposit",
+  "limitations": "price per meeting is quoted per engagement, not fixed on the site, and the top of the published range rose from USD 1,750 to 2,500; channels are email and LinkedIn, no phone calling stated; no volume guarantee; the review window is two business days on the pricing page but three in one blog post, so the signed agreement decides; meetings the buyer misses or cancels with under 24 hours' notice are billed; bad-fit complaints outside the written criteria do not stop billing; month-to-month with 30 days' notice; small team (6 people on G2)",
+  "trust": "Trustpilot 4.4 from 11 reviews; 14 named client case studies on its own site (Visbl, Brightcove, Sales Xceleration, Lone Rock Leadership and others); G2 lists founding in 2023",
+  "agent_access": "An agent can email the CEO (fernando@revenueflow.com) with company, ICP and offer, or book the strategy call; a signed agreement and deposit follow, which a person must approve.",
+  "packages": [
+    {
+      "name": "Pay per meeting",
+      "fixed_price": "refundable deposit on signature, credited against the first accepted meeting",
+      "outcome_price": "USD 750-2,500 per accepted meeting, set by size of the company met",
+      "includes": "targeting, data, sending infrastructure, messaging, cold email and LinkedIn outreach, reply handling, human qualification and booking"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.revenueflow.com/pay-per-meeting",
+      "https://www.revenueflow.com/about"
+    ],
+    "requirements": "written ICP and meeting definition, exclusion list; launch usually within about seven days"
+  },
+  "contact": {
+    "method": "email or book a call",
+    "url": "https://www.revenueflow.com/about",
+    "note": "email fernando@revenueflow.com (CEO) or book a 30-minute strategy call; no contact form; agent supplies company, ICP (geography, size, roles) and offer"
+  },
+  "sources": [
+    {
+      "url": "https://www.revenueflow.com/pay-per-meeting",
+      "note": "vendor pricing terms: USD 750-2,500 per accepted meeting, five-point definition, two-day review window, deposit, no-shows not billed, 30 days' notice"
+    },
+    {
+      "url": "https://www.revenueflow.com/about",
+      "note": "founders, 75+ AI agents with human qualification, channels, case study links"
+    },
+    {
+      "url": "https://www.revenueflow.com/blog/b2b-lead-generation-companies-pricing-models",
+      "note": "earlier tiers USD 750/1,000/1,250/1,750 per accepted meeting"
+    },
+    {
+      "url": "https://www.revenueflow.com/",
+      "note": "named client case studies"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/revenueflow.com",
+      "note": "Trustpilot 4.4 from 11 reviews (via search snippet)"
+    },
+    {
+      "url": "https://www.g2.com/sellers/revenueflow-revenueflow-llc",
+      "note": "G2: founded 2023, team of 6, no reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2023,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 11,
+        "url": "https://www.trustpilot.com/review/revenueflow.com"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Brightcove",
+        "url": "https://www.revenueflow.com/case-studies/brightcove"
+      },
+      {
+        "name": "Visbl",
+        "url": "https://www.revenueflow.com/case-studies/visbl"
+      },
+      {
+        "name": "Lone Rock Leadership",
+        "url": "https://www.revenueflow.com/case-studies/lone-rock"
+      },
+      {
+        "name": "Power Metallic Mines",
+        "url": "https://www.revenueflow.com/case-studies/power-metallic"
+      },
+      {
+        "name": "Sales Xceleration (partner)",
+        "url": "https://www.g2.com/sellers/revenueflow-revenueflow-llc"
+      }
+    ],
+    "track_record": "Vendor case studies report e.g. 21 qualified meetings for Brightcove in 30 days and 110+ meetings for Visbl; self-reported. Trustpilot notes the company has not invited reviews recently.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth testing for B2B firms with high deal values: the deposit is refundable and nothing else is owed until a meeting is held and accepted, but at USD 750+ per meeting it is one of the pricier pay-per-meeting options.",
+    "best_when": "one closed deal is worth tens of thousands, your buyers answer email and LinkedIn, and you can review each meeting within two business days.",
+    "watch_out": "the definition does not require budget or buying intent, so a meeting that goes nowhere is still billed; get the exact price, review window and the treatment of late cancellations in the signed agreement.",
+    "compare_to": "cheaper pay-per-meeting agencies charge USD 150-700 per meeting; an in-house SDR costs USD 8-15k a month in salary plus tools before any meeting.",
+    "sources": [
+      {
+        "url": "https://www.revenueflow.com/pay-per-meeting",
+        "note": "billing rules"
+      },
+      {
+        "url": "https://www.smartlead.ai/blog/cold-email-agency-pricing",
+        "note": "market range USD 200-700 per booked meeting"
+      },
+      {
+        "url": "https://www.revenueflow.com/",
+        "note": "vendor's SDR salary comparison"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 0,
+    "value": 1,
+    "steps": "strategy call → agree ICP and meeting definition in writing → sign and pay refundable deposit → provide suppression list and access → launch in about 7 days → review each meeting within 2 days",
+    "notes": "very precise billing rules but no per-meeting price on the site; audience is whatever ICP you bring; no volume promises or results on the pay-per-meeting page",
+    "checked": "2026-12-03"
+  }
+}

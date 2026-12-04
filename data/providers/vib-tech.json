@@ -1,0 +1,150 @@
+{
+  "id": "vib-tech",
+  "name": "ViB Tech",
+  "website": "https://vib.tech",
+  "country": "US",
+  "category": "sales-and-leads",
+  "serves": [
+    "US",
+    "GLOBAL"
+  ],
+  "sector": "B2B tech demand generation and appointment setting",
+  "outcome": "meetings between a tech vendor's sales team and verified IT and software professionals from ViB's opt-in community who apply to meet because the solution fits their needs",
+  "outcome_unit": "held meeting with a prospect matching the contracted ideal customer profile",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "ViB Appointments from USD 1,400 per meeting, paying only for quality meetings that happen; content syndication from USD 45 per qualified lead until the lead goal is met. Emails (from USD 2,200 per send) and webinars (from USD 15,500 per webinar) are priced per deliverable and do not count here"
+  },
+  "done_definition": "a meeting that takes place with a verified professional who fits the ICP set in the contract; leads outside the ICP are not counted",
+  "measured_by": "vendor, against the ICP agreed in the contract",
+  "for_whom": "B2B technology vendors (security, data, infrastructure, SaaS) selling to IT and software professionals, with marketing budgets that fit USD 1,400+ per meeting; targeting by title, seniority, tech stack, industry, geography, company size or ABM list",
+  "not_for": "non-tech B2B sellers; small companies with low deal values (a G2 reviewer asks for lower SMB prices); buyers who want outreach in their own name to their own target list",
+  "requirements": "ICP definition before launch (title, seniority, stack, industry, geography, company size or ABM list); sales team to run the meetings",
+  "limitations": "only the Appointments and syndication products are priced per result, Emails and Webinars are per send or per event; prospects come from ViB's own incentivised opt-in community (a consumer complaint says attendees get gift cards), so meeting intent may be weaker than organic demand; audience is mostly IT and software professionals; narrow targeting (C-level, niche industries) costs more; minimum lead counts set per contract; countries not named on the pricing page (geography is only a targeting option); prices are 'from' prices and final quotes are custom",
+  "trust": "4.4/5 from about 40 G2 reviews, G2 Leader in Lead Generation Services (summer 2026); named customer stories from Palo Alto Networks, Drata, Rubrik, OpenText, Automation Anywhere and others; single negative PissedConsumer review",
+  "agent_access": "Partly: public contact form at https://vib.tech/contact/ (quote request); the agent must supply ICP (title, seniority, stack, industry, geography, size) and the meeting or lead goal. Quotes are custom, so a sales conversation follows.",
+  "packages": [
+    {
+      "name": "ViB Appointments",
+      "fixed_price": "none",
+      "outcome_price": "from USD 1,400 per held meeting",
+      "includes": "meetings with verified community members who match the ICP, post-meeting survey data in pilots"
+    },
+    {
+      "name": "Syndication",
+      "fixed_price": "none",
+      "outcome_price": "from USD 45 per qualified lead",
+      "includes": "content downloads run until the qualified lead goal is met"
+    },
+    {
+      "name": "Emails, Webinars (not per result)",
+      "fixed_price": "from USD 2,200 per send; from USD 15,500 per webinar",
+      "outcome_price": "not per result",
+      "includes": "listed for completeness; these options do not qualify for the registry"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none for Appointments (campaign-based, no fixed or minimum timeline)",
+    "is_estimate": false,
+    "sources": [
+      "https://vib.tech/pricing/"
+    ],
+    "requirements": "ICP and campaign goal agreed in the contract before launch"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://vib.tech/contact/",
+    "note": "every 'Get a quote' and pilot link goes here; pilots for new customers; no email shown"
+  },
+  "sources": [
+    {
+      "url": "https://vib.tech/pricing/",
+      "note": "vendor pricing: per-meeting and per-lead prices, ICP rules, no minimum timeline"
+    },
+    {
+      "url": "https://vib.tech/customer-stories/",
+      "note": "named customer stories"
+    },
+    {
+      "url": "https://www.g2.com/products/virtual-intelligence-briefing/reviews",
+      "note": "G2 4.4/5, about 40 reviews (via search snippet)"
+    },
+    {
+      "url": "https://vib-tech.pissedconsumer.com/review.html",
+      "note": "one negative review about incentivised attendees"
+    },
+    {
+      "url": "https://web.archive.org/cdx/search/cdx?url=vib.tech&limit=1",
+      "note": "first Wayback capture 10 Aug 2018"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2018,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.4,
+        "count": 40,
+        "url": "https://www.g2.com/products/virtual-intelligence-briefing/reviews"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Palo Alto Networks",
+        "url": "https://www.paloaltonetworks.com"
+      },
+      {
+        "name": "Drata",
+        "url": "https://drata.com"
+      },
+      {
+        "name": "Rubrik",
+        "url": "https://www.rubrik.com"
+      },
+      {
+        "name": "OpenText",
+        "url": "https://www.opentext.com"
+      },
+      {
+        "name": "Automation Anywhere",
+        "url": "https://www.automationanywhere.com"
+      }
+    ],
+    "track_record": "Customer stories on https://vib.tech/customer-stories/ (e.g. Automation Anywhere turned 50% of appointment leads into opportunities, self-reported); G2 rating from search snippet; first site capture 2018.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "A proven option for tech vendors with high deal values who want meetings with IT buyers and pay only when the meeting happens, but at USD 1,400+ per meeting it is premium-priced and prospects are incentivised community members.",
+    "best_when": "your average deal is large enough that one held meeting with an IT decision-maker is worth several thousand dollars.",
+    "watch_out": "agree the ICP tightly and ask how attendees are incentivised; only the Appointments and syndication products are per result.",
+    "compare_to": "pay-per-meeting outbound agencies such as Prospectify (EUR 395-450 per meeting) cost less but reach cold prospects instead of opted-in community members.",
+    "sources": [
+      {
+        "url": "https://vib.tech/pricing/",
+        "note": "prices"
+      },
+      {
+        "url": "https://vib-tech.pissedconsumer.com/review.html",
+        "note": "incentive complaint"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "request a quote → agree ICP and lead or meeting goal in the contract → optional pilot → meetings delivered until the goal is met",
+    "notes": "prices are 'starting at' with an unexplained asterisk; HQ and countries served not stated on the pricing page; customer stories mostly lack numbers",
+    "sales_led": true,
+    "checked": "2026-12-03"
+  }
+}

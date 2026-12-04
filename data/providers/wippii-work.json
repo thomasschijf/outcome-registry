@@ -1,0 +1,122 @@
+{
+  "id": "wippii-work",
+  "name": "Wippii Work",
+  "website": "https://www.wippiiwork.com",
+  "country": "FI",
+  "category": "recruiting",
+  "sector": "direct recruitment (IT, finance, customer service)",
+  "outcome": "a hired employee chosen from 3-5 pre-interviewed candidates",
+  "outcome_unit": "successful hire",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Billed only for successful hires, no advance or start-up fees; indicative fixed price about EUR 2,500-3,000 for operative roles and EUR 4,500-5,500 for specialist and manager roles; executive search priced per case; package price for several hires; free if none of the presented candidates is hired"
+  },
+  "done_definition": "a presented candidate is hired by the client",
+  "measured_by": "client (hire made)",
+  "for_whom": "Finnish companies hiring operative, specialist or manager roles, especially IT (developers, testers, DevOps) and finance or customer-service staff; one or several hires at a time",
+  "not_for": "executive search buyers wanting a fixed public price; buyers who need AI-driven sourcing",
+  "requirements": "a role brief; the client interviews the 3-5 pre-screened candidates and decides",
+  "limitations": "prices are indicative and depend on role difficulty; guarantee is graded (new search free if the person leaves in days 0-30, 50% price in days 31-119); Finland focus; the page wording on the guarantee after day 120 is ambiguous; the company also runs a staffing-lease business and some Finnish forum posts criticise it as an employer",
+  "trust": "founded 2009 (self-reported); client experience pages for Eficode, Vaisala, Newsec and Epic autokoulu",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://www.wippiiwork.com/yrityksille/palvelut/rekrytointi/",
+      "note": "vendor recruitment page: success-only billing, indicative prices, guarantee"
+    },
+    {
+      "url": "https://www.wippiiwork.com/kokemukset/vaisala-oyjn-kokemuksia-palveluistamme/",
+      "note": "client experience page"
+    },
+    {
+      "url": "https://www.wippiiwork.com/kokemukset/eficode-kertoo-kokemuksia-palveluistamme/",
+      "note": "client experience page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2009,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Eficode",
+        "url": "https://www.eficode.com"
+      },
+      {
+        "name": "Vaisala",
+        "url": "https://www.vaisala.com"
+      },
+      {
+        "name": "Newsec",
+        "url": "https://www.newsec.fi"
+      }
+    ],
+    "track_record": "Client experience pages on the vendor site name Eficode, Vaisala, Newsec and Epic autokoulu; no independent rating for the recruitment service found (Indeed 4.0 on 2 employee reviews only).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Finnish SMEs and tech firms that want a no-risk fixed fee per hire; unproven by independent client reviews.",
+    "best_when": "you need one to a few hires in IT or office roles and want to pay only if you hire.",
+    "watch_out": "prices are indicative, success fee is a fixed sum not a percentage of salary, client proof is from the vendor's own site, and the guarantee wording after day 120 should be confirmed.",
+    "compare_to": "Percentage-based success fees of 15-25% of annual salary are typical in Finland (Bondata, Atarekry), which is about EUR 6,000-10,000 on a EUR 40,000 salary.",
+    "sources": [
+      {
+        "url": "https://www.wippiiwork.com/yrityksille/palvelut/rekrytointi/",
+        "note": "vendor prices"
+      },
+      {
+        "url": "https://henkilostopalvelut.bondata.fi/news/rekrytointi-ulkoistettuna-milloin-se-kannattaa-ja-mita-se-maksaa/",
+        "note": "market range for success fees"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "send role brief → Wippii presents 3-5 pre-interviewed candidates → you hire one → invoice",
+    "notes": "prices are indicative only; result definition implied (a hire), not formally stated",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.wippiiwork.com/yrityksille/palvelut/rekrytointi/",
+    "note": "unknown, enrich"
+  },
+  "packages": [
+    {
+      "name": "Operative roles",
+      "fixed_price": "none",
+      "outcome_price": "about EUR 2,500-3,000 per hire (indicative)",
+      "includes": "3-5 pre-interviewed candidates, replacement guarantee"
+    },
+    {
+      "name": "Specialist and manager roles",
+      "fixed_price": "none",
+      "outcome_price": "about EUR 4,500-5,500 per hire (indicative)",
+      "includes": "3-5 pre-interviewed candidates, replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.wippiiwork.com/yrityksille/palvelut/rekrytointi/",
+        "note": "no advance payments or start-up fees"
+      }
+    ],
+    "requirements": "role brief and interviews"
+  },
+  "serves": [
+    "FI"
+  ]
+}

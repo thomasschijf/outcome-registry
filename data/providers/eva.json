@@ -1,0 +1,110 @@
+{
+  "id": "eva",
+  "name": "Eva",
+  "website": "https://www.eva.guru",
+  "country": "US",
+  "category": "revenue-recovery",
+  "sector": "e-commerce",
+  "outcome": "recovers Amazon FBA reimbursements",
+  "outcome_unit": "reimbursement received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "10% of Amazon reimbursements recovered; 20% for Walmart reimbursements and vendor fund recovery; no cost unless funds are recovered (pricing page, November 2026)"
+  },
+  "done_definition": "Amazon (or Walmart) credits the reimbursement to the seller or vendor account",
+  "measured_by": "marketplace reimbursement record",
+  "for_whom": "Amazon FBA sellers and vendors (also Walmart sellers), mainly US, with enough inventory moving through fulfilment to generate lost, damaged or mis-charged units, co-op or shortage deductions",
+  "not_for": "merchant-fulfilled sellers; small sellers whose losses Amazon already reimburses automatically; buyers who want no other software or agency upsell",
+  "requirements": "free account review; Seller Central or Vendor Central access",
+  "limitations": "pricing page lists no contract, minimum or cancellation terms; older sources quote 13-16% and Trustpilot reviewers report being billed above a negotiated rate and two-month notice on other Eva services; Amazon proactively reimburses lost FBA units since November 2024, shrinking claimable volume; reimbursements sit next to fixed-fee agency services ($95-3,000 a month) that are not per result",
+  "trust": "Eva Commerce, San Diego, CA; Trustpilot TrustScore 4.0 from 56 reviews on the main page (other snapshots show 4.5 from up to 157), with recurring billing complaints",
+  "agent_access": "Book a call at https://eva.guru/book-a-call/ or phone 858-315-2020; plans confirmed after a free account review that needs Seller Central or Vendor Central access granted by the seller, so an agent can request the review but not complete it alone.",
+  "sources": [
+    {
+      "url": "https://insights.euclid.vc/p/vertical-ai-outcome-pricing",
+      "note": "Euclid VC, False Profits"
+    },
+    {
+      "url": "https://eva.guru/pricing/",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/eva.guru",
+      "note": "Trustpilot reviews"
+    },
+    {
+      "url": "https://amzbase.com/guides/amazon-fba-reimbursement-services/",
+      "note": "rate comparison, July 2026"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free audit → connect Seller Central → initial audit within 48 hours → Eva files and disputes claims → monthly report, 10% of what Amazon pays out",
+    "notes": "reimbursement is a side line of a full-service agency, so the 10% rate sits in the service-page FAQ while the pricing page shows agency retainers; audience is any FBA seller; headline numbers are agency-wide, not recovery-specific",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "US"
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4,
+        "count": 56,
+        "url": "https://www.trustpilot.com/review/eva.guru"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot 4.0 from 56 reviews on the main page (Bowmark read 2026-12-03; other snapshots show 108-157 reviews, 3.9-4.5). Complaints concern price rises, two-month cancellation notice on subscription services, one reported billing at 16% instead of an agreed 14%; no scam or fraud finding in a search (BBB not checked).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Lowest published managed rate for Amazon reimbursements; fine if you use it on its own.",
+    "best_when": "you run a sizeable FBA catalogue and want claims filed without adding a subscription.",
+    "watch_out": "get the 10% rate in writing; do not get bundled into fixed-fee services you did not want.",
+    "compare_to": "GETIDA starts at 20% and others around 25%; filing claims yourself in Seller Central is free."
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://eva.guru/book-a-call/",
+    "note": "free account review first; phone 858-315-2020; recovery has no fixed fee, but Eva's other services cost $95-3,000 per month"
+  },
+  "packages": [
+    {
+      "name": "Amazon reimbursements",
+      "fixed_price": "none",
+      "outcome_price": "10% of recovered funds",
+      "includes": "FBA error and discrepancy audits and claims"
+    },
+    {
+      "name": "Walmart reimbursements / vendor fund recovery",
+      "fixed_price": "none",
+      "outcome_price": "20% of recovered funds",
+      "includes": "fulfilment, co-op, shortage and deduction recovery"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none for reimbursements",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://eva.guru/pricing/",
+        "note": "vendor pricing page"
+      }
+    ],
+    "requirements": "marketplace account access"
+  }
+}

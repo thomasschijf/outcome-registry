@@ -1,0 +1,113 @@
+{
+  "id": "compwize",
+  "name": "CompWize",
+  "website": "https://compwize.com",
+  "country": "US",
+  "category": "revenue-recovery",
+  "sector": "workers compensation premium refunds",
+  "outcome": "refund of overpaid workers' compensation premiums",
+  "outcome_unit": "recovered premium",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": false,
+    "text": "No up-front fees, no retainer, no recovery no fee; share of the refund not published",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://compwize.com/",
+          "note": "no up-front fees, no retainer, no recovery no fee"
+        }
+      ]
+    }
+  },
+  "done_definition": "premium refund obtained from the insurer",
+  "measured_by": "insurer refund received",
+  "for_whom": "US businesses paying workers' compensation premiums that may be overstated (misclassified codes, payroll errors)",
+  "not_for": "businesses wanting an insurance broker (it sells no insurance)",
+  "requirements": "policy and payroll documents for premium audit",
+  "limitations": "US only (serves businesses nationwide); percentage not published; refund depends on audit findings; logo-only proof; website has a link to a staging domain",
+  "trust": "says trusted since 1985 and $320M+ recovered (self-reported)",
+  "agent_access": "Refund application form and phone 631-647-9210 on compwize.com; email is hidden behind Cloudflare. An agent can submit company name, state, annual premium and MOD; one \"free review\" button wrongly points to a staging domain. No API.",
+  "sources": [
+    {
+      "url": "https://compwize.com/",
+      "note": "no recovery no fee, client logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1985,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Mercedes-Benz USA",
+        "url": "https://www.mbusa.com"
+      },
+      {
+        "name": "HP",
+        "url": "https://www.hp.com"
+      },
+      {
+        "name": "US Cotton",
+        "url": "https://www.uscotton.com"
+      }
+    ],
+    "track_record": "Logos on compwize.com include Mercedes-Benz, HP, US Cotton, Beauregard, Spectracare and others; no testimonials or case details, so logo-only; claims trusted since 1985 and USD 320M+ recovered (self-reported). No independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free audit if you pay sizeable workers' comp premiums.",
+    "best_when": "mid-size US employers with large payrolls",
+    "watch_out": "get the fee percentage in writing",
+    "compare_to": "insurance brokers who are paid commission regardless of refunds",
+    "sources": [
+      {
+        "url": "https://compwize.com/",
+        "note": "no recovery no fee, client logos"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "free review → premium audit → refund claim",
+    "notes": "fee percentage missing; logos without case details",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://compwize.com/",
+    "note": "refund application form, 631-647-9210; Holbrook, NY"
+  },
+  "packages": [
+    {
+      "name": "Premium refund",
+      "fixed_price": "$0",
+      "outcome_price": "unknown, enrich",
+      "includes": "forensic premium audit and refund claim"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://compwize.com/",
+        "note": "no recovery no fee, client logos"
+      }
+    ],
+    "requirements": "policy and payroll documents for premium audit"
+  },
+  "serves": [
+    "US"
+  ]
+}

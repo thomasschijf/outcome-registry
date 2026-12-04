@@ -1,0 +1,122 @@
+{
+  "id": "coromandel",
+  "name": "Coromandel",
+  "website": "https://www.coromandel.co",
+  "country": "FR",
+  "category": "tax-and-grants",
+  "sector": "VAT recovery",
+  "outcome": "recovered foreign VAT on business travel and expenses",
+  "outcome_unit": "recovered VAT",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Contingency basis: fee only from VAT actually recovered, no upfront fee, free first assessment",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://www.coromandel.co/en/faqs/",
+          "note": "contingency fee, no recovery no fee"
+        }
+      ]
+    }
+  },
+  "done_definition": "VAT refund received",
+  "measured_by": "refund from tax authority",
+  "for_whom": "companies paying VAT abroad on corporate travel, events and expenses",
+  "not_for": "buyers wanting a published rate",
+  "requirements": "invoices and travel data",
+  "limitations": "percentage and minimums not published; recovers only where the destination country refunds foreign VAT; travel management consultancy is priced separately and is not per result",
+  "trust": "eight dated testimonials, all on one day",
+  "agent_access": "Book a free consultation or use the contact form on coromandel.co, then send sample travel invoices and rough annual spend per destination; a free VAT refund calculator is on the site. No API.",
+  "sources": [
+    {
+      "url": "https://www.coromandel.co/en/faqs/",
+      "note": "contingency fee"
+    },
+    {
+      "url": "https://www.coromandel.co/en/about-us/testimonials/",
+      "note": "named testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "HP",
+        "url": "https://www.hp.com"
+      },
+      {
+        "name": "Finance Colombia",
+        "url": "https://www.financecolombia.com"
+      },
+      {
+        "name": "Harwal Group",
+        "url": "https://www.harwalgroup.com"
+      },
+      {
+        "name": "OSL Retail Services",
+        "url": "https://www.oslretail.com"
+      }
+    ],
+    "track_record": "Named testimonials from HP, Finance Colombia, Harwal Group, OSL Retail Services on own site.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free assessment for frequent travel spenders.",
+    "best_when": "firms with VAT-heavy foreign spend",
+    "watch_out": "get the rate in writing",
+    "compare_to": "in-house reclaims or big-four VAT teams, often billed hourly",
+    "sources": [
+      {
+        "url": "https://www.coromandel.co/en/faqs/",
+        "note": "contingency fee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free assessment → claim filing → refund",
+    "notes": "fee not shown",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.coromandel.co/en/",
+    "note": "free no-obligation assessment; send sample invoices and yearly spend per country"
+  },
+  "packages": [
+    {
+      "name": "VAT recovery",
+      "fixed_price": "$0",
+      "outcome_price": "unknown, enrich",
+      "includes": "VAT refund filing"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.coromandel.co/en/faqs/",
+        "note": "contingency fee"
+      }
+    ],
+    "requirements": "invoices and travel data"
+  },
+  "serves": [
+    "EU",
+    "GLOBAL"
+  ]
+}

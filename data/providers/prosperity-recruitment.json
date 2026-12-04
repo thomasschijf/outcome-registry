@@ -1,0 +1,101 @@
+{
+  "id": "prosperity-recruitment",
+  "name": "Prosperity",
+  "website": "https://prosperity.ie",
+  "country": "IE",
+  "category": "recruiting",
+  "sector": "digital marketing and media recruitment",
+  "outcome": "a placed hire",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Success fee, shortlist in 7 days; percentage not published on the site."
+  },
+  "done_definition": "candidate placed",
+  "measured_by": "client",
+  "for_whom": "agencies and brands in Ireland, Spain and France hiring marketing, digital and media talent",
+  "not_for": "unrelated sectors",
+  "requirements": "role brief",
+  "limitations": "fee percentage and guarantee not public; whether any retainer or exclusive option exists is not stated",
+  "trust": "Trading name of Thank God it's Monday Limited (Irish reg. 337681); ten named client testimonials; no fee percentage, guarantee or retainer terms published.",
+  "agent_access": "Yes: contact form at https://prosperity.ie/contact and phone +353 1 544 8723 (email shown on the site is obfuscated); offices in Dublin, Barcelona and Paris. The agent supplies the role brief.",
+  "sources": [
+    {
+      "url": "https://prosperity.ie",
+      "note": "vendor homepage: success fee, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Wallbox",
+        "url": "https://wallbox.com"
+      },
+      {
+        "name": "Dentsu",
+        "url": "https://www.dentsu.com"
+      },
+      {
+        "name": "DS Smith",
+        "url": "https://www.dssmith.com"
+      }
+    ],
+    "track_record": "Ten named testimonials with person, role and company on https://prosperity.ie (Wallbox, Dentsu, DS Smith ePack, Performics, iProspect France, Four Star Pizza and others); no independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible specialist recruiter; confirm fee terms before engaging.",
+    "best_when": "hiring marketing or digital roles in Ireland, Spain or France",
+    "watch_out": "no rate published; contact by email",
+    "compare_to": "generalist agencies at similar contingency rates (unverified)"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact -> brief -> shortlist in 7 days -> hire",
+    "notes": "success fee stated in a single line, no rates",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://prosperity.ie/contact",
+    "note": "+353 1 544 8723; Dublin, Barcelona, Paris"
+  },
+  "packages": [
+    {
+      "name": "Success-fee search",
+      "fixed_price": "none",
+      "outcome_price": "unknown, enrich",
+      "includes": "shortlist in 7 days"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://prosperity.ie",
+        "note": "vendor homepage: success fee, testimonials"
+      }
+    ],
+    "requirements": "role brief"
+  },
+  "serves": [
+    "IE",
+    "GB",
+    "ES",
+    "FR"
+  ]
+}

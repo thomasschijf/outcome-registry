@@ -1,0 +1,114 @@
+{
+  "id": "laborai",
+  "name": "Laborai",
+  "website": "https://laborai.es",
+  "country": "ES",
+  "category": "tax-and-grants",
+  "sector": "tax",
+  "outcome": "reviews a person's last four Spanish income tax returns for missed deductions and claims the refund from the tax agency",
+  "outcome_unit": "recovered tax refund",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "commission on the recovered amount, charged only when the refund is received; the vendor publishes no percentage, a customer review on its site mentions 25% plus VAT",
+      "sources": [
+        {
+          "url": "https://laborai.es",
+          "note": "vendor homepage: 'solo pagas si recuperas'; customer review quoting 25%+IVA"
+        }
+      ]
+    }
+  },
+  "done_definition": "refund paid out by the Spanish tax agency",
+  "measured_by": "tax authority payout",
+  "for_whom": "employees and self-employed people in Spain who filed income tax returns in the last four years",
+  "not_for": "companies, people taxed outside Spain (not buyable from NL), buyers who want annual filing or grant services on a success basis (prices not published)",
+  "requirements": "identification through an official method (about one minute) so Laborai can access tax data; documents and answers about personal situation",
+  "limitations": "commission rate not published by the vendor (a customer review cites 25% plus VAT); some reviews report slow replies, delays on the multi-year review and filing mistakes; Spanish personal income tax only",
+  "trust": "Madrid-based; claims 200,000+ people helped; Trustpilot 4.5/5 from about 280 reviews; Google and Trustindex 4.8/5 from about 2,359 reviews; CaixaBank refers customers",
+  "agent_access": "Partly: an agent can submit the contact form at https://laborai.es (name, surname, email, phone, preferred time, service) or email info@laborai.es / WhatsApp +34 623 919 672, but the claim itself needs the taxpayer's own identification through an official Spanish method.",
+  "sources": [
+    {
+      "url": "https://laborai.es",
+      "note": "vendor homepage and FAQ"
+    },
+    {
+      "url": "https://es.trustpilot.com/review/laborai.es",
+      "note": "Trustpilot reviews"
+    },
+    {
+      "url": "https://www.trustindex.io/reviews/laborai.es",
+      "note": "Trustindex/Google reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free check in 2 minutes → identify with an official method → report on the last 4 tax returns → Laborai files the claim with the tax office → commission when the refund arrives",
+    "notes": "site in Spanish for Spanish taxpayers; commission only on recovery but the rate is not published (a review mentions 25% + VAT); app mockups hint at plans and other services next to the refund work",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "ES"
+  ],
+  "packages": [
+    {
+      "name": "Refund recovery (last 4 years)",
+      "fixed_price": "free analysis",
+      "outcome_price": "commission on recovered refund (rate not public; review cites 25% + VAT)",
+      "includes": "review of past 4 returns, claim filed with the tax agency, assigned advisor"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://laborai.es",
+        "note": "vendor homepage"
+      }
+    ],
+    "requirements": "official ID login for tax data access"
+  },
+  "contact": {
+    "method": "web form or WhatsApp",
+    "url": "https://laborai.es",
+    "note": "form promises reply within 24 hours; info@laborai.es; WhatsApp +34 623 919 672; the taxpayer must identify personally"
+  },
+  "proof": {
+    "in_business_since": null,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 282,
+        "url": "https://es.trustpilot.com/review/laborai.es"
+      },
+      {
+        "platform": "Google (via Trustindex)",
+        "rating": 4.8,
+        "count": 2359,
+        "url": "https://www.trustindex.io/reviews/laborai.es"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "claims 200,000+ people helped and EUR 20M savings identified; CaixaBank promotion mentioned in reviews; Trustpilot 4.5 from 282 reviews read 2026-12-03 via Bowmark.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a try for Spanish taxpayers: free check and fee only on recovered money.",
+    "best_when": "you suspect missed deductions in the last four years.",
+    "watch_out": "ask for the commission rate in writing; some customers report slow service.",
+    "compare_to": "a gestor charging a fixed fee per return, or checking the returns yourself."
+  }
+}

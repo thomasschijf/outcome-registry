@@ -1,0 +1,27 @@
+{
+  "name": "outcome-registry",
+  "version": "0.1.0",
+  "description": "Curated, proven companies that charge only per result. Your agent matches them to your business, checks limits and requirements, and prepares the inquiry.",
+  "author": {
+    "name": "thomasschijf",
+    "url": "https://github.com/thomasschijf"
+  },
+  "homepage": "https://github.com/thomasschijf/outcome-registry",
+  "repository": "https://github.com/thomasschijf/outcome-registry",
+  "license": "MIT",
+  "keywords": [
+    "outcome-based pricing",
+    "pay per result",
+    "success fee",
+    "no cure no pay"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "outcome-registry": {
+      "command": "node",
+      "args": [
+        "${CLAUDE_PLUGIN_ROOT}/src/mcp.mjs"
+      ]
+    }
+  }
+}

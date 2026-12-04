@@ -1,0 +1,117 @@
+{
+  "id": "beter-besparen",
+  "name": "Beter Besparen",
+  "website": "https://beterbesparen.nl",
+  "country": "NL",
+  "serves": [
+    "NL"
+  ],
+  "category": "cost-reduction",
+  "sector": "energy tax (energiebelasting) refunds",
+  "outcome": "Refund of overpaid Dutch energy tax from the tax authority, claimed on the client's behalf",
+  "outcome_unit": "granted energy tax refund",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Pay only for result (no refund, no invoice); the 30% rate is not published on the vendor site and comes from customer reviews (see estimate).",
+    "estimate": {
+      "text": "about 30% of the refund, named by several customer reviews on Klantenvertellen; not published by the vendor",
+      "sources": [
+        "https://www.klantenvertellen.nl/reviews/1040296/beter_besparen"
+      ]
+    }
+  },
+  "done_definition": "Belastingdienst grants the refund, paid directly to the client",
+  "measured_by": "tax authority decision, notified in writing",
+  "for_whom": "Dutch businesses, VvEs (owners' associations), care and supported-living providers, churches, ANBI charities and property managers with several units, block heating or shared meters behind one connection; refunds of a few hundred to several thousand euros a year",
+  "not_for": "organisations without a qualifying connection structure; buyers outside the Netherlands; those who want the fee below 30%",
+  "requirements": "signed authorisation form and written offer, annual energy bills and meter data for the periods claimed",
+  "limitations": "30% fee is the main complaint in client reviews; refund request has a 13-week filing deadline after the final bill; Netherlands only; separate energy brokerage side is paid by suppliers",
+  "trust": "9.1 out of 10 from 516 reviews on Klantenvertellen",
+  "agent_access": "Web form \"Check mijn situatie\" (https://beterbesparen.nl/?fluent-form=3) and a contact page; an agent can submit the form with address and energy-bill details.",
+  "sources": [
+    {
+      "url": "https://beterbesparen.nl/algemene-voorwaarden/",
+      "note": "terms: 30% of granted refund"
+    },
+    {
+      "url": "https://beterbesparen.nl/btw/",
+      "note": "30% fee explained with example"
+    },
+    {
+      "url": "https://beterbesparen.nl/gratis-bespaarscan-aanvragen/",
+      "note": "who it is for, steps"
+    },
+    {
+      "url": "https://www.klantenvertellen.nl/reviews/1040296/beter_besparen",
+      "note": "9.1 from 516 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Klantenvertellen",
+        "rating": 9.1,
+        "count": 516,
+        "url": "https://www.klantenvertellen.nl/reviews/1040296/beter_besparen"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "516 reviews at 9.1/10 on Klantenvertellen, 98% recommend; reviewers often mention the high 30% fee.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it if you would not file the refund yourself: no risk, but 30% of the refund is steep for simple cases.",
+    "best_when": "block heating, shared meters or several units on one connection and nobody in-house knows the refund rules.",
+    "watch_out": "30% fee on every granted refund; filing deadline of 13 weeks; reviewers call the fee high.",
+    "compare_to": "Brands Subsidieadvies and The Bill Doctor (same service, percentage not public) or filing with the Belastingdienst yourself.",
+    "sources": [
+      {
+        "url": "https://beterbesparen.nl/algemene-voorwaarden/",
+        "note": "30% fee"
+      },
+      {
+        "url": "https://www.klantenvertellen.nl/reviews/1040296/beter_besparen",
+        "note": "reviews mention high fee"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form (free scan)",
+    "url": "https://beterbesparen.nl/?fluent-form=3",
+    "note": "also https://beterbesparen.nl/contact/; Dutch organisations, VvEs, property owners"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "free scan request → appointment to assess eligibility → gather evidence → Beter Besparen files the claim → tax authority pays the client directly",
+    "notes": "fee and terms are public; refund examples are vague and no clients are named on the scan page",
+    "checked": "2026-12-03"
+  },
+  "packages": [
+    {
+      "name": "Energy tax refund",
+      "fixed_price": "none",
+      "outcome_price": "30% of granted refund",
+      "includes": "eligibility check, evidence, filing and follow-up with the Belastingdienst"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://beterbesparen.nl/algemene-voorwaarden/"
+    ],
+    "requirements": "authorisation form, bills and meter data"
+  }
+}

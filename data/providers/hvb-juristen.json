@@ -1,0 +1,130 @@
+{
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "partly: contact form, email or phone; claims are sent as documents, no self-serve claim portal or API found",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "hvb-juristen",
+  "name": "Hettema & van Bambost Juristen",
+  "website": "https://www.hvbjuristen.nl",
+  "country": "NL",
+  "serves": [
+    "NL",
+    "EU"
+  ],
+  "outcome": "Dutch and foreign business claims collected out of court",
+  "outcome_unit": "collected claim",
+  "price": {
+    "public": true,
+    "text": "Commission only on collected amounts, calculated on principal plus interest: EUR 37.50 flat up to EUR 250, EUR 75 up to EUR 500, 15% to EUR 2,500, then 12%, 10%, 8%, 6%, 4%, 2% and 1% in bands up to above EUR 200,000 (2025). The firm usually recovers the commission from the debtor. Nothing collected means nothing due. Optional annual subscription EUR 25 to 225."
+  },
+  "done_definition": "the debtor pays after amicable collection",
+  "measured_by": "payment received",
+  "for_whom": "Dutch businesses (mainly consumer brands, retail, services) with domestic or foreign overdue invoices; a free trial covers one claim of any size for new clients",
+  "not_for": "disputed claims; clients who need court action at no cost",
+  "requirements": "claim details; subscription optional",
+  "limitations": "no cure no pay applies to the out-of-court phase; at the sub-district court no hourly rate is charged in most cases but court fees and bailiff costs are not stated; legal advice or court work billed EUR 100 to 185 per hour; subscription EUR 25 to 225 per year is a fixed fee",
+  "trust": "Amsterdam law and collection firm; Trustpilot 4.4 from 14 reviews (unclaimed profile); Trustoo listing (rating not verifiable 2026-12-03)",
+  "sources": [
+    {
+      "url": "https://www.hvbjuristen.nl/over-ons/incasso-no-cure-no-pay",
+      "note": "100% no cure no pay, foreign claims"
+    },
+    {
+      "url": "https://www.hvbjuristen.nl/tarieven",
+      "note": "commission table and subscription"
+    },
+    {
+      "url": "https://trustoo.nl/noord-holland/amsterdam/incassobureau/hettema-van-bambost-juristen/",
+      "note": "Trustoo 9.5"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 14,
+        "url": "https://www.trustpilot.com/review/hvbjuristen.nl"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Hallmark Cards Nederland",
+        "url": "https://www.hallmark.nl"
+      },
+      {
+        "name": "Colliers International",
+        "url": "https://www.colliers.com"
+      },
+      {
+        "name": "Swarovski",
+        "url": "https://www.swarovski.com"
+      },
+      {
+        "name": "Belsimpel",
+        "url": "https://www.belsimpel.nl"
+      }
+    ],
+    "track_record": "Client logos and testimonials on the homepage (https://www.hvbjuristen.nl/); Trustpilot 4.4/14 read via Bowmark 2026-12-03; earlier Trustoo 4.9/70 claim could not be reconfirmed.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good fit for Dutch brands that also have foreign claims: published commission scale and no cost without result.",
+    "best_when": "recurring claims where the EUR 25 to 225 subscription pays off, or a one-off claim via the free trial.",
+    "watch_out": "The commission is charged to you and only usually recovered from the debtor; court costs are not covered. The optional EUR 25-225 yearly subscription is paid whatever the result; the free trial avoids it.",
+    "compare_to": "Bureaus that rely solely on the debtor-paid WIK costs charge you nothing at all but often cannot do foreign claims.",
+    "sources": [
+      {
+        "url": "https://www.hvbjuristen.nl/tarieven",
+        "note": "commission table"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Free trial",
+      "fixed_price": "EUR 0",
+      "outcome_price": "commission only on success, banded 15% to 1%",
+      "includes": "one claim of any size, new clients"
+    },
+    {
+      "name": "Annual subscription",
+      "fixed_price": "EUR 25 to 225 per year",
+      "outcome_price": "same commission on success",
+      "includes": "unlimited claims, tracing, register extracts, online file access, free kanton court work on undisputed claims up to EUR 25,000"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 25 to 225 per year (optional)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.hvbjuristen.nl/tarieven",
+        "note": "subscription range"
+      }
+    ],
+    "requirements": "claim documents"
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://www.hvbjuristen.nl/contact",
+    "note": "020-6723094; free trial for one claim for new clients"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free trial or subscription → submit claim → amicable collection → commission only on success",
+    "notes": "client list has no links; foreign countries not enumerated",
+    "checked": "2026-12-03"
+  }
+}

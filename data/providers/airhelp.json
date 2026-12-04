@@ -1,0 +1,138 @@
+{
+  "id": "airhelp",
+  "name": "AirHelp",
+  "website": "https://www.airhelp.com",
+  "country": "DE",
+  "category": "claims-and-disputes",
+  "serves": [
+    "EU",
+    "GB",
+    "US",
+    "BR"
+  ],
+  "sector": "consumer claims / travel",
+  "outcome": "compensation claimed from the airline for a delayed, cancelled or overbooked flight (EU261 and similar rules)",
+  "outcome_unit": "compensation paid out",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "35% of the compensation incl. VAT; plus 15% legal action fee if court is needed (about 3% of cases); nothing if the claim fails; goodwill claims $29.99 flat; AirHelp+ members pay no fee and TravelPass members 0-15%, primary account holder only"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "airline payment",
+  "for_whom": "Individual air passengers (and business travellers via Concur or Perk) with a flight delayed 3+ hours, cancelled or overbooked, departing from or arriving in the EU/UK, or on covered Brazilian, Turkish or Saudi rules; typical claim EUR 250-600; no minimum volume",
+  "not_for": "passengers willing to claim directly with the airline (free); disruptions caused by extraordinary circumstances; frequent flyers who would pay less on a membership",
+  "requirements": "booking details, boarding pass, signed assignment/power of attorney",
+  "limitations": "Takes 35% (50% with court) of a claim the airline often pays on a direct claim; no coverage for extraordinary-circumstance disruptions such as strikes or weather; goodwill claims have a flat $29.99 fee even without payout; claim is filed on the AirHelp site, the MCP connector only checks eligibility; assignment of the claim to AirHelp required",
+  "trust": "operating since 2013 (HQ Berlin); covers legal costs win or lose; Trustpilot 4.5 from 240,000+ reviews; 3.4M passengers paid (self-reported)",
+  "agent_access": "MCP connector for Claude and ChatGPT that checks eligibility under EC261, UK261, Turkish SHY and Saudi rules; the claim itself is filed on airhelp.com (https://www.airhelp.com/en-int/ai-info/) Claim filing form: https://funnel.airhelp.com/claims/new (flight details, boarding pass, booking, passenger data).",
+  "sources": [
+    {
+      "url": "https://www.airhelp.com/en/our-fees/",
+      "note": "vendor fee page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2013,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 247345,
+        "url": "https://www.trustpilot.com/review/airhelp.com"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "SAP Concur (App Center integration)",
+        "url": "https://www.concur.co.uk/blog/article/airhelp-sap-concur-empowering-business-travellers-with-seamless-flight-compensation"
+      },
+      {
+        "name": "Perk (formerly TravelPerk)",
+        "url": "https://www.perk.com/partnership/airhelp/"
+      },
+      {
+        "name": "Travix / BudgetAir",
+        "url": "https://www.travix.com/press/travix-and-airhelp-raise-bar-of-customer-service/"
+      }
+    ],
+    "track_record": "Self-reported: 3.4 million passengers paid, 27 million claims checked, 800+ airlines accepted and a 99.7% win rate on claims taken to court (https://www.airhelp.com/en-int/ai-info/). Legal action needed in about 3% of cases (https://www.airhelp.com/en/our-fees/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for an occasional traveller with a clearly eligible EU261/UK261 claim that the airline is stalling on; not worth it when the airline pays on a direct claim, since 35% (50% with court) is a large cut of EUR 250-600.",
+    "best_when": "the airline ignores or rejects a valid claim, the case may need court action in another country, or you lack time to chase it; AirHelp then carries the legal cost win or lose.",
+    "watch_out": "Fee is 35% incl. VAT plus 15% if legal action is needed, so up to half the payout; goodwill (non-legal) claims cost a flat $29.99; membership discounts cover only the primary account holder, other passengers pay standard fees; Trustpilot complaints are mostly about the size of the cut; one review site notes a Google rating far below the Trustpilot score; claims often take 2-3 months, sometimes 6+.",
+    "compare_to": "Claiming directly with the airline is free and takes a form plus follow-up; other claim agencies (for example Flightright, or ClaimCompass, now owned by AirHelp) also work on a success fee. Going to court yourself means paying legal costs that AirHelp puts at up to about EUR 1,000.",
+    "sources": [
+      {
+        "url": "https://www.airhelp.com/en/our-fees/",
+        "note": "fee terms PL3.26, Nov 2026: 35%, +15% legal, $29.99 goodwill, membership tiers"
+      },
+      {
+        "url": "https://www.airhelp.com/en-int/ai-info/",
+        "note": "self-reported volumes, 13+ years, MCP connector"
+      },
+      {
+        "url": "https://readnpick.com/review/airhelp",
+        "note": "Google vs Trustpilot rating gap, claim duration"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/AirHelp",
+        "note": "founded January 2013, HQ Berlin, ClaimCompass acquisition"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "enter flight in the 2-minute eligibility check → upload boarding pass and booking confirmation → AirHelp claims from the airline (and goes to court if needed) → compensation minus fee paid to your account",
+    "notes": "homepage does not say which legal regimes or countries qualify (left to the eligibility checker) nor how long claims take; legal-action fee only on the separate fees page",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://funnel.airhelp.com/claims/new",
+    "note": "2-minute eligibility check, then boarding pass and booking upload; support 24/7 by email"
+  },
+  "packages": [
+    {
+      "name": "Standard claim",
+      "fixed_price": "0",
+      "outcome_price": "35% of compensation incl. VAT",
+      "includes": "claim handling, airline negotiation; source: https://www.airhelp.com/en/our-fees/"
+    },
+    {
+      "name": "Court case",
+      "fixed_price": "0",
+      "outcome_price": "35% + 15% legal action fee (about 3% of cases)",
+      "includes": "legal action; AirHelp carries court costs; source: https://www.airhelp.com/en/our-fees/"
+    },
+    {
+      "name": "Goodwill claim",
+      "fixed_price": "$29.99 flat",
+      "outcome_price": "n/a",
+      "includes": "claim for non-statutory goodwill compensation; flat fee, not per outcome; source: https://www.airhelp.com/en/our-fees/"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0 (optional AirHelp+/TravelPass memberships are separate)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.airhelp.com/en/our-fees/",
+        "note": "fee page"
+      }
+    ],
+    "requirements": "booking details, boarding pass, signed assignment/power of attorney"
+  }
+}

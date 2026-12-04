@@ -1,0 +1,125 @@
+{
+  "id": "hubspot-customer-agent",
+  "name": "HubSpot Breeze Customer Agent",
+  "website": "https://www.hubspot.com",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support",
+  "outcome": "AI agent resolves support conversations",
+  "outcome_unit": "resolved conversation",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "$0.50 per resolved conversation (messaging), paid in HubSpot Credits; voice $0.50 per minute (not per result); some HubSpot subscriptions include monthly credits"
+  },
+  "done_definition": "the agent provided support and the conversation was not handed to a human rep for 72 hours; a qualified lead also counts as a resolution",
+  "measured_by": "vendor (72-hour no-handoff rule)",
+  "for_whom": "SMB and mid-market companies already on HubSpot Starter, Professional or Enterprise with chat, email or WhatsApp support volume and a knowledge base in HubSpot",
+  "not_for": "companies not on HubSpot or on the free edition; buyers wanting voice billed per result (voice is per minute)",
+  "requirements": "HubSpot Starter, Professional or Enterprise; HubSpot Credits; knowledge base or website content for the agent",
+  "limitations": "only inside HubSpot; voice is billed per minute, not per resolution; a qualified lead counts as a resolution, so sales chats can be billed; 72-hour no-handoff rule decides what is resolved; Professional and Enterprise seats carry one-off onboarding fees ($1,500 and $3,500) per Macha; Trustpilot reviews of HubSpot overall are poor (1.6/5, mostly billing complaints); Trustpilot rating for HubSpot overall is low (billing complaints), not specific to the agent",
+  "trust": "HubSpot is listed on NYSE (HUBS); Service Hub rated 4.4/5 on G2 from about 3,018 reviews; named agent customers Synergym, ISSA and Sticos",
+  "agent_access": "partly: self-serve HubSpot sign-up and credit purchase in the account, no public API or form to order resolutions as a service; a person must set up the agent",
+  "sources": [
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://thepricingconundrum.substack.com/p/outcome-based-pricing-in-practice",
+      "note": "price change history"
+    },
+    {
+      "url": "https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent",
+      "note": "vendor product page: price, resolution definition, customers"
+    },
+    {
+      "url": "https://www.g2.com/products/hubspot-service-hub/reviews",
+      "note": "G2 reviews"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/hubspot-service-hub-review",
+      "note": "seat and onboarding prices"
+    },
+    {
+      "url": "https://kayako.com/tools/hubspot-service-hub-review/",
+      "note": "Capterra and Trustpilot figures"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "have HubSpot Starter, Professional or Enterprise → turn on customer agent, test before going live → roll out per channel → $0.50 per resolution paid in HubSpot Credits",
+    "notes": "resolution clearly defined (not handed to a human within 72 hours), but voice is billed per minute and credits add a layer; requires a paid HubSpot subscription; one named case (Synergym 85%); the old product URL is 404; product page rechecked 2026-12-03: $0.50 per resolution, 72-hour rule and credits confirmed",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "packages": [
+    {
+      "name": "Customer Agent (messaging)",
+      "fixed_price": "HubSpot Starter from about $20 per seat per month (monthly) up to Enterprise $150 per seat per month",
+      "outcome_price": "$0.50 per resolved conversation (credits)",
+      "includes": "AI agent on chat, email and other messaging channels, trained on HubSpot knowledge base"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none for Starter; $1,500 (Service Hub Professional) or $3,500 (Enterprise) onboarding",
+    "recurring_fixed_cost": "HubSpot seats: Starter $7-20, Professional $90, Enterprise $150 per seat per month",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.getmacha.com/blog/hubspot-service-hub-review",
+        "note": "Macha review, prices checked Sept 2026"
+      }
+    ],
+    "requirements": "paid HubSpot edition and credits"
+  },
+  "contact": {
+    "method": "sign-up or book a demo",
+    "url": "https://www.hubspot.com/products/artificial-intelligence/ai-customer-service-agent",
+    "note": "agent needs a work email and a HubSpot Starter, Professional or Enterprise account; credits are bought in the account"
+  },
+  "proof": {
+    "in_business_since": 2006,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.4,
+        "count": 3018,
+        "url": "https://www.g2.com/products/hubspot-service-hub/reviews"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Synergym",
+        "url": "https://synergym.com"
+      },
+      {
+        "name": "ISSA",
+        "url": "https://www.issaonline.com"
+      },
+      {
+        "name": "Sticos",
+        "url": "https://www.sticos.no"
+      }
+    ],
+    "track_record": "Public company (NYSE: HUBS); product page names Synergym (85% resolved autonomously), ISSA and Sticos; G2 rating is for Service Hub overall (not rechecked 2026-12-03).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Lowest list price per resolution of the large helpdesks; worth it for teams already on HubSpot.",
+    "best_when": "your CRM and support already run on HubSpot and most questions are answered in your knowledge base.",
+    "watch_out": "qualified leads count as resolutions; voice is per minute; seats and onboarding fees come on top.",
+    "compare_to": "Intercom Fin $0.99 and Help Scout Envoy $0.75 per resolution on their own platforms."
+  }
+}

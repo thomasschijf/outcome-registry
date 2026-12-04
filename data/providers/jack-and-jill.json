@@ -1,0 +1,112 @@
+{
+  "id": "jack-and-jill",
+  "name": "Jack & Jill",
+  "website": "https://jackandjill.ai",
+  "country": "GB",
+  "category": "recruiting",
+  "sector": "recruiting",
+  "outcome": "AI recruiter finds and introduces candidates",
+  "outcome_unit": "hire made",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "10% of first-year salary only when a hire is made (contractors: 10% of 12-month compensation); full refund if the hire leaves within 3 months; no fee for candidates you were already talking to"
+  },
+  "done_definition": "candidate hired",
+  "measured_by": "customer (offer signed)",
+  "for_whom": "employers hiring knowledge workers",
+  "not_for": "employers outside the London, San Francisco and New York tech markets; roles where the candidate pool has not signed up with Jack; high-volume or hourly hiring",
+  "requirements": "sign up for Jill at app.jackandjill.ai and brief it on the role; no fixed fees",
+  "limitations": "only candidates registered with Jack; refund, not replacement, within 3 months",
+  "trust": "legal entity Tinker Tailor Talent Ltd (UK); founded 2025 by Matthew Wilson (ex-Omnipresent); $60M raised (Creandum, Air Street Capital)",
+  "agent_access": "partly: self-serve web sign-up and email hello@jackandjill.ai; no public API found; a person must create the account and brief Jill",
+  "sources": [
+    {
+      "url": "https://jackandjill.ai/pricing",
+      "note": "vendor pricing page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2025,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 3.9,
+        "count": 239,
+        "url": "https://www.trustpilot.com/review/jackandjill.ai"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Tavus",
+        "url": "https://www.tavus.io"
+      },
+      {
+        "name": "Ramp",
+        "url": "https://ramp.com"
+      },
+      {
+        "name": "Attio",
+        "url": "https://attio.com"
+      },
+      {
+        "name": "Multiverse",
+        "url": "https://www.multiverse.io"
+      },
+      {
+        "name": "Maze",
+        "url": "https://maze.co"
+      }
+    ],
+    "track_record": "Self-reported 6,880 companies using Jill and 449,344 candidates using Jack; no total hires published (https://jackandjill.ai/). $20M seed Oct 2025 (TechCrunch) and $40M Series A 2026 (https://runtimewire.com/article/jack-jill-raises-40m-series-a-ai-agent-hiring-marketplace). Trustpilot 3.9 from 239 reviews (Bowmark read 2026-12-03) is below 4.0 and mostly from candidates, so proof rests on the named employers (logos on https://jackandjill.ai/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for seed to Series C startups in London, San Francisco or New York hiring tech and knowledge roles: 10% on hire is about half a typical agency fee and nothing is owed if no one is hired.",
+    "best_when": "you hire several knowledge workers a year, the candidate pool overlaps with tech-savvy job seekers, and you would otherwise pay a 15-25% agency fee.",
+    "watch_out": "Candidate pool is limited to people who signed up with Jack; Trustpilot reviews are all from candidates and 19% are 1-star (irrelevant matches, forgetting context), which hints at match quality; refund only if the hire leaves in the first 3 months (no replacement); no independent employer reviews or hire counts yet; contractors pay 10% of 12-month compensation.",
+    "compare_to": "A contingency recruitment agency typically charges 15-25% of first-year salary (20% most common), so $20,000 on a $100k hire versus $10,000 here; in-house sourcing costs recruiter time and job-board spend.",
+    "sources": [
+      {
+        "url": "https://jackandjill.ai/pricing",
+        "note": "10% of first-year salary, 3-month full refund, no fee for candidates already in conversation"
+      },
+      {
+        "url": "https://www.manatal.com/blog/recruitment-fees",
+        "note": "agency fees 15-25%, 20% most common"
+      },
+      {
+        "url": "https://techcrunch.com/2025/10/16/jack-jill-raises-20-million-to-bring-conversational-ai-to-job-hunting/",
+        "note": "founded 2025, $20M seed"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/jackandjill.ai",
+        "note": "3.8 from 236 reviews, candidate complaints"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "sign up free → brief Jill on the role → shortlist within a day → direct intros to candidates → hire → 10% of first-year salary, refunded if the hire leaves within 3 months",
+    "notes": "clear; audience is Seed to Series C companies hiring in London and San Francisco; pricing page rechecked 2026-12-03: 10% of first-year salary, 3-month full refund, no subscriptions, retainers or upfront fees; markets are not named on the page (London, San Francisco and New York per earlier research)",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GB",
+    "US"
+  ],
+  "contact": {
+    "method": "self-serve sign-up",
+    "url": "https://app.jackandjill.ai/sign-in",
+    "note": "email hello@jackandjill.ai; employer signs up and briefs Jill (the employer-side AI agent) on the role"
+  }
+}

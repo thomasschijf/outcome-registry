@@ -1,0 +1,117 @@
+{
+  "id": "pilot-rd",
+  "name": "Pilot (R&D credit)",
+  "website": "https://pilot.com",
+  "country": "US",
+  "category": "tax-and-grants",
+  "sector": "tax",
+  "outcome": "R&D tax credit claimed for a US startup",
+  "outcome_unit": "credit received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "\"We charge 20% of your total credit received.\""
+  },
+  "done_definition": "R&D credit claimed on the tax return and received (or applied as a payroll tax offset); fee is 20% of the credit received",
+  "measured_by": "IRS acceptance of the credit",
+  "for_whom": "US-incorporated startups with qualifying R&D wages and contractor spend (IRC Section 41), mainly existing Pilot bookkeeping clients; credits up to USD 500k a year",
+  "not_for": "non-US companies; companies without qualifying R&D payroll; firms that want R&D credits without switching bookkeeping to Pilot",
+  "requirements": "payroll and contractor records, project descriptions; tax services require a Pilot Bookkeeping subscription (third-party review)",
+  "limitations": "US federal credit only; only the R&D add-on is success-based, bookkeeping is a monthly fee from USD 99; tax services reportedly require Pilot Bookkeeping; 20% is mid-range against specialist R&D firms; a Trustpilot reviewer complains about communication in tax services",
+  "trust": "founded 2017; G2 4.7 on 142 reviews (shown on vendor homepage); customers include OpenAI and Scale AI",
+  "agent_access": "Partly: no self-serve order; an agent can submit the talk-to-expert form at https://pilot.com/talk-to-expert or email info@pilot.com with company name, state, payroll and R&D headcount/expenses. A human call follows.",
+  "sources": [
+    {
+      "url": "https://pilot.com/pricing",
+      "note": "vendor pricing page, fetched 2026-12-02"
+    },
+    {
+      "url": "https://www.zeni.ai/blog/pilot-bookkeeping-review",
+      "note": "G2 4.7/142, Capterra 4.9/29, bookkeeping requirement (competitor)"
+    },
+    {
+      "url": "https://www.g2.com/products/pilot/reviews",
+      "note": "G2 reviews"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/pilot.com",
+      "note": "Trustpilot reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "estimate calculator → talk to expert → R&D study → forms 6765/8974/941 prepared → credit applied via payroll provider",
+    "notes": "FAQ calls the fee a share of qualifying expense, conflicting with 20% of credit received; no contract terms or audit-support scope; no cases",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "US"
+  ],
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.7,
+        "count": 142,
+        "url": "https://www.g2.com/products/pilot/reviews"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "OpenAI",
+        "url": "https://openai.com"
+      },
+      {
+        "name": "Scale AI",
+        "url": "https://scale.com"
+      },
+      {
+        "name": "Airtable",
+        "url": "https://www.airtable.com"
+      }
+    ],
+    "track_record": "Clients from the logo strip on pilot.com/pricing; G2 count quoted on pilot.com and by zeni.ai.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Convenient for startups already on Pilot bookkeeping; others can get the credit from specialist firms without switching books.",
+    "best_when": "you already use Pilot and have meaningful US R&D payroll.",
+    "watch_out": "the bookkeeping subscription that tax services need; 20% of the credit.",
+    "compare_to": "specialist R&D credit firms and AI tools often charge 10-20% of the credit or a fixed fee."
+  },
+  "contact": {
+    "method": "contact form or email",
+    "url": "https://pilot.com/talk-to-expert",
+    "note": "email info@pilot.com; credit calculator at https://pilot.com/rd-credit#calc"
+  },
+  "packages": [
+    {
+      "name": "R&D Tax Credit",
+      "fixed_price": "none for the credit itself; Pilot Bookkeeping from USD 99/month is separate and not stated as required for R&D",
+      "outcome_price": "20% of the credit received",
+      "includes": "credit study, documentation, filing"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated for the R&D credit itself; Pilot's pricing page lists the bookkeeping requirement only on its tax-filing plans, not on R&D (confirm with Pilot)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://pilot.com/pricing",
+        "note": "20% of total credit received; bookkeeping requirement stated only for tax filing plans"
+      }
+    ],
+    "requirements": "payroll and expense data for the study; a payroll provider to apply the credit; confirm with Pilot whether bookkeeping is needed"
+  }
+}

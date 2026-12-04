@@ -1,0 +1,111 @@
+{
+  "id": "opensuccess",
+  "name": "OpenSuccess",
+  "website": "https://www.opensuccess.fr",
+  "country": "FR",
+  "category": "recruiting",
+  "sector": "headhunting and recruitment",
+  "outcome": "a placed hire",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Fees invoiced only on successful hire, percentage fixed in a written agreement; the site cites a market range of 15-30% of gross annual salary but gives no OpenSuccess-specific rate. Replacement at no extra cost if the hire leaves within the agreed period."
+  },
+  "done_definition": "candidate hired",
+  "measured_by": "client",
+  "for_whom": "French SMEs and mid-size companies (PME and ETI) hiring across sectors (finance, health, aerospace, supply chain), including French talent for Swiss employers",
+  "not_for": "buyers needing a published rate",
+  "requirements": "job brief; free quote",
+  "limitations": "fee is 15-30% of gross annual salary (range stated on the site, exact rate set in a written agreement); replacement guarantee period not stated; France-focused (Switzerland page exists); human-delivered, the site mentions no AI",
+  "trust": "Operating since 2008 per the site, part of Groupe OpenSourcing; logo strips only, no named testimonials; the 4.8/5 rating has no named platform.",
+  "agent_access": "Yes: quote form at https://www.opensuccess.fr/demande-de-devis, contact page /contact, email contact@opensuccess.fr, phone 01 47 15 53 20; the agent supplies the job brief and salary range.",
+  "sources": [
+    {
+      "url": "https://www.opensuccess.fr",
+      "note": "homepage: pay only on hire, client logos"
+    },
+    {
+      "url": "https://www.opensuccess.fr/tarifs",
+      "note": "pricing page: market range, no fee if no hire"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2008,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Carrefour",
+        "url": "https://www.carrefour.fr"
+      },
+      {
+        "name": "Lidl",
+        "url": "https://www.lidl.fr"
+      },
+      {
+        "name": "Safran",
+        "url": "https://www.safran-group.com"
+      },
+      {
+        "name": "Dalkia",
+        "url": "https://www.dalkia.fr"
+      },
+      {
+        "name": "Chronopost",
+        "url": "https://www.chronopost.fr"
+      }
+    ],
+    "track_record": "Client logo strips on https://www.opensuccess.fr/ (Societe Generale, Galeries Lafayette, Safran, Carrefour, Lidl, Dalkia, Chronopost, DHL, Valeo and others; alt text or filenames); claims 392 hires in 2025 and 4.8/5 from 118 reviews with no platform named (not counted); testimonials are first names only (not counted); cited by Les Echos top 250 (self-cited).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote for French hiring on a no-hire-no-fee basis; confirm the rate and replacement period.",
+    "best_when": "you recruit in France and want zero upfront cost",
+    "watch_out": "rate unpublished",
+    "compare_to": "typical French cabinets charge 15-30% of salary (per the vendor's own page)"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free quote -> written agreement with percentage -> sourcing -> hire -> invoice",
+    "notes": "no own rate; review platform unnamed",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "quote form or email",
+    "url": "https://www.opensuccess.fr/demande-de-devis",
+    "note": "contact@opensuccess.fr, 01 47 15 53 20, Levallois-Perret"
+  },
+  "packages": [
+    {
+      "name": "Success-based search",
+      "fixed_price": "none",
+      "outcome_price": "percentage of gross annual salary, set in agreement",
+      "includes": "sourcing, replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.opensuccess.fr",
+        "note": "homepage: pay only on hire, client logos"
+      }
+    ],
+    "requirements": "job brief; free quote"
+  },
+  "serves": [
+    "FR",
+    "CH"
+  ]
+}

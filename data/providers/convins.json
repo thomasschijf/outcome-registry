@@ -1,0 +1,125 @@
+{
+  "id": "convins",
+  "name": "Convins",
+  "website": "https://convins.eu/en/",
+  "country": "NL",
+  "category": "sales-and-leads",
+  "serves": [
+    "NL",
+    "BE",
+    "DE"
+  ],
+  "sector": "B2B telemarketing and appointment setting",
+  "outcome": "telemarketing agency phones prospects and books sales appointments with decision-makers for B2B clients",
+  "outcome_unit": "appointment that took place with the right decision-maker and met the agreed criteria",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "price per appointment agreed after the kickoff, depending on how much calling one qualified appointment takes for the target group; no figure published; no subscription and no invoice for calls without an appointment",
+      "sources": [
+        "https://convins.eu/kennisbank/wat-kost-telemarketing/",
+        "https://convins.eu/en/telemarketing/no-cure-no-pay/"
+      ]
+    }
+  },
+  "done_definition": "the appointment took place, the decision-maker (DMU) was present and it meets the quality criteria agreed at intake (for example company size or industry); cancellations and no-shows are not billed",
+  "measured_by": "vendor and buyer: criteria agreed at intake; buyer attends the meeting and sees status in a dashboard",
+  "for_whom": "Dutch-speaking B2B organisations with a high customer value, such as consultancies, accountants, law firms, construction and engineering, and ICT or software firms, wanting 6 to 50 phone-booked appointments a month",
+  "not_for": "companies with a low average order value; purely online sales without human contact; buyers who need email or LinkedIn outreach or a published price",
+  "requirements": "intake meeting on value proposition, target audience and ideal customer profile; optionally your own prospect list",
+  "limitations": "phone only, no email or LinkedIn sequencing; price per appointment not published and set per campaign; Convins screens propositions at intake and turns down those it thinks will not work; no stated monthly volume guarantee; independent review scores not found (the 8.8 satisfaction score on its site has no named source)",
+  "trust": "founded 2009 in Apeldoorn, 85+ permanent staff with offices in Apeldoorn, Utrecht, Valencia, Alicante and Lisbon (vendor); Dutch Chamber of Commerce 67534384; ten named client cases on its references page",
+  "agent_access": "Partly: a public call-back form at https://convins.eu/en/call-me-back/, a contact page at https://convins.eu/en/contact/, email apeldoorn@convins.nl; an agent can submit name, company and phone, but the intake (target group and quality criteria) is a human kickoff meeting.",
+  "packages": [
+    {
+      "name": "No cure, no pay telemarketing",
+      "fixed_price": "none",
+      "outcome_price": "per held, qualified appointment; rate agreed after kickoff (not public)",
+      "includes": "intake, industry-matched caller without scripts, prospect list, appointment summary per meeting, client dashboard"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none (no subscription)",
+    "is_estimate": false,
+    "sources": [
+      "https://convins.eu/en/telemarketing/no-cure-no-pay/"
+    ],
+    "requirements": "kickoff meeting to set target audience and quality criteria"
+  },
+  "contact": {
+    "method": "call-back form, email or phone",
+    "url": "https://convins.eu/en/call-me-back/",
+    "note": "email apeldoorn@convins.nl, phone +31 55 36 65 771; agent supplies company, target audience and contact details"
+  },
+  "sources": [
+    {
+      "url": "https://convins.eu/en/telemarketing/no-cure-no-pay/",
+      "note": "vendor page: billing rules, no-shows not billed, FAQ, target sectors"
+    },
+    {
+      "url": "https://convins.eu/kennisbank/wat-kost-telemarketing/",
+      "note": "vendor page on pricing per appointment, 6-50 appointments per month"
+    },
+    {
+      "url": "https://convins.eu/en/references/",
+      "note": "ten named client cases"
+    },
+    {
+      "url": "https://convins.eu/en/about-us/origin/",
+      "note": "founded 2009, offices, 85 staff"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2009,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Xebia",
+        "url": "https://xebia.com"
+      },
+      {
+        "name": "Incentro",
+        "url": "https://www.incentro.com"
+      },
+      {
+        "name": "Stonhard",
+        "url": "https://www.stonhard.com"
+      }
+    ],
+    "track_record": "17 years of no-cure-no-pay telemarketing (vendor); Ervaringwijzer case reports one new customer per three appointments.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "A sound choice for Dutch B2B firms with high customer value that sell by phone-led meetings: you pay only for held meetings with the decision-maker, but you only learn the price after intake.",
+    "best_when": "a new customer is worth several thousand euros or more and your prospects can be reached by phone in Dutch.",
+    "watch_out": "write the quality criteria down precisely at intake, since they decide what is billed; compare the quoted rate against cost per new customer, not per appointment.",
+    "compare_to": "hourly telemarketing agencies bill calls whether or not they lead anywhere; pay-per-meeting outbound agencies such as Prospectify publish EUR 395-450 per meeting and add email and LinkedIn.",
+    "sources": [
+      {
+        "url": "https://convins.eu/kennisbank/wat-kost-telemarketing/",
+        "note": "vendor advice on cost per customer"
+      },
+      {
+        "url": "https://weprospectify.com/pricing/",
+        "note": "comparison price"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact form or callback request → intake on value proposition and ideal customer profile, agree quality criteria → industry-matched caller assigned → own list or Convins-built list → appointments in dashboard with meeting summaries → invoice after first qualifying meeting",
+    "notes": "billable appointment is well defined but no price per appointment, minimums, setup fee or contract terms on site; sectors named but no company size or volume range; proof is mostly client logos and one case with a conversion rate",
+    "checked": "2026-12-03"
+  }
+}

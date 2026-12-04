@@ -1,0 +1,106 @@
+{
+  "id": "masouken",
+  "name": "M&A Research Institute (M&A Souken)",
+  "website": "https://masouken.com",
+  "country": "JP",
+  "category": "deals-and-financing",
+  "sector": "M&A",
+  "outcome": "sell-side SME M&A and succession brokerage in Japan with AI-driven buyer matching",
+  "outcome_unit": "deal closed",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "sellers pay a pure success fee, no retainer, interim or monthly fee; Lehman scale on transfer price (excluding debt): 5% up to JPY 500M, 4% to 1B, 3% to 5B, 2% to 10B, 1% above; minimum fee JPY 25M; buyers pay no retainer (buyer fee schedule separate)"
+  },
+  "done_definition": "M&A deal closes (share or business transfer completed)",
+  "measured_by": "closing of the transaction",
+  "for_whom": "owners of Japanese small and mid-sized companies with roughly JPY 100M to 10B annual revenue considering succession or sale",
+  "not_for": "very small businesses where the JPY 25M minimum fee is too high relative to the deal; cross-border deals (separate fee structure)",
+  "requirements": "company financials and owner involvement in buyer meetings and diligence",
+  "limitations": "minimum fee JPY 25M; fee schedule for buyers on a separate page; cross-border deals priced differently; service in Japanese; named-client proof rests on press releases on PR TIMES, not clients' own sites",
+  "trust": "subsidiary of Quants Souken Holdings, listed on TSE Prime (9552); 15,000+ inquiries per year (FY2024); average 7.7 months to close; deal announcements on PR TIMES",
+  "agent_access": "Partly: web consultation form at https://masouken.com/contact or toll-free phone 0120-401-970 (Japanese; owner supplies company financials); no API.",
+  "sources": [
+    {
+      "url": "https://masouken.com",
+      "note": "vendor homepage"
+    },
+    {
+      "url": "https://masouken.com/charge",
+      "note": "vendor fee schedule"
+    },
+    {
+      "url": "https://prtimes.jp/main/html/searchrlp/company_id/39539",
+      "note": "PR TIMES deal announcements"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "free web or phone consultation → proposal → free advisory agreement → buyer search via AI matching → negotiation → closing (fee due)",
+    "notes": "site mostly Japanese; buyer-side fees on a separate page; minimum fee JPY 25M makes small deals costly",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "JP"
+  ],
+  "packages": [
+    {
+      "name": "Seller (pure success fee)",
+      "fixed_price": "none",
+      "outcome_price": "Lehman scale 5%-1% on transfer price, minimum JPY 25M",
+      "includes": "valuation, buyer matching, negotiation, closing support"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://masouken.com/charge",
+        "note": "vendor fee page"
+      }
+    ],
+    "requirements": "company financials"
+  },
+  "contact": {
+    "method": "web consultation form or toll-free phone",
+    "url": "https://masouken.com/contact",
+    "note": "0120-401-970"
+  },
+  "proof": {
+    "in_business_since": 2018,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "KYOUKARA Co. (seller)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000247.000039539.html"
+      },
+      {
+        "name": "Nakamura Seitai Co. (seller)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000203.000039539.html"
+      },
+      {
+        "name": "Unirage (seller to Riberte)",
+        "url": "https://prtimes.jp/main/html/rd/p/000000261.000039539.html"
+      }
+    ],
+    "track_record": "parent listed on TSE Prime (9552); closed deals announced on PR TIMES; parent listed on TSE Prime (9552). Client URLs are PR TIMES releases, not the clients' own websites: proof is weaker than required.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Credible for Japanese SME owners: pure success fee on transfer price, cheaper base than total-asset fees.",
+    "best_when": "deal value is well above JPY 500M so the JPY 25M minimum is in proportion.",
+    "watch_out": "JPY 25M minimum fee; buyer fees apply separately.",
+    "compare_to": "many Japanese brokers charge retainers and interim fees (10-20% of success fee) and use total-asset fee bases."
+  }
+}

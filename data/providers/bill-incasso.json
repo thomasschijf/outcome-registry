@@ -1,0 +1,123 @@
+{
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Self-serve online account: create account, upload the unpaid invoice (about 3 minutes, free); no minimum amount. An agent can do this if it has the invoice and debtor details.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "bill-incasso",
+  "name": "Bill Incasso",
+  "website": "https://billincasso.nl",
+  "country": "NL",
+  "serves": [
+    "NL",
+    "BE"
+  ],
+  "outcome": "overdue invoices collected out of court from the debtor",
+  "outcome_unit": "collected claim",
+  "price": {
+    "public": true,
+    "text": "EUR 0 for the creditor in the out-of-court phase. The debtor owes the statutory collection costs (WIK scale: 15% of the first EUR 2,500, minimum EUR 40, down to 0.5% on large amounts, cap EUR 6,775) plus interest, which Bill Incasso keeps. Nothing collected means no invoice. Going to court is optional and costs 10% of what is collected (20% with an existing judgment), with court and bailiff costs paid upfront."
+  },
+  "done_definition": "the debtor pays the principal (and costs) after the amicable collection",
+  "measured_by": "payment received from the debtor",
+  "for_whom": "Dutch and Belgian SMEs, freelancers and service providers with undisputed overdue B2B invoices of any size (no minimum amount, no minimum number of claims)",
+  "not_for": "disputed claims; creditors who want a court judgment at no cost (the court phase is not no cure no pay)",
+  "requirements": "invoice, debtor details and proof of delivery; free online claim form",
+  "limitations": "no cure no pay covers only the out-of-court phase; court and bailiff costs are advanced by the creditor; partial payments go to the collection fees first (EUR 600 paid on a EUR 1,000 claim leaves the creditor EUR 450); cancelling an assignment mid-process triggers undisclosed cancellation costs; if the debtor pays you directly, fees stay due; Trustpilot score is much lower than the Feedback Company score because of debtor complaints",
+  "trust": "Bill Incasso B.V., Bergen op Zoom, since 2003, Justis incassoregister no. 00022; Feedback Company 9.3/10 from 1,036 reviews",
+  "sources": [
+    {
+      "url": "https://billincasso.nl/b2b/",
+      "note": "no cure no pay, no minimum, since 2003, register no. 00022"
+    },
+    {
+      "url": "https://billincasso.nl/kosten-en-voorwaarden/",
+      "note": "WIK scale, partial payment example, court phase 10%/20%"
+    },
+    {
+      "url": "https://www.feedbackcompany.com/nl-nl/reviews/bill-incasso/",
+      "note": "9.3/10, 1,036 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2003,
+    "reviews": [
+      {
+        "platform": "Feedback Company",
+        "rating": 4.65,
+        "count": 1036,
+        "url": "https://www.feedbackcompany.com/nl-nl/reviews/bill-incasso/"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 3.9,
+        "count": 101,
+        "url": "https://nl.trustpilot.com/review/www.billincasso.nl?page=2"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Claims 10,000+ creditors helped since 2003 (https://billincasso.nl/b2b/). Feedback Company 9.3/10 converted to 4.65/5; Trustpilot 3.9 from 101 reviews, partly debtors.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for a Dutch or Belgian business with undisputed overdue invoices: the debtor normally pays the statutory costs, so you keep 100% of the principal and carry no risk in the out-of-court phase.",
+    "best_when": "claims are undisputed, the debtor is a solvent business and you have no time to chase; many small invoices are fine since there is no minimum.",
+    "watch_out": "Court and bailiff costs are yours upfront; partial payments are applied to fees first; the Trustpilot score is mixed (3.5/5).",
+    "compare_to": "Other Dutch no cure no pay bureaus use the same WIK model; a lawyer or bailiff charges per step; chasing yourself is free but slow.",
+    "sources": [
+      {
+        "url": "https://billincasso.nl/kosten-en-voorwaarden/",
+        "note": "WIK collection-cost scale: 15% of first EUR 2,500 (min EUR 40), 10% next 2,500, 5% next 5,000, 1% next 190,000, 0.5% above; cap EUR 6,775"
+      },
+      {
+        "url": "https://nl.trustpilot.com/review/www.billincasso.nl?page=2",
+        "note": "Trustpilot 3.5 from 63 reviews"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Normal collection (out of court)",
+      "fixed_price": "EUR 0",
+      "outcome_price": "debtor pays WIK costs; creditor receives 100% of principal when paid in full",
+      "includes": "reminders, calls, payment plans, file portal"
+    },
+    {
+      "name": "Court collection",
+      "fixed_price": "court and bailiff costs paid upfront",
+      "outcome_price": "10% of the amount collected (20% with an existing judgment)",
+      "includes": "summons and enforcement"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://billincasso.nl/b2b/",
+        "note": "free claim submission, no minimum amounts"
+      }
+    ],
+    "requirements": "upload invoice and debtor data through the online form"
+  },
+  "contact": {
+    "method": "online account and claim upload",
+    "url": "https://billincasso.nl/b2b/",
+    "note": "free submission, optional free pre-collection reminder; NL and BE debtors"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "submit invoice online (optionally a free final reminder) → collection starts → debtor pays principal plus costs → payout of 100% principal",
+    "notes": "fee scale and partial payment example are public; audience is any Dutch or Belgian creditor; cancellation costs not quantified",
+    "checked": "2026-12-03"
+  }
+}

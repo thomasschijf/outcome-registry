@@ -1,0 +1,105 @@
+{
+  "id": "frontline-sales-consultancy",
+  "name": "Frontline Sales Consultancy (FLSC)",
+  "website": "https://flsc.co.uk",
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting (telemarketing)",
+  "outcome": "qualified sales meeting that the prospect actually attends",
+  "outcome_unit": "sat (attended) meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "pay per sat meeting; no-shows, late cancellations and off-profile meetings are not charged; price per meeting quoted per campaign",
+    "estimate": {
+      "text": "UK pay-per-meeting market rates run about GBP 100-500 per qualified appointment; FLSC publishes no figure",
+      "sources": [
+        "https://theleadgenerationcompany.co.uk/b2b-lead-generation-cost-uk/",
+        "https://www.supernova-ai.com/post/b2b-appointment-setting-pricing-uk-what-to-expect-in-2026"
+      ]
+    }
+  },
+  "done_definition": "the prospect attends on time and meets the written criteria (confirmed budget, decision-making authority, active need with a clear timescale); attendance checked against the buyer's calendar",
+  "measured_by": "buyer and vendor jointly: written criteria agreed upfront, attendance checked in the buyer's calendar, invoice only after the meeting",
+  "for_whom": "UK B2B firms (security, care and staffing, construction, professional services, technology) that sell to UK decision makers and want phone-led meeting setting without an in-house SDR team",
+  "not_for": "buyers outside the UK, buyers wanting published per-meeting prices, or those wanting AI-scale volume at low unit cost",
+  "requirements": "written ideal customer profile and qualification criteria, calendar access for booking, sales person to run the meetings",
+  "limitations": "price per meeting not published; UK only; human telemarketing, no AI agent; the construction page describes a hybrid model with a lower baseline fee plus a per-meeting rate, so confirm which model your contract uses; money-back guarantee wording not backed by a written refund process on the site; reviews counted from the vendor's own Google widget and structured data",
+  "trust": "offices in Preston, London and Birmingham; Google rating 4.7 from 90 reviews per its own site data; named clients JH Security and PRN Healthcare Staffing",
+  "agent_access": "Contact form at https://flsc.co.uk/appointment-setting/ (name, email, phone, company, message) or email enquiries@flsc.co.uk; an agent can request a consultation, the quote is per campaign after a call.",
+  "packages": [
+    {
+      "name": "Pay-per-SAT appointment setting",
+      "fixed_price": "none stated (some sector campaigns use a lower baseline fee, see limitations)",
+      "outcome_price": "quoted per campaign, per attended qualified meeting",
+      "includes": "calling, email and LinkedIn outreach, BANT qualification, booking and reminders, daily reports and twice-monthly reviews"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated for pay-per-SAT; hybrid campaigns carry a baseline fee (amount not public)",
+    "is_estimate": true,
+    "sources": [
+      "https://flsc.co.uk/appointment-setting/",
+      "https://flsc.co.uk/construction-appointment-setting-uk/"
+    ],
+    "requirements": "qualification criteria approved in writing; launch within 10 working days after approval"
+  },
+  "contact": {
+    "method": "contact form or email",
+    "url": "https://flsc.co.uk/appointment-setting/",
+    "note": "first name, last name, email, phone, subject, message; enquiries@flsc.co.uk; 03333 445004"
+  },
+  "sources": [
+    {
+      "url": "https://flsc.co.uk/appointment-setting/",
+      "note": "vendor page: pay-per-SAT model, criteria, not-charged cases, launch time"
+    },
+    {
+      "url": "https://flsc.co.uk/construction-appointment-setting-uk/",
+      "note": "vendor page mentioning a hybrid baseline-fee model"
+    },
+    {
+      "url": "https://flsc.co.uk/",
+      "note": "vendor homepage with Google review widget and aggregate rating data"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4.7,
+        "count": 90,
+        "url": "https://flsc.co.uk/"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Google reviews (Trustindex widget on the vendor site, 4.7 from 90) not verified on Google Maps; Rate A Recruiter lists 5.0 from 18 Google reviews. Named reviewers (JH Security, PRN) have no own URL found, so they are not counted as clients. Searched Trustpilot and Clutch: nothing. Founding year not found.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "A sound per-attended-meeting option for UK B2B firms that prefer phone outreach by people, provided the criteria are written down.",
+    "best_when": "one won client is worth several thousand pounds and your sales team can take 5-20 extra meetings a month.",
+    "watch_out": "confirm you are on pure pay-per-SAT rather than the hybrid baseline-fee model, and get the per-meeting price in writing.",
+    "compare_to": "UK retainer agencies cost about GBP 2,000-6,000 a month regardless of meetings; AI cold-email services charge less per result but book less senior meetings."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free consultation → criteria agreed in writing → launch within 10 working days → calls, email and LinkedIn → meeting booked and reminded → invoice after the meeting takes place",
+    "notes": "no published price; two pricing models on different pages; stat counters on the site did not load",
+    "checked": "2026-12-03"
+  }
+}

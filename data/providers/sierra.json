@@ -1,0 +1,146 @@
+{
+  "id": "sierra",
+  "name": "Sierra",
+  "website": "https://sierra.ai",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer experience",
+  "outcome": "AI agents resolve support conversations, save cancellations, upsell; chat, voice, email, SMS, WhatsApp",
+  "outcome_unit": "contractually defined outcome (resolution, saved cancellation, upsell)",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "estimate only, Sierra publishes no rates: ~$1.00 to $2.50 per resolution, platform fee ~$150k+/year (range $150k to $750k+), implementation $50k to $200k, year one $200k to $350k; first-year roundups up to $1.5M. Mostly from competitors.",
+      "sources": [
+        "https://pyai.com/blog/pricing/sierra-ai-pricing",
+        "https://fin.ai/learn/sierra-ai-pricing",
+        "https://www.getmacha.com/blog/sierra-ai-pricing-explained",
+        "https://www.cekura.ai/blogs/sierra-ai-pricing"
+      ]
+    }
+  },
+  "done_definition": "agreed in advance per contract: resolved conversation, saved cancellation, upsell, cross-sell. \"If the conversation is unresolved, in most cases, there's no charge\"; escalations mostly free; routing/greeter interactions billed per conversation regardless of outcome",
+  "measured_by": "vendor writes the definition",
+  "for_whom": "large consumer and financial-services brands (e.g. SiriusXM, Wayfair, Chime, Rocket Mortgage) with millions of customer conversations a year across chat, voice, email and messaging, and budget for a six-figure annual platform agreement",
+  "not_for": "SMBs and mid-market without six-figure budgets; buyers who need a public price or self-serve trial",
+  "requirements": "annual platform agreement, CRM and backend system integrations (order, billing, account APIs), policies and knowledge for the agent",
+  "limitations": "no public price, rates negotiated per contract; outcome definitions written per contract by the vendor; routing or greeter interactions are billed per conversation regardless of outcome; platform fee and implementation are large fixed costs (estimates only); enterprise-only sales process",
+  "trust": "founded by Bret Taylor and Clay Bavor, public launch Feb 2024; 60 customer stories on its site incl. SiriusXM, Wayfair, Chime, Cigna, JPMorganChase; reported USD 15.8B valuation (May 2026) and USD 150M+ ARR (secondary)",
+  "agent_access": "No self-serve or API intake: an agent can submit the enterprise contact form at https://sierra.ai/learn-more (name, work email, company, use case) but pricing and contract are sales-led.",
+  "sources": [
+    {
+      "url": "https://sierra.ai/blog/outcome-based-pricing-for-ai-agents",
+      "note": "Sierra on outcome-based pricing"
+    },
+    {
+      "url": "https://grow.thegtmarchitects.com/p/sierra-invented-outcome-based-pricing-across-680-pages-it-has-never-published-an-outcome-price",
+      "note": "critique: no published outcome price"
+    },
+    {
+      "url": "https://www.usagepricing.com/blueprint/sierra",
+      "note": "disputes over definition"
+    },
+    {
+      "url": "https://sierra.ai/customers",
+      "note": "named customers"
+    },
+    {
+      "url": "https://everything-pr.com/sierra-ai",
+      "note": "founders, valuation, ARR (secondary)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page (model) / estimates (price)"
+  },
+  "implementation": {
+    "setup_cost": "$50k to $200k for the initial build and integrations",
+    "recurring_fixed_cost": "platform contract ~$150k+ per year (estimates range up to $750k+)",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://pyai.com/blog/pricing/sierra-ai-pricing",
+        "note": "estimate source"
+      },
+      {
+        "url": "https://fin.ai/learn/sierra-ai-pricing",
+        "note": "estimate source"
+      },
+      {
+        "url": "https://www.getmacha.com/blog/sierra-ai-pricing-explained",
+        "note": "estimate source"
+      },
+      {
+        "url": "https://www.cekura.ai/blogs/sierra-ai-pricing",
+        "note": "estimate source"
+      }
+    ],
+    "requirements": "annual platform agreement, CRM and backend integrations"
+  },
+  "clarity": {
+    "onboarding": 0,
+    "next_steps": 0,
+    "pricing": 0,
+    "audience": 1,
+    "value": 2,
+    "steps": "learn-more form → sales conversation (steps not described)",
+    "notes": "enterprise sales only: no prices, no definition of a billable outcome and no steps after the learn-more form (403 to scripts); customer pages give named results (e.g. 70-80% resolution rates at Bared and others)",
+    "checked": "2026-12-03",
+    "sales_led": true
+  },
+  "serves": [
+    "US",
+    "GB",
+    "AU",
+    "GLOBAL"
+  ],
+  "proof": {
+    "in_business_since": 2023,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "SiriusXM",
+        "url": "https://www.siriusxm.com"
+      },
+      {
+        "name": "Wayfair",
+        "url": "https://www.wayfair.com"
+      },
+      {
+        "name": "Chime",
+        "url": "https://www.chime.com"
+      },
+      {
+        "name": "Rocket Mortgage",
+        "url": "https://www.rocketmortgage.com"
+      },
+      {
+        "name": "The Cigna Group",
+        "url": "https://www.thecignagroup.com"
+      }
+    ],
+    "track_record": "60 named customers on sierra.ai/customers; launched publicly Feb 2024 (founded 2023 per press).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "A leading option for large enterprises that can negotiate outcome definitions; out of reach for smaller teams.",
+    "best_when": "you run millions of conversations a year and want resolution, retention and upsell outcomes priced in one contract.",
+    "watch_out": "the vendor drafts the outcome definitions; negotiate audit rights, a veto on disputed resolutions and the fixed platform fee.",
+    "compare_to": "Decagon and Intercom Fin (USD 0.99 per resolution, public price); Fin suits mid-market better."
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://sierra.ai/learn-more",
+    "note": "enterprise sales only; agent supplies name, work email, company and use case"
+  },
+  "packages": [
+    {
+      "name": "Enterprise agreement",
+      "fixed_price": "platform fee, estimated USD 150k+ per year",
+      "outcome_price": "per contractually defined outcome, estimated USD 1.00-2.50 per resolution",
+      "includes": "AI agent across chat, voice, email, SMS, WhatsApp; integrations; implementation"
+    }
+  ]
+}

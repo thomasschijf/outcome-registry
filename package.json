@@ -1,0 +1,20 @@
+{
+  "name": "outcome-registry",
+  "version": "0.1.0",
+  "description": "Curated, proven companies that charge only per result, as a Claude Code plugin and MCP server.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "validate": "node src/cli.mjs validate",
+    "search": "node src/cli.mjs search",
+    "fit": "node src/cli.mjs fit",
+    "mcp": "node src/mcp.mjs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/thomasschijf/outcome-registry"
+  }
+}

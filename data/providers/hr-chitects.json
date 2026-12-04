@@ -1,0 +1,113 @@
+{
+  "category": "recruiting",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "signed employment contract (and start of work)",
+  "agent_access": "Public contact form and email apply@hr-chitects.com; an agent can submit a vacancy brief; fee agreed by the recruiter. Belgian HR hires only.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "hr-chitects",
+  "name": "HR.chitects",
+  "website": "https://www.hr-chitects.com",
+  "country": "BE",
+  "serves": [
+    "BE"
+  ],
+  "sector": "HR professional recruitment",
+  "outcome": "an HR professional hired (HR director, business partner, generalist, assistant)",
+  "outcome_unit": "placed hire",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "15-25% of gross annual salary is the usual Belgian no-cure-no-pay range; HR.chitects publishes no fee",
+      "sources": [
+        {
+          "url": "https://recruitrlab.be/no-cure-no-pay-raas-of-interim.html",
+          "note": "Belgian no-cure-no-pay range 15-25%"
+        }
+      ]
+    },
+    "text": "no fee published; nothing is owed until a candidate is matched and hired"
+  },
+  "done_definition": "one of its candidates is hired by the client",
+  "for_whom": "Belgian companies hiring HR professionals, from HR assistant to HR director, in Antwerp, Brussels, Leuven, Limburg and Ghent",
+  "not_for": "non-HR roles; hires outside Belgium",
+  "requirements": "vacancy brief via form or call",
+  "limitations": "HR profiles only; fee and guarantee terms not on the site; no review platform score found",
+  "trust": "four named client testimonials: Scania Belgium, MOND, Sylphar, Cloud Innovation; founding year not stated",
+  "sources": [
+    {
+      "url": "https://www.hr-chitects.com/en/i-am-looking-for-talent/",
+      "note": "no cure no pay and client testimonials"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Scania Belgium",
+        "url": "https://www.scania.be"
+      },
+      {
+        "name": "MOND dental practices",
+        "url": "https://www.uwmond.be"
+      },
+      {
+        "name": "Cloud Innovation (a delaware company)",
+        "url": "https://www.cloudinnovation.be/en"
+      }
+    ],
+    "track_record": "Named testimonials from Scania Belgium (HR Business Partner), MOND (HR manager, found a hire in a month), Sylphar International (CFO) and Cloud Innovation (CEO) on hr-chitects.com; no independent rating found.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Sensible for Belgian firms hiring HR staff that want no risk, but get the percentage in writing.",
+    "best_when": "you need a niche HR hire and a specialist who knows the HR market.",
+    "watch_out": "no price on site; testimonials are vendor-chosen.",
+    "compare_to": "generalist Belgian no-cure-no-pay agencies at 15-25%.",
+    "sources": [
+      {
+        "url": "https://recruitrlab.be/no-cure-no-pay-raas-of-interim.html",
+        "note": "fee range"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact → recruiter intake → candidate introduced → hire → fee",
+    "notes": "no price; niche well defined; only anecdotal evidence",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://www.hr-chitects.com/en/i-am-looking-for-talent/",
+    "note": "form: company, name, email, mobile, message, privacy consent; apply@hr-chitects.com; +32 9 352 02 80; offices Ghent and Antwerp; company number BE0599.940.248"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "none",
+      "outcome_price": "not published",
+      "includes": "sourcing and screening by recruiters"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.hr-chitects.com/en/i-am-looking-for-talent/",
+        "note": "nothing to pay until a match"
+      }
+    ],
+    "requirements": "vacancy brief"
+  }
+}

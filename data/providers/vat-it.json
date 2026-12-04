@@ -1,0 +1,130 @@
+{
+  "id": "vat-it",
+  "name": "VAT IT Reclaim",
+  "website": "https://vatit.com",
+  "country": "GB",
+  "serves": [
+    "GLOBAL"
+  ],
+  "category": "tax-and-grants",
+  "sector": "cross-border VAT recovery",
+  "outcome": "foreign and domestic VAT reclaimed from tax authorities",
+  "outcome_unit": "VAT amount refunded",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": false,
+    "text": "percentage of the VAT successfully recovered, paid only once the refund reaches the client; the rate is not on the public page and is shown in the client portal",
+    "estimate": {
+      "text": "percentage of recovered VAT; rate not published (VAT IT shows it in the client portal)",
+      "sources": [
+        {
+          "url": "https://vatit.com/reclaim/",
+          "note": "no refund, no fee; percentage of VAT recovered"
+        }
+      ]
+    }
+  },
+  "done_definition": "VAT refund received by the client from the tax authority",
+  "measured_by": "tax authority payout",
+  "for_whom": "mid-size and large companies with VAT-bearing expenses in several countries (travel, events, supplier invoices); expense data connected from SAP Concur, Expensify, NetSuite and similar or uploaded to its portal",
+  "not_for": "businesses wanting a published flat rate; very small claims, minimum claim size is not stated",
+  "requirements": "connect expense or ERP data, or upload invoices to its portal; dedicated account manager sets it up",
+  "limitations": "fee percentage not public; reviewers on Trustpilot report mixed experiences (3.8) and a name change from VAT Global; no minimum claim stated, so small claims may be declined; reclaim covers 60+ countries incl. refund-only registrations in AU, NZ and JP",
+  "trust": "claims 25+ years and EUR 360M recovered a year (self-reported); G2 4.8 (63 reviews); Dassault Group case study",
+  "agent_access": "Partly: public 3-step enquiry form at https://vatit.com/contact-us/ (name, company, country, industry, services wanted, message); after that an account manager takes over. No self-serve sign-up or API.",
+  "sources": [
+    {
+      "url": "https://vatit.com/reclaim/",
+      "note": "vendor reclaim page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2000,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.8,
+        "count": 63,
+        "url": "https://www.g2.com/categories/sales-tax-and-vat-compliance"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 3.8,
+        "count": 53,
+        "url": "https://www.trustpilot.com/review/vatit.com"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Dassault Group",
+        "url": "https://vatit.com/reclaim/"
+      },
+      {
+        "name": "SAP Concur",
+        "url": "https://vatit.com/reclaim/"
+      },
+      {
+        "name": "Expensify",
+        "url": "https://vatit.com/reclaim/"
+      }
+    ],
+    "track_record": "Self-reported EUR 360M VAT recovered per year and 25+ years in business; Dassault grew from 5 to 13 entities and filed 41% more claims (https://vatit.com/reclaim/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for multinationals that want one provider to file VAT claims in many countries with no cost when nothing is recovered; compare rates first, since the percentage is not published.",
+    "best_when": "expense volume across many countries and you lack in-house VAT reclaim staff.",
+    "watch_out": "rate only revealed in the portal; Trustpilot rating is 3.8 with a polarised split and may mix reviews of VAT Global.",
+    "compare_to": "Smaller no-win-no-fee reclaimers (for example Tax and Further quote up to 15%) publish rates; VAT IT offers wider country coverage and integrations.",
+    "sources": [
+      {
+        "url": "https://vatit.com/reclaim/",
+        "note": "no refund, no fee"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/vatit.com",
+        "note": "3.8 from 53 reviews"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://vatit.com/contact-us/",
+    "note": "Talk to a reclaim expert form; no email shown; existing clients via https://vatit.com/support/"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 0,
+    "audience": 1,
+    "value": 2,
+    "steps": "account manager sets up → connect expense data or upload → rules engine and OCR check → file claims → track refunds in portal",
+    "notes": "detailed process but no fee percentage or minimum; fees shown only in the client portal",
+    "checked": "2026-12-03"
+  },
+  "packages": [
+    {
+      "name": "VAT reclaim",
+      "fixed_price": "none stated",
+      "outcome_price": "percentage of VAT recovered (rate not public)",
+      "includes": "claim preparation, filing, appeals and follow-up with tax authorities"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://vatit.com/reclaim/",
+        "note": "no refund, no fee"
+      }
+    ],
+    "requirements": "expense data via integration or upload"
+  }
+}

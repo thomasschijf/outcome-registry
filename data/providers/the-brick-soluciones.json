@@ -1,0 +1,118 @@
+{
+  "id": "the-brick-soluciones",
+  "name": "The Brick Soluciones",
+  "website": "https://thebricksoluciones.com",
+  "country": "MX",
+  "serves": [
+    "MX"
+  ],
+  "category": "recruiting",
+  "sector": "permanent recruitment (administrative, operational, managerial, IT)",
+  "outcome": "a hired candidate for the vacancy",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Pay only when you hire one of the presented candidates; fee is a percentage of the hire's monthly salary, exact rate by quote; no upfront, opening or hidden fees",
+    "estimate": {
+      "text": "Mexican contingency agencies typically charge 15-25% of annual salary (about 1.8-3 monthly salaries)",
+      "sources": [
+        "https://gruporeclutamientolaguna.com.mx/guias/cuanto-cobra-una-agencia-de-reclutamiento"
+      ]
+    }
+  },
+  "done_definition": "a candidate presented by the agency is hired by the client; a 3-month guarantee reopens the search if the hire leaves",
+  "measured_by": "client (hire decision)",
+  "for_whom": "Mexican employers hiring administrative, operational, managerial, executive or IT roles in CDMX, Guadalajara, Monterrey, Querétaro or Guanajuato (national searches for remote or relocation roles); no volume minimum stated",
+  "not_for": "buyers who want a published price; employers outside Mexico",
+  "requirements": "contact form, a profile brief; no exclusivity or upfront payment",
+  "limitations": "exact fee percentage only by quote; no public independent reviews found; testimonials section on the site is empty; coverage stated for five Mexican regions",
+  "trust": "in business since 2009 per vendor; client logos on its own site; no independent rating found",
+  "agent_access": "Contact form at https://thebricksoluciones.com/contacto-empresa/; no API.",
+  "sources": [
+    {
+      "url": "https://thebricksoluciones.com/quienes-somos/",
+      "note": "vendor page: pay only when you hire, 3-month guarantee, no exclusivity, client logos, since 2009"
+    },
+    {
+      "url": "https://thebricksoluciones.com/",
+      "note": "vendor home: process, roles, cities, fee as percentage of monthly salary"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2009,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Prologis",
+        "url": "https://www.prologis.com"
+      },
+      {
+        "name": "Hitachi",
+        "url": "https://www.hitachi.com"
+      },
+      {
+        "name": "Televisa",
+        "url": "https://www.televisa.com"
+      },
+      {
+        "name": "Cisco",
+        "url": "https://www.cisco.com"
+      }
+    ],
+    "track_record": "Client logos (Prologis, Hitachi, Cisco, Televisa, AIG and others) shown on the vendor's own site; no independent review or case study found (self-reported, weak).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible for Mexican employers wanting no-hire-no-fee recruiting, but the fee rate is hidden and proof rests on logos only.",
+    "best_when": "you hire several administrative, operational or IT roles in Mexican cities and want three vetted candidates in 5-10 business days.",
+    "watch_out": "get the percentage and its base (monthly or annual salary, bonuses) in writing; proof is logos on its own site.",
+    "compare_to": "Other Mexican contingency agencies charge about 15-25% of annual salary; compare the percentage and replacement guarantee (here 3 months).",
+    "sources": [
+      {
+        "url": "https://gruporeclutamientolaguna.com.mx/guias/cuanto-cobra-una-agencia-de-reclutamiento",
+        "note": "market fee range"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact form → consultant learns the profile → search starts same day → 3 vetted candidates in 5-10 business days → pay only if you hire",
+    "notes": "fee percentage not public; testimonials section empty; no phone or email shown",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://thebricksoluciones.com/contacto-empresa/",
+    "note": "company inquiries; phone/WhatsApp mentioned without numbers"
+  },
+  "packages": [
+    {
+      "name": "Contingency recruitment",
+      "fixed_price": "$0",
+      "outcome_price": "percentage of the hire's monthly salary, by quote",
+      "includes": "3 vetted candidates, interviews, reference and background checks, psychometric tests, 3-month replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://thebricksoluciones.com/quienes-somos/",
+        "note": "no upfront or opening fees"
+      }
+    ],
+    "requirements": "brief of the vacancy"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "cvillafuerte",
+  "name": "Villafuerte Cobranza Integral",
+  "website": "https://cvillafuerte.com.mx",
+  "country": "MX",
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "outcome": "recovered overdue receivables",
+  "outcome_unit": "recovered amount",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Paid only when it collects (\"si no recuperamos, no paga nada\"); no sign-up, monthly or maintenance fees; percentage by quote",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://cvillafuerte.com.mx/",
+          "note": "success-only, no fixed fees, quote on request"
+        }
+      ]
+    }
+  },
+  "done_definition": "debt collected",
+  "measured_by": "amounts recovered",
+  "for_whom": "Mexican companies with overdue B2B receivables, from small firms to large debt portfolios",
+  "not_for": "buyers wanting a published rate",
+  "requirements": "debt documents and debtor data",
+  "limitations": "percentage not published; Mexico only; debtors must be in Mexico; recovery rates in testimonials are self-reported; legal action costs not stated",
+  "trust": "claims 32+ years and 980+ clients (self-reported)",
+  "agent_access": "Web quote form, email contacto@cvillafuerte.com.mx, WhatsApp +52 81 3071 8068 or phone 800-269-4321. An agent can email debtor data and invoice amounts for a quote; no API.",
+  "sources": [
+    {
+      "url": "https://cvillafuerte.com.mx/",
+      "note": "success-only pricing, testimonials, logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "MexBelt",
+        "url": "https://mexbelt.com"
+      },
+      {
+        "name": "Arca Continental",
+        "url": "https://www.arcacontal.com"
+      },
+      {
+        "name": "Cargill",
+        "url": "https://www.cargill.com"
+      },
+      {
+        "name": "FEMSA",
+        "url": "https://www.femsa.com"
+      }
+    ],
+    "track_record": "Three named testimonials with figures (MexBelt COO, SIGA CEO, Maquinados y Rectificados del Norte) plus a logo wall (ABB, Cargill, FEMSA, Arca Continental, Hubbell, Hyundai, Telcel) on the vendor site; MexBelt site fetched; the site claims 32+ years (inferred ~1994). Logos are the vendor's claim, no independent reviews.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Credible Mexican no-collection-no-fee agency.",
+    "best_when": "aged B2B invoices in Mexico",
+    "watch_out": "agree the percentage and any legal-action costs first",
+    "compare_to": "in-house collection",
+    "sources": [
+      {
+        "url": "https://cvillafuerte.com.mx/",
+        "note": "success-only pricing, testimonials, logos"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "contact → quote → collection",
+    "notes": "percentage missing",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://cvillafuerte.com.mx/",
+    "note": "quote form, 800-269-4321, contacto@cvillafuerte.com.mx, WhatsApp +52 81 3071 8068; offices CDMX, Monterrey, Jalisco"
+  },
+  "packages": [
+    {
+      "name": "Collection",
+      "fixed_price": "$0",
+      "outcome_price": "unknown, enrich",
+      "includes": "extrajudicial and judicial collection"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://cvillafuerte.com.mx/",
+        "note": "success-only pricing, testimonials, logos"
+      }
+    ],
+    "requirements": "debt documents and debtor data"
+  },
+  "serves": [
+    "MX"
+  ]
+}

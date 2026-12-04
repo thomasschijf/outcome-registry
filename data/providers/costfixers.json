@@ -1,0 +1,112 @@
+{
+  "id": "costfixers",
+  "name": "CostFixers",
+  "website": "https://costfixers.com",
+  "country": "US",
+  "category": "cost-reduction",
+  "sector": "business expense negotiation",
+  "outcome": "lower recurring business bills (telecom, trash, payroll, software) and refunds of billing errors",
+  "outcome_unit": "annual savings secured",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "40% of the savings secured, the client keeps 60%; no upfront fee and nothing if no savings are found; the split repeats each year the savings stay active"
+  },
+  "done_definition": "new lower rate, waived fee or refund confirmed by the supplier",
+  "measured_by": "supplier invoices before and after",
+  "for_whom": "US small businesses with several recurring vendor bills (internet and phone, waste, payroll such as ADP, software such as QuickBooks or ServiceTitan), multi-location firms benefit most",
+  "not_for": "businesses with few or already tightly negotiated contracts; buyers who want a one-off fee instead of a yearly share",
+  "requirements": "share vendor invoices (up to 36 months reviewed for refunds) and sign an authorisation to negotiate",
+  "limitations": "US vendors only as far as shown; fee recurs every year savings stay active, so total cost can exceed a one-off fee; savings claims are the vendor's own; process details beyond the website unknown, enrich",
+  "trust": "10 years in business, 500+ businesses served (self-reported)",
+  "agent_access": "Savings calculator on the homepage (vendor, monthly expense, category) and a bill upload page at costfixers.com/submit-bill/; an agent can submit those details, then the owner signs an authorisation to negotiate. No API seen.",
+  "sources": [
+    {
+      "url": "https://costfixers.com/",
+      "note": "vendor homepage: 40% fee, no savings no fee"
+    },
+    {
+      "url": "https://costfixers.com/case-studies/joyland-roofing-quickbooks-savings/",
+      "note": "Joyland case study with named CEO"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2016,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Joyland Roofing & Gutters",
+        "url": "https://www.joylandroofing.com"
+      },
+      {
+        "name": "Ghost Rhino Marketing",
+        "url": "https://ghostrhino.com"
+      },
+      {
+        "name": "Delorie Countertops & Doors",
+        "url": "https://www.deloriectd.com"
+      },
+      {
+        "name": "GreenTree Air Conditioning",
+        "url": "https://greentreeac.com"
+      }
+    ],
+    "track_record": "Seven named case studies on costfixers.com (Joyland Roofing, Ghost Rhino, Delorie Countertops, GreenTree AC, Fusion Chiropractic Spa, Platinum Realty, Deltennium Clips) with savings figures; self-reported. The review-count widget shows 0 and no independent reviews found; \"10 years\" is the vendor claim.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth testing for a small business with many vendor bills and no time to negotiate: no cost unless it saves money.",
+    "best_when": "several recurring contracts nearing renewal, or billing errors suspected",
+    "watch_out": "40% of savings every year they last; verify savings against invoices",
+    "compare_to": "negotiating yourself costs hours but nothing in fees",
+    "sources": [
+      {
+        "url": "https://costfixers.com/",
+        "note": "vendor homepage: 40% fee, no savings no fee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "share invoices → CostFixers negotiates → savings split 60/40",
+    "notes": "review-count widget on the site shows 0; no independent review platform found",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://costfixers.com/submit-bill/",
+    "note": "savings calculator on the homepage, bill upload form"
+  },
+  "packages": [
+    {
+      "name": "Contingency negotiation",
+      "fixed_price": "$0",
+      "outcome_price": "40% of savings secured",
+      "includes": "invoice review up to 36 months, negotiation with vendors, refunds"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://costfixers.com/",
+        "note": "vendor homepage: 40% fee, no savings no fee"
+      }
+    ],
+    "requirements": "share vendor invoices (up to 36 months reviewed for refunds) and sign an authorisation to negotiate"
+  },
+  "serves": [
+    "US"
+  ]
+}

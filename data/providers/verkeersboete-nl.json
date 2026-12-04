@@ -1,0 +1,97 @@
+{
+  "id": "verkeersboete-nl",
+  "name": "Verkeersboete.nl",
+  "website": "https://www.verkeersboete.nl",
+  "country": "NL",
+  "category": "claims-and-disputes",
+  "sector": "consumer claims / legal",
+  "outcome": "objection and, if needed, court appeal against a Dutch traffic fine or parking ticket",
+  "outcome_unit": "won objection or appeal",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "free for the customer; no cure no pay: when the appeal wins, the government pays a statutory legal-costs award that the customer passes on to the bureau (since 1 Jan 2024), never more than the customer received; nothing is charged if it loses. Court costs and postage are carried by the bureau."
+  },
+  "done_definition": "the fine is cancelled or reduced by the issuing authority or a court",
+  "measured_by": "decision on the objection or court ruling",
+  "for_whom": "Dutch drivers with a Mulder traffic fine (CJIB), parking ticket (naheffingsaanslag), municipal administrative fine, toll fine or suspended licence",
+  "not_for": "criminal-law penalty orders from the Public Prosecution Service (OM strafbeschikkingen), currently not accepted; fines issued outside the Netherlands; people expecting most cases to win (about 25% fully won, 40% partly reduced per the vendor)",
+  "requirements": "photo of the fine, a mandate, and paying the fine up front (security for Mulder cases; parking fines must always be paid)",
+  "limitations": "the fee is the government cost award, which can be far larger than the fine itself and is not stated on the site; you must pay the fine first and get it back only if you win; Trustpilot complaints about hard-to-reach support and slow cases; OM penalty orders not accepted; Netherlands only",
+  "trust": "trading name of Fortitudo Mulder, Zoetermeer, KvK 98026046, founder mr. Nick Voorbach; 11+ years of experience claimed; 384,198 fines submitted and 67,480 won per the vendor; Trustpilot about 4.4 average from 694 reviews",
+  "agent_access": "Partly: public 3-step web form at https://app.verkeersboete.nl/boete; an agent needs a sharp photo of the fine, the person's details and a mandate, and the person must pay the fine up front.",
+  "sources": [
+    {
+      "url": "https://www.verkeersboete.nl/",
+      "note": "vendor homepage: no cure no pay, vergoeding betaald door de overheid"
+    },
+    {
+      "url": "https://nl.trustpilot.com/review/verkeersboete.nl",
+      "note": "Trustpilot reviews (read via search snippets)"
+    },
+    {
+      "url": "https://app.verkeersboete.nl/boete",
+      "note": "submission form"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "upload a photo of the fine → check the details → they file the objection and go to court if needed → if won you get the fine back plus a government cost award, which you pass on to them",
+    "notes": "fee is the government cost award, its amount never stated; the fee page dates from 2017; cases can take up to a year with few updates; review and case counts differ across pages (1,000 vs 7,500 reviews, 150,000 vs 250,000 cases)",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "NL"
+  ],
+  "contact": {
+    "method": "online upload form",
+    "url": "https://app.verkeersboete.nl/boete",
+    "note": "three steps: upload a photo of the fine, check details, they file the objection; questions via verkeersboete.nl/contact"
+  },
+  "packages": [
+    {
+      "name": "Fine objection",
+      "fixed_price": "none",
+      "outcome_price": "the statutory cost award paid by the government when won (amount not stated); nothing if lost",
+      "includes": "objection, court appeal, court costs and postage"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.verkeersboete.nl/"
+    ],
+    "requirements": "fine paid in advance, photo and mandate"
+  },
+  "proof": {
+    "in_business_since": "about 2015 (vendor claims 10-11 years of experience)",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 698,
+        "url": "https://nl.trustpilot.com/review/verkeersboete.nl"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot 694 reviews, 78% five-star and 12% one-star (average about 4.4 computed from the star breakdown in search snippets); vendor claims 11+ years and 67,480 won cases",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for a contested Dutch fine: no cost to you and you get the fine back if they win.",
+    "best_when": "you have a doubtful fine and do not want to write the objection yourself.",
+    "watch_out": "you pass on the full cost award, which can exceed the fine; cases can take up to a year with little contact.",
+    "compare_to": "filing the objection yourself via CJIB or the municipality (free) or competitors such as Boete.nl."
+  }
+}

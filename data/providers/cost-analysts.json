@@ -1,0 +1,107 @@
+{
+  "id": "cost-analysts",
+  "name": "Cost Analysts",
+  "website": "https://www.costanalysts.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "cost-reduction",
+  "sector": "business expense audits (telecom, utilities, waste, merchant processing, shipping and more)",
+  "outcome": "Lower recurring vendor costs and refunds of past overcharges across business expense categories",
+  "outcome_unit": "documented saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "no upfront cost; savings split 50/50 for a finite period of 12-60 months depending on service level; nothing owed if no savings are found"
+  },
+  "done_definition": "a saving or refund is implemented and quantifiable on the client's bills",
+  "measured_by": "vendor, from before-and-after bills",
+  "for_whom": "US small and mid-size businesses with multiple locations or meaningful spend in telecom, utilities, waste, merchant processing, small-parcel shipping, uniforms, print or insurance, e.g. restaurant groups, manufacturers, credit unions and property firms",
+  "not_for": "companies with small, simple bills; buyers who want to keep all savings after a short period (the 50% share can run up to 60 months)",
+  "requirements": "recent invoices and contracts for the audited categories; authorization to talk to vendors",
+  "limitations": "50% share of savings can run for up to 5 years, longer than many auditors' 12-month terms; delivered through franchise offices, so quality may vary by office; US only; no independent review ratings found",
+  "trust": "30+ years in business per vendor; founded by Aaron Stahl; franchise network across the US",
+  "agent_access": "Partly: public contact form at https://www.costanalysts.com/contact-us/ (name, company, phone, email) or phone 1-877-444-0431; the review itself needs invoices and contracts handed over by a human.",
+  "packages": [
+    {
+      "name": "Expense reduction audit",
+      "fixed_price": "none",
+      "outcome_price": "50% of savings for 12-60 months",
+      "includes": "audit of up to 11 expense categories, vendor negotiation, refund claims, implementation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.costanalysts.com/"
+    ],
+    "requirements": "invoices and vendor contracts"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.costanalysts.com/contact-us/",
+    "note": "contact form or phone 1-877-444-0431; agent supplies company, expense categories and contact details"
+  },
+  "sources": [
+    {
+      "url": "https://www.costanalysts.com/",
+      "note": "vendor home page: fee split, services, testimonials"
+    },
+    {
+      "url": "https://www.costanalysts.com/services/telecom-auditing/",
+      "note": "telecom audit terms: bill only on implemented savings, 12-60 months"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": null,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Marsh Furniture",
+        "url": "https://www.marshfurniture.com"
+      },
+      {
+        "name": "Legion Brewing",
+        "url": "https://www.legionbrewing.com"
+      },
+      {
+        "name": "Carolina Federal Credit Union",
+        "url": "https://www.carolinafcu.org"
+      },
+      {
+        "name": "NAI Southern Real Estate",
+        "url": "https://www.naisouthern.com"
+      },
+      {
+        "name": "BRM Foods",
+        "url": "https://www.costanalysts.com/"
+      }
+    ],
+    "track_record": "Five named client testimonials on the vendor site, each with own website (BRM Foods reports $8,000+ a year saved after fees); vendor claims 30+ years in business; founding year not stated on the site.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Useful for busy multi-site businesses that will not audit bills themselves; check how long the 50% share runs.",
+    "best_when": "you have many locations and several untouched expense categories.",
+    "watch_out": "a 50/50 split for up to 60 months can cost more than a one-off review.",
+    "compare_to": "Troy & Banks for utility and telecom only; Expense Reduction Analysts works on similar shared-savings terms."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact → submit invoices for review → findings within about 30 days → savings implemented, fee shared monthly",
+    "notes": "fee model stated clearly; client testimonials named but few hard numbers",
+    "checked": "2026-12-03"
+  }
+}

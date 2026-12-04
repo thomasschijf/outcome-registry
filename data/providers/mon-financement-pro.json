@@ -1,0 +1,102 @@
+{
+  "category": "deals-and-financing",
+  "sector": "business loan brokerage",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Yes: public contact form and email (contact@mfinpro.fr); the agent supplies the company, the financing need (creation, acquisition, premises, equipment) and the amount.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "mon-financement-pro",
+  "name": "mon Financement Pro",
+  "website": "https://monfinancementpro.fr",
+  "country": "FR",
+  "serves": [
+    "FR"
+  ],
+  "outcome": "business financing obtained and released by a bank or lender",
+  "outcome_unit": "released loan",
+  "price": {
+    "public": true,
+    "text": "Success-only commission: the broker earns nothing unless financing is obtained, and the fee is due only when the funds are released (\"vous ne payez qu'en cas de déblocage des fonds\"), set out in a written mandate. The percentage is not published on the page."
+  },
+  "done_definition": "loan funds actually released (not just an offer)",
+  "measured_by": "release of funds by the lender",
+  "for_whom": "French business owners and project holders: company creation, business acquisitions, premises, buyouts, works, equipment and cash needs",
+  "not_for": "individuals seeking consumer or home loans; businesses outside France",
+  "requirements": "business plan or accounts, financing need, lender documents",
+  "limitations": "commission rate not published, check the mandate; broker trade name of MMK CONSEIL, ORIAS-registered intermediary; France only; offices in Montpellier and Paris plus remote",
+  "trust": "ORIAS no. 17000788; operating since 2017; Opinion System certified reviews 4.9 from about 49 to 54 reviews",
+  "sources": [
+    {
+      "url": "https://monfinancementpro.fr/pourquoi-passer-par-un-courtier-pro/",
+      "note": "success-only commission, ORIAS number, reviews"
+    },
+    {
+      "url": "https://www.opinionsystem.fr/it-it/certificate/22045",
+      "note": "certified reviews page"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [
+      {
+        "platform": "Opinion System",
+        "rating": 4.9,
+        "count": 54,
+        "url": "https://www.opinionsystem.fr/it-it/certificate/22045"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "4.9 from 54 certified Opinion System reviews as shown on the vendor page; brand of MMK CONSEIL, ORIAS 17000788 (https://monfinancementpro.fr/pourquoi-passer-par-un-courtier-pro/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for French business owners who want a broker paid only when a loan is released.",
+    "best_when": "acquisition, equipment or cash financing where several banks must be approached.",
+    "watch_out": "read the written mandate for the fee percentage and any exclusivity.",
+    "compare_to": "Going to banks directly is free but costs time; salaried advisers or consultants may charge fixed fees.",
+    "sources": [
+      {
+        "url": "https://monfinancementpro.fr/pourquoi-passer-par-un-courtier-pro/",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Success-only loan brokerage",
+      "fixed_price": "EUR 0",
+      "outcome_price": "commission on released financing (not published)",
+      "includes": "file preparation, bank and lender outreach, negotiation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://monfinancementpro.fr/pourquoi-passer-par-un-courtier-pro/",
+        "note": "fee only at release of funds"
+      }
+    ],
+    "requirements": "business and financing documents"
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://monfinancementpro.fr/contact/",
+    "note": "contact@mfinpro.fr, 04 67 27 40 06; form asks subject, name, phone, email, message"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact → written mandate → file and lender outreach → funds released → commission",
+    "notes": "commission percentage missing",
+    "checked": "2026-12-03"
+  }
+}

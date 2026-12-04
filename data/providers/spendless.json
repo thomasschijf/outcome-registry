@@ -1,0 +1,133 @@
+{
+  "id": "spendless",
+  "name": "Spendless",
+  "website": "https://spendless.be",
+  "country": "BE",
+  "serves": [
+    "BE"
+  ],
+  "category": "cost-reduction",
+  "sector": "indirect cost audit and supplier renegotiation (energy, telecom and IT, insurance, logistics, facilities)",
+  "outcome": "Lower prices on a company's indirect cost contracts, negotiated and implemented by Spendless after an audit of the cost accounts",
+  "outcome_unit": "realised saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "no cure, no pay: the fee is based on the savings actually realised and paid only after the savings are validated; the percentage is not published",
+    "estimate": {
+      "text": "share not published; Dutch no-cure-no-pay cost-reduction firms publish 33-50% of first-year savings (market range, not Spendless specific)",
+      "sources": [
+        "https://deslimmebespaarder.nl/over-ons/",
+        "https://www.thebilldoctor.nl/netwerkkosten/",
+        "https://www.bedrijfskostenexpert.nl/en-gb/home"
+      ]
+    }
+  },
+  "done_definition": "supplier has implemented the lower price or better contract terms and the saving is validated",
+  "measured_by": "vendor, against the client's earlier invoices; client chooses which proposals to accept",
+  "for_whom": "Belgian companies and organisations (SMEs to large groups such as industrial firms, retailers and care providers) with many suppliers and contracts spread over departments, roughly EUR 200k+ of indirect costs booked on class 61 accounts",
+  "not_for": "companies with few contracts or little indirect spend; buyers outside Belgium; direct (production material) purchasing",
+  "requirements": "contracts, invoices and ledger data (accounting class 61) for the cost domains to be audited; a decision-maker who signs off each saving proposal",
+  "limitations": "fee percentage not public; Belgium-focused (address, phone and VAT number are Belgian); savings are computed by the vendor; only one independent review found (Trustpilot, 1 star, 1 review); no supplier commissions are taken according to the vendor",
+  "trust": "audited more than 300 organisations; 54 one-off audits in 2021 with over EUR 6M yearly savings and 264 recurring clients per a trade-press article (self-reported); 12 interviewed named clients",
+  "agent_access": "An agent can email info@spendless.be or book a call via https://calendly.com/spendless-booking; no form or API, Dutch-language site.",
+  "sources": [
+    {
+      "url": "https://spendless.be/audits/",
+      "note": "vendor audit page: no cure no pay, steps, 50+ cost domains"
+    },
+    {
+      "url": "https://www.spendless.be/referenties",
+      "note": "named client interviews and logos"
+    },
+    {
+      "url": "https://www.made-in.be/oost-vlaanderen/spendless-optimaliseert-10-jaar-de-indirecte-kosten-van-bedrijven/",
+      "note": "10-year article: 2021 audits, recurring clients"
+    },
+    {
+      "url": "https://nl.trustpilot.com/review/www.spendless.be",
+      "note": "one 1-star review"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2011,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Barco",
+        "url": "https://www.barco.com"
+      },
+      {
+        "name": "Duvel Moortgat",
+        "url": "https://www.duvel.com"
+      },
+      {
+        "name": "Sioen Industries",
+        "url": "https://www.sioen.com"
+      },
+      {
+        "name": "Willy Naessens Group",
+        "url": "https://www.naessens.com"
+      },
+      {
+        "name": "Christeyns",
+        "url": "https://www.christeyns.com"
+      }
+    ],
+    "track_record": "Client logos and interview pages are on https://www.spendless.be/referenties (Sioen, Christeyns, Willy Naessens, Adveo and others); client sites listed are the clients' own. Founding year approximated from the '10 years' trade-press article of about 2021. Trustpilot shows a single 1-star review (https://nl.trustpilot.com/review/www.spendless.be).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a scan for Belgian companies with a large, unreviewed pile of indirect contracts and no procurement team; the fee level is unknown until you ask.",
+    "best_when": "indirect costs have not been benchmarked in 3+ years, there is no purchasing department, and you can hand over class 61 ledger data.",
+    "watch_out": "ask for the percentage and its duration (one-off or recurring) before signing; the one public Trustpilot review calls the comparisons poorly substantiated and Spendless an expensive middleman; savings are measured by the vendor.",
+    "compare_to": "Buyology (also Belgian, no cure no pay, fee not published) and doing the supplier renegotiation in-house.",
+    "sources": [
+      {
+        "url": "https://spendless.be/audits/",
+        "note": "no cure no pay, savings validated before payment"
+      },
+      {
+        "url": "https://nl.trustpilot.com/review/www.spendless.be",
+        "note": "critical review"
+      }
+    ]
+  },
+  "contact": {
+    "method": "email, phone or book a call",
+    "url": "https://calendly.com/spendless-booking",
+    "note": "info@spendless.be, +32 55 75 75 50; site is Dutch-only"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "inventory contracts, invoices and class 61 data → analysis and benchmark → advice report → negotiation and implementation → follow-up",
+    "notes": "five-step process and results claims (99 of 100 audits yield savings, 300+ audits) are on the site; fee percentage is not published and the audience (company size, spend) is not stated",
+    "checked": "2026-12-03"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay cost audit",
+      "fixed_price": "none stated",
+      "outcome_price": "share of validated savings, percentage not published",
+      "includes": "spend map, benchmark, advice report, supplier negotiation, implementation, follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      "https://spendless.be/audits/"
+    ],
+    "requirements": "ledger and contract data, sign-off per proposal"
+  }
+}

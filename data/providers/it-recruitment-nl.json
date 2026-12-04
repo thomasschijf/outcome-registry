@@ -1,0 +1,125 @@
+{
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "it-recruitment-nl",
+  "name": "IT Recruitment",
+  "website": "https://www.itrecruitment.nl",
+  "country": "NL",
+  "category": "recruiting",
+  "sector": "IT and AI recruitment",
+  "outcome": "IT or AI hire",
+  "outcome_unit": "placed hire",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "100% no cure no pay on permanent hires; fee agreed upfront and due only after the hire passes a one-month probation. Amount not published.",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://www.itrecruitment.nl",
+          "note": "vendor site states the per-result model but no rate"
+        }
+      ]
+    }
+  },
+  "done_definition": "candidate hired and employed after one-month probation",
+  "measured_by": "employer",
+  "for_whom": "Dutch SMEs to large organisations hiring IT, data and AI staff",
+  "not_for": "non-IT roles",
+  "requirements": "vacancy brief",
+  "limitations": "fee amount not published and could be a percentage of salary rather than a fixed price; the site words payment both as at hire and after a one-month probation; freelance placements priced separately; Netherlands only; no independent reviews; 98% success and 78,000+ network claims unsourced",
+  "trust": "KvK 60485965, founded 2014",
+  "agent_access": "Yes: email contact@itrecruitment.nl, phone 035-7111 373 and linked forms (/vacature-plaatsen/, /contact/); an agent supplies the vacancy brief, then the fee is agreed in writing.",
+  "sources": [
+    {
+      "url": "https://www.itrecruitment.nl/",
+      "note": "vendor homepage"
+    },
+    {
+      "url": "https://www.itrecruitment.nl/over-ons/",
+      "note": "about page"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2014,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Adyen",
+        "url": "https://www.adyen.com"
+      },
+      {
+        "name": "ABN AMRO",
+        "url": "https://www.abnamro.nl"
+      },
+      {
+        "name": "KPN",
+        "url": "https://www.kpn.com"
+      },
+      {
+        "name": "Achmea",
+        "url": "https://www.achmea.nl"
+      },
+      {
+        "name": "FrieslandCampina",
+        "url": "https://www.frieslandcampina.com"
+      }
+    ],
+    "track_record": "18 client logos on the vendor homepage under \"Organisaties die we hielpen\" (Adyen, ABN AMRO, KPN, Achmea, FrieslandCampina, TU Delft, Fairphone and others); KvK 60485965; no case detail or reviews.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable if you want IT hires without paying before the probation ends.",
+    "best_when": "recurring IT and AI vacancies",
+    "watch_out": "agree the fee in writing; logos have no case detail",
+    "compare_to": "recruiters charging a retainer",
+    "sources": [
+      {
+        "url": "https://www.itrecruitment.nl/",
+        "note": "vendor homepage"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "fixed recruiter → matched candidates with motivation → interviews → hire → fee after probation",
+    "notes": "no percentage published",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "email or vacancy form",
+    "url": "https://www.itrecruitment.nl/vacature-plaatsen/",
+    "note": "contact@itrecruitment.nl, 035-7111 373; IT Recruitment BV, Herenweg 115, Heemstede"
+  },
+  "packages": [
+    {
+      "name": "Permanent hire",
+      "fixed_price": "none",
+      "outcome_price": "fee agreed upfront, paid after probation",
+      "includes": "search and selection"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.itrecruitment.nl/",
+        "note": "no cure no pay"
+      }
+    ],
+    "requirements": "vacancy brief"
+  },
+  "serves": [
+    "NL"
+  ]
+}

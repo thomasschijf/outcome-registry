@@ -1,0 +1,129 @@
+{
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "klaar-incasso",
+  "name": "KLAAR Incasso",
+  "website": "https://klaarincasso.be",
+  "country": "BE",
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "outcome": "collection of unpaid B2B invoices",
+  "outcome_unit": "recovered invoice",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No cure, no pay: no result, no costs (vendor site). The commission rate is not published.",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://klaarincasso.be",
+          "note": "vendor site states the per-result model but no rate"
+        }
+      ]
+    }
+  },
+  "done_definition": "debtor pays in full or per agreed payment plan",
+  "measured_by": "payments received",
+  "for_whom": "Belgian businesses with unpaid B2B invoices from business debtors",
+  "not_for": "consumer debts",
+  "requirements": "send the unpaid invoice and debtor business details",
+  "limitations": "B2B only; commission rate and court costs not published (the site says you decide on court proceedings if the debtor does not cooperate); Belgium focus",
+  "trust": "Self-reported 1,817 clients and 10,000+ files; named client testimonials with logos; Google 4.7 claimed without count; registered in Tongeren-Borgloon (BE 0654.925.984).",
+  "agent_access": "Yes: an agent can send an invoice and debtor details through the public form https://klaarincasso.be/factuur-indienen/, the contact form https://klaarincasso.be/contact/, email hallo@klaarincasso.be or WhatsApp +32 485 76 26 61. It must supply company name, invoice, debtor business details and the amount; the client portal is portaal.klaarincasso.be.",
+  "sources": [
+    {
+      "url": "https://klaarincasso.be/",
+      "note": "vendor homepage"
+    },
+    {
+      "url": "https://klaarincasso.be/cases/",
+      "note": "cases and client logos"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Peters Belgian Outdoor Plants",
+        "url": "https://www.peters.be"
+      },
+      {
+        "name": "Alldrive",
+        "url": "https://www.alldrive.be"
+      },
+      {
+        "name": "Antwerp Lift Service",
+        "url": "https://www.antwerpliftservice.be"
+      },
+      {
+        "name": "Cyklab",
+        "url": "https://www.cyklab.be"
+      },
+      {
+        "name": "Fuseo",
+        "url": "https://www.fuseo.be"
+      },
+      {
+        "name": "MAAT Security",
+        "url": "https://www.maatsecurity.be"
+      }
+    ],
+    "track_record": "Logos (Peters, Alldrive, Antwerp Lift Service, Cyklab and others) and named testimonials (Fuseo, MAAT Security, Peters) on https://klaarincasso.be/ and /cases/; Google 4.7 claimed on own site without count (not used). Business number BE 0654.925.984, supervised by FOD Economie.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible low-risk option for small Belgian B2B invoices since you pay nothing without a result.",
+    "best_when": "unpaid B2B invoices of a few hundred to tens of thousands of euros",
+    "watch_out": "commission and court costs are not public; ask for the general terms before sending files",
+    "compare_to": "a traditional collection agency or lawyer billing upfront or hourly",
+    "sources": [
+      {
+        "url": "https://klaarincasso.be/",
+        "note": "vendor homepage"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "send invoice and debtor details → registered letter within 24 hours → phone follow-up → result or court decision within about 3 weeks",
+    "notes": "no fee percentage published; stats are self-reported",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "online form or email",
+    "url": "https://klaarincasso.be/factuur-indienen/",
+    "note": "hallo@klaarincasso.be, phone 012 69 26 92, WhatsApp +32 485 76 26 61; beware fake sender domains the site warns about"
+  },
+  "packages": [
+    {
+      "name": "No cure, no pay",
+      "fixed_price": "none listed",
+      "outcome_price": "commission on recovered amount, rate not published",
+      "includes": "letters, phone follow-up, client portal"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://klaarincasso.be/",
+        "note": "no cure no pay"
+      }
+    ],
+    "requirements": "invoice and debtor details"
+  },
+  "serves": [
+    "BE"
+  ]
+}

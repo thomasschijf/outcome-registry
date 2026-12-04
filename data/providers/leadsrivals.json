@@ -1,0 +1,116 @@
+{
+  "id": "leadsrivals",
+  "name": "LeadsRivals",
+  "website": "https://leadsrivals.com",
+  "country": "EE",
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting (France)",
+  "outcome": "qualified B2B meeting held with a decision maker",
+  "outcome_unit": "qualified meeting held",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "EUR 220 per held meeting for SMEs (under 200 staff), EUR 250 mid-size, from EUR 300 large accounts (Classique pack); Elite pack EUR 390 / 440 / from 490 with a recorded project due within 10 months. Plus a one-time EUR 350 setup. Excl. VAT.",
+    "sources": [
+      {
+        "url": "https://leadsrivals.com/",
+        "note": "pricing table and billing conditions"
+      }
+    ]
+  },
+  "done_definition": "right contact at the right company attends a 20-30 minute video meeting and accepted it on a recorded call; no-shows and out-of-scope cases are not billed",
+  "measured_by": "meeting held; client can dispute within 2 business days",
+  "for_whom": "French B2B companies (software, staffing, industry, IT services) selling to SMEs, mid-size or large accounts that want pay-per-meeting prospecting without a retainer",
+  "not_for": "buyers outside France; sellers without a clear B2B target list",
+  "requirements": "audit call and target definition",
+  "limitations": "France-focused; EUR 350 setup paid regardless of results; disputes must be raised within 2 business days and the client must prove the out-of-scope reason; prices fixed 6 months, 30 days notice after the first 3 meetings; Estonian OU; young company (about 25 active clients claimed); the site never mentions AI (an intent-signal platform plus calls), so ai_delivery is human; billed even if the client is absent or cancels under 24h; late payment ECB+10 points and EUR 40 fee; EUR 10,000 per consultant hired away",
+  "trust": "Estonian entity LeadsRivals OU (reg. 17430756, Tallinn), French governing law; claims 1,500+ meetings and 25 active clients (self-reported); logos incl. Bpifrance, Ville de Paris, Decathlon.",
+  "agent_access": "Yes: public pre-audit form on https://leadsrivals.com/, Calendly booking (https://calendly.com/leadsrivals-sales/30min) and emails sales@leadsrivals.com or contact@leadsrivals.com; the agent supplies company, target tiers (SME, mid-size, large) and ICP.",
+  "sources": [
+    {
+      "url": "https://leadsrivals.com/",
+      "note": "pricing, billing conditions, logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Bpifrance",
+        "url": "https://www.bpifrance.fr"
+      },
+      {
+        "name": "Ville de Paris",
+        "url": "https://www.paris.fr"
+      },
+      {
+        "name": "Decathlon",
+        "url": "https://www.decathlon.fr"
+      }
+    ],
+    "track_record": "'Ils nous font confiance' logo strip on own site (Bpifrance, Ville de Paris, Decathlon, My Personal Outplacement); testimonials are anonymised; no independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth testing for French B2B teams: price per held meeting is public and no-shows are free.",
+    "best_when": "you sell to French SMEs or mid-size firms and want to cap spend per meeting",
+    "watch_out": "logo clients are not tied to results; check what counts as out of scope and the 2-day dispute window",
+    "compare_to": "SDR agencies on monthly retainers",
+    "sources": [
+      {
+        "url": "https://leadsrivals.com/",
+        "note": "pricing"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "audit call → platform setup with intent signals → calls and meetings → twice-monthly invoice",
+    "notes": "pricing and CGV clear; case studies anonymised; young company",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://calendly.com/leadsrivals-sales/30min",
+    "note": "sales@leadsrivals.com, contact@leadsrivals.com; pre-audit form on the homepage"
+  },
+  "packages": [
+    {
+      "name": "Classique",
+      "fixed_price": "EUR 350 setup",
+      "outcome_price": "EUR 220 / 250 / from 300 per held meeting",
+      "includes": "audit, configuration, two weeks of platform tokens, meetings"
+    },
+    {
+      "name": "Elite",
+      "fixed_price": "EUR 350 setup",
+      "outcome_price": "EUR 390 / 440 / from 490 per held meeting",
+      "includes": "as Classique plus a stated project due within 10 months"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 350 one-time (excl. VAT)",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://leadsrivals.com/",
+        "note": "setup fee"
+      }
+    ],
+    "requirements": "audit and target definition"
+  },
+  "serves": [
+    "FR"
+  ]
+}

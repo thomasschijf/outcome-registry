@@ -1,0 +1,91 @@
+{
+  "id": "claimflights",
+  "name": "ClaimFlights",
+  "website": "https://claimflights.com",
+  "country": "DE",
+  "serves": [
+    "EU",
+    "GB"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "air passenger rights",
+  "outcome": "flight delay and cancellation compensation under EU261",
+  "outcome_unit": "compensation paid",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "25% of the compensation recovered, plus VAT where it applies (the T&Cs mention e.g. 19% German VAT; some pages say VAT is included); nothing if the claim fails; the site says court costs are carried by ClaimFlights"
+  },
+  "done_definition": "airline has paid the compensation to ClaimFlights and the remainder is transferred to the passenger",
+  "measured_by": "airline payment",
+  "for_whom": "passengers whose flight to or from the EU (or on an EU airline) was delayed 3+ hours, cancelled or overbooked, up to 6 years back in many countries, who want to avoid dealing with the airline themselves",
+  "not_for": "passengers with extraordinary-circumstance cases (strikes, weather) or claims ClaimFlights judges legally unviable; corporate travel managers needing bulk invoicing",
+  "requirements": "flight number, date and booking details entered in an online form; digital power of attorney",
+  "limitations": "may reject cases it judges unviable; VAT treatment is stated inconsistently across pages (check whether 25% is gross or net); passengers could claim directly from the airline for free; payout can take years when the airline litigates",
+  "trust": "Claim Flights GmbH, Germany, registered 2015; Trustpilot about 4.5 with roughly 500 reviews",
+  "agent_access": "Partly: an agent can submit a claim through the public online form at https://claimflights.com/ (flight details and passenger data); no API or email address verified (site returned 403 to scripted fetch).",
+  "sources": [
+    {
+      "url": "https://claimflights.com/how-much-does-a-flight-delay-claim-company-take/",
+      "note": "vendor fee page"
+    },
+    {
+      "url": "https://claimflights.com/tc/",
+      "note": "terms: fee, attorney costs on failed suits"
+    },
+    {
+      "url": "https://claimflights.co.uk/about-us/",
+      "note": "legal entity Claim Flights GmbH"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2014,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4,
+        "count": 503,
+        "url": "https://www.trustpilot.com/review/claimflights.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot TrustScore 4.0 from 503 reviews (435 five-star, 45 one-star; read 2026-12-03); some complaints about slow updates and multi-year court cases. Rating is at the 4.0 threshold.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it if you do not want to chase an airline; the 25% cut is at the low end of the market (AirHelp-type services charge about 30-35%).",
+    "best_when": "a clear EU261 delay or cancellation where the airline refuses or ignores a direct claim",
+    "watch_out": "you give up a quarter of the payout and some control; filing directly with the airline is free and often works for simple cases",
+    "compare_to": "AirHelp, AirAdvisor, Flightright and EUclaim (all in this registry) charge higher or similar percentages",
+    "sources": [
+      {
+        "url": "https://claimflights.com/how-much-does-a-flight-delay-claim-company-take/",
+        "note": "25% fee"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/claimflights.com",
+        "note": "reviews"
+      }
+    ]
+  },
+  "contact": {
+    "method": "online claim form",
+    "url": "https://claimflights.com/",
+    "note": "enter flight details to check eligibility; the agent needs flight number, date, booking reference and passenger identity data"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "enter flight → eligibility check → sign online power of attorney → ClaimFlights claims from airline, litigates if needed → 25% fee taken from payout",
+    "notes": "VAT wording differs between pages; no timeline guarantee",
+    "checked": "2026-12-03"
+  },
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "grantonomy",
+  "name": "Grantonomy",
+  "website": "https://www.grantonomy.de",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "category": "tax-and-grants",
+  "sector": "German research allowance (Forschungszulage)",
+  "outcome": "German Forschungszulage (tax-based research allowance) approved and paid to the client",
+  "outcome_unit": "approved research allowance",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Fully success-based: no fixed costs or retainer, fee only if the funding is approved; if an application is rejected it is reworked and resubmitted. The percentage is not published on the vendor's pages."
+  },
+  "done_definition": "BSFZ certification obtained and the tax office grants the allowance",
+  "measured_by": "BSFZ certificate and tax office decision",
+  "for_whom": "German companies, mainly software, AI, SaaS and mechanical engineering, from startups to large firms, with own R&D projects started or running after 2022; case amounts range from about EUR 290,000 to EUR 3.1m",
+  "not_for": "companies without qualifying R&D projects or without a German entity; other grant types",
+  "requirements": "short interview, project and personnel data; client time stated as about half a day",
+  "limitations": "fee percentage not published (get it in the mandate); Germany only; payout from the tax office takes about 5-7 months after the BSFZ step; legal entity and founding year not stated on the site; no independent review platform found",
+  "trust": "offices in Duesseldorf and Monheim; claims 80+ projects, 100% approval and about EUR 520,000 average funding (self-reported); eight named client cases",
+  "agent_access": "Partly: an agent can use the contact page or book the first call in the calendar link; the application itself is human consulting. German companies with R&D only; a Dutch company cannot claim the German allowance.",
+  "sources": [
+    {
+      "url": "https://www.grantonomy.de/forschungszulage-beratung",
+      "note": "100% success-based, process, eligibility"
+    },
+    {
+      "url": "https://www.grantonomy.de/projekte",
+      "note": "named client cases with amounts"
+    },
+    {
+      "url": "https://www.grantonomy.de/ueber-uns",
+      "note": "founders, offices, claimed figures"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Risiq",
+        "url": "https://risiq.de/"
+      },
+      {
+        "name": "A4VR",
+        "url": "https://www.a4vr.com/"
+      },
+      {
+        "name": "Plastic Fischer",
+        "url": "https://plasticfischer.com/de/"
+      },
+      {
+        "name": "Newsload",
+        "url": "https://newsload.com/"
+      }
+    ],
+    "track_record": "Self-reported 80+ projects and 100% approval; named cases incl. Risiq (EUR 3.1m) and A4VR (EUR 450,000) on https://www.grantonomy.de/projekte. No independent reviews found (searched Trustpilot, Google, Kununu via web search).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for German tech firms with documented R&D that want no upfront cost.",
+    "best_when": "R&D projects are real and the team has little time for the BSFZ procedure.",
+    "watch_out": "percentage and exact due date of the fee are not public; the 100% approval claim is self-reported.",
+    "compare_to": "Other success-only advisers (Banhoek, Seedwise, Foerder-Kompass at about 10% of the allowance) or doing it in-house.",
+    "sources": [
+      {
+        "url": "https://www.grantonomy.de/forschungszulage-beratung",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Success-based Forschungszulage application",
+      "fixed_price": "EUR 0",
+      "outcome_price": "share of approved allowance (not published)",
+      "includes": "eligibility check, application, BSFZ procedure, claim at the tax office, resubmission if rejected"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.grantonomy.de/forschungszulage-beratung",
+        "note": "no fixed costs"
+      }
+    ],
+    "requirements": "project and personnel data"
+  },
+  "contact": {
+    "method": "book a call or contact page",
+    "url": "https://www.grantonomy.de/forschungszulage-beratung",
+    "note": "free first call via calendar booking; contact page https://www.grantonomy.de/kontakt; no email on the page; project and personnel data needed"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "free eligibility check → short interview and application drafting → BSFZ certification (2-3 months) → claim at tax office → payout against corporate tax (5-7 months)",
+    "notes": "six-step process spelled out; fee percentage missing; no entity details",
+    "checked": "2026-12-03"
+  }
+}

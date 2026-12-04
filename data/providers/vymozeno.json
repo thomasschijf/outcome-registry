@@ -1,0 +1,116 @@
+{
+  "id": "vymozeno",
+  "name": "Vymozeno.cz (AK Kestlová, Rotterová & Mádr)",
+  "website": "https://www.vymozeno.cz",
+  "country": "CZ",
+  "serves": [
+    "CZ"
+  ],
+  "category": "debt-collection",
+  "sector": "B2B debt collection by a law firm",
+  "outcome": "collection of overdue business invoices through demand letter, court and enforcement",
+  "outcome_unit": "recovered claim",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No advance payments. The firm's fee is paid out of the extra amounts the debtor pays (default interest, contractual penalty, costs of proceedings); the creditor keeps the full principal. After a demand letter the fee is at least CZK 2,500 from those extras. Nothing is owed if the debtor never pays. The creditor fronts the court fee (usually 4% of the claim), refunded when the debt is recovered."
+  },
+  "done_definition": "debtor pays the claim plus the extras that cover the firm's fee",
+  "measured_by": "payment received from the debtor",
+  "for_whom": "Czech companies, sole traders and public bodies with overdue B2B invoices against Czech debtors; suits long-term collaboration on a steady flow of claims, and bills of exchange",
+  "not_for": "claims against debtors outside the Czech Republic; hopeless cases (insolvent debtor, many existing enforcements), which get a different arrangement such as hourly or per-act fees; creditors who want to waive interest and penalties to keep the relationship (then the client pays the fee)",
+  "requirements": "send the claim documents (contract, invoice, proof of delivery); client advances the court fee in litigation",
+  "limitations": "fee depends on interest and penalties being claimable, so low-interest or interest-waived claims shift the fee to the client; minimum fee CZK 2,500 after a demand letter; client fronts court fee (about 4% of the claim, 5% where no electronic payment order is possible); legally complex or hopeless cases get a separate arrangement; Czech law and courts only",
+  "trust": "debt collection practice since 1993 (self-reported); professional liability insurance of at least CZK 10 million (self-reported)",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://www.vymozeno.cz/cenik-vymahani-pohledavek.php",
+      "note": "pricing and terms"
+    },
+    {
+      "url": "https://www.vymozeno.cz/reference.php",
+      "note": "client references"
+    },
+    {
+      "url": "https://www.vymozeno.cz/",
+      "note": "home page, since 1993, insurance"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1993,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Masarykova univerzita",
+        "url": "https://www.muni.cz"
+      },
+      {
+        "name": "TOPNAD, a.s.",
+        "url": "https://www.topnad.sk"
+      },
+      {
+        "name": "MAXPROGRES, s.r.o.",
+        "url": "https://www.maxprogres.cz"
+      }
+    ],
+    "track_record": "Reference page names Masarykova univerzita (client since 2011, over 90% of long-term receivables recovered, self-reported by the client on the firm's page), TOPNAD (freight), MAXPROGRES mobile, SIKO and AQUAL; quotes are on the vendor's own site. No independent rating on a listed platform found (searched Czech web for reviews).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth it for Czech businesses with overdue invoices that carry contractual or statutory interest: collection costs fall on the debtor and the firm only earns when the debtor pays.",
+    "best_when": "claims with interest and penalties that are enforceable against a Czech debtor, and a stream of claims for long-term cooperation",
+    "watch_out": "court fee is fronted by you; if you waive interest to keep the customer, you pay the fee; clients on the references page are quoted by the firm itself, not by an independent platform",
+    "compare_to": "Classic Czech collection agencies charge 10-30% of the recovered amount (see sources); here the creditor keeps the principal and the debtor pays the costs.",
+    "sources": [
+      {
+        "url": "https://www.vymozeno.cz/cenik-vymahani-pohledavek.php",
+        "note": "debtor-pays fee model"
+      },
+      {
+        "url": "https://pujckosrovnani.cz/agentury-na-vymahani-pohledavek-a-dluhu/",
+        "note": "market comparison of agencies"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "send claim by email or form → free assessment → demand letter → payment order and court → enforcement; fee paid from debtor's interest and costs",
+    "notes": "pricing page explains the debtor-pays model with a worked example; references are on the vendor's own site; site footer is dated 2013-2023, so it looks unmaintained",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "email",
+    "url": "https://www.vymozeno.cz/kontakty.php",
+    "note": "vymozeno@akkrm.cz"
+  },
+  "packages": [
+    {
+      "name": "Standard collection",
+      "fixed_price": "none (client fronts court fee, refunded on recovery)",
+      "outcome_price": "debtor-paid interest, penalties and costs, minimum CZK 2,500 after demand letter",
+      "includes": "demand letter, court proceedings, enforcement"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.vymozeno.cz/cenik-vymahani-pohledavek.php",
+        "note": "no advance payments"
+      }
+    ],
+    "requirements": "claim documents; court fee fronted when litigating"
+  }
+}

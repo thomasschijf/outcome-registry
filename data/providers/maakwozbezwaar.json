@@ -1,0 +1,110 @@
+{
+  "id": "maakwozbezwaar",
+  "name": "MaakWOZbezwaar.nl",
+  "website": "https://www.maakwozbezwaar.nl",
+  "country": "NL",
+  "category": "claims-and-disputes",
+  "sector": "property tax (WOZ valuation objections)",
+  "outcome": "lower WOZ valuation of a Dutch home through an objection filed and handled by valuers",
+  "outcome_unit": "successful WOZ objection",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "the homeowner pays nothing; the bureau is paid by the municipality's statutory cost award when the objection succeeds, and bears the cost if it fails (\"No cure? No pay!\")",
+    "estimate": {
+      "text": "the statutory cost award runs roughly EUR 250-750 per successful objection (EUR 265 for the objection and EUR 265 for a hearing in one municipal example); the site publishes no amount",
+      "sources": [
+        "https://www.vastelastenbond.nl/woz-waarde/woz-bezwaar-gratis/",
+        "https://www.woensdrecht.nl/bezwaar-maken-tegen-de-woz-waarde"
+      ]
+    }
+  },
+  "done_definition": "the municipality lowers the WOZ value after the objection and awards a cost compensation",
+  "measured_by": "municipality decision on the objection",
+  "for_whom": "Dutch owner-occupiers who received a WOZ assessment and want an objection filed within the six-week objection period; no volume or stack needed",
+  "not_for": "homeowners outside the Netherlands, owners who missed the six-week objection period, buyers of non-residential property valuations (not stated)",
+  "requirements": "authorise the bureau through the online form (about 2 minutes); the bureau submits the objection with its own valuation",
+  "limitations": "Netherlands only; since 2024 the municipal cost award is lower and paid to the homeowner, so the bureau depends on it being passed on (reviewers report bills reaching the homeowner); legal entity, KvK and fee amounts not on the home page; Trustpilot has no reviews in the last 12 months",
+  "trust": "Trustpilot 4.1 from 169 reviews; Postbus 2, 7440 AA Nijverdal",
+  "agent_access": "Partly: an agent can fill the online authorisation form at https://www.maakwozbezwaar.nl/bezwaar-maken or email info@maakwozbezwaar.nl, but the homeowner must personally authorise (DigiD-style consent) and supply the WOZ notice.",
+  "sources": [
+    {
+      "url": "https://www.maakwozbezwaar.nl/",
+      "note": "vendor home page, fetched 2026-12-03: no cure no pay, free for the homeowner"
+    },
+    {
+      "url": "https://nl.trustpilot.com/review/maakwozbezwaar.nl",
+      "note": "Trustpilot 4.1 from 169 reviews (search snippet)"
+    },
+    {
+      "url": "https://www.vastelastenbond.nl/woz-waarde/woz-bezwaar-gratis/",
+      "note": "typical cost-award amounts for no cure no pay WOZ bureaus"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "authorise the bureau online (about 2 minutes) → bureau files objection with a valuation → municipality decides → bureau takes the cost award if the value falls",
+    "notes": "one-page site; legal entity, fee amounts and process details are behind links; claims a 90% success rate and about EUR 250 saving a year without a source",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "NL"
+  ],
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.maakwozbezwaar.nl/bezwaar-maken",
+    "note": "online authorisation; WhatsApp 085 482 2360; info@maakwozbezwaar.nl; postal address Postbus 2, 7440 AA Nijverdal"
+  },
+  "packages": [
+    {
+      "name": "WOZ objection",
+      "fixed_price": "none",
+      "outcome_price": "paid by the municipality's cost award; EUR 0 for the homeowner by the vendor's account",
+      "includes": "objection, valuation report, follow-up of the decision"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.maakwozbezwaar.nl/"
+    ],
+    "requirements": "authorisation by the homeowner"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.1,
+        "count": 169,
+        "url": "https://nl.trustpilot.com/review/maakwozbezwaar.nl"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot 4.1 from 169 reviews (re-read 2026-12-03 via Bowmark); no reviews in the past 12 months; 1-star reviews complain about bills passed on via the municipality award.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Low-effort way to contest a WOZ value when you do not want to do it yourself, with no cost to you if the vendor's terms hold.",
+    "best_when": "you think your WOZ value is too high and the objection period is open.",
+    "watch_out": "you can file the same objection yourself for free (Awb 7:15) and self-filed objections succeed more often than bureau ones (34.6% vs 18.4% per Waarderingskamer figures quoted by Percelio); read the terms for any bill when the cost award is passed on.",
+    "compare_to": "filing yourself (free) or other no cure no pay bureaus such as Kosteloosbezwaar.nl.",
+    "sources": [
+      {
+        "url": "https://percelio.nl/kenniscentrum/woz-bezwaar-maken",
+        "note": "success rates self-filed vs bureau"
+      }
+    ]
+  }
+}

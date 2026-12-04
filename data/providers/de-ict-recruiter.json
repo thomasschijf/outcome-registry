@@ -1,0 +1,113 @@
+{
+  "id": "de-ict-recruiter",
+  "name": "De ICT Recruiter",
+  "website": "https://ict-recruiter.nl",
+  "country": "NL",
+  "category": "recruiting",
+  "sector": "IT recruitment (permanent placements)",
+  "outcome": "a permanent IT hire who is still employed after two months",
+  "outcome_unit": "placed hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "20% of the agreed gross annual salary (incl. holiday pay and agreed bonus, pro rata to hours); invoiced only after the candidate has been employed for two months; no start-up or research fees, no fixed fees, no exclusivity"
+  },
+  "done_definition": "candidate hired and still employed two months after the start date",
+  "measured_by": "employment contract and start date (employer)",
+  "for_whom": "Dutch and Belgian employers (SMEs and larger) hiring permanent IT staff such as infrastructure, security, functional and management roles",
+  "not_for": "employers who need developers, programmers or testers, interim, secondment or payroll staff",
+  "requirements": "intake with the stakeholders to define the role and mandate; interviews with the shortlisted candidates",
+  "limitations": "permanent placements only; the site says it does not recruit developers, programmers or testers; no AI in the delivery; NL and BE only; salary-based fee scales with the hire's pay",
+  "trust": "KvK 61524743; claims 10+ years of IT recruitment and 100+ clients (self-reported); eight client logos and three named client testimonials on its site",
+  "agent_access": "Contact form (website, name, organisation, email, role, optional file) on ict-recruiter.nl, a Calendly intro call, or email support@ict-recruiter.nl; the vendor promises a market assessment within one working day. An agent can submit the role and organisation.",
+  "sources": [
+    {
+      "url": "https://ict-recruiter.nl",
+      "note": "vendor site: 20% no cure no pay, two-month rule, process, client logos, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "SLO",
+        "url": "https://www.slo.nl"
+      },
+      {
+        "name": "VHZ Groep",
+        "url": "https://www.vhzgroep.nl"
+      },
+      {
+        "name": "CuraMare",
+        "url": "https://www.curamare.nl"
+      },
+      {
+        "name": "XIDOOR",
+        "url": "https://www.xidoor.com"
+      },
+      {
+        "name": "PlasBossinade Advocaten",
+        "url": "https://www.plasbossinade.nl"
+      }
+    ],
+    "track_record": "Eight client logos linking to cases and three dated testimonials (SLO Aug 2026, PlasBossinade Apr 2024, XIDOOR Oct 2022) on ict-recruiter.nl; VHZ, CuraMare, XIDOOR and PlasBossinade sites fetched; claims 10+ years and 98% of assignments filled (self-reported).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for Dutch employers who want a no-risk IT search: nothing is paid unless the hire stays two months.",
+    "best_when": "you hire permanent infrastructure, security or functional IT staff and lack recruiters in-house",
+    "watch_out": "20% of gross annual salary is a typical-to-high agency rate; the vendor decides the profile fit and does not recruit developers or testers",
+    "compare_to": "Agencies that charge start-up or research fees up front; this one invoices 20% only after two months of employment.",
+    "sources": [
+      {
+        "url": "https://ict-recruiter.nl",
+        "note": "pricing and scope"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "intake call (Calendly) → market assessment within one working day → personal candidate search → shortlist of 3-5 in about 2-3 weeks → interviews and negotiation → invoice after two months of employment",
+    "notes": "clear terms and process; no case numbers or founding year; client claims are testimonials only",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://ict-recruiter.nl",
+    "note": "contact form, calendly.com/sales--ict/kennismakingsgesprek, support@ict-recruiter.nl; Vught, KvK 61524743"
+  },
+  "packages": [
+    {
+      "name": "Permanent placement",
+      "fixed_price": "none",
+      "outcome_price": "20% of agreed gross annual salary, invoiced after two months of employment",
+      "includes": "search, shortlist, interview guidance, negotiation, aftercare until two months after start"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://ict-recruiter.nl",
+        "note": "no start-up, research or fixed fees"
+      }
+    ],
+    "requirements": "intake with stakeholders"
+  },
+  "serves": [
+    "NL",
+    "BE"
+  ]
+}

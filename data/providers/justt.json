@@ -1,0 +1,125 @@
+{
+  "id": "justt",
+  "name": "Justt",
+  "website": "https://justt.ai",
+  "country": "IL",
+  "serves": [
+    "US",
+    "EU",
+    "GB",
+    "IL"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "chargeback disputes (enterprise e-commerce and digital merchants)",
+  "outcome": "AI builds and submits chargeback representments and recovers won disputes",
+  "outcome_unit": "won chargeback dispute",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "text": "success fee: 'you only pay when we win'; rate not published, quoted per merchant (a competitor's blog guesses 20-25%, not used here as an estimate)",
+    "estimate": {
+      "text": "unknown, enrich: rate not public (quoted per merchant after demo); competitor blogs guess 20-25% but are not used as a source",
+      "sources": [
+        "https://justt.ai/"
+      ]
+    }
+  },
+  "done_definition": "the card network or issuer rules the dispute in the merchant's favour and the funds are returned",
+  "measured_by": "card network or issuer outcome, reported by vendor",
+  "for_whom": "enterprise and upper mid-market merchants (subscriptions, travel, ticketing, food delivery, digital goods) with hundreds of chargebacks a month on Stripe, Adyen, Braintree, PayPal, Worldpay, Checkout.com, Shopify or 30+ other processors",
+  "not_for": "small merchants with a handful of disputes a month, who get transparent self-serve rates from Chargeflow or Disputifier",
+  "requirements": "API or credential access to payment processors and order data; Ethoca/Verifi alert enrolment optional",
+  "limitations": "rate not published, quoted per contract so costs cannot be compared before the sales stage; enterprise focus with demo-led onboarding; setup or monthly fees not public; lost disputes are free but the success fee applies to every won dispute including ones the merchant might have won alone",
+  "trust": "Tel Aviv based; reported 250+ enterprise merchants and a USD 30M Series C in December 2024 (USD 100M total funding)",
+  "agent_access": "No public form beyond a demo request: an agent can submit https://justt.ai/request-demo/ (needs company name, work email, processor, monthly dispute volume) but a human demo follows. Developer API docs at developers.justt.ai are for onboarded merchants.",
+  "packages": [
+    {
+      "name": "Managed chargeback recovery",
+      "fixed_price": "not public",
+      "outcome_price": "percentage of each won dispute, quoted per merchant",
+      "includes": "representment, alerts (Ethoca, Verifi CDRN, RDR, Order Insight, CE 3.0), PayPal and Klarna disputes"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "not public",
+    "recurring_fixed_cost": "none stated by vendor ('only pay when we win'); contract terms not public",
+    "is_estimate": false,
+    "sources": [
+      "https://justt.ai/"
+    ],
+    "requirements": "processor integrations, pre-built by Justt"
+  },
+  "contact": {
+    "method": "book a demo",
+    "url": "https://justt.ai/request-demo/",
+    "note": "demo request form (also https://justt.ai/contact-us/); agent supplies company, work email, processors, monthly chargeback volume"
+  },
+  "sources": [
+    {
+      "url": "https://justt.ai/",
+      "note": "vendor homepage: pay only when we win, integrations"
+    },
+    {
+      "url": "https://justt.ai/customers/",
+      "note": "named customers and case studies"
+    },
+    {
+      "url": "https://justt.ai/customers/",
+      "note": "named case studies"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2020,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "HelloFresh",
+        "url": "https://www.hellofresh.com"
+      },
+      {
+        "name": "Hostinger",
+        "url": "https://www.hostinger.com"
+      },
+      {
+        "name": "Eneba",
+        "url": "https://www.eneba.com"
+      },
+      {
+        "name": "Marley Spoon",
+        "url": "https://marleyspoon.com"
+      },
+      {
+        "name": "Melio",
+        "url": "https://melio.com"
+      },
+      {
+        "name": "Omio",
+        "url": "https://www.omio.com"
+      }
+    ],
+    "track_record": "Named case studies with spokespeople on justt.ai/customers (Eneba, Marley Spoon, Hostinger, Simply, Melio, Outlook Amusements); Trustpilot only 1 review; founding year not checked against a register.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Strong option for enterprise merchants with high dispute volume who want a fully managed, pay-on-win service.",
+    "best_when": "you lose meaningful revenue to chargebacks across several processors and lack an in-house disputes team.",
+    "watch_out": "negotiate the percentage and any platform fee in writing; ask how alerts and pre-dispute refunds are billed.",
+    "compare_to": "Chargeflow charges a public 25% of recovered amounts with self-serve onboarding; Justt suits larger, multi-PSP merchants."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "sales_led": true,
+    "steps": "book demo → recovery projection → contract → processor integrations → Justt fights disputes, paid on wins",
+    "notes": "pay-on-win stated clearly but no rate, fee schedule or onboarding steps on the site",
+    "checked": "2026-12-03"
+  }
+}

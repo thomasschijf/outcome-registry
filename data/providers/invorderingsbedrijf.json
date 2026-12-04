@@ -1,0 +1,119 @@
+{
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "partly: online claim form (invoice and debtor data) an agent can fill; assessment promised within 2 hours; no API",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "invorderingsbedrijf",
+  "name": "Invorderingsbedrijf",
+  "website": "https://www.invorderingsbedrijf.nl",
+  "country": "NL",
+  "serves": [
+    "NL",
+    "BE"
+  ],
+  "outcome": "undisputed business claims collected out of court",
+  "outcome_unit": "collected claim",
+  "price": {
+    "public": true,
+    "text": "No cure no pay in the out-of-court phase: nothing to pay if nothing is collected; the debtor bears interest and collection costs in most cases and the creditor receives 100% of the principal. Court phase, attachment and bankruptcy petitions are not no cure no pay (bailiff summons EUR 119.40 excl. VAT; court fee EUR 331 for a company debtor)."
+  },
+  "done_definition": "debtor pays the principal after amicable collection",
+  "measured_by": "payment received from the debtor",
+  "for_whom": "Dutch businesses (self-employed, SME and larger) with single undisputed B2B claims, domestic or foreign",
+  "not_for": "private individual creditors (referred to TodayIClaim); disputed claims; claims needing court, attachment or bankruptcy work at no cost",
+  "requirements": "online claim form with invoice and debtor data",
+  "limitations": "no cure no pay is only for single undisputed business claims in the amicable phase; court, attachment, debtor tracing and reports are paid; fee percentage and partial-payment treatment not published; Belgian claims are handled via external partner lawyers and bailiffs",
+  "trust": "Legalwork B.V. / INC Zakelijk B.V., site since 2011; Google 4.0 from 735 reviews",
+  "sources": [
+    {
+      "url": "https://www.invorderingsbedrijf.nl/incasso-no-cure-no-pay/",
+      "note": "no cure no pay scope and exclusions"
+    },
+    {
+      "url": "https://www.invorderingsbedrijf.nl/tarieven/",
+      "note": "judicial phase costs"
+    },
+    {
+      "url": "https://www.invorderingsbedrijf.nl/",
+      "note": "Google 4.0 from 735 reviews, claim form"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2011,
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4,
+        "count": 737,
+        "url": "https://www.google.com/maps?cid=2701344571290723696"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 3.9,
+        "count": 761,
+        "url": "https://www.trustpilot.com/review/invorderingsbedrijf.nl"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported 95% success rate and 40,000 clients; Google rating 4.0 is exactly at the registry threshold (https://www.invorderingsbedrijf.nl/). Trustpilot 3.9 from 761 reviews (Bowmark 2026-12-03) is just under the 4.0 threshold, so proof is borderline.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Dutch B2B claims that stay in the amicable phase; proof is borderline (Google 4.0) and the fee mechanics are not published.",
+    "best_when": "a single undisputed Dutch business invoice and you want to submit online in two minutes.",
+    "watch_out": "Everything after the amicable phase is paid; the free final-reminder service moves unpaid files into court automatically, which is not no cure no pay.",
+    "compare_to": "Bill Incasso publishes its fee scale and partial-payment rule; this site does not.",
+    "sources": [
+      {
+        "url": "https://www.invorderingsbedrijf.nl/incasso-no-cure-no-pay/",
+        "note": "exclusions"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No cure no pay (amicable)",
+      "fixed_price": "EUR 0",
+      "outcome_price": "debtor pays costs; nothing if nothing collected",
+      "includes": "collection of a single undisputed business claim"
+    },
+    {
+      "name": "Judicial phase",
+      "fixed_price": "lawyer, court fee and bailiff paid by creditor",
+      "outcome_price": "n/a",
+      "includes": "summons, attachment, bankruptcy petition"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.invorderingsbedrijf.nl/",
+        "note": "online claim form"
+      }
+    ],
+    "requirements": "invoice and debtor data"
+  },
+  "contact": {
+    "method": "online claim form or phone",
+    "url": "https://www.invorderingsbedrijf.nl/incasso/incasso-aanmeldformulier/",
+    "note": "success assessment promised within 2 hours"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "submit claim online → assessment → amicable collection → payout of 100% principal",
+    "notes": "fee percentage missing; client logos have no names",
+    "checked": "2026-12-03"
+  }
+}

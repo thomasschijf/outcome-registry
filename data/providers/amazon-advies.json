@@ -1,0 +1,110 @@
+{
+  "id": "amazon-advies",
+  "name": "Amazon Advies",
+  "website": "https://www.amazonadvies.nl",
+  "country": "NL",
+  "category": "revenue-recovery",
+  "sector": "e-commerce (Amazon FBA)",
+  "outcome": "Amazon FBA reimbursements claimed and paid out",
+  "outcome_unit": "euro refunded by Amazon",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "15% of the amount Amazon refunds; nothing if nothing is recovered; first account check free"
+  },
+  "done_definition": "Amazon pays out the claimed reimbursement",
+  "measured_by": "Amazon payout in the seller's Seller Central account",
+  "for_whom": "Amazon FBA sellers (Dutch-language, EU marketplaces) with lost, damaged or miscounted inventory, unreceived returns or overcharged FBA fees; no minimum volume stated",
+  "not_for": "sellers unwilling to give Seller Central access; sellers with little FBA volume where recoverable amounts are small",
+  "requirements": "Seller Central access so the team can analyse the account and file claims",
+  "limitations": "Dutch-language site and service; pure success fee applies to the FBA reimbursement service only, the firm's general consulting is billed hourly by default under its terms; claim time limits, whether 15% is before or after VAT and cancellation of this service are not stated on the site; the vendor page does not state which Amazon marketplaces the reimbursement service covers",
+  "trust": "AA Consulting B.V. (KvK 81738544), run by its owners; Klantenvertellen 9.5/10 from 37 reviews",
+  "agent_access": "Agent can submit the free-check form on the reimbursement page or email contact@amazonadvies.nl, supplying seller name, marketplaces and Seller Central access (read-only); Calendly booking also open.",
+  "sources": [
+    {
+      "url": "https://www.amazonadvies.nl/verkopen-op-amazon/voorraad-terugvorderen/",
+      "note": "vendor page: 15% only on success, free check, process"
+    },
+    {
+      "url": "https://www.amazonadvies.nl/algemene-voorwaarden",
+      "note": "general terms: hourly default, 14-day payment, liability cap"
+    },
+    {
+      "url": "https://www.klantenvertellen.nl/reviews/1063673/amazonadvies.nl",
+      "note": "37 reviews, 9.5/10"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Klantenvertellen",
+        "rating": 9.5,
+        "count": 37,
+        "url": "https://www.klantenvertellen.nl/reviews/1063673/amazonadvies.nl"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "37 Klantenvertellen reviews at 9.5/10 (97% recommend); reviews cover the firm's Amazon advice in general, not only reimbursements; no named clients found.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a free check for Dutch-speaking FBA sellers: 15% is below the 20-25% many reimbursement services charge, and no fee is due without a payout.",
+    "best_when": "you sell on Amazon EU through FBA, have never audited reimbursements and want a human team to file and chase claims.",
+    "watch_out": "you hand over Seller Central access; get the 15% rate, claim look-back window and VAT treatment in writing, since the public terms only describe hourly billing.",
+    "compare_to": "Refully (20%) and SPS Revenue Recovery (25%) per third-party comparisons; doing it yourself costs hours but no fee.",
+    "sources": [
+      {
+        "url": "https://www.amazonadvies.nl/verkopen-op-amazon/voorraad-terugvorderen/",
+        "note": "15% only on success"
+      },
+      {
+        "url": "https://www.refunzo.com/blog/how-fba-reimbursement-companies-charge-commissions/",
+        "note": "market range 15-25%"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free account check (results in 24h) → they file and follow up claims with Amazon → 15% of recovered amount invoiced",
+    "notes": "short page; no terms for the reimbursement service in the general terms; success rate (99% of checks find money) is self-reported",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "contact form, email, phone, WhatsApp, book a call",
+    "url": "https://www.amazonadvies.nl/verkopen-op-amazon/voorraad-terugvorderen/",
+    "note": "free inventory check form on the page (answer within 24 hours); contact@amazonadvies.nl, 024 234 0104, WhatsApp +31 6 2510 8969, 15-minute call https://calendly.com/amazon-advies"
+  },
+  "packages": [
+    {
+      "name": "FBA reimbursement",
+      "fixed_price": "€0",
+      "outcome_price": "15% of recovered amount",
+      "includes": "account analysis, claims for lost/damaged stock, unreceived returns, wrong dimensions and fees"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.amazonadvies.nl/verkopen-op-amazon/voorraad-terugvorderen/",
+        "note": "no upfront payment"
+      }
+    ],
+    "requirements": "Seller Central access"
+  },
+  "serves": [
+    "NL"
+  ]
+}

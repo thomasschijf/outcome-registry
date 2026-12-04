@@ -1,0 +1,131 @@
+{
+  "id": "salesmonk",
+  "name": "SalesMonk",
+  "website": "https://www.salesmonk.ai",
+  "country": "US",
+  "category": "sales-and-leads",
+  "sector": "sales",
+  "outcome": "qualified, ICP-fit meetings booked around industry events by AI agents and a GTM team",
+  "outcome_unit": "qualified meeting booked",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "Performance plan: price per qualified meeting set on a call by ICP, company size, region and events; no fixed fee, seats or credits. Market range for pay-per-meeting: USD 150-600 per qualified meeting",
+      "sources": [
+        {
+          "url": "https://www.salesmonk.ai/pricing",
+          "note": "vendor pricing page: pay per meeting booked, rate confirmed on a call"
+        },
+        {
+          "url": "https://www.sdr.ai/sdr-pricing-guide",
+          "note": "pay-per-meeting market range"
+        }
+      ]
+    }
+  },
+  "done_definition": "a meeting with a decision-maker at a target account matching the company, size, region and title criteria agreed at onboarding; FAQ says billed per meeting booked, sample invoice shows 'meeting held'",
+  "measured_by": "vendor, against onboarding ICP criteria; no-show handling not stated",
+  "for_whom": "B2B software and IT-services companies selling to mid-market and enterprise buyers that attend industry events and conferences (e.g. SAP Sapphire, retail tech shows), with a deal size around USD 50k; CRM sync expected",
+  "not_for": "companies without an event or conference motion; low-ACV products where a per-meeting fee outweighs deal value; buyers wanting a public price",
+  "requirements": "ICP definition, target account list, events you attend, CRM access, a shared Slack channel",
+  "limitations": "price per meeting only quoted on a call; booked vs held billing is ambiguous and no-show rules are not published; minimums and contract length not stated; Strategic plan is a retainer and not outcome-priced; named results come from the vendor's own case studies",
+  "trust": "San Francisco address, first web capture May 2024; G2 4.9 on 10 reviews; claims SOC 2 Type II; case studies with Increff and Capillary",
+  "agent_access": "An agent can submit the public demo form (company, ICP, target events); the rate is set on a call with a person. No API or public email.",
+  "sources": [
+    {
+      "url": "https://www.salesmonk.ai/pricing",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://www.salesmonk.ai/case-studies",
+      "note": "customer stories"
+    },
+    {
+      "url": "https://www.salesmonk.ai/case-studies/increff",
+      "note": "Increff case"
+    },
+    {
+      "url": "https://www.g2.com/sellers/salesmonk",
+      "note": "G2 4.9 on 10 (search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 0,
+    "steps": "book demo → rate quoted on call → agree meeting definition → no-cost pilot, live in 48 hours → billed per qualified meeting",
+    "notes": "no price; booked vs held unclear and no no-show policy; placeholder sample company and unsupported 1-in-3 claim; FAQ calls Strategic plan a retainer",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "proof": {
+    "in_business_since": 2024,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.9,
+        "count": 10,
+        "url": "https://www.g2.com/sellers/salesmonk"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Increff",
+        "url": "https://www.increff.com"
+      },
+      {
+        "name": "Capillary Technologies",
+        "url": "https://www.capillarytech.com"
+      }
+    ],
+    "track_record": "Case studies on salesmonk.ai (Increff: claimed 800% more qualified meetings); several other cases anonymised.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Promising for event-led enterprise sales teams; get the per-meeting price and the no-show rule in writing.",
+    "best_when": "you attend several industry events a quarter and want pre-booked meetings with target accounts.",
+    "watch_out": "whether you pay for booked or held meetings, and who judges ICP fit.",
+    "compare_to": "pay-per-meeting appointment setters at about USD 150-600 per meeting; an in-house SDR costs roughly USD 6-10k a month."
+  },
+  "contact": {
+    "method": "book a demo",
+    "url": "https://www.salesmonk.ai/book-a-demo",
+    "note": "form for a 30-minute call where the per-meeting rate is set, no-cost pilot offered; no email or phone on the pricing page; office San Francisco"
+  },
+  "packages": [
+    {
+      "name": "Performance",
+      "fixed_price": "none (no setup, seats or credits)",
+      "outcome_price": "per qualified meeting, rate set on a call",
+      "includes": "account tracking, AI research and outreach agents, event booking and dinner invites, GTM engineer, account manager, CRM sync"
+    },
+    {
+      "name": "Strategic (not per result)",
+      "fixed_price": "custom retainer",
+      "outcome_price": "none",
+      "includes": "dedicated SDR and calling team, senior strategist, executive dinners, QBRs"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none on Performance",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.salesmonk.ai/pricing",
+        "note": "vendor pricing page"
+      }
+    ],
+    "requirements": "ICP, target accounts, event list, CRM"
+  }
+}

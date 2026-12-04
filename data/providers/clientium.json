@@ -1,0 +1,107 @@
+{
+  "id": "clientium",
+  "name": "Clientium",
+  "website": "https://clientium.it",
+  "country": "AL",
+  "serves": [
+    "IT"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting",
+  "outcome": "qualified B2B sales appointments with decision-makers",
+  "outcome_unit": "attended, on-target appointment",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Typically EUR 250-400 per appointment that is attended and meets the agreed criteria (calculator average EUR 325); no-shows and off-target appointments are not billed. One-off activation fee typically EUR 3,000-6,000 (average EUR 4,500), refunded if the contractual minimum of appointments is missed."
+  },
+  "done_definition": "the prospect attends the meeting with the client's salesperson and matches the written criteria (sector, role, company size)",
+  "measured_by": "written qualification criteria agreed in the contract; client's calendar",
+  "for_whom": "Italian B2B SMEs and tech or industrial firms (28 sectors, e.g. manufacturing, software, IT services, consulting, logistics) with an in-house salesperson to take the meetings and budget for an activation fee of about EUR 3,000-6,000; typical flow 8-12 appointments per month",
+  "not_for": "buyers who want no upfront cost; companies without sales staff to take meetings; consumer sales",
+  "requirements": "kick-off call, target and exclusion lists, approval of copy, access to the sales team calendar",
+  "limitations": "activation fee paid before results (refunded only if the contractual minimum is missed); first cycle is 4 months (1 month setup, 3 active); monthly minimum and maximum appointments set in the contract; work is mostly done by people, AI role not described; mainly Italy, foreign campaigns in DACH, France and USA offered; withdrawal needs 30 days' notice; operations based in Tirana, Albania",
+  "trust": "Trustpilot 19 reviews about 4.4-4.6 under the former name acquisizioneclienti.it; six named case studies on own site",
+  "agent_access": "book a mapping session at https://clientium.it/prenota/ or email info@clientium.it; no self-serve sign-up",
+  "sources": [
+    {
+      "url": "https://clientium.it/lead-generation-b2b/",
+      "note": "EUR 250-400 per attended on-target appointment, criteria, no retainer"
+    },
+    {
+      "url": "https://clientium.it/prezzi/",
+      "note": "activation fee EUR 3,000-6,000 with refund guarantee, 4-month first cycle, 30 days notice"
+    },
+    {
+      "url": "https://clientium.it/",
+      "note": "8-step process, company details, contact"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2022,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 19,
+        "url": "https://www.trustpilot.com/review/acquisizioneclienti.it",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot profile active since November 2022 under the old domain acquisizioneclienti.it; displayed rating varies 4.4-4.6 across pages; 6,000+ appointments and 87% show rate are self-reported.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Italian B2B firms that can afford about EUR 4,500 upfront and want meetings billed only when attended.",
+    "best_when": "you sell to decision-makers in Italy at a ticket high enough to justify EUR 250-400 per meeting and have a salesperson ready.",
+    "watch_out": "upfront activation fee is real money (refund only if the contract minimum is missed); an appointment counts when attended, not when it turns into a sale; show rate and volumes are self-reported.",
+    "compare_to": "Italian retainer agencies charging EUR 1,500-4,000 per month regardless of meetings (per Clientium's own comparison); an in-house SDR.",
+    "sources": [
+      {
+        "url": "https://clientium.it/prezzi/",
+        "note": "prices and guarantee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "mapping call → TAM analysis and written quote → contract with rate, thresholds and criteria → month 1 setup, months 2-4 campaigns → pay per attended appointment",
+    "notes": "price ranges, not fixed rates; AI role not explained; company size not stated",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://clientium.it/prenota/",
+    "note": "free mapping session; also info@clientium.it"
+  },
+  "packages": [
+    {
+      "name": "Standard",
+      "fixed_price": "one-off activation EUR 3,000-6,000",
+      "outcome_price": "EUR 250-400 per attended on-target appointment",
+      "includes": "market analysis, target list, domains and mailboxes, copy, multichannel outreach, reporting"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 3,000-6,000 one-off (average EUR 4,500)",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://clientium.it/prezzi/",
+        "note": "activation fee"
+      }
+    ],
+    "requirements": "salesperson to take meetings; approval of target criteria"
+  }
+}

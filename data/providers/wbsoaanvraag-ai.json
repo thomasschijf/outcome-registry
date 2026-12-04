@@ -1,0 +1,99 @@
+{
+  "id": "wbsoaanvraag-ai",
+  "name": "WBSOaanvraag.ai",
+  "website": "https://wbsoaanvraag.ai",
+  "country": "NL",
+  "category": "tax-and-grants",
+  "sector": "subsidies / tax credits",
+  "outcome": "A Dutch WBSO application (R&D payroll-tax reduction) drafted with AI, checked by an adviser and filed with RVO",
+  "outcome_unit": "granted WBSO benefit",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "Tiered success fee on the approved WBSO benefit, applied marginally per slice: 10% up to EUR 40k, 9% for 40-80k, 8% for 80-120k, 7% for 120-160k, 6% for 160-200k, 5% above 200k; no success, no cost. Example: EUR 50k benefit costs EUR 4,900.",
+    "sources": [
+      "https://wbsoaanvraag.ai/en/pricing/"
+    ]
+  },
+  "done_definition": "RVO grants the WBSO",
+  "measured_by": "RVO decision (beschikking)",
+  "for_whom": "Dutch startups and SMEs with their own development work and no WBSO experience",
+  "not_for": "companies without R&D work in the Netherlands; companies that already apply flawlessly themselves",
+  "requirements": "project description and hours/costs of the R&D work",
+  "limitations": "no published success rate; the pricing page does not say whether the fee is refunded if RVO later lowers the benefit; ongoing monthly WBSO hours administration is listed as included but its price is not shown (check it is not a separate fee); very young company",
+  "trust": "WBSO Aanvraag B.V., Europalaan 93, Utrecht, KvK 99786079, registered Feb 2026; named testimonials from founders on the site, no independent review platform",
+  "agent_access": "Yes: request form at https://wbsoaanvraag.ai/new-request and email contact@wbsoaanvraag.ai; an agent supplies company details and a short project description.",
+  "sources": [
+    {
+      "url": "https://wbsoaanvraag.ai/en/pricing/",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://wbsoaanvraag.ai/nl/",
+      "note": "clients and testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2026,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Spiral Hydrogen",
+        "url": "https://spiralhydrogen.com"
+      },
+      {
+        "name": "Brighter Signals",
+        "url": "https://www.brightersignals.com"
+      },
+      {
+        "name": "Tolkie",
+        "url": "https://tolkie.nl"
+      }
+    ],
+    "track_record": "No counts of applications or euros awarded published; named founder testimonials (Spiral Hydrogen, Aimable, Tolkie, Brighter Signals, Proper Access, E-Mobility Simplified) on https://wbsoaanvraag.ai/nl/, one says the application was approved. Company registered Feb 2026.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for a Dutch startup applying for WBSO for the first time with a modest R&D wage bill, since you pay only on approval; for larger benefits a fixed-fee adviser is usually cheaper.",
+    "best_when": "your expected WBSO benefit is below about EUR 15,000, so 10% stays under the ~EUR 1,400 a fixed-price service charges, and you lack the time or experience to write the project description yourself.",
+    "watch_out": "Very young company with no independent reviews or published success rate; ask whether the fee is refunded if the benefit is lowered later and what the monthly hours administration costs; you must still keep your own hours administration; 2027 WBSO rates are proposals and may change.",
+    "compare_to": "Writing it yourself via the RVO portal is free but takes hours; WBSO.ai charges a fixed price from EUR 1,400 a year with a refund if rejected; traditional subsidy advisers often charge a percentage success fee.",
+    "sources": [
+      {
+        "url": "https://wbsoaanvraag.ai/nl/",
+        "note": "client logos and testimonials, KvK 99786079, no cure no pay"
+      },
+      {
+        "url": "https://drimble.nl/bedrijf/utrecht/000054616336/threatlabs-bv.html",
+        "note": "lists WBSO Aanvraag B.V. oprichtingsdatum 12-02-2026"
+      },
+      {
+        "url": "https://wbso.ai/prijzen",
+        "note": "competitor fixed price from EUR 1,400/year"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "describe the project in a few sentences -> AI-guided intake (max 30 min) with an adviser -> application written and filed with RVO -> decision in about 8 weeks -> tiered success fee on the granted benefit; monthly hours administration is included",
+    "notes": "audience is broad (Dutch startups to scale-ups doing R&D) with no size or hours threshold; the new-request flow is JavaScript-only",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "online request form",
+    "url": "https://wbsoaanvraag.ai/new-request",
+    "note": "contact@wbsoaanvraag.ai; contact page https://wbsoaanvraag.ai/en/contact/"
+  },
+  "serves": [
+    "NL"
+  ]
+}

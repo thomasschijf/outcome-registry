@@ -1,0 +1,121 @@
+{
+  "id": "digits",
+  "name": "Digits",
+  "website": "https://digits.com",
+  "country": "US",
+  "category": "finance-and-reporting",
+  "sector": "accounting for accounting firms",
+  "outcome": "client books kept by AI with at most 5% of transactions touched by a human accountant",
+  "outcome_unit": "client with 95%+ zero-touch transactions",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "text": "Firms pay only for clients where 95% or more of transactions are zero-touch; Digits is free for any client below that. No rates are published.",
+    "estimate": {
+      "text": "unknown, enrich; the vendor says price varies by firm size and client type; the public subscription of $65-250 per client per month is the only published reference, not the outcome rate",
+      "sources": [
+        "https://digits.com/pricing",
+        "https://www.cpapracticeadvisor.com/2026/04/07/digits-announces-outcome-based-pricing-for-accounting-firms/181110/"
+      ]
+    }
+  },
+  "done_definition": "a client counts (and is billed) only when 95%+ of its transactions were neither created nor edited by a human accountant before the books were closed",
+  "measured_by": "vendor audit trail (logs each action, its time and whether a person or AI did it); firm can review",
+  "for_whom": "accounting and bookkeeping firms running client accounting services (CAS), ideally 50+ clients on Digits; the vendor's own example is a firm with 100+ CAS clients. Business owners keep subscription pricing, which is not outcome-based.",
+  "not_for": "businesses buying for their own books (subscription only: $65, $100 or $250 per month); firms that need to see prices before a sales conversation",
+  "requirements": "firm joins Digits and moves client books onto it; zero-touch share is measured per client when the books are closed",
+  "limitations": "outcome pricing is for accounting firms only, not direct business owners; no rates, billing period or minimums published, and open how the 95% is measured per month and what happens when a client drops below it; the buyer's own accountants still review, since only untouched transactions count; Digits is a platform the firm works in, so the service is the AI bookkeeping, not outsourced staff",
+  "trust": "announced 2026-04-07; one unnamed firm reported 75% to 98% automation during 2025; G2 reviews average 4.9",
+  "agent_access": "Firm partner sign-up at https://digits.com/accountants/partner/ and general contact form https://digits.portal.usepylon.com/forms/get-in-touch-with-digits-support; an agent can submit firm size and CAS client count, but outcome rates are only discussed with sales; no API.",
+  "sources": [
+    {
+      "url": "https://digits.com/blog/outcome-based-pricing/",
+      "note": "vendor post: 95% zero-touch threshold, free below it"
+    },
+    {
+      "url": "https://www.cpapracticeadvisor.com/2026/04/07/digits-announces-outcome-based-pricing-for-accounting-firms/181110/",
+      "note": "press coverage of launch and billing rule"
+    },
+    {
+      "url": "https://digits.com/pricing",
+      "note": "subscription plans for business owners (not outcome-based)"
+    },
+    {
+      "url": "https://digits.com/accountants/partner/",
+      "note": "firm partner sign-up"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2018,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.9,
+        "count": 7,
+        "url": "https://www.g2.com/products/digits/reviews"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Thin: about 7-10 G2 reviews at 4.9 (Capterra only 1); no named firm on the outcome programme (only an unnamed 100+ client firm in the launch post). Founding year 2018 not checked on a register. G2 count (7) not re-fetched on 2026-12-03 (G2 blocks scripts).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Interesting for firms with many routine CAS clients: you pay only where the AI really did the bookkeeping, but prices and measurement details are not public.",
+    "best_when": "a firm with 100+ small, repetitive bookkeeping clients wants software cost to track automation.",
+    "watch_out": "get rates, the billing period and the rule for clients that fall below 95% in writing; the vendor's own audit trail decides the measure.",
+    "compare_to": "Digits subscriptions ($65-250 per client per month) or other bookkeeping platforms with flat fees; outsourced bookkeepers charge per hour or per month.",
+    "sources": [
+      {
+        "url": "https://digits.com/blog/outcome-based-pricing/",
+        "note": "threshold and free-below rule"
+      },
+      {
+        "url": "https://digits.com/pricing",
+        "note": "subscription alternative"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 0,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "firm joins Digits → moves client books → Digits automates categorisation → clients above 95% zero-touch are billed",
+    "notes": "threshold is clear, but no rates, billing period or sign-up steps for outcome pricing; the pricing page shows only the subscription plans",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "partner sign-up or contact form",
+    "url": "https://digits.com/accountants/partner/",
+    "note": "contact form https://digits.portal.usepylon.com/forms/get-in-touch-with-digits-support"
+  },
+  "packages": [
+    {
+      "name": "Outcome-based (accounting firms)",
+      "fixed_price": "unknown, enrich",
+      "outcome_price": "charged per client only when 95%+ of its transactions are zero-touch; rate not published",
+      "includes": "Digits platform for the client"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed on the subscription pricing page (FAQ says no setup fees)",
+    "recurring_fixed_cost": "none stated for outcome pricing",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://digits.com/pricing",
+        "note": "no setup fees; subscription plans"
+      }
+    ],
+    "requirements": "client books on Digits"
+  },
+  "serves": [
+    "US"
+  ]
+}

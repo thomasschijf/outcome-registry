@@ -1,0 +1,108 @@
+{
+  "id": "airclaim",
+  "name": "AirClaim",
+  "website": "https://airclaim.com",
+  "country": "RO",
+  "serves": [
+    "FR",
+    "EU",
+    "GB",
+    "NO",
+    "IS",
+    "CH"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "air passenger rights (EU261 and UK261)",
+  "outcome": "flight delay or cancellation compensation recovered from the airline",
+  "outcome_unit": "recovered compensation",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "29% plus VAT of the compensation, charged only when the claim succeeds; the French page states that if AirClaim does not win, you pay nothing, and that legal escalation is covered without a separate charge"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "payment received from the airline",
+  "for_whom": "consumers (French-language page; service across 44 countries) with flights delayed 3+ hours, cancelled or overbooked, up to 3 years back, EUR 250-600 per passenger",
+  "not_for": "flights outside EU/UK passenger-rights scope; delays caused by extraordinary circumstances; people who want to keep more than about 70% of the payout",
+  "requirements": "flight details and booking proof submitted online",
+  "limitations": "29% plus VAT is a sizeable cut of a EUR 250-600 claim; passenger-rights regulations only; operator is a Romanian company, so disputes fall under its terms; Trustpilot rating about 4.2 means some reviewers report slow handling; the French page states 29% + VAT but its own EUR 600 example (EUR 450 paid out) implies 25%, so check the exact fee in the signed terms; Trustpilot shows 96 one-star reviews of 573",
+  "trust": "claims compensation recovered since 2015 and EUR 98M+ recovered (self-reported); Trustpilot 4.2 from 572 reviews",
+  "agent_access": "Agent can fill the public compensation form at https://airclaim.com/fr/formulaire-de-compensation/ (flight, passenger data, documents) or email contact@airclaim.com.",
+  "sources": [
+    {
+      "url": "https://airclaim.com/fr/indemnisation-pour-vol-retard%C3%A9/",
+      "note": "29% + VAT, nothing if not won, legal escalation included, Air Claim SA Romania, 44 countries"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/airclaim.com",
+      "note": "Trustpilot 4.2, 572 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2015,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.2,
+        "count": 573,
+        "url": "https://www.trustpilot.com/review/airclaim.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported: EUR 98M+ recovered, claims handled since 2015 (https://airclaim.com/fr/indemnisation-pour-vol-retard%C3%A9/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for passengers in France and elsewhere in Europe who want a no-risk claim; its fee is lower than the 35% to 50% that Yource-run sites charge.",
+    "best_when": "a clear delay or cancellation case where you do not want to write to the airline or go to court yourself",
+    "watch_out": "you give up 29% plus VAT; the airline decides whether to pay, and a claim you could file yourself for free costs nothing",
+    "compare_to": "Yource sites (Vlucht-Vertraagd, Air Indemnité) charge 35% plus 15% for legal proceedings; claiming directly from the airline or via a national enforcement body is free but takes time",
+    "sources": [
+      {
+        "url": "https://airclaim.com/fr/indemnisation-pour-vol-retard%C3%A9/",
+        "note": "vendor terms"
+      },
+      {
+        "url": "https://www.air-indemnite.com/fr/grille-tarifaire",
+        "note": "competitor fee grid: 35% plus 15% in court"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win, no fee claim",
+      "fixed_price": "none",
+      "outcome_price": "29% + VAT of compensation received",
+      "includes": "claim handling against the airline, legal escalation if needed"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://airclaim.com/fr/indemnisation-pour-vol-retard%C3%A9/"
+    ],
+    "requirements": "online claim form with flight details"
+  },
+  "contact": {
+    "method": "online claim form or email",
+    "url": "https://airclaim.com/fr/formulaire-de-compensation/",
+    "note": "contact@airclaim.com, contact page https://airclaim.com/fr/contact/"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "enter flight details → eligibility check → claim handled against the airline → payout minus fee",
+    "notes": "clear fee with worked example; no timeline for payout seen on the page; self-reported totals",
+    "checked": "2026-12-03"
+  }
+}

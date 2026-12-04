@@ -1,0 +1,103 @@
+{
+  "id": "recrew",
+  "name": "Recrew",
+  "website": "https://recrew.ai",
+  "country": "IN",
+  "category": "recruiting",
+  "sector": "tech hiring",
+  "outcome": "a placed hire",
+  "outcome_unit": "hire that joins",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Success fee agreed before the search starts, due only when an introduced candidate joins; no retainer or upfront fee. Percentage not published."
+  },
+  "done_definition": "candidate introduced by Recrew joins the client",
+  "measured_by": "client (joining date)",
+  "for_whom": "startups and scale-ups, often US or global, hiring engineers and AI roles in India or remote; no volume minimum stated",
+  "not_for": "buyers who want a fixed published fee schedule",
+  "requirements": "a job brief; sourcing runs through AI agents plus human talent partners",
+  "limitations": "fee percentage not public; replacement or guarantee terms not stated; contact form only; focus on India and remote tech roles",
+  "trust": "self-reported 17 days average time to hire and 91% offer-to-join; three named founder testimonials",
+  "agent_access": "Public contact form at https://recrew.ai/contact-us (Start Hiring); an agent supplies company, role and contact details. No API; fee is agreed with a human before the search.",
+  "sources": [
+    {
+      "url": "https://recrew.ai",
+      "note": "vendor homepage: success fee only, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Zapscale",
+        "url": "https://zapscale.com"
+      },
+      {
+        "name": "Atlas AI",
+        "url": "https://www.atlasai.co"
+      },
+      {
+        "name": "PlatinumRx",
+        "url": "https://www.platinumrx.in"
+      },
+      {
+        "name": "Digio",
+        "url": "https://www.digio.in"
+      }
+    ],
+    "track_record": "Founders of Zapscale, Atlas AI and Gimbal Space give named testimonials on the homepage; logos of Digio, PlatinumRx, Reliance Intelligence and others.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible for startups hiring tech talent in India with no upfront spend; get the percentage and guarantee in writing first.",
+    "best_when": "you need several engineering hires quickly and want zero fixed cost",
+    "watch_out": "fee rate and replacement terms unpublished; young vendor",
+    "compare_to": "traditional agencies charge 15-25% contingency; no source checked for Recrew itself"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact form -> agree fee -> AI sourcing and talent-partner screening -> shortlist -> hire",
+    "notes": "percentage and guarantee absent; looks early-stage",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://recrew.ai/contact-us",
+    "note": "Start Hiring form; fee agreed before the search"
+  },
+  "packages": [
+    {
+      "name": "Success-fee hiring",
+      "fixed_price": "none",
+      "outcome_price": "fee agreed per search, paid when hire joins",
+      "includes": "AI sourcing, human screening, shortlist"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://recrew.ai",
+        "note": "vendor homepage: success fee only, testimonials"
+      }
+    ],
+    "requirements": "a job brief; sourcing runs through AI agents plus human talent partners"
+  },
+  "serves": [
+    "IN",
+    "US"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "id": "cosupport-ai",
+  "name": "CoSupport AI",
+  "website": "https://cosupport.ai",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support (helpdesk tickets)",
+  "outcome": "AI agent closes customer support tickets without human involvement",
+  "outcome_unit": "resolved ticket",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "$0.50 per ticket the AI resolves; unresolved tickets cost nothing; no seats needed; first 1,000 AI responses free (about 300-1,000 resolutions per the pricing page). Optional human-agent add-on quoted per resolved ticket on request. \"Resolved\" is not formally defined; each resolution comes with an auditable decision log."
+  },
+  "done_definition": "AI closes the ticket; each resolution has a decision log the buyer can check. The site does not define 'resolved' formally.",
+  "measured_by": "vendor (decision log available to buyer)",
+  "for_whom": "SaaS and e-commerce companies on Zendesk, Freshdesk, Zoho or Intercom (or a standalone widget) with roughly 500+ repetitive tier-1 tickets a month; the vendor says AI typically resolves 60-85% of the queue",
+  "not_for": "teams whose tickets are mostly complex or regulated and need human judgement; buyers who want a published definition of 'resolved' before signing",
+  "requirements": "connection to an existing helpdesk (about 10 minutes setup per vendor) and a help centre or past tickets to learn from",
+  "limitations": "'resolved' is not formally defined on the site; remaining 15-40% of tickets stay with your team unless you buy the human add-on; human-inclusive per-ticket price and SLA are quote-only; no minimums or platform fee stated; no independent review scores found",
+  "trust": "founded 2020 per vendor; 11 named case studies; savings claims are vendor-reported",
+  "agent_access": "Partly: free pilot (first 1,000 AI responses) via https://cosupport.ai/demo or email contact@cosupport.ai; the buyer must connect their helpdesk, which a human admin authorises; no public API for ordering found.",
+  "packages": [
+    {
+      "name": "AI agent",
+      "fixed_price": "none stated",
+      "outcome_price": "$0.50 per resolved ticket",
+      "includes": "AI resolution on Zendesk, Freshdesk, Zoho, Intercom or widget; 120+ languages"
+    },
+    {
+      "name": "AI plus human agents",
+      "fixed_price": "unknown, enrich",
+      "outcome_price": "one quoted price per resolved ticket, AI or human",
+      "includes": "every ticket closed under an SLA"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      "https://cosupport.ai/pricing"
+    ],
+    "requirements": "helpdesk access"
+  },
+  "contact": {
+    "method": "book a demo / start free pilot",
+    "url": "https://cosupport.ai/demo",
+    "note": "demo or free pilot form, or contact@cosupport.ai; agent supplies company, helpdesk platform and monthly ticket volume"
+  },
+  "sources": [
+    {
+      "url": "https://cosupport.ai/pricing",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://cosupport.ai/customers",
+      "note": "case studies"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2020,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Remedico",
+        "url": "https://remedico.com"
+      },
+      {
+        "name": "Shelterluv",
+        "url": "https://www.shelterluv.com"
+      },
+      {
+        "name": "Cocoatech",
+        "url": "https://www.cocoatech.com"
+      }
+    ],
+    "track_record": "Case studies on the vendor site report 60-81% automation. Company is US-based (Los Angeles area per LinkedIn and press release); founding year varies by source (2020 on LinkedIn, MVP launched 2023); the Wayback first capture of the domain is Jan 2024.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a pilot for teams with a high share of repetitive tickets: the price is low and unresolved tickets are free.",
+    "best_when": "ticket volume is variable and you want cost to follow resolutions without seats.",
+    "watch_out": "Vendor decides what counts as resolved; ask for the decision log and a veto on disputed tickets.",
+    "compare_to": "Intercom Fin is $0.99 per resolution and Zendesk $1.50-2.00; CoSupport is cheaper on paper but has less independent proof."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "start free pilot → connect Zendesk, Freshdesk or Zoho Desk and knowledge base in about 10 minutes (days 1-3) → AI live on real tickets with 1,000 free responses and agreed success metrics (days 4-30) → $0.50 per AI-resolved ticket from day 30",
+    "notes": "what exactly counts as resolved (closed vs not reopened) is only implied via the decision log; the human-backed every-ticket-closed option is quote-only; no company size or minimum ticket volume stated",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ]
+}

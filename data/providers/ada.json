@@ -1,0 +1,134 @@
+{
+  "id": "ada",
+  "name": "Ada",
+  "website": "https://www.ada.cx",
+  "country": "CA",
+  "category": "customer-support",
+  "sector": "customer support",
+  "outcome": "AI agent resolves customer conversations",
+  "outcome_unit": "AI resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "per-resolution option (offered to some enterprise customers next to default per-conversation billing): about $1.00 to $3.50 per automated resolution on a platform floor of about $30k a year; Vendr median about $70k a year (third-party estimates)",
+      "sources": [
+        "https://corepiper.com/blog/ada-ai-review-2026-pricing-worth-it/",
+        "https://www.getmacha.com/blog/enterprise-ai-customer-support-pricing",
+        "https://pluno.ai/blog/ada-pricing"
+      ]
+    }
+  },
+  "done_definition": "set per contract; Ada's product definition of an Automated Resolution is a conversation that is relevant, accurate, safe and contained (not handed to a human); third parties report some contracts count any non-escalated conversation while others need customer confirmation",
+  "measured_by": "vendor",
+  "for_whom": "mid-market and enterprise B2C brands (fintech, telecom, travel, retail) with high chat, email or voice volume and a budget of roughly $30k-300k a year, on helpdesks such as Zendesk or Salesforce",
+  "not_for": "teams below about $30k a year of budget; buyers who want a public rate card or self-serve start; buyers who want only per-resolution billing without negotiating it",
+  "requirements": "sales call and contract; helpdesk or CRM integration; knowledge base and policies for the agent; ROI model built from your volume during the demo",
+  "limitations": "per-resolution pricing is only one option, offered to some enterprise customers next to default per-conversation billing (only the per-resolution option counts here); no public rate card, quote only; reported platform floor around $30k a year; voice and SMS resolutions billed separately; what counts as a resolution varies by contract and Ada measures it",
+  "trust": "founded 2016 in Toronto; 2023 press release cites 4bn+ automated interactions for brands such as Meta, Verizon, AirAsia, YETI and Square; Wealthsimple case study (Forbes, 2023)",
+  "agent_access": "Demo request form at https://www.ada.cx/pricing (reply within one business day); no public email, phone, API or self-serve sign-up, so a human sales cycle is required.",
+  "sources": [
+    {
+      "url": "https://corepiper.com/blog/ada-ai-review-2026-pricing-worth-it/",
+      "note": "competitor review with price estimates"
+    },
+    {
+      "url": "https://www.ada.cx/pricing",
+      "note": "vendor demo/pricing page: no public prices"
+    },
+    {
+      "url": "https://pluno.ai/blog/ada-pricing",
+      "note": "competitor overview: per conversation default, per resolution for some enterprises"
+    },
+    {
+      "url": "https://yourgpt.ai/blog/comparison/ai-customer-service-pricing",
+      "note": "resolution definition per Ada terms (third party)"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/ada-launches-new-customer-service-ai-agent-powered-by-the-ada-reasoning-engine-to-maximize-automated-resolutions-301994335.html",
+      "note": "Ada press release, named customers"
+    },
+    {
+      "url": "https://www.forbes.com/sites/tomdavenport/2023/09/20/generative-ai-for-customer-service-at-ada-and-wealthsimple/",
+      "note": "Wealthsimple use of Ada"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "estimates"
+  },
+  "implementation": {
+    "setup_cost": "not public, part of the quote",
+    "recurring_fixed_cost": "platform floor about $30k per year; Vendr median about $70k per year",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://corepiper.com/blog/ada-ai-review-2026-pricing-worth-it/",
+        "note": "estimate source"
+      },
+      {
+        "url": "https://www.getmacha.com/blog/enterprise-ai-customer-support-pricing",
+        "note": "estimate source"
+      }
+    ],
+    "requirements": "helpdesk or CRM integration, knowledge content, enterprise contract"
+  },
+  "clarity": {
+    "onboarding": 0,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 2,
+    "steps": "demo form → contact within 1 business day → 30-min expert review → custom demo → ROI business case and rollout plan",
+    "notes": "/pricing redirects to the demo form: no price and no definition of a billable resolution on the site; implementation time and what the buyer must provide are not described; audience is enterprise by industry with no volume threshold",
+    "checked": "2026-12-03",
+    "sales_led": true
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "proof": {
+    "in_business_since": 2016,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Wealthsimple",
+        "url": "https://www.wealthsimple.com"
+      },
+      {
+        "name": "Verizon",
+        "url": "https://www.verizon.com"
+      },
+      {
+        "name": "YETI",
+        "url": "https://www.yeti.com"
+      },
+      {
+        "name": "Square",
+        "url": "https://squareup.com"
+      }
+    ],
+    "track_record": "Wealthsimple case study (Ada site, Forbes 2023); Verizon, YETI and Square named in Ada's Nov 2023 press release; no review count checked (G2 blocks scripts)",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for large B2C support teams that can negotiate per-resolution terms; not for small teams.",
+    "best_when": "you handle tens of thousands of conversations a year and can get the per-resolution option with a tight, auditable resolution definition.",
+    "watch_out": "default billing is per conversation, which charges for non-results; platform floor around $30k a year; vendor decides what counts as resolved.",
+    "compare_to": "Intercom Fin publishes $0.99 per resolution with no negotiation; Zendesk AI agents $1.50-2.00 per resolution on top of seats."
+  },
+  "contact": {
+    "method": "book a demo",
+    "url": "https://www.ada.cx/pricing",
+    "note": "Demo form on /pricing, answer within one business day, ends in an ROI model and rollout plan; the vendor page lists no prices, so per-resolution billing is only confirmed through third-party sources"
+  },
+  "packages": [
+    {
+      "name": "AI agent, per-resolution option",
+      "fixed_price": "platform fee, reported floor about $30k a year (estimate)",
+      "outcome_price": "about $1.00-3.50 per automated resolution (estimate)",
+      "includes": "AI agent across messaging, email and voice; voice and SMS charged separately"
+    }
+  ]
+}

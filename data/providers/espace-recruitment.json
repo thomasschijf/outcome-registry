@@ -1,0 +1,109 @@
+{
+  "id": "espace-recruitment",
+  "name": "eSpace Recruitment",
+  "website": "https://www.espacerecruitment.com",
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "recruiting",
+  "sector": "insurance, finance, law, security, healthcare and management recruitment",
+  "outcome": "a permanent hire placed with the employer",
+  "outcome_unit": "placement (candidate hired)",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Contingency tier (eSpace+ Basic): you only pay when you hire a candidate it found, no upfront fees; the percentage is not published. A retained tier (eSpace+ Pro) takes an upfront deposit and is not counted here.",
+    "estimate": {
+      "text": "typically 15-25% of first-year salary for UK contingency placements (market range, not eSpace's own rate)",
+      "sources": [
+        "https://on3works.com/resources/recruitment-agency-fees-uk",
+        "https://www.masonbedford.co.uk/blog/how-much-does-a-recruitment-agency-charge-uk/"
+      ]
+    }
+  },
+  "done_definition": "a candidate supplied by eSpace is hired by the employer",
+  "measured_by": "employer (hire)",
+  "for_whom": "UK employers hiring permanent staff in insurance, finance, law, security, healthcare or management roles who want to pay only on a hire; no stated size or volume limit",
+  "not_for": "employers who want a published fixed price; buyers who want the Pro tier (deposit paid up front) while keeping no-hire-no-pay",
+  "requirements": "book a consultation or send an enquiry, brief the role; the employer interviews and hires",
+  "limitations": "fee percentage and any replacement guarantee for the contingency tier are not published (a 6-month replacement is listed only for the Pro tier); UK (London) only as far as the site shows; small agency with a thin review base (14 Trustpilot reviews)",
+  "trust": "Trustpilot 4.5 from 14 reviews; London office",
+  "agent_access": "Contact form at https://www.espacerecruitment.com/contact-us (name, email, message) or phone 0333 015 1591; an agent can submit a role brief and ask for the Basic (contingency) tier, fee percentage is agreed by a human.",
+  "sources": [
+    {
+      "url": "https://www.espacerecruitment.com/contingency",
+      "note": "vendor page: Basic tier pay only on hire, no upfront fees; Pro tier deposit and 6-month replacement"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/espacerecruitment.com",
+      "note": "Trustpilot rating"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 14,
+        "url": "https://www.trustpilot.com/review/espacerecruitment.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot 4.5 from 14 reviews (Bowmark read of the Trustpilot page, 2026-12-03); no named clients found; founding year not stated on site.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for UK insurance and finance employers that want no-hire-no-pay, once the fee percentage and guarantee are agreed in writing.",
+    "best_when": "you hire occasionally in insurance, finance or management and have no in-house recruiter",
+    "watch_out": "fee percentage and replacement terms are not public for the contingency tier; review base is small and old; the retained Pro tier does take a deposit",
+    "compare_to": "other UK contingency agencies at 15-25% of salary, or fixed-fee and AI recruiters",
+    "sources": [
+      {
+        "url": "https://www.espacerecruitment.com/contingency",
+        "note": "tiers and terms"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form or phone",
+    "url": "https://www.espacerecruitment.com/contact-us",
+    "note": "phone 0333 015 1591; ask for eSpace+ Basic (pay only on hire)"
+  },
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0 for the contingency tier",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.espacerecruitment.com/contingency",
+        "note": "no upfront fee commitment on Basic"
+      }
+    ],
+    "requirements": "brief the role"
+  },
+  "packages": [
+    {
+      "name": "eSpace+ Basic (contingency)",
+      "fixed_price": "0",
+      "outcome_price": "percentage of salary on hire, not published",
+      "includes": "multi-board advertising, access to a candidate pool, basic analytics, onboarding support"
+    }
+  ],
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "book consultation → brief role → candidates advertised and screened → interview → hire → fee invoiced",
+    "notes": "fee percentage and guarantee for the contingency tier are missing; two tiers with different terms",
+    "checked": "2026-12-03"
+  }
+}

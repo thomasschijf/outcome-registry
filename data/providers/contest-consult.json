@@ -1,0 +1,109 @@
+{
+  "id": "contest-consult",
+  "name": "Contest Consult GmbH",
+  "website": "https://contest-consult.de",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "category": "cost-reduction",
+  "sector": "indirect cost reduction (packaging, parcel, insurance, energy, telecom, waste, cleaning, fleet, C-parts) for industry, trade, public bodies and hospitals",
+  "outcome": "lower indirect costs, agreed with the client and implementable",
+  "outcome_unit": "agreed and implemented saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Success fee of half of the savings, for the first year only. No savings, no fee. No supplier commissions accepted."
+  },
+  "done_definition": "a cost saving worked out with the client, agreed and implementable; the fee is due only for such a saving",
+  "measured_by": "savings agreed with the client in the results report (measurement method not described)",
+  "for_whom": "German mid-sized companies in industry, trade and services, public bodies, hospitals and care homes with enough indirect spend that savings reach five to six figures a year (the site gives no size threshold)",
+  "not_for": "companies outside Germany; very small companies with little indirect spend; buyers who want to keep the saving beyond year one without sharing later",
+  "requirements": "kick-off meeting, access to cost and contract data of the cost areas under review, joint implementation of the approved proposals",
+  "limitations": "fee is 50% of savings, which is high against typical 25-35% shares; only year one is stated, later years are not described; measurement of savings and contract term not published; works through a partner model, so the consultant varies; no AI in the delivery",
+  "trust": "brand active since 1996 by its own account; no independent review platform found; named clients with own websites",
+  "agent_access": "No web form found: contact by email (buero@contest-consult.de as shown on the homepage) or phone 06471 / 5097-335; an agent can email an enquiry, but a kick-off meeting with a human is needed.",
+  "sources": [
+    {
+      "url": "https://contest-consult.de/?page_id=48",
+      "note": "fee wording, process, cost areas, client logos"
+    },
+    {
+      "url": "https://contest-consult.de/?page_id=50",
+      "note": "hospital offer, same fee, process"
+    },
+    {
+      "url": "https://contest-consult.de/",
+      "note": "testimonials and reference logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1996,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Rottendorf Pharma GmbH",
+        "url": "https://www.rottendorf.com"
+      },
+      {
+        "name": "Klingspor Management GmbH & Co. KG",
+        "url": "https://www.klingspor.de"
+      },
+      {
+        "name": "Thüringen-Kliniken Georgius Agricola GmbH",
+        "url": "https://www.thueringen-kliniken.de"
+      }
+    ],
+    "track_record": "Seven named testimonials and a logo wall (AOK, Rottendorf, Klingspor, Thüringen-Kliniken and others) on the vendor site; claims EUR 100M+ saved (self-reported). Register data conflict on company age (GmbH registered 2021 in one source), so 1996 is the brand claim.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for a German mid-sized company with unreviewed indirect costs: no risk, but half of year-one savings is a high share.",
+    "best_when": "you have never tendered packaging, parcel, insurance, energy or waste contracts and have no purchasing staff to do it",
+    "watch_out": "fee share is high; savings are agreed in advance and measured by an undisclosed method; testimonials are only on the vendor site",
+    "compare_to": "an in-house tender or a 25-35% share consultancy may keep more of the saving",
+    "sources": [
+      {
+        "url": "https://contest-consult.de/?page_id=48",
+        "note": "fee wording"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Cost optimisation",
+      "fixed_price": "none",
+      "outcome_price": "50% of the agreed savings, first year only",
+      "includes": "analysis, savings potential, approved proposals, results report, joint implementation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://contest-consult.de/?page_id=48"
+    ],
+    "requirements": "kick-off meeting and cost data"
+  },
+  "contact": {
+    "method": "email, phone or contact page",
+    "url": "https://contest-consult.de/?page_id=54",
+    "note": "email buero@contest-consult.de, phone 06471 5097-335, Mon-Fri 9-17; the agent needs company type, size and indirect cost categories"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "kick-off meeting with project plan → cost analysis → savings potential → approved solutions → results report → joint implementation",
+    "notes": "fee and steps are clear; no case figures, no size threshold, no review platform; dated look",
+    "checked": "2026-12-03"
+  }
+}

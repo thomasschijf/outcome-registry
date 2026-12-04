@@ -1,0 +1,104 @@
+{
+  "id": "help-scout-ai-answers",
+  "name": "Help Scout Envoy (AI agent Scout)",
+  "website": "https://www.helpscout.com",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support",
+  "outcome": "Help Scout's built-in AI agent Scout answers and closes customer conversations without a human",
+  "outcome_unit": "resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "$0.75 per resolution, billed monthly, prepaid discounts available; first 3 months of unlimited resolutions free; requires a Help Scout plan (Free, or Standard $25, Plus $45, Pro $75, minimum 10 users per user per month billed annually)"
+  },
+  "done_definition": "one conversation resolved by Scout without human help: the customer gets an AI reply and does not escalate, search the knowledge base, ask more questions or say it needs more help; billed once per conversation even if Scout answers several questions",
+  "measured_by": "vendor, by customer behaviour after the AI reply (\"I still need help\" or a natural-language request makes it free)",
+  "for_whom": "small and mid-sized support teams (roughly 1 to 50 agents) already on Help Scout with a Docs knowledge base, handling email and chat in English",
+  "not_for": "teams not on Help Scout; enterprises needing deep workflow customisation, voice support or advanced reporting",
+  "requirements": "Help Scout account (Free plan or paid), knowledge base content in Help Scout Docs or other sources Scout can read",
+  "limitations": "only works inside Help Scout; seat fees for the helpdesk come on top; a monthly spending cap disables the AI agent for the rest of the cycle once reached; vendor decides what counts as resolved; G2 reviewers rate its AI text generation and live chat below Intercom's",
+  "trust": "Help Scout founded 2011 in Boston; G2 4.4/5 from about 443 reviews and Capterra 4.6/5 from 226 reviews",
+  "agent_access": "Self-serve 15-day trial and sign-up at https://www.helpscout.com/pricing/; Pro plan via demo. No API to buy the AI add-on without a Help Scout account.",
+  "sources": [
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://www.helpscout.com/pricing/",
+      "note": "vendor pricing and Envoy resolution definition"
+    },
+    {
+      "url": "https://www.g2.com/sellers/help-scout",
+      "note": "G2 seller page"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/help-scout-review",
+      "note": "Macha review with Capterra and G2 counts"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "start free plan → add knowledge sources → test responses → choose channels → pay $0.75 per AI resolution with a monthly cap",
+    "notes": "product renamed Envoy (agent Scout), the old AI Answers page is 404; resolution is clearly defined; value rests on a 73% average and an ROI calculator, few named cases; audience is any small team",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "packages": [
+    {
+      "name": "Envoy (AI agent add-on)",
+      "fixed_price": "none for Envoy itself; Help Scout plan from $0 (Free) to $75 per user per month",
+      "outcome_price": "$0.75 per resolution",
+      "includes": "Scout AI agent on email and chat, monthly spending cap with alerts, 3 months of free unlimited resolutions at sign-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "Help Scout seats: Free (up to 5 users) or $25, $45 or $75 per user per month billed annually",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.helpscout.com/pricing/",
+        "note": "vendor pricing page"
+      }
+    ],
+    "requirements": "Help Scout inbox and Docs knowledge base"
+  },
+  "contact": {
+    "method": "sign-up (self-serve trial); Pro plan via sales",
+    "url": "https://www.helpscout.com/pricing/",
+    "note": "15-day trial on Standard and Plus, no credit card"
+  },
+  "proof": {
+    "in_business_since": 2011,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.4,
+        "count": 443,
+        "url": "https://www.g2.com/sellers/help-scout"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Established helpdesk vendor; G2 figures from search snippets of the G2 seller page (Dec 2026); Capterra via Macha review (June 2026). Reviews cover Help Scout overall, not only Envoy.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Cheapest per-resolution AI agent among the big helpdesks; worth it if you already use Help Scout.",
+    "best_when": "you are on Help Scout with a good Docs site and many repetitive email or chat questions.",
+    "watch_out": "resolution is judged by customer silence and vendor rules; set a spending cap; seats are still paid per user.",
+    "compare_to": "Intercom Fin ($0.99 per resolution) and HubSpot Customer Agent ($0.50) are similar but tied to their own helpdesks."
+  }
+}

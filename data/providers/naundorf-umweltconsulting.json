@@ -1,0 +1,104 @@
+{
+  "category": "cost-reduction",
+  "sector": "waste and disposal cost reduction for manufacturers",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Partly: email address (info@nuc.eu); the agent supplies company, site, waste streams and yearly disposal cost; no form or API.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "naundorf-umweltconsulting",
+  "name": "Naundorf Umweltconsulting (NUC)",
+  "website": "https://www.nuc.eu",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "outcome": "lower waste disposal costs and extra scrap revenue at manufacturing sites",
+  "outcome_unit": "realised waste-cost saving",
+  "price": {
+    "public": true,
+    "text": "Purely success-based: NUC takes an agreed percentage of the savings actually realised, for a term fixed in advance. No fixed fees, nothing is owed if no measurable saving results, if the client rejects a measure, or if the waste stream disappears. The percentage and term are not published."
+  },
+  "done_definition": "measurable reduction in waste costs (or added scrap revenue) shown on the client's invoices after implementation",
+  "measured_by": "savings against the client's previous costs",
+  "for_whom": "German manufacturers (automotive, machinery, metals, plastics, paper, chemicals, building materials, food) with enough waste volume that disposal is a real cost line; no minimum stated",
+  "not_for": "offices, retailers or sites with little waste; buyers outside Germany",
+  "requirements": "waste contracts, invoices and access to site waste flows; low staff effort per the vendor",
+  "limitations": "percentage and term of the savings share not published, ask in writing; baseline for the saving is agreed per case; Germany only; no independent review platform found",
+  "trust": "Osnabrück; claims 35+ specialists, 25+ years, 500+ manufacturers; 15 named client references",
+  "sources": [
+    {
+      "url": "https://www.nuc.eu/abfall-und-abwassermanagement/erfolgsabhaengige-kostensenkung/",
+      "note": "success-based model and client references"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "LANXESS",
+        "url": "https://www.lanxess.com"
+      },
+      {
+        "name": "Klingspor",
+        "url": "https://www.klingspor.de"
+      },
+      {
+        "name": "MAN Truck & Bus",
+        "url": "https://www.man.eu"
+      }
+    ],
+    "track_record": "Self-reported: MAN gained over EUR 1m extra scrap revenue in a year across four sites; Klingspor expanded after a success-based start (https://www.nuc.eu/abfall-und-abwassermanagement/erfolgsabhaengige-kostensenkung/). The vendor claims 500+ client companies and 25+ years of experience.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for German manufacturers with sizeable waste costs and no staff time to renegotiate and optimise disposal.",
+    "best_when": "several waste streams and contracts that have not been benchmarked for years.",
+    "watch_out": "the savings share and its duration decide the real cost; check how the baseline is set.",
+    "compare_to": "Own waste manager or a fixed-fee audit costs money whatever the result; US gainshare firms do not serve Germany.",
+    "sources": [
+      {
+        "url": "https://www.nuc.eu/abfall-und-abwassermanagement/erfolgsabhaengige-kostensenkung/",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Success-based waste cost reduction",
+      "fixed_price": "EUR 0",
+      "outcome_price": "agreed percentage of realised savings for a fixed term (not published)",
+      "includes": "analysis, proposals, implementation support, hauler negotiation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.nuc.eu/abfall-und-abwassermanagement/erfolgsabhaengige-kostensenkung/",
+        "note": "no fixed fees, client veto"
+      }
+    ],
+    "requirements": "waste data and contracts"
+  },
+  "contact": {
+    "method": "email or phone",
+    "url": "https://www.nuc.eu/abfall-und-abwassermanagement/erfolgsabhaengige-kostensenkung/",
+    "note": "info@nuc.eu or jens.buengel@nuc.eu, +49 541 93701 0"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "analysis of waste flows → proposals the client may veto → implementation → agreed share of realised savings for a fixed term",
+    "notes": "percentage and term missing; strong reference list",
+    "checked": "2026-12-03"
+  }
+}

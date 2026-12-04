@@ -1,0 +1,130 @@
+{
+  "id": "intercom-fin",
+  "name": "Fin (formerly Intercom; part of Salesforce since Sep 2026)",
+  "website": "https://fin.ai",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support",
+  "outcome": "AI agent resolves customer conversations across chat, email and voice",
+  "outcome_unit": "resolved conversation (also handoffs, disqualifications; lead qualification separately)",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "$0.99 per outcome (chat/email), $1.99 per voice outcome; $49/month minimum incl. 50 outcomes on non-Intercom helpdesks; with Intercom helpdesk at least one $19 seat",
+    "note": "$9.99 per qualified lead is no longer on fin.ai/pricing (checked 2026-12-03); startups under $10M raised and 15 staff or fewer can get up to 96% off plus a free year (Early Stage Program)"
+  },
+  "done_definition": "customer confirms the issue is resolved, or asks nothing more after Fin answers, or Fin completes a workflow (handoffs included); charged once per conversation; reopened conversations refunded",
+  "measured_by": "vendor (assumed resolution after silence)",
+  "for_whom": "companies with steady support volume on Intercom, Zendesk or Salesforce, from SMB to enterprise",
+  "not_for": "under ~50 conversations a month; teams that need confirmed (not assumed) resolutions on their bill",
+  "requirements": "help center content, helpdesk integration",
+  "limitations": "silence counts as resolved; customers have disputed this on the Intercom forum; startup discount aside, Intercom helpdesk needs at least one $19 seat",
+  "trust": "public price list; 30,000+ companies and 76% average resolution (self-reported, Salesforce Sep 2026); G2 4.5 from ~4,000 reviews",
+  "agent_access": "partly: self-serve trial sign-up on fin.ai, but setup (helpdesk connection, content) needs a person; no public API to order outcomes as a service",
+  "sources": [
+    {
+      "url": "https://www.intercom.com/pricing",
+      "note": "vendor pricing"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://modem.dev/guides/why-is-intercoms-fin-ai-so-expensive-per-resolution",
+      "note": "critique of assumed resolutions"
+    },
+    {
+      "url": "https://fin.ai/pricing",
+      "note": "vendor pricing page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2011,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.5,
+        "count": 3998,
+        "url": "https://www.g2.com/products/fin/reviews"
+      },
+      {
+        "platform": "Gartner Peer Insights",
+        "rating": 4.5,
+        "count": 19,
+        "url": "https://aissist.io/insights/intercom-fin-review"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Anthropic",
+        "url": "https://www.anthropic.com"
+      },
+      {
+        "name": "Glean",
+        "url": "https://www.glean.com"
+      },
+      {
+        "name": "Neo Financial",
+        "url": "https://www.neofinancial.com"
+      },
+      {
+        "name": "Salesforce (owner since Sep 2026)",
+        "url": "https://www.salesforce.com"
+      }
+    ],
+    "track_record": "Self-reported 76% average resolution rate across 30,000+ companies (Salesforce press release, https://www.hpcwire.com/bigdatawire/this-just-in/salesforce-completes-acquisition-of-fin/); Anthropic reports about 560,000 resolutions a month at ~79% (https://fin.ai/pricing). Independent tests put resolution at 38-72% (https://aissist.io/insights/intercom-fin-review).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for support teams with steady volume of repetitive questions and a good help centre: $0.99 per outcome is far below the roughly $8-20 a human-handled ticket costs, provided the outcomes counted are real.",
+    "best_when": "hundreds or more conversations a month, mostly FAQ-type or procedural, and you can audit which 'outcomes' were real resolutions.",
+    "watch_out": "Fin counts an outcome when the customer stops asking after Fin answers, so silent, unhappy customers are still billed; procedures and handoffs also count as outcomes; $49/month minimum on non-Intercom helpdesks; Intercom helpdesk needs at least one $19 seat; G2 complaints: missing features, wrong or repetitive answers on complex requests, cost; ownership changed to Salesforce in Sep 2026, so terms may change.",
+    "compare_to": "A human-handled ticket costs about $8-20 blended, Gartner median $13.50 per agent-assisted contact; vendor benchmarks put an AI-handled interaction at about $0.50 versus $6 for a human one (Freshworks/Salesforce figures cited by the same source).",
+    "sources": [
+      {
+        "url": "https://fin.ai/pricing",
+        "note": "$0.99 per outcome, $1.99 voice, $49/mo min incl. 50 outcomes, outcome definition, refunds on reopen"
+      },
+      {
+        "url": "https://stealthagents.com/research/customer-support-cost-per-ticket-benchmarks-2026",
+        "note": "$8-20 per human ticket, Gartner $13.50"
+      },
+      {
+        "url": "https://www.hpcwire.com/bigdatawire/this-just-in/salesforce-completes-acquisition-of-fin/",
+        "note": "Salesforce closed acquisition 10 Sep 2026; 30,000+ companies, 76%"
+      },
+      {
+        "url": "https://aissist.io/insights/intercom-fin-review",
+        "note": "independent resolution tests 38-72%"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Intercom_(company)",
+        "note": "Intercom founded 2011; Fin launched 2023"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "14-day trial, no card → connect existing helpdesk (Zendesk, Salesforce, Freshdesk) or Intercom → train and test → deploy in hours → $0.99 per outcome, spending limits",
+    "notes": "clear outcome definition and refunds on reopened conversations; audience is every support team of every size, not narrowed",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "contact": {
+    "method": "self-serve sign-up (14-day free trial, no card) or sales demo",
+    "url": "https://fin.ai/pricing",
+    "note": "agent needs a helpdesk (Intercom, Zendesk, Salesforce, Freshdesk) and help-center content; no setup or integration fees"
+  }
+}

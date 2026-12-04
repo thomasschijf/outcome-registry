@@ -1,0 +1,106 @@
+{
+  "id": "advofin",
+  "name": "AdvoFin Prozessfinanzierung",
+  "website": "https://www.advofin.at",
+  "country": "AT",
+  "category": "legal-services",
+  "serves": [
+    "AT",
+    "DE",
+    "NL",
+    "MT",
+    "SE"
+  ],
+  "sector": "litigation funding for consumer claims",
+  "outcome": "a funded lawsuit or collective action for your claim, paid out as a share of what is recovered",
+  "outcome_unit": "recovered claim amount",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Success fee of 19% to 37% of the proceeds, depending on the case (37% for the online casino collective proceeding); AdvoFin carries the funded costs and nothing is owed if the case is lost"
+  },
+  "done_definition": "money recovered for the client through judgment or settlement",
+  "measured_by": "court outcome or settlement",
+  "for_whom": "individuals with a sizeable claim against a business, such as online casino losses, loan processing fees or similar mass claims, in Austria, Germany, the Netherlands, Malta or Sweden; the site does not name companies as a target group",
+  "not_for": "small claims, claims with weak prospects (the case review is free but AdvoFin picks cases it expects to win), and businesses looking for commercial litigation funding",
+  "requirements": "free non-binding case review, then assignment of the claim or funding agreement and cooperation with the partner lawyers",
+  "limitations": "fee is a percentage that varies per case and is high for collective actions (37%); minimum claim value not stated on the page; claimant-side cases only and AdvoFin chooses which cases to fund; unknown, enrich: terms for court costs awarded against the client; no current group action is aimed at the Netherlands, so a Dutch claimant would need individual funding; site is in German and English only",
+  "trust": "founded 2001; describes itself as Austria's largest independent litigation funder; member of ELFA; self-reported 90,000 clients and EUR 380 million recovered; Trustpilot 4.8 from 1,019 reviews",
+  "agent_access": "Agent can submit the individual-funding enquiry form at https://www.advofin.at/finanzierung/ or a group-action registration form, or email office@advofin.at; supply claim type, amount, documents. Site is German and English only.",
+  "sources": [
+    {
+      "url": "https://www.advofin.at/",
+      "note": "vendor page: fee range, no upfront costs, no fee on loss, countries, founding year"
+    },
+    {
+      "url": "https://de.trustpilot.com/review/advofin.at",
+      "note": "Trustpilot 4.8, 1,019 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2001,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.8,
+        "count": 1020,
+        "url": "https://de.trustpilot.com/review/advofin.at"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported: 90,000 clients, EUR 380 million recovered, 26 collective actions (https://www.advofin.at/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for a consumer with a large, winnable claim and no wish to carry court costs; the cut is steep, so not worth it when a cheaper route (legal expenses insurance, a lawyer on a capped fee) exists.",
+    "best_when": "the claim is large enough to interest a funder and falls in a mass-claim category AdvoFin already runs.",
+    "watch_out": "19-37% of proceeds, uncapped by the amount; AdvoFin decides which cases it takes; check what happens with costs awarded against you.",
+    "compare_to": "Paying a lawyer by the hour plus court fees, or legal expenses insurance if you have it.",
+    "sources": [
+      {
+        "url": "https://www.advofin.at/",
+        "note": "fee range and no-loss terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "free case review → funding agreement → AdvoFin and partner lawyers litigate at AdvoFin's cost → fee share taken from proceeds",
+    "notes": "fee given only as a 19-37% range; minimum claim value and cost-order terms are not on the page; companies are not mentioned as a target group",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "contact form, email, phone, WhatsApp",
+    "url": "https://www.advofin.at/finanzierung/",
+    "note": "free non-binding review, reply within 48 hours; office@advofin.at, +43 1 262221-0, WhatsApp +43 664 2805730; group actions have their own registration form at https://www.advofin.at/projekte-prozessfinanzierung/"
+  },
+  "packages": [
+    {
+      "name": "Funded claim",
+      "fixed_price": "0",
+      "outcome_price": "19-37% of proceeds, depending on the case",
+      "includes": "AdvoFin pays the procedural costs; no repayment if the case is lost; source: https://www.advofin.at/"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.advofin.at/",
+        "note": "no upfront costs for the client"
+      }
+    ],
+    "requirements": "claim documents and a funding agreement"
+  }
+}

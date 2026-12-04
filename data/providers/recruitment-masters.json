@@ -1,0 +1,125 @@
+{
+  "id": "recruitment-masters",
+  "name": "Recruitment Masters",
+  "website": "https://recruitment-masters.nl",
+  "country": "NL",
+  "serves": [
+    "NL",
+    "BE"
+  ],
+  "category": "recruiting",
+  "sector": "sales and commercial recruitment",
+  "outcome": "placed sales and commercial hire",
+  "outcome_unit": "successful placement",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "20% of gross annual salary (monthly gross x 12 plus 8% holiday pay; bonus and commission excluded), payable only on a successful placement; no upfront fee. Optional deals with upfront money per vacancy (19% with EUR 1,750 or 18% with EUR 3,500, credited against the fee) exist only by written agreement; they are not the standard offer.",
+    "sources": [
+      {
+        "url": "https://recruitment-masters.nl/prijzen/",
+        "note": "fee terms"
+      }
+    ]
+  },
+  "done_definition": "candidate placed and hired by the client",
+  "measured_by": "client hiring decision",
+  "for_whom": "Dutch and Belgian companies, often software, logistics and industrial scale-ups, hiring sales roles from SDR to commercial director; 10+ hires get a custom proposal",
+  "not_for": "non-sales roles; companies outside the Netherlands and Belgium",
+  "requirements": "30-minute intro call, then an intake on role, company, target customers, terms and timeline",
+  "limitations": "NL and BE only; invoicing moment and replacement guarantee terms are agreed before the start and not published on the pricing page; the upfront-payment variants are a fixed fee if no placement follows (not clear on site)",
+  "trust": "small agency (Oudkarspel, NL); named client cases on its own site",
+  "agent_access": "No API. An agent can book the 30-minute Teams call via Calendly (https://calendly.com/recruitment-masters/30min) or use the contact page /contact/; needs company, vacancy and contact details.",
+  "sources": [
+    {
+      "url": "https://recruitment-masters.nl",
+      "note": "20% no cure no pay, client cases"
+    },
+    {
+      "url": "https://recruitment-masters.nl/prijzen/",
+      "note": "fee terms"
+    },
+    {
+      "url": "https://recruitment-masters.nl/contact",
+      "note": "contact"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Trimble",
+        "url": "https://www.trimble.com"
+      },
+      {
+        "name": "Gen25",
+        "url": "https://www.gen25.com"
+      },
+      {
+        "name": "IMS Euro",
+        "url": "https://www.imseuro.eu"
+      }
+    ],
+    "track_record": "Own client case pages: Trimble (multi-year, several placements), IMS Euro (3 placements), Segway (10 hires, no link to client site); Gen25 listed as client. All self-reported on the vendor site.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for NL/BE sales hiring: a plain 20% with no upfront fee.",
+    "best_when": "you need several sales hires in NL or BE and want to pay only on placement",
+    "watch_out": "salary basis, invoicing moment and guarantee are set in writing per deal, so get them first; the 18-19% options require upfront money",
+    "compare_to": "Most Dutch recruiters charge 20-25% on success; this is in line.",
+    "sources": [
+      {
+        "url": "https://recruitment-masters.nl/prijzen/",
+        "note": "fee terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "book 30-minute call → intake → sourcing and interviews → shortlist → client interviews and hires → placement fee",
+    "notes": "guarantee terms not stated on pricing page",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://calendly.com/recruitment-masters/30min",
+    "note": "30-minute Teams intro call, or email/phone"
+  },
+  "packages": [
+    {
+      "name": "No cure, no pay",
+      "fixed_price": "EUR 0",
+      "outcome_price": "20% of annual gross salary",
+      "includes": "search, headhunting, job promotion, dedicated contact"
+    },
+    {
+      "name": "Upfront variants",
+      "fixed_price": "EUR 1,750 or 3,500 per vacancy (by written agreement)",
+      "outcome_price": "19% or 18%, upfront credited",
+      "includes": "same service"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://recruitment-masters.nl/prijzen/",
+        "note": "no upfront fee on standard option"
+      }
+    ],
+    "requirements": "intake call"
+  }
+}

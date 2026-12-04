@@ -1,0 +1,118 @@
+{
+  "id": "onetimerecruit",
+  "name": "One Time Recruit",
+  "website": "https://www.onetimerecruit.nl",
+  "country": "NL",
+  "serves": [
+    "NL"
+  ],
+  "category": "recruiting",
+  "sector": "recruitment and executive search",
+  "outcome": "a placed permanent hire",
+  "outcome_unit": "placement (candidate starts)",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Fixed fee agreed at intake, paid only when the hire starts; no percentage of salary; six-month replacement guarantee.",
+    "estimate": {
+      "text": "Fixed fee agreed at intake, not a percentage of salary; amount not published",
+      "sources": [
+        "https://www.onetimerecruit.nl/nl/no-cure-no-pay/"
+      ]
+    }
+  },
+  "done_definition": "the new employee actually starts",
+  "measured_by": "employer (start of employment)",
+  "for_whom": "Dutch (and German-speaking) SMEs and mid-size firms hiring technical, finance, office or leadership roles, for example high-tech, accountancy and construction; one-off searches rather than ongoing volume hiring",
+  "not_for": "buyers who want a published price list or AI-driven sourcing; the site does not mention AI",
+  "requirements": "intake call to agree the profile and the fixed fee",
+  "limitations": "fixed fee not public, so no price comparison before the intake; no ratings or independent reviews on the site; six-month replacement guarantee is the only protection stated; AI use not mentioned (people-led)",
+  "trust": "part of One Group; clients named on its references page",
+  "agent_access": "Yes: email info@onetimerecruit.nl or contact page; the agent supplies the vacancy, salary range and location.",
+  "sources": [
+    {
+      "url": "https://www.onetimerecruit.nl/nl/no-cure-no-pay/",
+      "note": "no cure no pay terms, 6-month guarantee"
+    },
+    {
+      "url": "https://www.onetimerecruit.nl/nl/referenties/",
+      "note": "named placements"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Arvoo",
+        "url": "https://www.arvoo.com"
+      },
+      {
+        "name": "BGH Accountants",
+        "url": "https://www.bghaccountants.nl"
+      },
+      {
+        "name": "Thales",
+        "url": "https://www.thalesgroup.com"
+      },
+      {
+        "name": "Nsecure",
+        "url": "https://www.nsecure.nl"
+      }
+    ],
+    "track_record": "References page lists named placements (technical director at Arvoo placed in 3 weeks, managing partner search at BGH, senior role at Thales); no independent reviews found. Site first captured by the Wayback Machine April 2025. Clients are named only on the vendor's references page (https://www.onetimerecruit.nl/nl/referenties/); no independent review found.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Plausible for a one-off senior or specialist hire where you want to pay only when the person starts and know the fee upfront.",
+    "best_when": "you hire a few roles a year and prefer a known flat fee over 20-25% of salary.",
+    "watch_out": "fee amount is only given after intake; proof rests on the vendor's own references page; the site shows no independent ratings.",
+    "compare_to": "Typical Dutch no cure no pay agencies charge 18-25% of gross annual salary (https://www.renforza.nl/blog/wat-kost-een-recruitmentbureau).",
+    "sources": [
+      {
+        "url": "https://www.onetimerecruit.nl/nl/no-cure-no-pay/",
+        "note": "terms"
+      }
+    ]
+  },
+  "contact": {
+    "method": "email, phone or contact page",
+    "url": "https://www.onetimerecruit.nl/nl/contact/",
+    "note": "info@onetimerecruit.nl, +31 6 17226186"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay placement",
+      "fixed_price": "none upfront",
+      "outcome_price": "flat fee agreed at intake, due when the hire starts",
+      "includes": "search, selection, six-month replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.onetimerecruit.nl/nl/no-cure-no-pay/",
+        "note": "no charge without a placement"
+      }
+    ],
+    "requirements": "intake call"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "intake call → fixed fee agreed → search and selection → pay when the hire starts",
+    "notes": "no price amount, no ratings, no founding year on the site",
+    "checked": "2026-12-03"
+  }
+}

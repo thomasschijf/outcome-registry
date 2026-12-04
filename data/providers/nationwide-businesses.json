@@ -1,0 +1,99 @@
+{
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "deals-and-financing",
+  "sector": "business sales (M&A brokerage for small businesses)",
+  "outcome": "sale of the seller's business to a buyer",
+  "outcome_unit": "completed sale",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "done_definition": "sale completes and the commission is paid from the sale price",
+  "measured_by": "completion of the sale",
+  "not_for": "owners who want a fixed-price valuation only, or very large (mid-market M&A) deals",
+  "agent_access": "Yes: public free-valuation application form; the agent supplies brief business details (sector, turnover, location) and owner contact.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "nationwide-businesses",
+  "name": "Nationwide Businesses",
+  "website": "https://www.nationwidebusinesses.co.uk",
+  "price": {
+    "public": true,
+    "text": "No advertising or upfront fees; a commission on the sale price is paid only if the business sells. The rate is not published (site claims it is up to 25% lower than competitors)."
+  },
+  "for_whom": "UK owners of small and medium businesses who want a broker that is paid only on completion and who are happy to let several agents work in parallel (multi-agency contract, no exit penalty)",
+  "requirements": "free valuation application form, then business details so it can be advertised to its buyer database",
+  "limitations": "commission rate and contract length not published; business size range and sectors not stated; the reviews on Trustpilot were seen in older snapshots (1,000+ days old)",
+  "trust": "claims trading since 1959 and 100,000+ registered buyers; Trustpilot 4.8 from 54 reviews",
+  "sources": [
+    {
+      "url": "https://www.nationwidebusinesses.co.uk/selling/",
+      "note": "no sale no fee, no advertising fee, multi-agency, since 1959"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.nationwidebusinesses.co.uk",
+      "note": "reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": 1959,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.8,
+        "count": 54,
+        "url": "https://www.trustpilot.com/review/www.nationwidebusinesses.co.uk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Claims appointments within about three weeks and offers within six (self-reported).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a free valuation for small UK sellers: nothing is paid unless the business sells and you can use other agents too.",
+    "best_when": "you want maximum exposure without paying for advertising up front",
+    "watch_out": "get the commission rate in writing; multi-agency means you may owe more than one fee if a different agent finds the buyer",
+    "compare_to": "brokers charging a 650-6,000 GBP upfront fee shift risk to the seller",
+    "sources": [
+      {
+        "url": "https://www.nationwidebusinesses.co.uk/selling/",
+        "note": "terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No sale, no fee",
+      "fixed_price": "GBP 0",
+      "outcome_price": "commission on sale price (rate not published)",
+      "includes": "free valuation, advertising to registered buyers, negotiation support"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.nationwidebusinesses.co.uk/selling/"
+    ],
+    "requirements": "valuation application and business information"
+  },
+  "contact": {
+    "method": "online valuation application form",
+    "url": "https://www.nationwidebusinesses.co.uk/selling/",
+    "note": "Book Your Free Valuation leads to an application page; also /contact/index.asp"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 0,
+    "value": 1,
+    "steps": "book free valuation → business advertised to registered buyers → viewings and offers → commission on completion",
+    "notes": "no rate, no sector or size range",
+    "checked": "2026-12-03"
+  }
+}

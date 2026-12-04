@@ -1,0 +1,158 @@
+{
+  "id": "deepstrike",
+  "name": "DeepStrike",
+  "website": "https://deepstrike.io",
+  "country": "US",
+  "category": "engineering-and-it",
+  "serves": [
+    "GLOBAL"
+  ],
+  "sector": "penetration testing / application security",
+  "outcome": "penetration test of a web app, API, cloud or network that surfaces confirmed, validated vulnerabilities",
+  "outcome_unit": "pentest engagement with validated, impactful findings",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "One fixed project price agreed before work starts, no hourly rates; invoiced only after confirmed, impactful, validated findings; if nothing meaningful is found the client owes nothing and still gets the report",
+    "estimate": {
+      "text": "Clutch lists a $5,000+ minimum project size; actual price quoted by sales",
+      "sources": [
+        {
+          "url": "https://deepstrike.io/features/no-findings-no-pay",
+          "note": "no findings, no pay terms"
+        },
+        {
+          "url": "https://clutch.co/profile/deepstrike",
+          "note": "minimum project size and reviews"
+        }
+      ]
+    }
+  },
+  "done_definition": "confirmed and validated findings delivered in the report (the page does not say who decides what counts as meaningful)",
+  "measured_by": "vendor",
+  "for_whom": "SaaS and tech companies, roughly 20-500 staff, that need an annual or continuous pentest for SOC 2, ISO 27001 or customer security reviews and can accept a project of $5,000 or more",
+  "not_for": "buyers who need a compliance attestation guaranteed regardless of findings; very small budgets under $5,000",
+  "requirements": "scoping call, defined targets (apps, APIs, cloud or network), test access and a signed contract",
+  "limitations": "vendor alone judges what counts as a confirmed, impactful, validated finding: no severity threshold or dispute process published; price quoted after a sales call, Clutch lists a $5,000+ minimum project; policy stated on a feature page, not on the pricing page; unknown whether the policy applies to the continuous Premium plan; fixed price applies in full once any validated finding exists, not scaled to findings",
+  "trust": "founded 2016 per a competitor comparison; Clutch 5.0 from 27 reviews; named SaaS clients in testimonials",
+  "agent_access": "Contact form at https://deepstrike.io/contact (or phone +1 585 523 2190); an agent can submit scope (targets: web app, API, cloud, network; compliance driver; timeline) but pricing is quoted only after a human scoping call; no API or self-serve checkout.",
+  "sources": [
+    {
+      "url": "https://deepstrike.io/features/no-findings-no-pay",
+      "note": "pricing model and testimonials"
+    },
+    {
+      "url": "https://deepstrike.io/pricing",
+      "note": "plans, no prices shown"
+    },
+    {
+      "url": "https://clutch.co/profile/deepstrike",
+      "note": "27 reviews, 5.0"
+    },
+    {
+      "url": "https://deepstrike.io/contact",
+      "note": "contact form and phone"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2016,
+    "reviews": [
+      {
+        "platform": "Clutch",
+        "rating": 5,
+        "count": 27,
+        "url": "https://clutch.co/profile/deepstrike"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Carta",
+        "url": "https://carta.com"
+      },
+      {
+        "name": "Klook",
+        "url": "https://www.klook.com"
+      },
+      {
+        "name": "Mural",
+        "url": "https://www.mural.co"
+      },
+      {
+        "name": "Tapcart",
+        "url": "https://www.tapcart.com"
+      },
+      {
+        "name": "Fourthwall",
+        "url": "https://fourthwall.com"
+      },
+      {
+        "name": "Swimply",
+        "url": "https://swimply.com"
+      }
+    ],
+    "track_record": "Clutch 5.0 from 27 reviews (search snippet, not re-fetched; Clutch blocks scripts); Trustpilot has none. Named client testimonials on the vendor page (Carta, Klook, Mural, Tapcart, Fourthwall, Swimply); Klook CTO says 7 years of use. First Wayback capture of deepstrike.io 2023-03-29; founded 2016 per a competitor comparison.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote if you want a manual pentest without paying for an empty result; the open question is who decides that a finding is meaningful.",
+    "best_when": "you expect real findings or want the risk of a clean test to sit with the vendor, and your budget starts around $5,000.",
+    "watch_out": "vendor judges whether findings are meaningful; price is quoted only after a sales call; the policy is stated on a feature page, not on the pricing page.",
+    "compare_to": "a traditional pentest bills for effort and is paid even when nothing is found; per-vulnerability firms such as OSI Security charge per finding.",
+    "sources": [
+      {
+        "url": "https://deepstrike.io/features/no-findings-no-pay",
+        "note": "terms"
+      },
+      {
+        "url": "https://www.picussecurity.com/resource/blog/how-much-does-automated-penetration-testing-cost",
+        "note": "market context on per-finding billing"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "scoping call → fixed project price → test starts within 48 hours → report, retesting and Slack channel → invoice only if validated findings",
+    "notes": "no prices on site; policy only on a feature page; severity threshold undefined",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "contact form or book a call",
+    "url": "https://deepstrike.io/contact",
+    "note": "also the Let's Talk button at https://deepstrike.io/pricing; phone +1 585 523 2190"
+  },
+  "packages": [
+    {
+      "name": "Basic, one-shot pentest",
+      "fixed_price": "quoted by sales",
+      "outcome_price": "invoiced only if validated findings",
+      "includes": "start within 48 hours, dashboard, Slack, Jira integration, 12 months free retesting"
+    },
+    {
+      "name": "Premium, continuous pentest",
+      "fixed_price": "quoted by sales",
+      "outcome_price": "unknown, enrich",
+      "includes": "two pentests per year, testing of new features, weekly scans, attack surface management; whether the no-findings-no-pay policy applies is unknown, enrich"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://deepstrike.io/features/no-findings-no-pay",
+        "note": "no hourly rates or surprise invoices"
+      }
+    ],
+    "requirements": "scoping call and signed contract"
+  }
+}

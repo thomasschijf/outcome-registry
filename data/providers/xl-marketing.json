@@ -1,0 +1,126 @@
+{
+  "id": "xl-marketing",
+  "name": "XL Marketing",
+  "website": "https://xlmg.co.uk",
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting (automotive, fleet, telematics and general B2B)",
+  "outcome": "qualified sales meeting booked into the buyer's calendar",
+  "outcome_unit": "booked meeting or qualified opportunity",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "cost per booked meeting or per qualified opportunity, offered next to an hourly retainer; custom quote",
+    "estimate": {
+      "text": "its own blog puts UK appointments at GBP 100-200 for SME campaigns and GBP 250-500 for enterprise C-suite targets (market figures, not XL's price list)",
+      "sources": [
+        "https://xlmg.co.uk/blog/roi-professional-appointment-setting-complete-analysis"
+      ]
+    }
+  },
+  "done_definition": "a prospect matching the agreed criteria (decision authority, budget, timeline, current supplier, need) books a meeting, confirmed by email and reminder call",
+  "measured_by": "vendor against criteria agreed with the buyer",
+  "for_whom": "UK B2B suppliers selling to fleets, dealer groups, telematics buyers, and to SaaS, finance, manufacturing, logistics and energy firms, who want UK-based callers to book meetings with senior roles",
+  "not_for": "buyers outside the UK, or buyers wanting payment only for attended meetings (billing is per booked meeting or opportunity)",
+  "requirements": "ideal customer profile and qualification criteria, calendar access, sales team to take the meetings",
+  "limitations": "per-meeting pricing is one of three options (the hourly retainer does not count here); no published prices; billed per booked, not attended, meeting; UK only; human callers, AI call centre is a separate service; reviews not shown on its own site",
+  "trust": "trading since 2009, Chorley, Lancashire, about 40 staff; Google 4.9 from 17 reviews (third-party snippet); testimonials from Samsara, RRG Group and Pertemps",
+  "agent_access": "Partly: public consultation form at https://xlmg.co.uk/contactus and email info@xlmg.co.uk; an agent can submit company, target roles and meeting criteria, but pricing and scope are agreed with a human.",
+  "packages": [
+    {
+      "name": "Cost per meeting",
+      "fixed_price": "none stated",
+      "outcome_price": "quoted per booked meeting",
+      "includes": "data sourcing and cleansing, scripts, UK outbound calling, follow-ups, calendar booking, confirmation and reminders"
+    },
+    {
+      "name": "Cost per qualified opportunity",
+      "fixed_price": "none stated",
+      "outcome_price": "quoted per qualified opportunity",
+      "includes": "same outreach, billed on qualified opportunities"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "unknown, enrich",
+    "recurring_fixed_cost": "none on per-result options; hourly retainer is a separate option",
+    "is_estimate": true,
+    "sources": [
+      "https://xlmg.co.uk/b2b-appointment-setting"
+    ],
+    "requirements": "criteria agreed upfront; no long-term contract"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://xlmg.co.uk/contactus",
+    "note": "free consultation, callback within one working day; email info@xlmg.co.uk, phone 01772 585111; supply company, ideal customer profile and meeting criteria"
+  },
+  "sources": [
+    {
+      "url": "https://xlmg.co.uk/b2b-appointment-setting",
+      "note": "vendor page: pricing options, criteria, clients, sectors"
+    },
+    {
+      "url": "https://xlmg.co.uk/",
+      "note": "vendor homepage: client testimonials, trading since 2009"
+    },
+    {
+      "url": "https://www.goextrovert.com/blog/best-appointment-setting-companies",
+      "note": "third-party comparison citing Google 4.9 from 17 reviews and about 40 staff"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2009,
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4.9,
+        "count": 17,
+        "url": "https://www.goextrovert.com/blog/best-appointment-setting-companies"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Samsara",
+        "url": "https://www.samsara.com"
+      },
+      {
+        "name": "RRG Group",
+        "url": "https://www.rrg-group.com"
+      },
+      {
+        "name": "Pertemps Driver Training",
+        "url": "https://www.pertempsdrivertraining.co.uk"
+      },
+      {
+        "name": "Pod Point",
+        "url": "https://pod-point.com"
+      }
+    ],
+    "track_record": "Named client logos (RRG Group, Samsara, Pod Point) on the vendor page; Google 4.9 from 17 reviews only via a third-party comparison, not verified on Google Maps.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote for UK automotive, fleet and telematics suppliers; the per-meeting option keeps risk with the agency.",
+    "best_when": "you sell into UK fleets or dealer groups and want callers who know that market.",
+    "watch_out": "insist on the per-meeting option rather than the hourly retainer, and agree in writing how no-shows are handled.",
+    "compare_to": "Frontline Sales Consultancy bills per attended meeting; retainer agencies charge monthly regardless of results."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "free consultation → criteria and target list agreed → UK outbound calling → meetings booked into calendar with notes → confirmation and reminder call",
+    "notes": "no prices or onboarding timeline on the site; FAQ answers not visible; site says no long-term contracts; FAQ answers on cost not visible in fetch",
+    "checked": "2026-12-03"
+  }
+}

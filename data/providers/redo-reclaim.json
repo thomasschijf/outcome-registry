@@ -1,0 +1,131 @@
+{
+  "id": "redo-reclaim",
+  "name": "Reclaim by Redo",
+  "website": "https://redo.com",
+  "country": "US",
+  "serves": [
+    "US",
+    "GLOBAL"
+  ],
+  "category": "revenue-recovery",
+  "sector": "ecommerce payments",
+  "outcome": "chargeback disputes won",
+  "outcome_unit": "won chargeback dispute",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "25% success fee when a dispute is won; no monthly or base fee shown for Reclaim on the pricing page",
+    "sources": [
+      {
+        "url": "https://redo.com/pricing",
+        "note": "Reclaim: 25% success fee when we win"
+      }
+    ]
+  },
+  "done_definition": "chargeback dispute won and funds returned",
+  "measured_by": "payment processor / card network decision",
+  "for_whom": "Shopify, BigCommerce and Salesforce Commerce Cloud merchants who already run or consider Redo and have steady chargebacks; Redo reports 4,100+ brands on the platform",
+  "not_for": "merchants with very few chargebacks; disputes the processor does not allow to be contested",
+  "requirements": "Redo account connected to the store and payment processor; details of the setup flow not verified",
+  "limitations": "chargebacks is one product inside the Redo commerce suite, so the offer is aimed at Redo users; exact exclusions (processor fees, dispute types), contract terms and country coverage unknown, enrich; Shopify app is young (launched 2026 per earlier screening)",
+  "trust": "Redo raised an $81M Series B in June 2026 and a $24M Series A in 2024; 4,100+ brands (per press coverage)",
+  "agent_access": "Self-serve sign-up link for Reclaim (Shopify store required, disputes via Stripe, PayPal or Shopify Payments); an agent needs store and processor access, which a human normally grants. No public API found.",
+  "sources": [
+    {
+      "url": "https://redo.com/pricing",
+      "note": "25% success fee when we win"
+    },
+    {
+      "url": "https://redo.com",
+      "note": "named customers, chargebacks product"
+    },
+    {
+      "url": "https://dealroom.co/news/135708-redo-raises-81m-series-b-at-1-25b-valuation/",
+      "note": "Series B funding"
+    },
+    {
+      "url": "https://www.techbuzznews.com/redo-closes-81-m-series-b/",
+      "note": "Series B coverage"
+    },
+    {
+      "url": "https://redo.com/products/chargebacks",
+      "note": "Reclaim: 25% success fee when won, no contracts, processors, Shopify"
+    },
+    {
+      "url": "https://pulse2.com/redo-raises-81-million-series-b-at-1-25-billion-valuation/",
+      "note": "Series B coverage"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "2020 or earlier: Series A August 2024, Series B June 2026",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Cozy Earth",
+        "url": "https://www.cozyearth.com"
+      },
+      {
+        "name": "Popflex",
+        "url": "https://www.popflexactive.com"
+      },
+      {
+        "name": "Malbon",
+        "url": "https://malbon.com"
+      }
+    ],
+    "track_record": "Funding: $81M Series B (23 June 2026, Smash Capital lead, $1.25B valuation) and $24M Series A (Aug 2024); press reports 4,100+ brands use Redo. Customer logos are for the wider platform, none specific to chargebacks.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for merchants already on Redo; 25% on wins only is in line with other chargeback services.",
+    "best_when": "you use Redo for returns and want chargebacks handled without a separate vendor",
+    "watch_out": "customer proof on the site is for returns and exchanges, not chargebacks; 25% is uncapped",
+    "compare_to": "Chargeflow charges the same 25% on recovered chargebacks.",
+    "sources": [
+      {
+        "url": "https://redo.com/pricing",
+        "note": "25% on wins"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "install Reclaim on Shopify, connect Stripe/PayPal/Shopify Payments -> Redo builds and files evidence per dispute -> 25% fee on won disputes",
+    "notes": "fee on pricing and product page; no definition of a win or exclusions; can be used without other Redo products",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://app.getredo.com/signup?product=chargebacks",
+    "note": "self-serve install for Shopify stores, or demo request at https://redo.com/get-started/demo (reply within one business day)"
+  },
+  "packages": [
+    {
+      "name": "Reclaim (chargebacks)",
+      "fixed_price": "none shown",
+      "outcome_price": "25% of won disputes",
+      "includes": "AI evidence generation, unified chargeback management, automated submission"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none shown",
+    "recurring_fixed_cost": "none shown for Reclaim",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://redo.com/pricing",
+        "note": "no fixed fee listed"
+      }
+    ],
+    "requirements": "Shopify store; disputes via Stripe, PayPal or Shopify Payments"
+  }
+}

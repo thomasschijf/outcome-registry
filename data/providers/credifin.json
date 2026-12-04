@@ -1,0 +1,122 @@
+{
+  "id": "credifin",
+  "name": "Credifin",
+  "website": "https://credifin.nl",
+  "country": "NL",
+  "category": "debt-collection",
+  "sector": "debt collection",
+  "outcome": "unpaid invoices collected amicably from the debtor (domestic Dutch claims)",
+  "outcome_unit": "volledig geïncasseerde vordering",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Amicable collection is no cure no pay with no file or subscription fees: the debtor pays interest and statutory collection costs, the creditor keeps 100% of the principal. Costs fall on the creditor if the creditor withdraws, credits, settles directly or the claim is disputed. 14-day letter EUR 20 excl. VAT; court procedure is a separate paid extra; foreign claims 15% of collected principal plus EUR 50 per file (https://credifin.nl/incassotarieven)"
+  },
+  "done_definition": "the debtor pays the claim in full",
+  "measured_by": "payment received",
+  "for_whom": "Dutch businesses and organisations with undisputed, due unpaid invoices against debtors in the Netherlands; no minimum volume; bulk upload possible through a free API to Exact, AFAS, Twinfield or Odoo",
+  "not_for": "disputed claims and claims that need court action (extra, paid costs); creditors who settle, credit or withdraw midway (then the costs fall on the creditor and no cure no pay lapses)",
+  "requirements": "invoice and debtor details",
+  "limitations": "partial payments go to costs first; costs fall on the creditor after withdrawal, credit note, dispute or declining court; consumer claims min EUR 1,000 with written agreement; AI use not known",
+  "trust": "Credifin Nederland B.V., Amsterdam, since 2005, KvK 34226691, WKI-registered at Justis (nr. 00023); Feedback Company 9.5/10 from 263 reviews",
+  "agent_access": "Yes, partly: self-serve account at https://credifin.nl/ (about two minutes), then upload an invoice via \"Start met incasseren\"; a free API exists for bulk submission from Exact, AFAS, Twinfield and Odoo. The agent needs the invoice, debtor details and creditor company data.",
+  "sources": [
+    {
+      "url": "https://credifin.nl/no-cure-no-pay-incasso/",
+      "note": "vendor no cure no pay page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2005,
+    "reviews": [
+      {
+        "platform": "Feedback Company",
+        "rating": 4.75,
+        "count": 263,
+        "url": "https://www.feedbackcompany.com/nl-nl/reviews/credifin-nederland-b-v/"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 3,
+        "count": 13,
+        "url": "https://nl-be.trustpilot.com/review/www.credifin-nederland.nl",
+        "note": "Trustpilot 3.0 from 13 reviews on an older domain, not counted"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Toshiba",
+        "url": "https://credifin.nl/"
+      },
+      {
+        "name": "Q8",
+        "url": "https://credifin.nl/"
+      },
+      {
+        "name": "Bigshopper",
+        "url": "https://credifin.nl/"
+      },
+      {
+        "name": "Werkzoeken.nl",
+        "url": "https://credifin.nl/"
+      },
+      {
+        "name": "Moving Intelligence",
+        "url": "https://credifin.nl/"
+      }
+    ],
+    "track_record": "Feedback Company 9.5/10 from 263 reviews, converted to 4.75/5; the vendor claims 20,000+ clients and 14 days average to first payment (https://credifin.nl/). Independent Dutch sites show weaker ratings from debtors (1.5 from 10 on Opiness); Trustpilot 3.0 from 13.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for Dutch businesses with undisputed unpaid invoices: the debtor pays the statutory collection costs, so the creditor usually keeps 100% of the principal at no cost.",
+    "best_when": "the claim is undisputed and due, the debtor is solvent, and you would otherwise spend your own time chasing or pay a lawyer.",
+    "watch_out": "No cure no pay lapses if you withdraw, settle directly without including the costs, issue a credit note, the claim turns out disputed, you miss a 14-day information request, or you decline court; partial payments go first to costs and interest; the consumer 14-day letter costs EUR 20 and court action is extra; consumer claims need at least EUR 1,000 and a written agreement; foreign claims EUR 50 + 15%; debtors rate it poorly (Trustpilot 3.0, Opiness 1.5), and one creditor reported invoices of EUR 3,268 not fully paid out.",
+    "compare_to": "Sending reminders yourself is free but slow; you may charge the debtor the statutory WIK costs yourself (15% of the first EUR 2,500, minimum EUR 40). Other Dutch no-cure-no-pay bureaus run the same model; a lawyer or bailiff charges hourly or per action.",
+    "sources": [
+      {
+        "url": "https://credifin.nl/no-cure-no-pay-incasso/",
+        "note": "conditions, exclusions, EUR 20 letter, foreign EUR 50 + 15%"
+      },
+      {
+        "url": "https://credifin.nl/",
+        "note": "since 2005, KvK 34226691, WKI registration Justis 00023, client logos"
+      },
+      {
+        "url": "https://e-legal.nl/incassokosten",
+        "note": "WIK scale 15% / min EUR 40 / max EUR 6,775"
+      },
+      {
+        "url": "https://www.incassobureauvergelijker.nl/credifin/",
+        "note": "1.8 from 4 reviews; payout complaint"
+      },
+      {
+        "url": "https://opiness.nl/review/incassobureau-credifin-nederland",
+        "note": "1.5 from 10 reviews (mostly debtors)"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "create account in about two minutes → upload the unpaid invoice (or connect Exact, AFAS, Twinfield or Odoo via API) → amicable collection starts the same day by email, registered e-mail, SMS and phone → follow progress in the portal → weekly payout; court action only as a quoted paid extra",
+    "notes": "site in Dutch; audience is any Dutch business or organisation with undisputed domestic invoices, no size or volume focus; 9.4 rating and 20,000 clients are shown without naming the review platform",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "NL"
+  ],
+  "contact": {
+    "method": "sign-up (self-serve portal) or API",
+    "url": "https://credifin.nl/",
+    "note": "create account, upload unpaid invoice; free API for accounting packages"
+  }
+}

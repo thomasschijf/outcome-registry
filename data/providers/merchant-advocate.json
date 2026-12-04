@@ -1,0 +1,123 @@
+{
+  "id": "merchant-advocate",
+  "name": "Merchant Advocate",
+  "website": "https://merchantadvocate.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "cost-reduction",
+  "sector": "credit card processing fee reduction",
+  "outcome": "Lower merchant processing rates and fees via negotiation with your processor, plus monthly statement monitoring",
+  "outcome_unit": "documented processing-fee saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "no upfront costs; paid out of the savings achieved; percentage not published",
+    "estimate": {
+      "text": "a reviewer reports 40% of calculated savings monthly; percentage not published by vendor",
+      "sources": [
+        "https://www.cardpaymentoptions.com/credit-card-processors/merchant-advocate/"
+      ]
+    }
+  },
+  "done_definition": "processing fees reduced on the merchant statement",
+  "measured_by": "vendor calculation from statements",
+  "for_whom": "US businesses and practices (medical, dental, auto dealers, restaurants, associations) that want to keep their processor; members of partner associations such as VHMA",
+  "not_for": "merchants who dislike open-ended percentage deals; non-US merchants",
+  "requirements": "merchant statements for a free review",
+  "limitations": "percentage and contract length not published; some reviewers dispute how savings are calculated and report hard exits (cardpaymentoptions, Birdeye); US only",
+  "trust": "BBB A+ and file open since 2008; named clients incl. Chelsea Piers, Infirmary Health, VHMA; claims over USD 300M saved (self-reported)",
+  "agent_access": "Partly: an agent can submit the free analysis form at https://merchantadvocate.com/contact/ or email info@merchantadvocate.com, but the merchant must upload processing statements; percentage and contract term are only given after review.",
+  "packages": [
+    {
+      "name": "Savings share",
+      "fixed_price": "none",
+      "outcome_price": "share of achieved savings",
+      "includes": "statement review, negotiation, monthly monitoring"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://merchantadvocate.com/what-we-do/"
+    ],
+    "requirements": "merchant statements for a free review"
+  },
+  "contact": {
+    "method": "free statement review form, email or phone",
+    "url": "https://merchantadvocate.com/contact/",
+    "note": "info@merchantadvocate.com; (888) 890-8822; website lists Hoboken NJ (BBB lists Colts Neck NJ)"
+  },
+  "sources": [
+    {
+      "url": "https://merchantadvocate.com/",
+      "note": "no upfront costs, share in achieved savings"
+    },
+    {
+      "url": "https://merchantadvocate.com/our-clients/",
+      "note": "named client testimonials"
+    },
+    {
+      "url": "https://www.bbb.org/us/nj/colts-neck/profile/financing-consultants/merchant-advocate-0221-90009937",
+      "note": "BBB A+"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2007,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Chelsea Piers Connecticut",
+        "url": "https://www.chelseapiers.com"
+      },
+      {
+        "name": "Infirmary Health System",
+        "url": "https://www.infirmaryhealth.org"
+      },
+      {
+        "name": "Union General Hospital",
+        "url": "https://www.uniongeneral.org"
+      },
+      {
+        "name": "Ramsey Outdoor Stores",
+        "url": "https://www.ramseyoutdoor.com"
+      },
+      {
+        "name": "Veterinary Hospital Managers Association (VHMA)",
+        "url": "https://www.vhma.org"
+      }
+    ],
+    "track_record": "Named client testimonials at merchantadvocate.com/our-clients (Chelsea Piers, Infirmary Health, Union General Hospital, Ramsey Outdoor, VHMA); the former 6-review VHMA rating (partner association site) is not counted as independent; BBB A+ and 2007 start per BBB; mixed complaints elsewhere.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth testing for US practices and multi-site merchants if you can see the share and term first; complaints about savings calculation exist.",
+    "best_when": "you have complex statements and want ongoing monitoring against rate creep.",
+    "watch_out": "one reviewer reports 40% of calculated savings monthly and savings counted even when overall cost rose; exits can be hard.",
+    "compare_to": "Merchant Cost Consulting or a flat-fee audit.",
+    "sources": [
+      {
+        "url": "https://www.cardpaymentoptions.com/credit-card-processors/merchant-advocate/",
+        "note": "complaints"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "free statement analysis → negotiate with current processor → monthly monitoring",
+    "notes": "no percentage or term on site; strong testimonials",
+    "checked": "2026-12-03"
+  }
+}

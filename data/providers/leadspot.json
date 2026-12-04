@@ -1,0 +1,121 @@
+{
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "leadspot",
+  "name": "LeadSpot",
+  "website": "https://lead-spot.net",
+  "country": "US",
+  "category": "sales-and-leads",
+  "sector": "B2B demand generation",
+  "outcome": "approved B2B leads",
+  "outcome_unit": "approved lead",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "\"$0 upfront\", pay only for leads you approve, with a lead replacement guarantee. Rate card not published; one case shows $60 cost per lead.",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://lead-spot.net",
+          "note": "vendor site states the per-result model but no rate"
+        }
+      ]
+    }
+  },
+  "done_definition": "lead approved by the client",
+  "measured_by": "client approval",
+  "for_whom": "B2B tech vendors buying content-syndication leads",
+  "not_for": "buyers wanting a published rate card",
+  "requirements": "strategy call, target definition",
+  "limitations": "price per lead not public; client decides approval; content-syndication leads, not guaranteed meetings; AI only mentioned for content visibility, not for delivery; no address or entity named, staff stated to be in the US; reach outside the US not confirmed",
+  "trust": "case studies UKG and Matterport",
+  "agent_access": "Partly: self-serve booking at https://lead-spot.net/book-a-call/ and a contact form at https://lead-spot.net/contact/; no email or phone published. The agent supplies company, ICP and content asset; a human strategy call follows.",
+  "sources": [
+    {
+      "url": "https://lead-spot.net/",
+      "note": "vendor homepage"
+    },
+    {
+      "url": "https://lead-spot.net/case-studies/",
+      "note": "case studies"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "UKG",
+        "url": "https://www.ukg.com"
+      },
+      {
+        "name": "Matterport",
+        "url": "https://matterport.com"
+      },
+      {
+        "name": "Contentful",
+        "url": "https://www.contentful.com"
+      },
+      {
+        "name": "Vonage",
+        "url": "https://www.vonage.com"
+      }
+    ],
+    "track_record": "Case studies for UKG ($1.8M new revenue, $60 CPL) and Matterport ($600K in 6 months) at https://lead-spot.net/case-studies/; logo strip (ACI Worldwide, Quest Software, Vonage, Contentful and others); figures self-reported.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Low-risk way to buy B2B leads if the approval rules are clear.",
+    "best_when": "you have a defined ICP and a content asset",
+    "watch_out": "define approval criteria and price in writing",
+    "compare_to": "paid media with spend regardless of result",
+    "sources": [
+      {
+        "url": "https://lead-spot.net/",
+        "note": "vendor homepage"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "15-minute strategy call → campaign → approve leads → pay",
+    "notes": "no rate card",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call or contact form",
+    "url": "https://lead-spot.net/book-a-call/",
+    "note": "15-minute strategy call; form at /contact/"
+  },
+  "packages": [
+    {
+      "name": "Approved leads",
+      "fixed_price": "$0",
+      "outcome_price": "per approved lead, rate not published",
+      "includes": "lead replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "$0 upfront",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://lead-spot.net/",
+        "note": "$0 upfront"
+      }
+    ],
+    "requirements": "strategy call"
+  },
+  "serves": [
+    "US"
+  ]
+}

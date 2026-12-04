@@ -1,0 +1,106 @@
+{
+  "id": "resolvvi",
+  "name": "Resolvvi",
+  "website": "https://www.resolvvi.com",
+  "country": "BR",
+  "category": "claims-and-disputes",
+  "serves": [
+    "BR"
+  ],
+  "sector": "consumer claims / flight compensation (also INSS refunds, credit-listing and social-media-block cases)",
+  "outcome": "compensation recovered from the airline for a delayed, cancelled or overbooked flight or lost baggage in Brazil",
+  "outcome_unit": "compensation received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "35% of the compensation for flight problems (40% wrongful credit listing, 30% INSS refund, 40% social-media blocks); no upfront cost; the fee is due only if the compensation is actually received; an optional advance (sale of the case for payment within 24 hours) has no public price"
+  },
+  "done_definition": "the airline (by settlement or court) pays the compensation to the client",
+  "measured_by": "payment received",
+  "for_whom": "Individual air passengers in Brazil with a delay of 4+ hours, cancellation, overbooking or lost baggage under ANAC Resolution 400, who want the claim run for them without upfront cost; average payouts quoted by the vendor are about R$5,000 to R$6,000 per case.",
+  "not_for": "passengers who prefer to claim directly from the airline for free; businesses; disruptions caused by proven extraordinary weather (no moral damages)",
+  "requirements": "ticket, boarding pass and receipts for extra expenses; power of attorney for the partner lawyers",
+  "limitations": "Brazil only; fee is a flat 35% of the award; the page does not say who bears court costs after a lost case; the fee is deducted from the award by partner lawyers per contract; Reclame Aqui shows complaints about customer service.",
+  "trust": "Fortaleza-based legal-tech company (Resolvvi Tecnologia LTDA); vendor claims 90% success rate, 25,000+ clients, R$125M recovered (self-reported)",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://www.resolvvi.com/como-funciona/",
+      "note": "fees by case type, no upfront cost, steps"
+    },
+    {
+      "url": "https://portal.resolvvi.com/servico-que-so-cobra-se-eu-ganhar-a-compensacao-por-problemas-com-voos/",
+      "note": "fee only if compensation is actually received; court without extra cost"
+    },
+    {
+      "url": "https://www.reclameaqui.com.br/empresa/resolvvi/",
+      "note": "Reclame Aqui profile, 8.8/10, 90 complaints (via search snippet; page blocks scripts)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [
+      {
+        "platform": "Reclame Aqui (0-10 scale)",
+        "rating": 8.8,
+        "count": 90,
+        "url": "https://www.reclameaqui.com.br/empresa/resolvvi/"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Reclame Aqui reputation 'great' (8.8/10, 88.5% solved, 90 complaints per search snippet); Google 4.9 from 2,500+ reviews and 9.2 on Reclame Aqui are vendor-reported; operating since about 2017 per vendor testimonials",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth it for a Brazilian passenger with a clearly eligible 4h+ delay or cancellation who does not want to file a claim or lawsuit alone; not worth it if a direct claim to the airline works.",
+    "best_when": "the airline ignores the claim and a court case is likely, and you want zero upfront cost.",
+    "watch_out": "35% of the award is kept; terms for court costs after a loss are not on the pages checked; proof rests on Reclame Aqui, which scores complaints, not verified purchases.",
+    "compare_to": "claiming yourself via Brazilian small-claims court (free for small amounts) or other no-win-no-fee firms charging 30-35%, e.g. Indenizei (35%).",
+    "sources": [
+      {
+        "url": "https://www.resolvvi.com/como-funciona/",
+        "note": "35% fee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free eligibility check with flight details → upload ticket, boarding pass, receipts → legal team negotiates with airline, files in court if needed → payout to your account minus fee",
+    "notes": "fee percentage is on the how-it-works page only; court-cost treatment after a loss not stated; success statistics are self-reported",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.resolvvi.com",
+    "note": "free eligibility check on the homepage"
+  },
+  "packages": [
+    {
+      "name": "Flight claim",
+      "fixed_price": "0",
+      "outcome_price": "35% of compensation",
+      "includes": "claim handling, airline negotiation, court action by partner lawyers; source: https://www.resolvvi.com/como-funciona/"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.resolvvi.com/como-funciona/",
+        "note": "no initial cost"
+      }
+    ],
+    "requirements": "ticket, boarding pass, receipts, power of attorney"
+  }
+}

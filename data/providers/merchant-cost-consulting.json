@@ -1,0 +1,106 @@
+{
+  "id": "merchant-cost-consulting",
+  "name": "Merchant Cost Consulting",
+  "website": "https://merchantcostconsulting.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "cost-reduction",
+  "sector": "credit card processing fee reduction",
+  "outcome": "Lower merchant processing fees by renegotiating with your existing processor, plus monthly monitoring",
+  "outcome_unit": "documented processing-fee saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "fee is a percentage of the savings generated; no upfront or monthly charges; percentage and term not published",
+    "estimate": {
+      "text": "percentage of savings for a set term; market range for such audits is 25 to 50% for 12 to 60 months (not vendor-specific)",
+      "sources": [
+        "https://www.weaudit.com/credit-card-processing-audit-cost/",
+        "https://merchantcostconsulting.com/how-it-works/"
+      ]
+    }
+  },
+  "done_definition": "processing fees lowered on the merchant statement",
+  "measured_by": "before-and-after merchant statements",
+  "for_whom": "US merchants (practices, restaurants, retailers) with at least about USD 2,000 a month in processing fees, wanting to keep their processor and equipment; partner groups include DPA Buying Group and an ezyVet group",
+  "not_for": "merchants on flat-rate Square, Stripe or PayPal pricing with no markup to cut; non-US merchants",
+  "requirements": "last three months of processing statements",
+  "limitations": "fee percentage and term not published; US only; no BBB profile found by a competitor comparison; one aggregator shows mixed Trustburn comments on speed",
+  "trust": "Google 5.0 from about 76 reviews via aggregators; co-founded January 2017; claims 1,400+ clients (self-reported)",
+  "agent_access": "Partly: free statement review form on the site (agent supplies business name, contact details, a recent merchant statement) or phone 833-622-7283; no API or self-serve sign-up.",
+  "packages": [
+    {
+      "name": "Performance-based",
+      "fixed_price": "none",
+      "outcome_price": "percentage of savings",
+      "includes": "statement review, restructuring with current processor, monthly monitoring; USD 500 credit guarantee for new customers"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://merchantcostconsulting.com/how-it-works/"
+    ],
+    "requirements": "last three months of processing statements"
+  },
+  "contact": {
+    "method": "free statement review form",
+    "url": "https://merchantcostconsulting.com/",
+    "note": "833-622-7283"
+  },
+  "sources": [
+    {
+      "url": "https://merchantcostconsulting.com/how-it-works/",
+      "note": "success model, steps, guarantee"
+    },
+    {
+      "url": "https://www.chamberofcommerce.com/business-directory/massachusetts/boston/financial-consultant/1338423337-merchant-cost-consulting-lower-credit-card-merchant-fees-without-switching-merchant-providers",
+      "note": "Google rating 5.0 from 76 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [
+      {
+        "platform": "Google (via Chamber of Commerce listing)",
+        "rating": 5,
+        "count": 76,
+        "url": "https://www.chamberofcommerce.com/business-directory/massachusetts/boston/financial-consultant/1338423337-merchant-cost-consulting-lower-credit-card-merchant-fees-without-switching-merchant-providers"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported 28% average processing-fee saving (https://merchantcostconsulting.com/how-it-works/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good low-risk test for US card merchants on interchange-plus or tiered pricing; get the share and term in writing.",
+    "best_when": "you pay USD 2,000+ monthly in fees and do not want to switch processor.",
+    "watch_out": "savings-share definitions drive the fee; ask how the baseline is set and how long it runs.",
+    "compare_to": "flat-fee auditors such as weAudit, or negotiating with your processor yourself.",
+    "sources": [
+      {
+        "url": "https://www.weaudit.com/credit-card-processing-audit-cost/",
+        "note": "contingency 25 to 50% typical (competitor view)"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "free review of 3 months of statements → renegotiate with current processor → monthly monitoring",
+    "notes": "percentage and term hidden; clear 3-step flow and guarantee",
+    "checked": "2026-12-03"
+  }
+}

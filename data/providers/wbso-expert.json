@@ -1,0 +1,113 @@
+{
+  "id": "wbso-expert",
+  "name": "WBSO Expert",
+  "website": "https://wbsoexpert.nl",
+  "country": "NL",
+  "category": "tax-and-grants",
+  "sector": "WBSO R&D wage tax credit applications",
+  "outcome": "approved WBSO R&D tax benefit",
+  "outcome_unit": "approved WBSO benefit",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No cure no pay: a fixed percentage of the approved WBSO benefit, nothing if the application is rejected; exact percentage agreed at intake",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://wbsoexpert.nl/",
+          "note": "FAQ: fixed percentage of approved benefit, zero cost on rejection"
+        }
+      ]
+    }
+  },
+  "done_definition": "WBSO benefit granted",
+  "measured_by": "approval decision on the WBSO application",
+  "for_whom": "Dutch companies doing technical R&D that want to claim WBSO wage-cost relief, across about 15 sectors",
+  "not_for": "companies outside the Netherlands",
+  "requirements": "free intake; project and R&D hour details",
+  "limitations": "Netherlands only; percentage not published; the site's 94% approval rate and 1,200+ applications are self-reported",
+  "trust": "self-reported 94% approval rate and 1,200+ applications",
+  "agent_access": "No email or API found; the site offers an intake section (Plan een intake) and phone 06-51173059. An agent can only submit the intake via the page if a form is shown; otherwise a phone call by a human.",
+  "sources": [
+    {
+      "url": "https://wbsoexpert.nl/",
+      "note": "no cure no pay, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Embion",
+        "url": "https://embion.eu/"
+      },
+      {
+        "name": "Euro Manchetten & Compensatoren",
+        "url": "https://www.euromanchetten.nl"
+      },
+      {
+        "name": "Rometron",
+        "url": "https://www.rometron.nl"
+      }
+    ],
+    "track_record": "Eight named-person testimonials from Dutch companies on own site (Rometron, Euro Manchetten, Embion, ESSIT, Hendrikse Relining, Mutsy, K-TEC, VvE de Vlaemsche Hoeve); no independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for a Dutch R&D company that wants no upfront cost for a WBSO application.",
+    "best_when": "first-time or occasional WBSO applicants",
+    "watch_out": "get the percentage in writing before the intake",
+    "compare_to": "hourly-billed WBSO consultants",
+    "sources": [
+      {
+        "url": "https://wbsoexpert.nl/",
+        "note": "no cure no pay"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free intake → application → decision",
+    "notes": "one-page site; percentage missing",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "intake form or phone",
+    "url": "https://wbsoexpert.nl/",
+    "note": "phone +31 6 51173059"
+  },
+  "packages": [
+    {
+      "name": "WBSO application",
+      "fixed_price": "$0",
+      "outcome_price": "unknown, enrich: share of approved benefit",
+      "includes": "WBSO application, no fee if rejected"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://wbsoexpert.nl/",
+        "note": "zero cost on rejection"
+      }
+    ],
+    "requirements": "intake"
+  },
+  "serves": [
+    "NL"
+  ]
+}

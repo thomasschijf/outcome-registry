@@ -1,0 +1,116 @@
+{
+  "id": "fixkostenreduzierer",
+  "name": "Fixkostenreduzierer (Value 4 You GmbH)",
+  "website": "https://www.fixkostenreduzierer.at",
+  "country": "AT",
+  "serves": [
+    "AT"
+  ],
+  "category": "cost-reduction",
+  "sector": "recurring cost optimisation (energy, telecom, payment fees)",
+  "outcome": "lower recurring contract costs and reclaimed fees for businesses",
+  "outcome_unit": "proven saving or refund",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "No upfront cost; the fee is a share of the proven saving, stated in the order before signing (percentage not published). For refund cases a litigation funder takes 42% of net proceeds, the customer keeps 58%. No saving, no fee. Source: https://www.fixkostenreduzierer.at/"
+  },
+  "done_definition": "contract cost reduced or fee refunded, as proven against the old contract",
+  "measured_by": "comparison of old and new contract costs, agreed in the order",
+  "for_whom": "Austrian SMEs and self-employed with several recurring contracts (electricity, gas, mobile, internet, card-processing and service fees); the published cases are small businesses saving about EUR 130-520 per month",
+  "not_for": "companies outside Austria; businesses whose contracts are already at market tariffs or locked in",
+  "requirements": "a two-hour analysis call (in person or online) and access to current contracts and invoices; name and phone number to book",
+  "limitations": "percentage of the saving is not published and only stated in the order; refund cases are run through a litigation funder with a 42% cut; Austria only (Germany is not served); software plus team review, so results depend on the individual contracts",
+  "trust": "Vienna GmbH (FN 527718 g), brand since 2013; ProvenExpert 4.96 from 221 reviews; Trustpilot 4.6 from 24 reviews",
+  "agent_access": "Public 4-step web form (topics, contact details, preferred time; name and phone required) and email backoffice@fixkostenreduzierer.at; an agent can send an enquiry but the analysis is a human call or visit. Austrian businesses only.",
+  "sources": [
+    {
+      "url": "https://www.fixkostenreduzierer.at/",
+      "note": "success-based pricing, process, company details, cases"
+    },
+    {
+      "url": "https://www.fixkostenreduzierer.at/erfahrungen",
+      "note": "reviews page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2013,
+    "reviews": [
+      {
+        "platform": "ProvenExpert",
+        "rating": 4.96,
+        "count": 221,
+        "url": "https://www.provenexpert.com/de-de/fixkostenreduzierer/"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 47,
+        "url": "https://www.trustpilot.com/review/fixkostenreduzierer.at"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Tintura.at",
+        "url": "https://tintura.at"
+      }
+    ],
+    "track_record": "Published cases of EUR 127-522 monthly savings; claims about EUR 200 per month on average (self-reported).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a free analysis call for Austrian small businesses with many recurring contracts: no saving, no fee.",
+    "best_when": "you have never renegotiated energy, telecom or payment-processing contracts and have several of them",
+    "watch_out": "the percentage is only revealed in the order; refund cases cost 42% of proceeds; the ProvenExpert and Trustpilot profiles were read from search snippets and not opened one by one",
+    "compare_to": "doing the switch yourself on comparison sites is free but takes time and does not cover reclaimed fees",
+    "sources": [
+      {
+        "url": "https://www.fixkostenreduzierer.at/",
+        "note": "terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Cost reduction",
+      "fixed_price": "none",
+      "outcome_price": "share of proven saving, stated in the order",
+      "includes": "contract analysis, tariff optimisation, monitoring of deadlines"
+    },
+    {
+      "name": "Fee refund",
+      "fixed_price": "none",
+      "outcome_price": "42% of net proceeds (customer keeps 58%)",
+      "includes": "claim handled with a litigation funder"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.fixkostenreduzierer.at/"
+    ],
+    "requirements": "analysis call and contract documents"
+  },
+  "contact": {
+    "method": "web form, email or phone",
+    "url": "https://www.fixkostenreduzierer.at/",
+    "note": "4-step form (only name and phone required, reply within one working day); backoffice@fixkostenreduzierer.at; toll-free 0800 88 44 92; free 2-hour analysis"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "book analysis call (about 2 hours) → contracts reviewed by software and team → tariffs optimised and fees reclaimed → ongoing deadline monitoring",
+    "notes": "fee percentage not published; clients named with figures but without own links except Tintura",
+    "checked": "2026-12-03"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "arcads-no",
+  "name": "Arcads",
+  "website": "https://arcads.no",
+  "country": "NO",
+  "serves": [
+    "NO"
+  ],
+  "category": "marketing",
+  "sector": "performance marketing (Google and Meta ads)",
+  "outcome": "ad-driven sales and leads",
+  "outcome_unit": "share of value generated",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Billed \"100 % resultatbasert\" (nothing if no delivery); the vendor takes a share of the value it generates and needs about NOK 20,000-30,000 a month to make a deal work; share and definition of value are only agreed in the first call",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://arcads.no/",
+          "note": "'100 % resultatbasert', no lock-in"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://arcads.no/",
+        "note": "'100 % resultatbasert', no lock-in"
+      }
+    ]
+  },
+  "done_definition": "sales or leads tracked through Google Ads, Meta Pixel and GA4",
+  "measured_by": "tracking reported to the client each Monday",
+  "for_whom": "Norwegian businesses spending or able to spend about NOK 30,000+ per month on ads (e-commerce, trades, services)",
+  "not_for": "very small ad budgets; the target cut is about NOK 20,000-30,000 a month",
+  "requirements": "website, ad accounts and tracking set up; client owns accounts and landing pages",
+  "limitations": "percentage and definition of value not published; two-person partnership (ANS); founded around 2025; Norway only; no fixed price; no AI described (the founders say everything is made by hand); free proposal targets ad spend of NOK 30,000+ a month",
+  "trust": "named testimonials from Leid.no, Mokki, Utvendig Renhold, Badstugutta, Veldigrent; self-reported ROAS figures",
+  "agent_access": "Free proposal via a two-step form on arcads.no, a booking link (cal.com/arcads/30min) or email victor@arcads.no. An agent can submit the website URL and monthly ad spend; the fee model is agreed only in the first call. Norway only.",
+  "sources": [
+    {
+      "url": "https://arcads.no/",
+      "note": "pricing and testimonials"
+    },
+    {
+      "url": "https://arcads.no/caser/",
+      "note": "cases"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2025,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Leid.no",
+        "url": "https://leid.no"
+      },
+      {
+        "name": "Mokki",
+        "url": "https://www.mokki.com"
+      },
+      {
+        "name": "Utvendig Renhold",
+        "url": "https://utvendigrenhold.no"
+      },
+      {
+        "name": "Badstugutta",
+        "url": "https://badstugutta.no"
+      },
+      {
+        "name": "Veldigrent",
+        "url": "https://veldigrent.no"
+      }
+    ],
+    "track_record": "Named testimonials on arcads.no from Leid.no, Mokki, Utvendig Renhold, Badstugutta and Veldigrent (self-reported ROAS and lead figures; QualiPet case also shown). Client sites exist; Utvendig Renhold and Veldigrent fetched, others sit behind bot protection. No independent reviews. Doubtful: \"value created\" is undefined.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Low risk for Norwegian SMEs wanting ads without a retainer, but the exact fee is only revealed in the first call.",
+    "best_when": "ad budget of NOK 30,000+ a month and clean tracking",
+    "watch_out": "undefined 'value' and unpublished share; very young firm",
+    "compare_to": "ad agencies usually charge a monthly retainer or percentage of ad spend",
+    "sources": [
+      {
+        "url": "https://arcads.no/",
+        "note": "pricing text"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "enter site and ad spend → free ads and landing page draft in a couple of days → agree model in first talk → Monday reports",
+    "notes": "share and value definition unclear; young agency",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://arcads.no/",
+    "note": "two-step form, cal.com/arcads/30min, victor@arcads.no; Arcads ANS, org.nr 935 795 990, Skien"
+  },
+  "packages": [
+    {
+      "name": "Result-based",
+      "fixed_price": "$0",
+      "outcome_price": "share of value created, unknown, enrich",
+      "includes": "Google and Meta ads, landing pages, tracking, weekly report"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://arcads.no/",
+        "note": "no fixed monthly price, no lock-in"
+      }
+    ],
+    "requirements": "ad accounts and tracking"
+  }
+}

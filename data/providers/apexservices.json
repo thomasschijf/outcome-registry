@@ -1,0 +1,135 @@
+{
+  "id": "apexservices",
+  "name": "Apex Services",
+  "website": "https://apexservices.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "cost-reduction",
+  "sector": "workers compensation insurance",
+  "outcome": "refund, credit or lower premium on workers compensation insurance",
+  "outcome_unit": "recovered premium dollar",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Shared savings: no recovery, no fee; the percentage is in the Shared Saving Agreement and not published",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://www.apexservices.com/getting-started/shared-savings-agreement/",
+          "note": "shared savings agreement page, terms not shown on homepage"
+        },
+        {
+          "url": "https://apexservices.com",
+          "note": "'No Recovery, No Fee'"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.apexservices.com/getting-started/shared-savings-agreement/",
+        "note": "shared savings agreement page, terms not shown on homepage"
+      },
+      {
+        "url": "https://apexservices.com",
+        "note": "'No Recovery, No Fee'"
+      }
+    ]
+  },
+  "done_definition": "insurer pays a refund or credit, or premium is lowered; fee taken only from that",
+  "measured_by": "insurer refund, credit or revised premium",
+  "for_whom": "US employers paying roughly USD 100,000+ a year in workers compensation premium, including nursing homes, transport, home care and logistics firms",
+  "not_for": "employers with small premiums or clean experience mods where little can be recovered",
+  "requirements": "sign the shared saving agreement and hand over past policies and audit data (up to 10 years)",
+  "limitations": "fee percentage unknown, enrich; claims of 90% of large payers being overcharged are self-reported; serves employers nationwide in the US only (a Dutch company cannot use it); works through insurers and brokers",
+  "trust": "named employer testimonials on own site, recoveries of USD 17,000 to 500,000+ (self-reported)",
+  "agent_access": "Email simon@apexservices.com or phone (516) 791-3400 / (888) 380-APEX; the site links a Contact Us page and an analysis button, but no self-serve form or API was seen. An agent can send an email naming the company, state and annual workers compensation premium; the agreement is signed afterwards.",
+  "sources": [
+    {
+      "url": "https://apexservices.com",
+      "note": "homepage: service, no-fee model, 21 named client results"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Diversicare",
+        "url": "https://www.diversicare.com"
+      },
+      {
+        "name": "Elmhurst Dairy",
+        "url": "https://www.elmhurstdairy.com"
+      },
+      {
+        "name": "Medford Leas",
+        "url": "https://www.medfordleas.org"
+      },
+      {
+        "name": "Personal Touch Home Care",
+        "url": "https://www.personaltouch.com"
+      },
+      {
+        "name": "Yale Enforcement Services",
+        "url": "https://www.yaleenforcement.com"
+      }
+    ],
+    "track_record": "Homepage testimonials from 21 named employers with recovered amounts (e.g. Diversicare over USD 500,000, Personal Touch Home Care USD 202,475); self-reported. Client sites confirmed to exist: Diversicare, Elmhurst Dairy, Medford Leas, Personal Touch, Yale Enforcement.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Likely worth a free audit for employers with large workers comp premiums, since there is no cost without recovery.",
+    "best_when": "premium above USD 100,000 a year, mod factor or class codes may be wrong",
+    "watch_out": "fee share is unpublished and the agreement may run for years; recoveries are self-reported",
+    "compare_to": "hiring an insurance broker or auditor on hourly or flat fee; a contingency firm carries the risk",
+    "sources": [
+      {
+        "url": "https://apexservices.com",
+        "note": "homepage"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "sign shared saving agreement → Apex audits up to 10 years of policies → corrects mod factors and class codes → recovers from insurers → paid from refund",
+    "notes": "fee percentage and steps not on the homepage; many named results",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "email",
+    "url": "https://apexservices.com/about/contact/",
+    "note": "simon@apexservices.com, (516) 791-3400, (888) 380-APEX; offices in Cedarhurst, NY"
+  },
+  "packages": [
+    {
+      "name": "Shared savings",
+      "fixed_price": "$0",
+      "outcome_price": "share of recovery, percentage unknown, enrich",
+      "includes": "policy audit, mod and class code correction, recovery from insurers"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://apexservices.com",
+        "note": "'No Recovery, No Fee', no out-of-pocket costs"
+      }
+    ],
+    "requirements": "past policies and payroll data"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "id": "grantup-rd-tax",
+  "name": "GrantUp (R&D tax credits)",
+  "website": "https://grantup.co.uk",
+  "country": "GB",
+  "category": "tax-and-grants",
+  "sector": "R&D tax relief",
+  "outcome": "UK R&D tax relief claim prepared and filed with HMRC",
+  "outcome_unit": "R&D benefit received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "success fee only, typically 10% of the benefit received, agreed before work starts; no upfront fee, no minimum claim size, no lock-in; grant writing is priced separately. Source: https://grantup.co.uk/insights/rd-tax-credit-claim-costs-and-fees"
+  },
+  "done_definition": "HMRC pays the R&D benefit",
+  "measured_by": "HMRC outcome",
+  "for_whom": "UK limited companies with qualifying R&D spend; the vendor states no minimum claim size",
+  "not_for": "unknown, enrich",
+  "requirements": "project and cost information for the technical report; enquiry defence included for claims it prepares",
+  "limitations": "UK only; whether a minimum fee or VAT applies is not stated; refund terms if HMRC later adjusts the claim not stated; grant-writing work starts from GBP 1,750 upfront and is outside this listing; Trustpilot reviews are mostly about grants",
+  "trust": "Trustpilot 4.2 from 27 reviews; Dorking, Surrey",
+  "agent_access": "Public contact page, assessment form and email hello@grantup.co.uk; an agent can request an assessment (company, project and cost data); the claim itself is done by humans.",
+  "sources": [
+    {
+      "url": "https://grantup.co.uk/insights/rd-tax-credit-claim-costs-and-fees",
+      "note": "vendor fee page, fetched 2026-12-03"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/grantup.co.uk",
+      "note": "Trustpilot 4.2 from 27 reviews (search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 0,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free consultation → eligibility and technical report → claim filed → fee of about 10% of the benefit once received",
+    "notes": "no step list on the fee page; legal entity and founding date not stated; claims 100% success on submitted claims",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GB"
+  ],
+  "contact": {
+    "method": "web form, email or phone",
+    "url": "https://grantup.co.uk/contact",
+    "note": "hello@grantup.co.uk, +44 (0) 1306 314330; free assessment at https://taxrelief.grantup.co.uk; calculator at https://grantup.co.uk/rd-tax-relief-calculator"
+  },
+  "packages": [
+    {
+      "name": "R&D tax credit claim",
+      "fixed_price": "none",
+      "outcome_price": "about 10% of the benefit received",
+      "includes": "technical report, claim filing, enquiry defence for claims it prepares"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://grantup.co.uk/insights/rd-tax-credit-claim-costs-and-fees"
+    ],
+    "requirements": "project and cost data"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.2,
+        "count": 27,
+        "url": "https://www.trustpilot.com/review/grantup.co.uk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot 4.2 from 27 reviews (24 five-star, 3 one-star); self-reported GBP 190m+ won for clients",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "A low 10% success fee with no upfront cost is cheaper than the usual 15-25% range for UK R&D advisers.",
+    "best_when": "you have R&D spend and want no cash outlay or lock-in.",
+    "watch_out": "minimum fee, VAT and what happens if HMRC adjusts the claim are not stated; get them in writing.",
+    "compare_to": "other advisers at 15-25% of benefit (Myriad, Recoup, Xeinadin) or flat-fee firms.",
+    "sources": [
+      {
+        "url": "https://www.myriadassociates.com/pricing/rd-tax-credits-pricing/rd-tax-consultancy-fees-prices-costs-in-the-uk/",
+        "note": "market fee ranges"
+      }
+    ]
+  }
+}

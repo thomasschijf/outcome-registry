@@ -1,0 +1,119 @@
+{
+  "id": "wisemonk",
+  "name": "Wisemonk",
+  "website": "https://www.wisemonk.io",
+  "country": "IN",
+  "serves": [
+    "IN"
+  ],
+  "category": "recruiting",
+  "sector": "permanent hiring in India for foreign (mainly US) tech and GTM teams",
+  "outcome": "a permanent hire in India who joins the employer",
+  "outcome_unit": "placement (candidate joined)",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Bespoke Recruitment: 10% of first-year fixed pay under $12,900, 12.5% from $12,900 to $80,700, 15% above $80,700. 'No hire, no fee', invoiced on the joining date; equity, variable pay and employer contributions excluded; taxes added."
+  },
+  "done_definition": "the candidate presented by Wisemonk joins the employer",
+  "measured_by": "employer (joining date)",
+  "for_whom": "Foreign startups and scale-ups (USA-heavy testimonials) hiring engineers, GTM and senior staff in India, from one hire to a team of about 10; optional move of the hire onto Wisemonk's Employer of Record service",
+  "not_for": "employers wanting a published price for non-fixed pay, equity-heavy packages, or hiring outside India",
+  "requirements": "brief the role and salary band; first shortlist takes about 3 weeks; employer interviews and decides",
+  "limitations": "India only; fee covers fixed pay only and taxes are added; replacement guarantee is 90 days once per placement, and if no replacement is found within 60 days you get a credit valid 12 months rather than a refund; most public reviews cover its EOR product, not recruitment",
+  "trust": "G2 4.7 from 221 reviews (mostly EOR); named recruitment clients in testimonials",
+  "agent_access": "Book a call via the website; no API for recruitment requests found.",
+  "sources": [
+    {
+      "url": "https://www.wisemonk.io/pricing",
+      "note": "vendor page: tiered percentages, no hire no fee, invoiced on joining, 90-day replacement"
+    },
+    {
+      "url": "https://www.wisemonk.io/reviews",
+      "note": "named client testimonials"
+    },
+    {
+      "url": "https://www.g2.com/products/wisemonk/reviews",
+      "note": "G2 rating"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.7,
+        "count": 221,
+        "url": "https://www.g2.com/products/wisemonk/reviews"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "OneReach.ai",
+        "url": "https://onereach.ai"
+      },
+      {
+        "name": "Onform",
+        "url": "https://onform.com"
+      },
+      {
+        "name": "Cobu",
+        "url": "https://www.cobu.co"
+      }
+    ],
+    "track_record": "G2 4.7 from 221 reviews (search snippet, 2026-12-04; mostly EOR, many reviews invited by the vendor); recruitment testimonials from OneReach (10-person GTM team in 4 months), Onform and Cobu on wisemonk.io/reviews; client website URLs not verified on the vendor page.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for foreign companies building a team in India that want to pay only when hires join, at 10-15% of fixed pay.",
+    "best_when": "you hire several people in India and may also need payroll or EOR for them",
+    "watch_out": "no cash refund if the replacement fails; review base is mostly about EOR; client URLs need a check",
+    "compare_to": "Indian contingency agencies at 8.33-16.67% of annual CTC (market range from agency blogs)",
+    "sources": [
+      {
+        "url": "https://www.wisemonk.io/pricing",
+        "note": "price and guarantee"
+      }
+    ]
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.wisemonk.io",
+    "note": "ask for Bespoke Recruitment"
+  },
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0 for recruitment (EOR is a separate paid product from $99 per employee per month)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.wisemonk.io/pricing",
+        "note": "no upfront fee listed"
+      }
+    ],
+    "requirements": "brief the role"
+  },
+  "packages": [
+    {
+      "name": "Bespoke Recruitment",
+      "fixed_price": "0",
+      "outcome_price": "10% / 12.5% / 15% of first-year fixed pay by salary band",
+      "includes": "search and shortlist, 90-day free replacement, optional EOR onboarding"
+    }
+  ],
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "brief role → shortlist in about 3 weeks → interviews → hire joins → invoice",
+    "notes": "pricing is clear and public; client logos without URLs",
+    "checked": "2026-12-04"
+  }
+}

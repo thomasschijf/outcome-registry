@@ -1,0 +1,119 @@
+{
+  "id": "buyology",
+  "name": "Buyology",
+  "website": "https://buyology.be",
+  "country": "BE",
+  "category": "cost-reduction",
+  "sector": "purchasing",
+  "outcome": "lower supplier costs on non-strategic purchasing (waste, packaging, insurance, workwear, connectivity, printing)",
+  "outcome_unit": "realised, measurable saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Paid only when real, measurable savings are achieved (no cure, no pay); the percentage is not published.",
+    "estimate": {
+      "text": "unknown, enrich: share of realised savings not published",
+      "sources": [
+        {
+          "url": "https://buyology.be",
+          "note": "vendor page: fee only when savings are realised, no percentage given"
+        }
+      ]
+    }
+  },
+  "done_definition": "supplier contract renegotiated or switched and the saving measured against the previous cost",
+  "measured_by": "vendor-led comparison of new against previous supplier cost; no published method, so agree the baseline in writing",
+  "for_whom": "Belgian (Flanders) SMEs and mid-sized companies with many suppliers for indirect costs, such as manufacturers, hospitality chains and non-profits; the site gives no size or spend threshold",
+  "not_for": "companies wanting a published fee before talking; buyers whose main cost is strategic direct materials (the site targets non-strategic spend)",
+  "requirements": "share supplier contracts and invoices for the free 15-minute purchasing scan, then a full purchasing analysis",
+  "limitations": "fee percentage, fee duration and cap unknown, enrich; no FAQ, terms or pricing page; no company number shown; Benelux team (France handled via buyology.fr); human service, no AI",
+  "trust": "Eleven named client testimonials on the site (CEO of Pizza Hut Belgium, CFO of De Kringwinkel Antwerpen, financial director of Smurfit Kappa Turnhout); 100+ clients and 50+ years combined experience self-reported",
+  "agent_access": "Book a free 15-minute purchasing scan at buyology.be/inkoopscan, use the contact form, or email info@buyology.be. An agent can submit company name, sector and a list of indirect supplier categories and spend; no API.",
+  "sources": [
+    {
+      "url": "https://buyology.be",
+      "note": "vendor homepage: no cure no pay, steps, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "CIBO Abrasives",
+        "url": "https://www.cibo.be"
+      },
+      {
+        "name": "Pizza Hut Belgium",
+        "url": "https://www.pizzahut.be"
+      },
+      {
+        "name": "Smurfit Kappa Turnhout",
+        "url": "https://www.smurfitkappa.com"
+      },
+      {
+        "name": "Cleanlease",
+        "url": "https://www.cleanlease.com"
+      }
+    ],
+    "track_record": "Eleven named testimonials (CIBO Abrasives, Pizza Hut Belgium, Smurfit Kappa Turnhout, Cleanlease, De Kringwinkel Antwerpen and others) on buyology.be; client sites CIBO, Pizza Hut Belgium and Cleanlease fetched and exist; claims 100+ clients (self-reported); France team since 2021.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausibly worth a free scan for Belgian SMEs with scattered indirect suppliers, since nothing is owed without savings; judge only after getting the fee percentage and duration in writing.",
+    "best_when": "many small supplier contracts nobody has renegotiated in years and no in-house purchaser.",
+    "watch_out": "fee share, duration and cap are not published; savings are measured by the vendor unless agreed otherwise.",
+    "compare_to": "Doing the renegotiation yourself costs staff time but no fee; the site does not publish its percentage, so ask for it and for the fee duration before signing.",
+    "sources": [
+      {
+        "url": "https://buyology.be",
+        "note": "typical savings 18-30% claimed; Pizza Hut 15-20% better terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "book free 15-minute purchasing scan → analyse current purchasing → define needs → select suppliers and negotiate → implement and evaluate",
+    "notes": "one-page site, nine-step approach but no fee, FAQ or terms; testimonials carry no links.",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://buyology.be/inkoopscan#boeking",
+    "note": "free 15-minute purchasing scan; info@buyology.be, +32 472 991 739; Aalst, Belgium; France via buyology.fr"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay purchasing optimisation",
+      "fixed_price": "none stated",
+      "outcome_price": "share of realised savings, percentage not published",
+      "includes": "purchasing analysis, supplier selection, negotiation, implementation guidance"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://buyology.be",
+        "note": "only paid when savings are realised"
+      }
+    ],
+    "requirements": "supplier contracts and invoices"
+  },
+  "serves": [
+    "BE",
+    "NL",
+    "FR"
+  ]
+}

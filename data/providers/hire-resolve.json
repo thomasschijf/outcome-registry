@@ -1,0 +1,109 @@
+{
+  "id": "hire-resolve",
+  "name": "Hire Resolve",
+  "website": "https://www.hireresolve.co.za",
+  "country": "ZA",
+  "serves": [
+    "ZA"
+  ],
+  "category": "recruiting",
+  "sector": "permanent placement, South Africa",
+  "outcome": "a permanent candidate appointed and started",
+  "outcome_unit": "placed hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Permanent placement: 15% of first-year total cost to company above R200,000 CTC (10% with 30-day spec exclusivity), flat R30,000 up to R200,000 CTC, all ex VAT; nothing is due until the candidate is appointed and has started; 90-day guarantee"
+  },
+  "done_definition": "candidate appointed by the client and employment commenced",
+  "measured_by": "client (start of employment)",
+  "for_whom": "South African employers hiring permanent staff across levels; fee scales with salary (R30,000 minimum); contract and temp roles billed at 20% of contractor rate",
+  "not_for": "buyers wanting a fixed low fee on senior roles (15% of CTC); employers outside South Africa",
+  "requirements": "send a job spec; optional 30-day exclusivity for the lower 10% rate",
+  "limitations": "fee percentage uncapped on high salaries; guarantee remedy (replacement or refund) not spelled out on the page, full terms on request; separate Recruitment Sourcing and headhunting products have their own pricing that was not checked; VAT extra",
+  "trust": "established 2004; Google rating about 4.5 shown on the site",
+  "agent_access": "No self-serve; enquiry through the site or email",
+  "sources": [
+    {
+      "url": "https://www.hireresolve.co.za/for-clients/talent-acquisition-in-south-africa/",
+      "note": "permanent placement fee tiers, payment only after start, 90-day guarantee"
+    },
+    {
+      "url": "https://www.hireresolve.co.za/",
+      "note": "specialist recruiters, est. 2004, named clients, Google reviews widget"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2004,
+    "reviews": [
+      {
+        "platform": "Google (Trustindex widget)",
+        "rating": 4.5,
+        "count": 86,
+        "url": "https://www.hireresolve.co.za/",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Clients named on the vendor site: Umzail, Diversey, Beyers, Mulilo (no independent URLs checked); Google count on the site shows 149 in the latest widget, 86 in a search snippet.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plain contingency recruiter with public fees and no money due before the hire starts; fair for South African permanent hiring.",
+    "best_when": "you hire permanent staff in South Africa and want zero upfront cost with a 90-day guarantee.",
+    "watch_out": "15% of full CTC is at the top of the usual 15-20% range's low end but uncapped; check the guarantee remedy and exclusivity terms in the full contract.",
+    "compare_to": "Typical South African contingency agencies charge 15-20% of first-year salary; Hire Resolve's flat R30,000 below R200,000 CTC can be higher than a percentage on low salaries.",
+    "sources": [
+      {
+        "url": "https://www.hireresolve.co.za/for-clients/talent-acquisition-in-south-africa/",
+        "note": "fee tiers"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "send spec → recruiters source and shortlist → client appoints → fee due after employment starts → 90-day guarantee",
+    "notes": "pricing sits on separate pages behind links; guarantee remedy not explained; established agency, not prototype-stage",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.hireresolve.co.za/",
+    "note": "client_needs@hireresolve.us for full terms"
+  },
+  "packages": [
+    {
+      "name": "Permanent placement above R200,000 CTC",
+      "fixed_price": "R0",
+      "outcome_price": "15% of first-year CTC ex VAT (10% with spec exclusivity)",
+      "includes": "sourcing, shortlist, 90-day guarantee"
+    },
+    {
+      "name": "Permanent placement up to R200,000 CTC",
+      "fixed_price": "R0",
+      "outcome_price": "R30,000 flat ex VAT",
+      "includes": "same, 90-day guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.hireresolve.co.za/for-clients/talent-acquisition-in-south-africa/",
+        "note": "nothing owed before appointment"
+      }
+    ],
+    "requirements": "job spec"
+  }
+}

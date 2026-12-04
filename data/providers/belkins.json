@@ -1,0 +1,118 @@
+{
+  "id": "belkins",
+  "name": "Belkins",
+  "website": "https://belkins.io/pay-per-appointment",
+  "country": "US",
+  "serves": [
+    "GLOBAL"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting via email and LinkedIn outreach",
+  "outcome": "Qualified B2B sales appointments booked into the buyer's calendar by a specialist team running email and LinkedIn campaigns",
+  "outcome_unit": "qualified appointment",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "From USD 750 per qualified appointment; final rate depends on target market, campaign complexity and how hard the buyer is to reach; USD 1,500 one-time setup fee; packages start at 10 appointments"
+  },
+  "done_definition": "a meeting with a prospect matching the agreed ICP, showing real interest, not a duplicate, booked into the buyer's calendar; no-shows are rebooked and do not use up an appointment; the buyer can challenge a non-qualifying meeting",
+  "measured_by": "vendor books, buyer can dispute qualification",
+  "for_whom": "B2B companies (SaaS, services) with a clear ICP reachable by email and LinkedIn, able to fund a package of 10+ appointments (about USD 9,000 incl. setup) and to follow up on calls themselves",
+  "not_for": "buyers wanting cold calling or other channels, CRM or pipeline management, closed-deal guarantees, or a small test budget",
+  "requirements": "onboarding details, ICP, calendar availability, prompt feedback on each call, buyer attends and follows up the calls",
+  "limitations": "setup fee USD 1,500 is non-refundable; package is bought upfront and delivered within six months, with a partial refund only for unused appointments; email and LinkedIn only, no cold calling; no closed-deal guarantee; price from USD 750 rises for hard-to-reach targets; a review analysis reports zero-lead engagements for a minority of clients",
+  "trust": "Clutch 4.9 (about 230 reviews, agency-solicited), G2 4.8 (93 reviews); named enterprise and university clients on the vendor site",
+  "agent_access": "Web quote form at belkins.io/pay-per-appointment (first name, last name, business email, job title, free text); an agent can submit it, then a 30-45 minute call follows.",
+  "packages": [
+    {
+      "name": "Starter pay-per-appointment package",
+      "fixed_price": "USD 1,500 one-time setup",
+      "outcome_price": "from USD 750 per qualified appointment, minimum 10 appointments",
+      "includes": "email and LinkedIn campaigns, appointment booking, no-show rebooking, monthly reporting"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "USD 1,500 one-time",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://belkins.io/pay-per-appointment"
+    ],
+    "requirements": "fit call, agreement, onboarding, launch about 14 days after kickoff"
+  },
+  "contact": {
+    "method": "quote form and 30-45 minute call",
+    "url": "https://belkins.io/pay-per-appointment",
+    "note": "form fields: name, business email, job title, free text; channels are email and LinkedIn only"
+  },
+  "sources": [
+    {
+      "url": "https://belkins.io/pay-per-appointment",
+      "note": "vendor page: price, setup fee, qualification rules, refund terms, clients, ratings"
+    },
+    {
+      "url": "https://belkins.io/testimonials",
+      "note": "vendor testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Clutch",
+        "rating": 4.9,
+        "count": 230,
+        "url": "https://clutch.co/profile/belkins"
+      },
+      {
+        "platform": "G2",
+        "rating": 4.8,
+        "count": 93,
+        "url": "https://www.g2.com/sellers/belkins"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 13,
+        "url": "https://www.trustpilot.com/review/belkins.io"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Autodesk",
+        "url": "https://www.autodesk.com"
+      },
+      {
+        "name": "Cengage",
+        "url": "https://www.cengage.com"
+      },
+      {
+        "name": "UC Berkeley",
+        "url": "https://www.berkeley.edu"
+      }
+    ],
+    "track_record": "Large review base on Clutch and G2 (figures from vendor page and search snippets).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Credible per-appointment option for funded B2B teams; the upfront package and setup fee mean it is not pure pay-after-result.",
+    "best_when": "a closed deal is worth far more than USD 750 and you can handle the calls yourself.",
+    "watch_out": "agree ICP and qualification in writing; check the refund terms for unused appointments.",
+    "compare_to": "retainer agencies cost USD 3,000-25,000 a month; AI-first tools such as ScaliQ are cheaper per meeting but newer."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "fit call → agreement and setup fee → onboarding → launch in ~14 days → appointments booked → monthly reporting",
+    "notes": "price is a 'from' figure; exact rate only after quote",
+    "checked": "2026-12-03"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "refundpros",
+  "name": "RefundPros",
+  "website": "https://refundpros.com",
+  "country": "CA",
+  "serves": [
+    "US",
+    "CA"
+  ],
+  "category": "revenue-recovery",
+  "sector": "ecommerce and logistics",
+  "outcome": "Amazon FBA reimbursements and UPS, FedEx and Canada Post refunds claimed on the merchant's behalf",
+  "outcome_unit": "reimbursement or carrier credit actually paid",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Commission of at most 25% (seller keeps a minimum of 75% of every reimbursement), invoiced only after Amazon or the carrier pays; negotiable for high volume; no setup, subscription or contract",
+    "estimate": null
+  },
+  "done_definition": "Amazon reimbursement posted to the seller account, or carrier credit applied to the shipping account",
+  "measured_by": "Amazon or the carrier (credit shows in the seller ledger or carrier invoice)",
+  "for_whom": "Amazon FBA, Vendor and Walmart WFS sellers and businesses with significant UPS, FedEx or Canada Post parcel volume, mainly US and Canada; no stated minimum volume; needs API authorisation of the Amazon account or access to the carrier billing account",
+  "not_for": "Sellers who want to file claims themselves and keep 100%; shippers who signed a UPS Guaranteed Service Waiver (late-delivery refunds may not apply)",
+  "requirements": "authorise Amazon via App Authorization (no passwords) or grant access to the UPS billing account; a free audit form asks for name, contact and storefront",
+  "limitations": "Marketplaces beyond US and Canada not stated; commission up to 25% of each reimbursement, negotiable by volume; sellers must authorise API or carrier account access; claims limited by Amazon and carrier filing windows (15-day deadline on UPS).",
+  "trust": "Trustpilot 4.9 from 153 reviews (Trustpilot notes the company has not invited reviews recently); no named clients on its own site",
+  "agent_access": "Partly: public audit form (name, phone, email, optional storefront) but protected by CAPTCHA; then the seller authorises Amazon or carrier account access.",
+  "contact": {
+    "method": "contact form",
+    "url": "https://refundpros.com/amazon-fba/",
+    "note": "free Amazon seller audit form: name, phone, email required, storefront name optional, CAPTCHA"
+  },
+  "packages": [
+    {
+      "name": "Amazon FBA reimbursements",
+      "fixed_price": "none",
+      "outcome_price": "max 25% of each reimbursement, negotiable by annual FBA sales",
+      "includes": "audit of lost, damaged, return and fee-error claims, filing and follow-up"
+    },
+    {
+      "name": "UPS refunds",
+      "fixed_price": "none",
+      "outcome_price": "25% of each credit issued by UPS",
+      "includes": "invoice audit, late-delivery and billing-error claims, follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://refundpros.com/ups-refund-services/",
+        "note": "no setup fees, contracts or subscriptions"
+      }
+    ],
+    "requirements": "API authorisation or billing account access"
+  },
+  "sources": [
+    {
+      "url": "https://refundpros.com/amazon-fba/",
+      "note": "vendor Amazon FBA terms"
+    },
+    {
+      "url": "https://refundpros.com/ups-refund-services/",
+      "note": "vendor UPS terms, 25% commission, 15-day deadline"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/refundpros.com",
+      "note": "Trustpilot 4.9, 153 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.9,
+        "count": 155,
+        "url": "https://www.trustpilot.com/review/refundpros.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Reviewers cite USD 70k+ in receiving discrepancies in under a year and about USD 10k in the first month; vendor case studies show reimbursements of 1.7% to 6.5% of revenue (anonymised).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for FBA sellers and parcel shippers who have nobody auditing reimbursements and carrier credits; a 25% cut costs nothing when nothing is found.",
+    "best_when": "FBA revenue above roughly USD 1M or steady UPS/FedEx volume, with no in-house reconciliation.",
+    "watch_out": "The fee also applies to inventory reimbursements and Amazon now pays some losses automatically; check that automatic payouts are not billed.",
+    "compare_to": "Do-it-yourself tools keep 100% but cost staff time; other FBA services quote 15% to 25%.",
+    "sources": [
+      {
+        "url": "https://refundpros.com/amazon-fba/",
+        "note": "commission terms"
+      },
+      {
+        "url": "https://dragonrefunds.com/vs/refundpros/",
+        "note": "competitor comparison, 15% alternative (biased source)"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free audit form → authorise Amazon or carrier account → RefundPros audits and files claims → credit arrives → 25% commission invoiced",
+    "notes": "no named clients, no founding year; savings claims (5-20%) have no stated basis; audit cadence described as both weekly and real-time",
+    "checked": "2026-12-03"
+  }
+}

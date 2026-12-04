@@ -1,0 +1,113 @@
+{
+  "category": "recruiting",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "signed employment contract (and start of work)",
+  "agent_access": "An agent can submit a vacancy through the public intake form or email support@salesrecruitmentgroup.nl with the job description, location and salary range.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "sales-recruitment-group",
+  "name": "SalesRecruitmentGroup",
+  "website": "https://salesrecruitmentgroup.nl",
+  "country": "NL",
+  "serves": [
+    "NL",
+    "BE"
+  ],
+  "sector": "sales and commercial recruitment",
+  "outcome": "a permanent sales or commercial hire placed",
+  "outcome_unit": "placed hire",
+  "price": {
+    "public": true,
+    "text": "20% of gross annual salary, invoiced when the candidate starts; no retainer, no advance, no exclusivity; nothing if no hire"
+  },
+  "done_definition": "candidate starts at the employer; goodwill arrangement for the first eight weeks",
+  "for_whom": "Dutch and Belgian tech, industrial and B2B firms hiring sales, account manager, commercial and related roles; clients range from startups to listed companies (100+ clients claimed)",
+  "not_for": "non-commercial functions; hires outside NL and BE",
+  "requirements": "vacancy brief; no exclusivity so you can run other channels in parallel",
+  "limitations": "sales and commercial profiles only; the goodwill replacement covers eight weeks only; which pay components count toward the 20% is set in the terms, not on the main page",
+  "trust": "10+ years in sales recruitment (exact founding year not stated, KvK 61524743); 114 named clients on its site; the only independent review found is one 2018 Trustpilot review",
+  "sources": [
+    {
+      "url": "https://salesrecruitmentgroup.nl/",
+      "note": "no cure no pay, 20%, invoice when candidate starts, eight-week goodwill"
+    },
+    {
+      "url": "https://salesrecruitmentgroup.nl/referenten/",
+      "note": "client list and testimonials"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown (site says 10+ years specialised in sales recruitment)",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Kinnarps",
+        "url": "https://www.kinnarps.nl"
+      },
+      {
+        "name": "Bystronic",
+        "url": "https://www.bystronic.com"
+      },
+      {
+        "name": "Peikko",
+        "url": "https://www.peikko.com"
+      },
+      {
+        "name": "Lantmännen Unibake",
+        "url": "https://www.unibake.com"
+      }
+    ],
+    "track_record": "114 clients named on salesrecruitmentgroup.nl/referenten, with case pages for 26 and testimonials from Measuremen, Movacolor, Peikko Benelux, Kinnarps, Chemviron and NOX; client links point to the vendor's own case pages, so client names are vendor-asserted.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for Dutch tech and industrial firms that need sales hires and want 20% with no exclusivity and no advance.",
+    "best_when": "you fill one or a few sales roles and already run other channels.",
+    "watch_out": "the guarantee is only eight weeks goodwill; independent reviews are essentially absent.",
+    "compare_to": "Recruitment Masters at 20% (not listed) or WR.nl at 24% in instalments.",
+    "sources": [
+      {
+        "url": "https://salesrecruitmentgroup.nl/",
+        "note": "terms on homepage"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "brief the vacancy → candidates presented → you hire → invoice when candidate starts",
+    "notes": "fee headline is clear, terms detail on a separate page; value claims (98% filled) are self-reported",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://salesrecruitmentgroup.nl/intake/",
+    "note": "vacancy intake form, contact page /contact-salesrecruitmentgroup/, support@salesrecruitmentgroup.nl, 073 234 3940; reply promised within one business day"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "none",
+      "outcome_price": "20% of gross annual salary",
+      "includes": "sourcing and shortlisting; eight-week goodwill arrangement; no exclusivity"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://salesrecruitmentgroup.nl/",
+        "note": "no retainer or advance"
+      }
+    ],
+    "requirements": "vacancy brief"
+  }
+}

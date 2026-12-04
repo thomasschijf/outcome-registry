@@ -1,0 +1,132 @@
+{
+  "id": "djai",
+  "name": "Djai Recruitment",
+  "website": "https://www.djai.nl",
+  "country": "NL",
+  "serves": [
+    "NL"
+  ],
+  "category": "recruiting",
+  "sector": "IT recruitment",
+  "outcome": "a placed IT specialist",
+  "outcome_unit": "successful placement",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "not public",
+    "estimate": {
+      "text": "20% of gross annual salary incl. holiday pay for standard profiles, 22-25% for scarce profiles (market rates quoted on its own blog; its own rate is not stated)",
+      "sources": [
+        "https://www.djai.nl/post/wat-kost-een-recruitment-bureau-voor-it-talent"
+      ]
+    }
+  },
+  "done_definition": "candidate placed and past the 2-month probation",
+  "measured_by": "employer",
+  "for_whom": "IT teams and IT service firms in the Randstad, Gelderland and Noord-Brabant hiring developers, data and cloud specialists",
+  "not_for": "firms outside the Netherlands or non-IT roles; buyers who want AI-driven sourcing",
+  "requirements": "intake with the hiring manager",
+  "limitations": "own fee percentage not published; service area Randstad, Gelderland and Noord-Brabant; hourly sourcing support is sold separately and is not per result; payment moment not stated; two-month probation refund is the stated guarantee",
+  "trust": "founded 2017; six named client logos on the homepage; AI use not mentioned on the site",
+  "agent_access": "Contact form at https://www.djai.nl/ (first name, last name, email, phone, company, message) or email info@djai.nl; an agent can send a role brief by email, the fee percentage is agreed by a human after intake.",
+  "sources": [
+    {
+      "url": "https://www.djai.nl/",
+      "note": "no cure no pay recruitment, clients, since 2017"
+    },
+    {
+      "url": "https://www.djai.nl/post/wat-kost-een-recruitment-bureau-voor-it-talent",
+      "note": "fee ranges, refund within probation"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Cegeka",
+        "url": "https://www.cegeka.com"
+      },
+      {
+        "name": "Sligro",
+        "url": "https://www.sligro.nl"
+      },
+      {
+        "name": "Sogeti",
+        "url": "https://www.sogeti.nl"
+      },
+      {
+        "name": "Atos",
+        "url": "https://atos.net"
+      },
+      {
+        "name": "Conclusion",
+        "url": "https://www.conclusion.nl"
+      },
+      {
+        "name": "Slachtofferhulp Nederland",
+        "url": "https://www.slachtofferhulp.nl"
+      }
+    ],
+    "track_record": "Six client logos on the homepage (Cegeka, Sligro, Sogeti, Conclusion, Atos, Slachtofferhulp Nederland) and one named testimonial from Atos/Eviden's head of recruitment; Recruitmentgids 5.0 from 2 reviews (too few to count). Founded 2017.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for IT hiring in the western Netherlands with enterprise references, but its own fee must be asked for.",
+    "best_when": "you need one or a few IT hires and want to pay only on a placement with a refund if the person leaves in probation.",
+    "watch_out": "percentage is not on its site; hourly sourcing is a different, non-outcome product.",
+    "compare_to": "Chase IT Recruitment quotes 20-23% (https://chaseitrecruitment.nl/kennis/no-cure-no-pay-recruitment/) and De ICT Recruiter 20% (https://ict-recruiter.nl/no-cure-no-pay-it-recruitment/).",
+    "sources": [
+      {
+        "url": "https://www.djai.nl/post/wat-kost-een-recruitment-bureau-voor-it-talent",
+        "note": "fees and guarantee"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://www.djai.nl/",
+    "note": "info@djai.nl; Leiderdorp"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay recruitment",
+      "fixed_price": "none",
+      "outcome_price": "percentage of gross annual salary on placement (20% standard, 22-25% scarce, estimate)",
+      "includes": "search and selection; full fee refund if the hire leaves within the 2-month probation"
+    },
+    {
+      "name": "Sourcing support",
+      "fixed_price": "hourly, not public",
+      "outcome_price": "none (not per result, not counted)",
+      "includes": "hourly sourcing"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none for no cure no pay",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.djai.nl/post/wat-kost-een-recruitment-bureau-voor-it-talent",
+        "note": "pay only on placement"
+      }
+    ],
+    "requirements": "intake"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact → intake → candidates presented → pay on placement",
+    "notes": "own percentage not stated; small agency site",
+    "checked": "2026-12-03"
+  }
+}

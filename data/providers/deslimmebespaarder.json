@@ -1,0 +1,103 @@
+{
+  "id": "deslimmebespaarder",
+  "name": "De Slimme Bespaarder",
+  "website": "https://deslimmebespaarder.nl",
+  "country": "NL",
+  "category": "cost-reduction",
+  "sector": "subscription and contract negotiation",
+  "outcome": "lower monthly bills for newspapers, internet, TV, energy and insurance",
+  "outcome_unit": "saving achieved",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "33% success fee of the amount saved; no cure, no pay"
+  },
+  "done_definition": "discount agreed with provider",
+  "measured_by": "new price versus old price",
+  "for_whom": "Dutch households and small businesses with fixed-cost contracts",
+  "not_for": "people wanting to switch provider (it negotiates with current provider)",
+  "requirements": "contract details",
+  "limitations": "Netherlands only; fee is 33% of the saving; general terms do not state contract length or how long the fee keeps applying; no phone, no street address; counters on site show 0",
+  "trust": "Klantenvertellen 9.3/10 from 153 reviews; KvK 99381796",
+  "agent_access": "Yes: sign-up form (https://deslimmebespaarder.nl/verlaag-mijn-rekening/) and email info@deslimmebespaarder.nl; an agent supplies contract details of the subscriptions to reduce (provider, customer number, price) and consent.",
+  "sources": [
+    {
+      "url": "https://deslimmebespaarder.nl/",
+      "note": "33% of the saving, no cure no pay, KvK"
+    },
+    {
+      "url": "https://www.klantenvertellen.nl/reviews/1079230/de_slimme_bespaarder",
+      "note": "9.3 from 153 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Klantenvertellen",
+        "rating": 9.3,
+        "count": 153,
+        "url": "https://www.klantenvertellen.nl/reviews/1079230/de_slimme_bespaarder",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Klantenvertellen 9.3/10 from 153 reviews, 99% recommend (page fetched 2026-12-04).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth it if you do not want to negotiate yourself.",
+    "best_when": "long-standing subscriptions",
+    "watch_out": "33% of savings",
+    "compare_to": "negotiating yourself",
+    "sources": [
+      {
+        "url": "https://deslimmebespaarder.nl/",
+        "note": "33% success fee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "send contract → negotiation → pay share of saving",
+    "notes": "fee and flow clear; terms details missing; counters show 0",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up form or email",
+    "url": "https://deslimmebespaarder.nl/verlaag-mijn-rekening/",
+    "note": "info@deslimmebespaarder.nl; phone appointment via /neem-contact-op/"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "$0",
+      "outcome_price": "33% of saving",
+      "includes": "negotiation with provider"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://deslimmebespaarder.nl/",
+        "note": "33% success fee"
+      }
+    ],
+    "requirements": "contract details"
+  },
+  "serves": [
+    "NL"
+  ]
+}

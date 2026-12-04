@@ -1,0 +1,117 @@
+{
+  "id": "forbrugerkrav",
+  "name": "ForbrugerKrav",
+  "website": "https://forbrugerkrav.dk",
+  "country": "DK",
+  "serves": [
+    "DK"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "consumer refund claims (electricity, telecom, gas, tenancy deposits and rent, flights, private parking fines)",
+  "outcome": "money recovered from a utility, telecom provider, landlord or airline",
+  "outcome_unit": "recovered amount",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Share of the amount recovered, nothing if nothing is recovered. The fee depends on the page: 50% incl. VAT on the home and price pages, 40% + 10% VAT for telecom, at most 30% for tenancy cases."
+  },
+  "done_definition": "money is paid back to the consumer (refund, saving or waived claim)",
+  "measured_by": "payment received from the counterparty",
+  "for_whom": "Danish consumers with claims against electricity, gas or telecom providers, landlords, airlines (EU261, up to EUR 600 per passenger) or private parking operators",
+  "not_for": "businesses; claims outside Denmark; people who would rather file a free complaint themselves and keep the full amount",
+  "requirements": "sign up online and share invoices, contract or booking documents",
+  "limitations": "fee is high (up to 50% incl. VAT) and differs per case type, so check the terms before signing; a settlement accepted without telling them still triggers the fee (FAQ per search snippet); Danish consumer magazine Taenk notes consumers can complain for free and keep everything; Denmark only; founding date not stated on the site; a fixed-price tenancy advice option (DKK 795-1995) exists next to no-cure-no-pay",
+  "trust": "Trustpilot 4.5 from 35 reviews; Aarhus-based consumer-law firm",
+  "agent_access": "Sign-up form on the website; email kontakt@forbrugerkrav.dk.",
+  "sources": [
+    {
+      "url": "https://forbrugerkrav.dk/llms.txt",
+      "note": "50% incl. VAT, no cure no pay, Aarhus, claim types"
+    },
+    {
+      "url": "https://forbrugerkrav.dk/tele",
+      "note": "telecom: 40% + 10% VAT, free if nothing recovered"
+    },
+    {
+      "url": "https://forbrugerkrav.dk/leje/no-cure-no-pay/",
+      "note": "tenancy: never more than 30%"
+    },
+    {
+      "url": "https://dk.trustpilot.com/review/forbrugerkrav.dk",
+      "note": "Trustpilot 4.5, 35 reviews"
+    },
+    {
+      "url": "https://taenk.dk/privatoekonomi/gode-raad/penge-til-gode-hos-dit-elselskab-ikke-betale-for-at-faa-dem",
+      "note": "independent critique: free self-service alternative"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 35,
+        "url": "https://dk.trustpilot.com/review/forbrugerkrav.dk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "35 Trustpilot reviews, 88% five-star, one 1-star complaint about advice quality (no fraud allegation).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Convenient for Danes who do not want to chase a utility or landlord, but the fee is steep for claims you can file yourself.",
+    "best_when": "a larger or complicated refund claim where you lack time or expertise and would otherwise not pursue it",
+    "watch_out": "fee differs per page (30% to 50%); confirm the rate in the signed terms",
+    "compare_to": "filing a free complaint with the provider or a Danish complaints board keeps 100% of the amount but costs your time",
+    "sources": [
+      {
+        "url": "https://taenk.dk/privatoekonomi/gode-raad/penge-til-gode-hos-dit-elselskab-ikke-betale-for-at-faa-dem",
+        "note": "Taenk on the free alternative"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "sign up → share invoices or contract → ForbrugerKrav raises the claim → payout minus fee",
+    "notes": "fee percentage is inconsistent across pages (50% incl. VAT vs 40%+10% VAT vs max 30%); no step-by-step process on the home page; founding date missing",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "online sign-up or email",
+    "url": "https://forbrugerkrav.dk",
+    "note": "kontakt@forbrugerkrav.dk, +45 89 80 76 60"
+  },
+  "packages": [
+    {
+      "name": "No cure, no pay",
+      "fixed_price": "none",
+      "outcome_price": "30% to 50% of the recovered amount depending on case type",
+      "includes": "handling of the claim from start to payout"
+    },
+    {
+      "name": "Fixed-price tenancy advice (option)",
+      "fixed_price": "DKK 795-1995",
+      "outcome_price": "none",
+      "includes": "advice on tenancy cases; not counted as outcome pricing"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://forbrugerkrav.dk/llms.txt"
+    ],
+    "requirements": "invoices, contract or booking documents"
+  }
+}

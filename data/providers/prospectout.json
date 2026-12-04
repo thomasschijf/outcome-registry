@@ -1,0 +1,97 @@
+{
+  "id": "prospectout",
+  "name": "ProspectOut",
+  "website": "https://prospectout.com/pricing/",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting via cold email and LinkedIn outreach",
+  "outcome": "Qualified meetings with decision-makers matching the buyer's ICP, booked by a team using AI-assisted research and personalised cold email and LinkedIn outreach",
+  "outcome_unit": "successful meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Pay-per-meeting option: USD 100 per successful meeting plus USD 300 a month for domains, inboxes and outreach tools; no monthly outreach retainer, no long-term contract. Offered next to fixed monthly retainers (USD 500 cold email, USD 1,000 multi-channel) and a commission option (10% of closed deals plus USD 300 a month); only the pay-per-meeting option counts here."
+  },
+  "done_definition": "Prospect completes a call or meeting with the buyer; no-shows, meetings that never happen and prospects clearly outside the ICP after the call are not charged",
+  "measured_by": "vendor books; buyer confirms the meeting took place and can dispute ICP fit",
+  "for_whom": "B2B service businesses (agencies, consultants, coaches, staffing and similar) with a clear ICP reachable by email and LinkedIn that want to pay per meeting; the vendor assesses suitability on a strategy call before offering the pay-per-meeting model",
+  "not_for": "buyers wanting cold calling, closed-deal guarantees, or zero fixed cost: tool costs run USD 300 a month regardless of meetings",
+  "requirements": "strategy call, ICP and offer details, optionally access to the buyer's LinkedIn profile (the vendor can use its own accounts instead)",
+  "limitations": "Pay-per-meeting only for medium-to-large businesses with an established client base; USD 300/month tools fee on top; plan switches need 30 days notice; no results guaranteed; prices differ between pages; US-focused outreach.",
+  "trust": "Clutch 5.0 (8 reviews); Trustpilot 4.0 (2 reviews); site claims 70+ clients, self-reported",
+  "agent_access": "Yes: public Google Form (Get Started) or email info@prospectout.com with company, ICP and offer; strategy call to confirm suitability.",
+  "packages": [
+    {
+      "name": "Pay-Per-Meeting",
+      "fixed_price": "USD 300 a month for tools",
+      "outcome_price": "USD 100 per successful meeting",
+      "includes": "cold email and LinkedIn outreach, list building, reply handling, CRM integration, no long-term contract"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "USD 300 a month for tools and infrastructure on the pay-per-meeting plan (the site and third-party sources disagree: USD 200-300, and one page says none)",
+    "is_estimate": false,
+    "sources": [
+      "https://prospectout.com/pricing/"
+    ],
+    "requirements": "strategy call, ICP, offer, optional LinkedIn access"
+  },
+  "contact": {
+    "method": "Google Form or book a call",
+    "url": "https://forms.gle/LNkAw6SbyMEMtHqm6",
+    "note": "strategy call via https://tidycal.com/jahidul/prospectout-website; info@prospectout.com"
+  },
+  "sources": [
+    {
+      "url": "https://prospectout.com/pricing/",
+      "note": "vendor pricing: plans, pay-per-meeting USD 100, tool costs"
+    },
+    {
+      "url": "https://prospectout.com/",
+      "note": "vendor home: FAQ, process, client logos"
+    },
+    {
+      "url": "https://clutch.co/profile/prospectout",
+      "note": "Clutch profile, 8 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Clutch",
+        "rating": 5,
+        "count": 8,
+        "url": "https://clutch.co/profile/prospectout"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Clutch 5.0 from 8 reviews (via search snippet; ProspectOut's own blog claims 230+ Clutch reviews, which the profile does not support); Trustpilot 3.8 from 2 reviews does not count. Performance pricing is offered only to medium and large businesses with an established client base.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Cheap per-meeting option for small B2B service firms; the USD 300 monthly tool cost and thin independent review base keep it from being pure pay-after-result.",
+    "best_when": "a new client is worth far more than about USD 100 a meeting plus tools and you want to test outbound without a retainer.",
+    "watch_out": "get the definition of a successful meeting in writing; review base is small (8 Clutch reviews).",
+    "compare_to": "Belkins charges from USD 750 per appointment with a larger package; ProspectOut's retainers start at USD 500 a month."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "strategy call → suitability check → choose model → campaign setup → meetings booked",
+    "notes": "pricing inconsistent across pages ($300 vs $250 vs none monthly); inflated review claims on own blog; meeting definition found on pricing page",
+    "checked": "2026-12-03"
+  }
+}

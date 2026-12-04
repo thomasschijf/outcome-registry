@@ -1,0 +1,129 @@
+{
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "fundfindrs",
+  "name": "FundFindrs",
+  "website": "https://fundfindrs.com.au",
+  "country": "AU",
+  "category": "tax-and-grants",
+  "sector": "R&D tax incentive and grants",
+  "outcome": "an R&D Tax Incentive application that is successful",
+  "outcome_unit": "successful R&DTI claim",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No-win, no-fee on eligible R&D Tax Incentive claims; no percentage published. Grants and awards are charged differently, with fee structures varying by service.",
+    "estimate": {
+      "text": "unknown, enrich (percentage of the claim value; not published)",
+      "sources": [
+        "https://fundfindrs.com.au/faqs/",
+        "https://fundfindrs.com.au/service/research-development-tax-incentive/"
+      ]
+    }
+  },
+  "done_definition": "R&DTI application successful (the fee is triggered only on success)",
+  "measured_by": "program outcome (AusIndustry / tax office)",
+  "for_whom": "Australian companies incorporated in Australia that spend at least AUD 20,000 a year on eligible R&D; turnover under AUD 20M gets the refundable offset of up to 43.5%",
+  "not_for": "non-Australian firms; buyers wanting no-win-no-fee on grants (only some grant work); companies with under AUD 20,000 R&D spend",
+  "requirements": "records and documentation of R&D activities; eligibility test or a free 30-minute chat to start",
+  "limitations": "no-win-no-fee only for eligible R&DTI claims and selected grants, fee percentage not public, terms behind an asterisk on the site not shown; Australia only; other services (grant writing, bookkeeping, memberships) priced differently; no independent reviews found; the page does not say when the fee falls due (on lodgement, on approval or on refund), which decides whether it is truly paid on a result",
+  "trust": "North Sydney office; team of about 14 including a former AusIndustry assessor (self-stated); self-reported AUD 13M+ secured and 100% success on eligible R&DTI claims",
+  "agent_access": "Partly: free 30-minute Calendly starter chat (https://calendly.com/FundFindrs/FundFindrs-starter-meeting), online R&D eligibility test (https://rd-eligibility.fundfindrs.com.au), contact page and info@fundfindrs.com.au; an agent supplies company name, ABN, R&D spend and activities to start, but a human consult follows.",
+  "sources": [
+    {
+      "url": "https://fundfindrs.com.au/faqs/",
+      "note": "fee model"
+    },
+    {
+      "url": "https://fundfindrs.com.au/about-us/",
+      "note": "team and testimonials"
+    },
+    {
+      "url": "https://fundfindrs.com.au/",
+      "note": "client testimonials"
+    },
+    {
+      "url": "https://fundfindrs.com.au/service/research-development-tax-incentive/",
+      "note": "no upfront costs"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Success Navigator",
+        "url": "https://www.successnavigator.com.au"
+      },
+      {
+        "name": "Productivity Matters",
+        "url": "https://productivitymatters.com.au"
+      },
+      {
+        "name": "Go Sushi",
+        "url": "https://www.gosushi.com.au"
+      }
+    ],
+    "track_record": "Named-person testimonials from named companies on own site (Success Navigator, Productivity Matters confirmed as real Australian businesses) plus about 31 client logos including Go Sushi (confirmed real); no independent ratings found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a conversation for Australian companies with real R&D spend who want zero upfront cost on an R&DTI claim; the fee percentage must be asked for.",
+    "best_when": "you do experimental R&D, spend AUD 20,000+ and have no in-house tax specialist.",
+    "watch_out": "percentage and conditions of the no-win-no-fee are not published; the no-fee promise does not cover all grant work.",
+    "compare_to": "other Australian R&DTI advisers, many also on contingency; compare the percentage",
+    "sources": [
+      {
+        "url": "https://fundfindrs.com.au/service/research-development-tax-incentive/",
+        "note": "no upfront costs; successful application triggers fee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "2-minute eligibility test or free 30-minute chat → consultants assess eligible activities, compile documentation and submit the claim → fee only if successful",
+    "notes": "fee percentage not published; success rate claims are self-reported",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://calendly.com/FundFindrs/FundFindrs-starter-meeting",
+    "note": "also eligibility test https://rd-eligibility.fundfindrs.com.au and https://fundfindrs.com.au/contact/; Level 14, 15 Blue St, North Sydney"
+  },
+  "packages": [
+    {
+      "name": "R&D Tax Incentive",
+      "fixed_price": "$0 upfront",
+      "outcome_price": "unknown, enrich (charged only if the application is successful)",
+      "includes": "eligibility assessment, documentation, claim submission"
+    },
+    {
+      "name": "Grants and other services",
+      "fixed_price": "varies",
+      "outcome_price": "varies by service (no-win-no-fee only on selected grants)",
+      "includes": "grant writing and support; not counted as per-result unless no-win-no-fee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none for R&DTI",
+    "recurring_fixed_cost": "none stated for R&DTI",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://fundfindrs.com.au/service/research-development-tax-incentive/",
+        "note": "no upfront costs"
+      }
+    ],
+    "requirements": "R&D records; Australian incorporation"
+  },
+  "serves": [
+    "AU"
+  ]
+}

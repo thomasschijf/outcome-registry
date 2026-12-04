@@ -1,0 +1,117 @@
+{
+  "id": "brands-subsidieadvies",
+  "name": "Brands Subsidieadvies",
+  "website": "https://www.brandssubsidieadvies.nl",
+  "country": "NL",
+  "category": "tax-and-grants",
+  "sector": "subsidies and energy tax refunds",
+  "outcome": "granted subsidy or energy tax refund, applied for and handled by the adviser",
+  "outcome_unit": "awarded and paid subsidy or refund",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No cure, no pay on many applications (\"where possible\"; no award means no cost); the adviser says upfront per application whether it applies; the first conversation is free and the proposal lists work and costs; rate not published",
+    "estimate": {
+      "text": "Unknown share of the awarded amount, enrich; the site says the fee for energy tax refunds is based on the amount awarded.",
+      "sources": [
+        {
+          "url": "https://www.brandssubsidieadvies.nl/teruggaaf-energiebelasting/",
+          "note": "energy tax refund page: fee based on amount awarded"
+        },
+        {
+          "url": "https://www.brandssubsidieadvies.nl/",
+          "note": "homepage: no cure no pay where possible, fixed rate agreed upfront"
+        }
+      ]
+    }
+  },
+  "done_definition": "subsidy or refund granted and paid into the client's account",
+  "measured_by": "granting authority (RVO, Belastingdienst)",
+  "for_whom": "Dutch SMEs, care providers, associations, housing cooperatives and fishing or maritime firms that can claim WBSO, energy tax refunds or other subsidies; no size threshold published",
+  "not_for": "buyers who need a fixed published price; applications where the adviser says upfront that no-cure-no-pay does not apply",
+  "requirements": "free intake, then a written proposal listing work and costs; company and project data for the application",
+  "limitations": "no-cure-no-pay applies only 'where possible' and the adviser states per case whether it does; percentage not published; Dutch schemes only; WBSO fee terms not on the site, enrich",
+  "trust": "Twelve named client case pages (Talma Urk, Thuiszorg Lansingerland, RapiD Engineering and others); six advisers, KVK 82392366; success rate above 95% self-reported",
+  "agent_access": "Contact form, WhatsApp, email info@brandssubsidieadvies.nl or phone 0527-785314; a free first conversation precedes a written proposal that says whether no cure no pay applies. An agent can submit company data and the scheme of interest (WBSO, energy tax refund).",
+  "sources": [
+    {
+      "url": "https://www.brandssubsidieadvies.nl/",
+      "note": "vendor homepage: no cure no pay, case studies, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Talma Urk",
+        "url": "https://www.talma-urk.nl"
+      },
+      {
+        "name": "Thuiszorg Lansingerland",
+        "url": "https://www.thuiszorglansingerland.nl"
+      },
+      {
+        "name": "RapiD Engineering",
+        "url": "https://rapidengineering.nl"
+      }
+    ],
+    "track_record": "Testimonials with named people at RapiD Engineering, Herbergier Ermelo, Crusta Oceans, IVVU Nieuwegein and others, plus client case pages (Talma Urk, Thuiszorg Lansingerland) on the vendor site; the three listed client sites were fetched and exist. No independent rating found; a client mentions almost 10 years of work together.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Dutch SMEs that want subsidies or energy tax refunds handled without upfront cost; get the percentage and the no-cure-no-pay scope in the proposal before signing.",
+    "best_when": "you suspect you qualify for WBSO or an energy tax refund but have no in-house expertise.",
+    "watch_out": "the no-cure-no-pay promise is not universal; the proposal decides which parts are success-based.",
+    "compare_to": "Doing the application yourself saves the fee but costs hours and risks missed deadlines.",
+    "sources": [
+      {
+        "url": "https://www.brandssubsidieadvies.nl/",
+        "note": "homepage terms summary"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "free intake → written proposal with work and costs → application → fee only once subsidy is paid",
+    "notes": "no published percentage; no-cure-no-pay stated as 'where possible'.",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.brandssubsidieadvies.nl/",
+    "note": "info@brandssubsidieadvies.nl, 0527-785314, WhatsApp; Urk, KVK 82392366"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay application",
+      "fixed_price": "none stated",
+      "outcome_price": "rate agreed upfront, charged when subsidy is paid out",
+      "includes": "application, follow-up and reporting after award"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.brandssubsidieadvies.nl/",
+        "note": "free first consultation, then proposal"
+      }
+    ],
+    "requirements": "company and project data"
+  },
+  "serves": [
+    "NL"
+  ]
+}

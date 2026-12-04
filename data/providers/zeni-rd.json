@@ -1,0 +1,98 @@
+{
+  "id": "zeni-rd",
+  "name": "Zeni (R&D credit)",
+  "website": "https://www.zeni.ai",
+  "country": "US",
+  "category": "tax-and-grants",
+  "sector": "tax",
+  "outcome": "R&D tax credit claimed for a US startup",
+  "outcome_unit": "credit received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "\"20% Fee of the R&D Tax Credits received\" (listed under Tax Add-Ons; pricing page does not say whether a bookkeeping or tax plan is required; QuickBooks Online Plus required for the dashboard)"
+  },
+  "done_definition": "the R&D tax credit is received (claimed on the federal return or against payroll tax)",
+  "measured_by": "tax authority outcome",
+  "for_whom": "US C-Corps, S-Corps and LLCs, typically VC-backed startups with engineering payroll, usually also Zeni bookkeeping or tax clients",
+  "not_for": "non-US companies; companies wanting only an R&D credit study without Zeni bookkeeping or tax services (unclear if offered standalone)",
+  "requirements": "payroll and R&D records; read-only access to bank and accounting accounts via a ~30-minute onboarding call",
+  "limitations": "only the R&D credit add-on is success-based; bookkeeping ($494+/month annual) and tax plans ($2,499-3,899/yr) are flat fees and may be required; US only; G2 complaints about support responsiveness; BBB D+ rating",
+  "trust": "Zeni Inc., Palo Alto; G2 4.5-4.7 from about 84 reviews; G2 High Performer Fall 2026",
+  "agent_access": "Partly: demo request form at https://www.zeni.ai/demo/request, email hello@zeni.ai, phone +1 510 858 6558; an agent can submit company details, but onboarding is a human call.",
+  "sources": [
+    {
+      "url": "https://www.zeni.ai/pricing",
+      "note": "vendor pricing page, fetched 2026-12-02"
+    },
+    {
+      "url": "https://www.g2.com/articles/bookkeeping-services-providers-benchmark",
+      "note": "G2 benchmark: 4.5 from 84 reviews"
+    },
+    {
+      "url": "https://bookkeeping-services.com/zeni-review/",
+      "note": "review: plan prices, BBB D+"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "request a demo → ~30 min Zoom granting read-only account access → dashboard live in about a week → tax team claims the R&D credit → 20% of the credit received",
+    "notes": "the R&D credit is a line in the tax add-ons on the pricing page, with no page of its own; unclear whether a tax or bookkeeping plan is required; US C-Corp, S-Corp and LLC only; one case ($60,000 credit)",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "US"
+  ],
+  "contact": {
+    "method": "book a demo",
+    "url": "https://www.zeni.ai/demo/request",
+    "note": "demo request form, email hello@zeni.ai or phone; supply company, entity type, payroll size"
+  },
+  "packages": [
+    {
+      "name": "R&D tax credit add-on",
+      "fixed_price": "none for the add-on; bookkeeping from $494/month and tax plans $2,499-3,899/yr",
+      "outcome_price": "20% of the R&D credit received",
+      "includes": "R&D credit study and claim by Zeni's tax team"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none mentioned",
+    "recurring_fixed_cost": "bookkeeping or tax plan if required (from $494/month)",
+    "is_estimate": true,
+    "sources": [
+      "https://www.zeni.ai/pricing",
+      "https://bookkeeping-services.com/zeni-review/"
+    ],
+    "requirements": "US entity, payroll records"
+  },
+  "proof": {
+    "in_business_since": 2019,
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.5,
+        "count": 84,
+        "url": "https://www.g2.com/products/zeni/reviews"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "G2 4.5 from 84 reviews (G2 benchmark report 2027); vendor claims 4.7; about $6.5M R&D credits captured per Geekflare",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Convenient for Zeni bookkeeping clients; 20% is in the normal range for R&D credit firms.",
+    "best_when": "you already use Zeni and have meaningful US engineering payroll.",
+    "watch_out": "you may need a paid bookkeeping or tax plan; 20% is uncapped.",
+    "compare_to": "specialists such as Neo.Tax or Pilot's R&D service, often 15-20% or flat fees."
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "momentum-helsinki",
+  "name": "Momentum Helsinki",
+  "website": "https://momentumhelsinki.fi",
+  "country": "FI",
+  "category": "deals-and-financing",
+  "sector": "business financing advisory",
+  "outcome": "business financing secured (bank loan, Finnvera guarantee, debt instrument)",
+  "outcome_unit": "financing paid out to the client company",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Success commission charged only when financing is secured; first contact and assessment free. Rate not stated on the site."
+  },
+  "done_definition": "financing from the funder is paid to the client's account",
+  "measured_by": "funder payout",
+  "for_whom": "Finnish SMEs and growth companies that need bank financing, Finnvera-backed loans or debt instruments and want an adviser to prepare the material and negotiate; clients on the site range from a yoga studio to a cleantech and a biotech company.",
+  "not_for": "consumers; companies that only want equity investors; buyers who need the fee known upfront.",
+  "requirements": "free initial assessment of the company's financing options, then a cooperation agreement and company financials for the application",
+  "limitations": "commission percentage, minimum fee and invoicing schedule not published; Finland-focused; does not lend and is not a bank agent, so funders decide independently; also sells digital marketing, which is outside the per-result model.",
+  "trust": "Business ID 3141374-8 (Momentum Holdings Oy); states it does not lend or act as agent for lenders; promises a refund if the client is unhappy; eight named client testimonials.",
+  "agent_access": "Yes: public contact form at https://momentumhelsinki.fi/, email asiakaspalvelu@momentumhelsinki.fi and phone +358 9 2533 6600; first contact and assessment are free. The agent supplies company, financing need and amount.",
+  "sources": [
+    {
+      "url": "https://momentumhelsinki.fi/",
+      "note": "success commission, steps, contact"
+    },
+    {
+      "url": "https://momentumhelsinki.fi/asiakaskokemuksia/",
+      "note": "client testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Nordtreat Oy",
+        "url": "https://nordtreat.com"
+      },
+      {
+        "name": "StyleDoubler Oy",
+        "url": "https://www.styledoubler.com"
+      },
+      {
+        "name": "CarSpot Oy",
+        "url": "https://carspot.fi"
+      }
+    ],
+    "track_record": "Eight named testimonials with person and company on https://momentumhelsinki.fi/ (Nordtreat, Styledoubler, CarSpot, NBC-Group, Talo Care, KakkoBrows and others); figures self-reported; no independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for a Finnish SME that needs financing and has no finance team: nothing is paid unless money arrives.",
+    "best_when": "you need a bank loan, Finnvera guarantee or debt instrument and want the application material and negotiation handled.",
+    "watch_out": "the commission rate is not public, so get it in writing and check what it is calculated on and whether it applies to financing you could have got yourself.",
+    "compare_to": "approaching your bank directly or paying an adviser an hourly or fixed fee.",
+    "sources": [
+      {
+        "url": "https://momentumhelsinki.fi/",
+        "note": "success commission, free assessment"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free initial assessment → cooperation agreement → prepare material, apply and negotiate with funders → financing paid out and commission charged",
+    "notes": "model is clear but the percentage is missing; site is in Finnish.",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://momentumhelsinki.fi/",
+    "note": "phone +358 9 2533 6600, asiakaspalvelu@momentumhelsinki.fi; free initial contact"
+  },
+  "packages": [
+    {
+      "name": "Financing mandate",
+      "fixed_price": "none",
+      "outcome_price": "success commission on secured financing, rate not published",
+      "includes": "financing options map, application material, negotiation with banks and Finnvera"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://momentumhelsinki.fi/",
+        "note": "commission charged only on success"
+      }
+    ],
+    "requirements": "company financials and a financing plan"
+  },
+  "serves": [
+    "FI"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "punto-fino-abogados",
+  "name": "Punto Fino Abogados",
+  "website": "https://www.puntofino.mx",
+  "country": "MX",
+  "category": "legal-services",
+  "sector": "commercial litigation and debt collection",
+  "outcome": "recovery of money owed in commercial disputes (contracts, promissory notes, cheques, unpaid invoices)",
+  "outcome_unit": "amount recovered",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Commercial litigation: 20% of the amount recovered when the minimum recovery is MXN 350,000 or more; below that a fixed MXN 70,000 minimum fee applies (plus VAT). The firm says it covers the costs of the process and the client pays only if the case is won."
+  },
+  "done_definition": "amount recovered from the debtor through the court or settlement",
+  "measured_by": "recovered amount",
+  "for_whom": "Businesses and individuals in Mexico with a commercial claim of at least about MXN 350,000 (unpaid invoices, promissory notes, cheques, breach of contract), also defence against claims; works remotely across Mexican states from offices such as Mexico City and Cuernavaca",
+  "not_for": "small claims below the MXN 70,000 minimum fee; debtors without assets, because a won judgment is not a payment",
+  "requirements": "documents proving the debt (contract, invoices, notes); a free advisory call first",
+  "limitations": "fixed MXN 70,000 minimum fee on smaller recoveries, timing of its payment not stated on the fee page; VAT on top; the final proposal depends on case complexity; the firm warns that winning does not guarantee collection; Mexico only; an expense advance may be requested where collection is uncertain; the 'no payment until you win' claim is stated in the page title, conditions are in the contract",
+  "trust": "Google rating 4.9 from 263 reviews as shown on the firm's own pages (not independently checked); press mentions listed on its site",
+  "agent_access": "Contact by phone or form; no online ordering.",
+  "sources": [
+    {
+      "url": "https://www.puntofino.mx/abogadosenderechomercantil/",
+      "note": "vendor page: contingency model, costs covered"
+    },
+    {
+      "url": "https://www.puntofino.mx/honorarios/",
+      "note": "vendor fee page: 20% or MXN 70,000 minimum"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4.9,
+        "count": 263,
+        "url": "https://www.puntofino.mx/abogadosenderechomercantil/",
+        "checked": "2026-12-04"
+      },
+      {
+        "platform": "Abogadista directory",
+        "rating": 4.9,
+        "count": 0,
+        "url": "https://abogadista.com/mx/punto-fino-abogados-s-c/",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Claims a 91% win rate in commercial cases (self-reported). Google rating and count are quoted from the firm's own pages; the Google Maps listing itself was not opened.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for Mexican businesses owed MXN 350,000 or more that want no upfront legal bill; weaker for small claims because of the fixed minimum.",
+    "best_when": "a documented commercial debt above MXN 350,000 against a debtor with assets",
+    "watch_out": "the MXN 70,000 minimum on smaller recoveries; rating is quoted from the firm's own site; a judgment may not turn into cash",
+    "compare_to": "Typical Mexican collection firms quote about 20% of the recovered amount (VPR Abogados, Lomelí & Carranza), so the 20% rate is in line with the market; hourly or per-stage billing costs more upfront.",
+    "sources": [
+      {
+        "url": "https://www.puntofino.mx/honorarios/",
+        "note": "fee terms"
+      },
+      {
+        "url": "https://www.vprabogados.com/recuperacion-de-cartera-vencida.html",
+        "note": "market comparison: about 20% of recovered amount"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free advisory call → written proposal → firm files and litigates at its own cost → fee on recovery",
+    "notes": "fee page is clear on rates but not on when the fixed minimum is paid; no founding year or named business clients on the site",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.puntofino.mx/abogadosenderechomercantil/",
+    "note": "phone 55 2881 0468 (CDMX office)"
+  },
+  "packages": [
+    {
+      "name": "Commercial recovery",
+      "fixed_price": "none upfront stated",
+      "outcome_price": "20% of recovery from MXN 350,000; MXN 70,000 minimum below that, plus VAT",
+      "includes": "litigation costs covered by the firm"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.puntofino.mx/honorarios/",
+        "note": "no upfront fee described for commercial cases"
+      }
+    ],
+    "requirements": "supporting documents for the claim"
+  },
+  "serves": [
+    "MX"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "casecraft",
+  "name": "CaseCraft.AI",
+  "website": "https://casecraft.ai",
+  "country": "GB",
+  "category": "claims-and-disputes",
+  "sector": "legal",
+  "outcome": "small-claims platform that drafts court forms, organises evidence, files the claim and pushes toward settlement or enforcement",
+  "outcome_unit": "successfully resolved claim",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "15% of the amount recovered, only if the claim succeeds; free to start, nothing if unsuccessful"
+  },
+  "done_definition": "dispute successfully resolved; a default judgment counts as success even if the defendant has not yet paid",
+  "measured_by": "vendor",
+  "for_whom": "individuals and small businesses in England and Wales with disputes up to about £10,000 (unpaid debts, deposits, refunds, faulty goods, breach of contract)",
+  "not_for": "claims above the small-claims limit, Scotland or Northern Ireland, buyers who need regulated legal advice from the platform itself",
+  "requirements": "case details and evidence (invoices, messages, contracts) uploaded to the web app; a Letter Before Action period of 45 days before default judgment",
+  "limitations": "England and Wales only, claims up to £10,000 (small claims track); fee can fall due on a default judgment before any money is recovered; not a law firm (affiliate Sterling Lawyers Ltd is SRA-regulated); site does not say who pays HMCTS court fees; vendor's Trustpilot claim (4.8, 1,000+ reviews) is not matched on Trustpilot itself; also lists small injury claims (road traffic, dog bites), which are out of scope here; you file the claim yourself through the platform",
+  "trust": "operated by CASECRAFT.AI LTD (site 2024-2026); affiliate Sterling Lawyers Ltd is SRA-regulated (ID 630147); Trustpilot 4.2 from 10 reviews, while the vendor site claims 4.8 and 1,000+ reviews; site testimonials are credited 'Tested by Sterling Law'; launch covered by Solicitors Journal",
+  "agent_access": "Self-serve web app: sign-up at https://app.casecraft.ai/sign-up, then guided questions and evidence upload; a human must confirm and file the claim.",
+  "sources": [
+    {
+      "url": "https://casecraft.ai",
+      "note": "vendor homepage: 15% success fee"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/casecraft.ai",
+      "note": "Trustpilot reviews"
+    },
+    {
+      "url": "https://www.solicitorsjournal.com/sjarticle/casecraft-ai-improves-access-to-small-claims",
+      "note": "launch coverage"
+    },
+    {
+      "url": "https://app.casecraft.ai/sign-up",
+      "note": "sign-up"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "sign up → step-by-step form and evidence upload (about 15 minutes) → AI drafts an HMCTS-ready claim → file and track it on the platform → 15% success fee only if the claim succeeds",
+    "notes": "the buyer files and runs the claim through the tool; who pays court fees and what counts as success (settlement vs judgment vs paid) is not spelled out next to the 15%; covers almost any UK small claim for individuals and businesses alike; 4.8 from 1,000+ reviews is shown without naming the platform; app sign-up URL returns HTTP 404 status but serves the app shell",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GB"
+  ],
+  "proof": {
+    "in_business_since": 2024,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.2,
+        "count": 10,
+        "url": "https://www.trustpilot.com/review/casecraft.ai"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot 4.2 from 10 reviews (Trustpilot notes the company has not invited reviews recently); site's own claim of 4.8 and 1,000+ reviews not found; launch reported by Solicitors Journal",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Cheap way to run a simple small claim in England and Wales; check court fees and the default-judgment rule first.",
+    "best_when": "you have a clear, documented debt or refund claim under £10,000 and a defendant likely to pay or ignore the claim.",
+    "watch_out": "15% is due on a default judgment even if the defendant never pays; court fees not addressed on the site; small, young review base.",
+    "compare_to": "filing yourself via HMCTS Money Claim Online costs only court fees; no-win-no-fee solicitors take 25-50% per the vendor."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://app.casecraft.ai/sign-up",
+    "note": "free to start; partnerships via https://casecraft.ai/contact/"
+  },
+  "packages": [
+    {
+      "name": "Small claim",
+      "fixed_price": "none",
+      "outcome_price": "15% of the amount recovered",
+      "includes": "claim drafting to HMCTS standard, evidence organisation, filing, deadline reminders, enforcement guidance"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://casecraft.ai",
+        "note": "vendor homepage"
+      }
+    ],
+    "requirements": "evidence of the claim"
+  }
+}

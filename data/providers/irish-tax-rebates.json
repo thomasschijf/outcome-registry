@@ -1,0 +1,102 @@
+{
+  "id": "irish-tax-rebates",
+  "name": "Irish Tax Rebates",
+  "website": "https://www.irishtaxrebates.ie",
+  "country": "IE",
+  "category": "tax-and-grants",
+  "sector": "PAYE tax refunds",
+  "outcome": "PAYE tax refund from Irish Revenue for the current and previous four years",
+  "outcome_unit": "refund paid by Revenue",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "fee is at most 10% plus VAT of the rebate, minimum charge EUR 25, payable only after Revenue has paid; no rebate, no fee"
+  },
+  "done_definition": "Revenue has paid the refund to the client's bank account (or by cheque)",
+  "measured_by": "Revenue payment",
+  "for_whom": "PAYE employees and pensioners in Ireland who may have overpaid income tax in the last 4 years (medical expenses, flat-rate or work-from-home expenses, rent, marriage and family credits); needs a Revenue MyAccount to approve the agent link",
+  "not_for": "people who want to claim themselves for free through Revenue; self-employed or company tax returns (handled by a separate paid service, Tax Return Plus); very small refunds, where the EUR 25 minimum takes a large share",
+  "requirements": "online form (about 60 seconds), then approve the agent request in Revenue MyAccount",
+  "limitations": "Ireland only; fee is a percentage of the whole rebate, and the EUR 25 minimum bites on small rebates (reviewers report disputes over minimum and per-spouse charges); no public fee schedule page, details in the terms and FAQ",
+  "trust": "MB Tax Group, Athy, Co. Kildare; TAIN 66436K; claims 20+ years' experience; Trustpilot about 4.7 from 7,400+ reviews",
+  "agent_access": "partly: public web form and email, but the client must personally approve the agent link in Revenue MyAccount, so a person is needed",
+  "sources": [
+    {
+      "url": "https://www.irishtaxrebates.ie/",
+      "note": "fee, process, company details"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/irishtaxrebates.ie",
+      "note": "reviews and company replies stating the fee"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "about 2005 (site says \"over 20 years\")",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 7448,
+        "url": "https://www.trustpilot.com/review/irishtaxrebates.ie"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported average rebate EUR 1,092 and 12 working days turnaround (https://www.irishtaxrebates.ie/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for employees with several years of unclaimed credits who do not want to deal with Revenue; a DIY claim in MyAccount is free.",
+    "best_when": "multiple open years, medical or work-expense claims, and a refund well above EUR 250",
+    "watch_out": "the fee is charged on the full rebate, minimum EUR 25, plus VAT; reviewers dispute small-refund charges",
+    "compare_to": "Claiming yourself through Revenue MyAccount costs nothing; other Irish agents charge similar percentages",
+    "sources": [
+      {
+        "url": "https://www.trustpilot.com/review/irishtaxrebates.ie",
+        "note": "fee disputes and positive experiences"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "online form → approve agent link in Revenue MyAccount → review of 5 years → Revenue pays refund → pay fee",
+    "notes": "clear five-step process; no dedicated fees page; averages are self-reported",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "online form",
+    "url": "https://www.irishtaxrebates.ie/#form_auth",
+    "note": "60-second form, then approve the agent link in Revenue MyAccount; email info@irishtaxrebates.ie; phone 059 863 4794"
+  },
+  "packages": [
+    {
+      "name": "PAYE rebate",
+      "fixed_price": "none",
+      "outcome_price": "10% + VAT of refund, min EUR 25",
+      "includes": "review of current and previous 4 years, filing with Revenue"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.irishtaxrebates.ie/",
+        "note": "no rebate, no fee"
+      }
+    ],
+    "requirements": "Revenue MyAccount access"
+  },
+  "serves": [
+    "IE"
+  ]
+}

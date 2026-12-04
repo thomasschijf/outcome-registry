@@ -1,0 +1,110 @@
+{
+  "id": "hireteams",
+  "name": "Hireteams",
+  "website": "https://hireteams.io",
+  "country": "US",
+  "category": "recruiting",
+  "sector": "startup tech hiring",
+  "outcome": "a placed developer, designer or data scientist who stays 90+ days",
+  "outcome_unit": "successful hire",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Flat $3,000 per role, due only after a placed candidate stays 90+ days; no setup fee, retainer or contract; net-90 payment terms; first hire promoted as free. A separate consultant option adds a 30% markup on candidate pay.",
+    "sources": [
+      {
+        "url": "https://hireteams.io",
+        "note": "pricing section of homepage"
+      }
+    ]
+  },
+  "done_definition": "candidate placed who stays at least 90 days",
+  "measured_by": "vendor and client (no formal definition of placement on the site)",
+  "for_whom": "seed to Series B startups hiring developers, designers (including fractional UX) or data scientists, W-2 or contract-to-hire; roles open for 1-2 months",
+  "not_for": "buyers needing a precise placement definition in writing, non-tech roles, or companies that want the consultant (markup) model priced per result",
+  "requirements": "a job brief and a short consult call; candidate interviews on the buyer side",
+  "limitations": "no formal definition of placement or guarantee terms on the site; the 'money-back guarantee' is unexplained; conflicting speed claims (4 days, 2 weeks, 30 days); consultant option is a 30% markup on pay, not a per-result fee; countries served not stated; no founding date found; 'if we don't fill in 1 month you owe nothing' conflicts loosely with the 90-day condition",
+  "trust": "homepage claims 500+ startups and a 35-partner recruiter network; AI sourcing and screening with human review of every shortlist; no independent reviews",
+  "agent_access": "Partly: 15-minute Calendly consult (https://calendly.com/rsalota1/ai-recruiter) and a platform sign-in (https://hireteams.io/auth); no email or contact form on the site. An agent supplies the job brief and role; interviews need the buyer.",
+  "sources": [
+    {
+      "url": "https://hireteams.io",
+      "note": "pricing, process and testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Sparkplug",
+        "url": "https://sparkplug.app"
+      },
+      {
+        "name": "Atronous.ai",
+        "url": "https://atronous.ai"
+      },
+      {
+        "name": "Ovary IQ",
+        "url": "https://ovaryiq.com"
+      }
+    ],
+    "track_record": "Testimonials from named founders and executives of Sparkplug, Atronous.ai and Ovary IQ (all confirmed as real small startups) and Enjoy; self-selected; no independent ratings; copyright 2024.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible cheap option for early-stage startups: $3,000 flat is far below a typical 20% agency fee, and nothing is owed before a 90-day retention.",
+    "best_when": "you hire engineers or designers at startup salaries and can handle interviews yourself",
+    "watch_out": "vague placement and guarantee terms, thin proof, and the consultant model is a markup, not outcome pricing",
+    "compare_to": "contingency agencies charging about 20-25% of first-year salary",
+    "sources": [
+      {
+        "url": "https://hireteams.io",
+        "note": "$3,000 flat fee claim"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "book a 15-minute consult → AI sourcing, outreach and screening → human-verified shortlist of 3-4 profiles → interviews → hire, pay after 90 days",
+    "notes": "nine-step process is clear, but placement definition, guarantee terms and country coverage are missing; speed claims conflict; looks prototype-stage",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://calendly.com/rsalota1/ai-recruiter",
+    "note": "15-minute talent consult; platform sign-up at https://hireteams.io/auth; no email listed"
+  },
+  "packages": [
+    {
+      "name": "Recruiting",
+      "fixed_price": "$0",
+      "outcome_price": "$3,000 per placed role after 90 days",
+      "includes": "AI sourcing, outreach, screening, human-verified shortlist"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://hireteams.io",
+        "note": "no setup fees, retainers or contracts"
+      }
+    ],
+    "requirements": "job brief and interview time"
+  },
+  "serves": [
+    "US"
+  ]
+}

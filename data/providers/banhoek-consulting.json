@@ -1,0 +1,108 @@
+{
+  "category": "tax-and-grants",
+  "sector": "German research allowance (Forschungszulage)",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Booking link only (HubSpot meeting with the founder) plus a free Foerder-Check on the site; no email or phone published, so an agent can book a call but not file a request.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "banhoek-consulting",
+  "name": "Banhoek Consulting",
+  "website": "https://www.banhoek-consulting.de",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "outcome": "German Forschungszulage (tax-based research allowance) granted to the client",
+  "outcome_unit": "approved research allowance",
+  "price": {
+    "public": true,
+    "text": "Paid only on success: no grant, no payment (\"Keine Förderung = keine Bezahlung\"). The fee is a share of the allowance, due once the grant is approved; the percentage is not published."
+  },
+  "done_definition": "the BSFZ certification and the tax office grant the Forschungszulage",
+  "measured_by": "BSFZ certificate and tax office decision",
+  "for_whom": "German companies with R&D personnel costs (software, engineering, industry) that want to claim Forschungszulage; case studies range from EUR 25,000 to EUR 570,000 grants",
+  "not_for": "companies without qualifying R&D projects; claims outside Germany",
+  "requirements": "project descriptions, personnel and time records, own-funded R&D",
+  "limitations": "fee percentage not published, ask for it in writing; fee falls due at approval, so check what happens when the tax office pays later; payout handling by the tax office is a separate service; Germany only; became part of PNO Innovation on 1 June 2026",
+  "trust": "Gräfelfing near Munich; claims 100+ successful applications, 95% success rate; named case studies",
+  "sources": [
+    {
+      "url": "https://www.banhoek-consulting.de/",
+      "note": "success-only model, case studies, ownership"
+    },
+    {
+      "url": "https://www.banhoek-consulting.de/case-study-forschungszulage/zenloop",
+      "note": "rejected application won on objection, no procedural costs"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "enneo",
+        "url": "https://enneo.ai"
+      },
+      {
+        "name": "zenloop",
+        "url": "https://www.zenloop.com"
+      },
+      {
+        "name": "Fraisa",
+        "url": "https://www.fraisa.com"
+      }
+    ],
+    "track_record": "Self-reported 100+ approved applications, 95% success rate, EUR 30m+ total funding; case studies incl. zenloop (about EUR 350,000, approved on objection) (https://www.banhoek-consulting.de/case-study-forschungszulage/zenloop). No independent review platform found.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for German tech and industrial firms with real R&D spend that want zero upfront cost.",
+    "best_when": "R&D projects are documented and the in-house team has no time for the BSFZ procedure.",
+    "watch_out": "percentage and due date of the fee are not public; get both in the mandate.",
+    "compare_to": "Fixed-fee advisers cost money regardless of outcome; doing it in-house costs staff time.",
+    "sources": [
+      {
+        "url": "https://www.banhoek-consulting.de/",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Success-based Forschungszulage application",
+      "fixed_price": "EUR 0",
+      "outcome_price": "share of approved allowance (not published)",
+      "includes": "application, BSFZ procedure, objection if rejected"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.banhoek-consulting.de/",
+        "note": "no upfront fee"
+      }
+    ],
+    "requirements": "project and personnel data"
+  },
+  "contact": {
+    "method": "book a discovery call",
+    "url": "https://hubspot.banhoek-consulting.de/meetings/markus-poehlmann/forschungszulage-discovery-call",
+    "note": "agent supplies company name, R&D projects, annual R&D staff cost; German companies only"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "discovery call → application to BSFZ → tax office grant → success fee",
+    "notes": "fee percentage not shown; strong case studies with amounts",
+    "checked": "2026-12-03"
+  }
+}

@@ -1,0 +1,158 @@
+{
+  "id": "prospectify",
+  "name": "Prospectify",
+  "website": "https://weprospectify.com",
+  "country": "NL",
+  "category": "sales-and-leads",
+  "serves": [
+    "NL",
+    "BE",
+    "DE"
+  ],
+  "sector": "B2B outbound and appointment setting",
+  "outcome": "managed outbound team (senior SDRs with AI-optimised sequencing) books qualified meetings with decision-makers via email, LinkedIn and phone",
+  "outcome_unit": "qualified meeting with a decision-maker who shows up",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "per qualified meeting: Gold EUR 395 (120 meetings over 6-12 months), Silver EUR 425 (70 meetings over 6-9 months), Bronze EUR 450 (50 meetings over 4-6 months); RED account-based from EUR 675 per meeting with a minimum of 5 meetings a month; invoiced monthly per qualified meeting; no retainer"
+  },
+  "done_definition": "a scheduled meeting that is attended by a decision-maker matching the agreed ideal customer profile",
+  "measured_by": "vendor and buyer: ICP agreed upfront; buyer must give feedback on meeting quality within 48 hours or the guarantee lapses",
+  "for_whom": "B2B firms in SaaS, marketing, recruitment, consulting and professional services selling into the Netherlands, Belgium or Germany, that want 8 or more meetings a month for at least 4 months and have a deal value well above EUR 400 per first meeting",
+  "not_for": "buyers wanting a few meetings without a package commitment; consumer sales; markets outside Dutch, English and German-speaking B2B",
+  "requirements": "ideal customer profile, value proposition, a bi-weekly strategy call (about 2 hours a month), feedback on each meeting within 48 hours",
+  "limitations": "packages fix a meeting volume and a 4-12 month term, so you commit to a programme, not single meetings; RED needs at least 5 meetings a month; guarantee lapses if you change the ICP mid-campaign or skip 48-hour feedback; a shortfall is made up in the next billing period rather than refunded first; late payment interest 2% a month; prices can change with 30 days' notice after the minimum term; meetings in Dutch, English and German only; packages run 4-12 months with fixed meeting counts; meeting must be attended and fit the ICP agreed at onboarding; 48-hour feedback window on quality.",
+  "trust": "founded by Wouter Wippert and Maikel van Leeuwen; site live since at least January 2025 (Wayback Machine); named client results for INR Institute, ZilverWerkt, Webelephant, Returnista, MCM-Research and Higuita; no independent review profile found (the Capterra 'Prospectify' listing is a different product)",
+  "agent_access": "Partly: book a strategy call at https://weprospectify.com/pricing/ or email hello@weprospectify.com with ICP, offer and target market; no self-serve order, contract signed after a call.",
+  "packages": [
+    {
+      "name": "Gold",
+      "fixed_price": "none",
+      "outcome_price": "EUR 395 per qualified meeting",
+      "includes": "120 meetings over 6-12 months, 10+ a month, email, LinkedIn and calling, senior SDR, verified data, bi-weekly strategy call"
+    },
+    {
+      "name": "Silver",
+      "fixed_price": "none",
+      "outcome_price": "EUR 425 per qualified meeting",
+      "includes": "70 meetings over 6-9 months, 8-12 a month, same channels and team"
+    },
+    {
+      "name": "Bronze",
+      "fixed_price": "none",
+      "outcome_price": "EUR 450 per qualified meeting",
+      "includes": "50 meetings over 4-6 months, 8-10 a month, same channels and team"
+    },
+    {
+      "name": "RED",
+      "fixed_price": "none",
+      "outcome_price": "from EUR 675 per meeting, minimum 5 meetings a month",
+      "includes": "account-based outreach to multiple stakeholders for enterprise and niche markets"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none (billed per qualified meeting)",
+    "is_estimate": false,
+    "sources": [
+      "https://weprospectify.com/pricing/",
+      "https://weprospectify.com/terms-and-conditions/"
+    ],
+    "requirements": "ICP and proposition; first meeting typically after 20-30 days"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://weprospectify.com/pricing/",
+    "note": "strategy call; hello@weprospectify.com, +31 10 808 4889"
+  },
+  "sources": [
+    {
+      "url": "https://weprospectify.com/pricing/",
+      "note": "vendor pricing: packages, per-meeting prices, guarantee"
+    },
+    {
+      "url": "https://weprospectify.com/terms-and-conditions/",
+      "note": "terms: qualified meeting definition, monthly invoices per meeting, 48-hour feedback, 2% interest, 30-day notice"
+    },
+    {
+      "url": "https://weprospectify.com/results/",
+      "note": "named client results with websites"
+    },
+    {
+      "url": "https://weprospectify.com/about-us/",
+      "note": "founders, humans plus AI tooling, offices NL, Spain, Andorra"
+    },
+    {
+      "url": "https://web.archive.org/cdx/search/cdx?url=weprospectify.com&limit=1",
+      "note": "first Wayback capture 5 Jan 2025"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2025,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "INR Institute",
+        "url": "https://inr.institute"
+      },
+      {
+        "name": "ZilverWerkt",
+        "url": "https://zilverwerkt.nl"
+      },
+      {
+        "name": "Returnista",
+        "url": "https://returnista.nl"
+      },
+      {
+        "name": "MCM-Research",
+        "url": "https://mcm-research.com"
+      },
+      {
+        "name": "Higuita",
+        "url": "https://higuita.amsterdam"
+      },
+      {
+        "name": "WebElephant",
+        "url": "https://webelephant.nl"
+      },
+      {
+        "name": "VIPD",
+        "url": "https://vipd.nl"
+      }
+    ],
+    "track_record": "Ten client sites named on weprospectify.com/results with their own domains; Trustpilot 3.5 from 2 reviews does not count; first Wayback capture Jan 2025. Client results are self-reported.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good value for Benelux and DACH B2B sellers who want a steady multichannel meeting flow: published prices are mid-market and only held meetings are billed, but you commit to a multi-month package.",
+    "best_when": "you want 8+ meetings a month for half a year and a first meeting is worth well over EUR 450 to you.",
+    "watch_out": "keep to the 48-hour feedback rule and do not change the ICP mid-term, or the meeting guarantee no longer applies.",
+    "compare_to": "the vendor puts a fully loaded in-house SDR at EUR 800+ per meeting; phone-only no-cure-no-pay agencies such as Convins do not publish rates.",
+    "sources": [
+      {
+        "url": "https://weprospectify.com/pricing/",
+        "note": "in-house SDR comparison"
+      },
+      {
+        "url": "https://weprospectify.com/terms-and-conditions/",
+        "note": "guarantee conditions"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 0,
+    "value": 1,
+    "steps": "book 30-min strategy call → sign package → ICP onboarding → first meetings in 20-30 days, invoiced per milestone",
+    "notes": "no target industries, company sizes or countries; outreach sent in your name from lookalike domains; inconsistent in-house cost figures; contract and exit terms not on pricing page",
+    "checked": "2026-12-03"
+  }
+}

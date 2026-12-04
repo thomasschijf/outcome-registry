@@ -1,0 +1,109 @@
+{
+  "id": "airadvisor",
+  "name": "AirAdvisor",
+  "website": "https://airadvisor.com",
+  "country": "US",
+  "serves": [
+    "GLOBAL"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "air passenger compensation",
+  "outcome": "flight delay, cancellation and denied-boarding compensation, plus ticket refunds and baggage claims, recovered from the airline",
+  "outcome_unit": "compensation or refund paid by the airline",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "30% incl. VAT of EU261/UK261 compensation, 40% incl. VAT for ticket refunds, expenses and baggage (minimum fee EUR 90 on payouts under EUR 225), 50% if external lawyers must litigate; the fee never exceeds the amount recovered; nothing if the claim fails"
+  },
+  "done_definition": "the airline pays the compensation or refund, or a court orders it",
+  "measured_by": "airline or court payment",
+  "for_whom": "individual air passengers with a delayed (3h+), cancelled or overbooked flight, or a refund or baggage claim, on EU or UK departures and EU or UK carriers (EU261/UK261); no business volume needed",
+  "not_for": "passengers whose flight is not covered by EU261 or UK261 and no other basis for a refund; people who want to keep more than about 70% of a standard claim (filing directly with the airline is free); airlines and corporate travel desks (B2B terms are separate)",
+  "requirements": "booking details, flight data and a signed assignment or authorisation; originals may have to be posted at the client's own cost; a 14-day cooling-off period applies after filing",
+  "limitations": "fee is deducted from the payout and rises to 50% when external lawyers litigate; a minimum fee applies to small payouts (EUR 90 under EUR 225), so a small claim can pay out EUR 0; bank, transfer and urgent-payment costs are passed on to the client; the company is a US (Delaware) entity claiming EU-wide cover through affiliated lawyers; refunds category scores lower on Reviews.io (69.57% good) than service",
+  "trust": "Reviews.io about 4.5 to 4.6 from roughly 29,000 to 33,000 reviews; self-reported 98% court win rate and 840,000 cases; complaints on slow resolution and higher-than-expected fees",
+  "agent_access": "Agent can complete the public Check Compensation form (flight details, then passenger data and documents) with no sign-up; no API found.",
+  "sources": [
+    {
+      "url": "https://airadvisor.com/en/pricelist",
+      "note": "vendor pricing page: 30/40/50% fees, minimum fee, no win no fee"
+    },
+    {
+      "url": "https://www.reviews.io/company-reviews/store/airadvisor",
+      "note": "Reviews.io profile"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Reviews.io",
+        "rating": 4.5,
+        "count": 29145,
+        "url": "https://www.reviews.io/company-reviews/store/airadvisor"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Reviews.io 4.5 to 4.6 from 27,000 to 33,000 reviews depending on snapshot; vendor claims 9+ years in business (no founding year stated), 840,000 cases and a 98% court win rate (self-reported)",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for a plain EU261 or UK261 claim you do not want to chase yourself: no cost if it fails and a strong review base, but the 30% cut is real money on a EUR 600 claim.",
+    "best_when": "your flight was delayed 3+ hours, cancelled or you were denied boarding, the airline has refused or ignored you, and you want someone else to handle lawyers and court.",
+    "watch_out": "the fee jumps to 50% when external lawyers litigate; small payouts hit a minimum fee (EUR 90); expect slow resolution and extra bank or transfer costs; fee percentages differ per claim type (30% flight compensation, 40% refunds and baggage).",
+    "compare_to": "claiming from the airline directly is free and keeps 100% but takes time and often needs escalation; AirHelp charges about 35% and EUclaim and Flightright are other no-win-no-fee options already in this registry.",
+    "sources": [
+      {
+        "url": "https://airadvisor.com/en/pricelist",
+        "note": "fee table and terms"
+      },
+      {
+        "url": "https://www.reviews.io/company-reviews/store/airadvisor",
+        "note": "review score and counts"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "enter flight details and check eligibility → sign the authorisation → AirAdvisor's legal team claims from the airline and escalates or litigates → fee deducted from the payout",
+    "notes": "pricing page is exact, including minimum fee and 50% litigation tier; no founding year; page has inconsistent savings figures and duplicated testimonials",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "online claim form",
+    "url": "https://airadvisor.com/en",
+    "note": "3-minute Check Compensation form, contacts page https://airadvisor.com/en/contacts; site in 20+ languages"
+  },
+  "packages": [
+    {
+      "name": "Flight compensation (EU261/UK261)",
+      "fixed_price": "none",
+      "outcome_price": "30% incl. VAT of compensation (50% if litigated)",
+      "includes": "claim handling, in-house legal team, court costs absorbed"
+    },
+    {
+      "name": "Refunds and baggage",
+      "fixed_price": "none",
+      "outcome_price": "40% incl. VAT, minimum EUR 90 on payouts under EUR 225",
+      "includes": "ticket refund, extra expenses and baggage claims"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://airadvisor.com/en/pricelist"
+    ],
+    "requirements": "booking and flight details, signed authorisation, possibly posted originals"
+  }
+}

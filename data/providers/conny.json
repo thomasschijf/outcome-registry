@@ -1,0 +1,100 @@
+{
+  "id": "conny",
+  "name": "CONNY",
+  "website": "https://www.conny.de",
+  "country": "DE",
+  "category": "claims-and-disputes",
+  "sector": "consumer claims / legal",
+  "outcome": "rent lowered under the German Mietpreisbremse and overpaid rent reclaimed from the landlord",
+  "outcome_unit": "rent reduction achieved",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "No upfront cost and nothing if the rent is not lowered. CONNY keeps the refund of overpaid past rent and excess deposit, and the monthly rent reduction from the formal complaint until the landlord actually lowers the rent (no percentage stated; afterwards the saving is yours); in rare quick cases a minimum fee of six months of savings applies; CONNY pays court costs (https://www.conny.de/mietpreisbremse)"
+  },
+  "done_definition": "landlord lowers the monthly rent",
+  "measured_by": "landlord / court",
+  "for_whom": "tenants in German cities with a rent cap whose rent is above the legal maximum",
+  "not_for": "tenants outside Mietpreisbremse areas or in exempt (new or modernised) flats; tenants who fear conflict with the landlord",
+  "requirements": "address, rent and flat size for a free online estimate (no documents needed); then a mandate; CONNY sends the complaint letter (Rüge) and handles the landlord",
+  "limitations": "Germany only, in areas where each federal state applies the rent cap; new or modernised flats are exempt; in quick simple cases a minimum fee of six months' saving applies; CONNY keeps the whole refund of past overpaid rent, which some Trustpilot reviewers say took over 75% of their total; reviewers report slow contact and that cases outside Berlin are not taken to court (not confirmed on the vendor site); works through partner lawyers",
+  "trust": "Conny GmbH, legal-tech company with partner lawyers; says it has enforced tenant rights for 10+ years and lowered over 10,000 rents; Trustpilot 4.3 from about 1,273 reviews; cites Stiftung Warentest and Finanztip",
+  "agent_access": "Partly: free online check at https://conny.de/hf/mpb_de (address, rent, flat size, move-in date, email); the mandate is then signed by the tenant. No API; the human tenant must sign.",
+  "sources": [
+    {
+      "url": "https://www.conny.de/mietpreisbremse",
+      "note": "vendor page: 'Provision' and 'Kein Kostenrisiko'"
+    },
+    {
+      "url": "https://de.trustpilot.com/review/conny.de",
+      "note": "Trustpilot reviews"
+    },
+    {
+      "url": "https://conny.de/hf/mpb_de",
+      "note": "sign-up"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "answer questions about the flat (about 2 minutes) → savings estimate by email → mandate CONNY → CONNY sends the rent complaint to the landlord and handles follow-up, partner lawyers go to court if needed → commission taken from the landlord's repayment",
+    "notes": "site in German; the commission rate is not stated anywhere on the site, only a minimum of six months of savings in quick cases; value claims are an average (400 euros a month) and thousands of tenants without totals or a shown review score",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "DE"
+  ],
+  "proof": {
+    "in_business_since": 2016,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.2,
+        "count": 1287,
+        "url": "https://www.trustpilot.com/review/conny.de"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot TrustScore 4.2 from 1,287 reviews (1,075 five-star; read 2026-12-03); vendor reports 10,000+ rents lowered. Some reviews call the minimum fee misleading.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good no-risk option for German tenants clearly above the rent cap who would not act alone.",
+    "best_when": "your rent is well above the local Mietpreisbremse maximum and you expect to stay in the flat for years, so the lasting reduction outweighs the fee.",
+    "watch_out": "you give up the full refund of past overpaid rent; minimum fee of six months' saving in quick cases.",
+    "compare_to": "a tenants' association (Mieterverein) membership costs a yearly fee but lets you keep the full refund."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://conny.de/hf/mpb_de",
+    "note": "free estimate by email in about 2 minutes; the agent needs address, rent, size and contract start; tenant signs the mandate"
+  },
+  "packages": [
+    {
+      "name": "Mietpreisbremse check and enforcement",
+      "fixed_price": "none",
+      "outcome_price": "refund of overpaid rent and excess deposit plus the reduction until the landlord lowers the rent; minimum six months' saving in quick cases",
+      "includes": "complaint letter, landlord communication, court case via partner lawyers with costs borne by CONNY"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.conny.de/mietpreisbremse",
+        "note": "vendor page"
+      }
+    ],
+    "requirements": "rental details and mandate"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "category": "marketing",
+  "sector": "affiliate marketing for online shops",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Partly: no form or email found in the page text; an agent can use the contact page https://perform-x.de/kontakt/ (form or details), the Calendly link https://calendly.com/performx/30min or WhatsApp, and must supply shop URL, affiliate network and product category. A human has to attend the intro call.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "performx",
+  "name": "PerformX",
+  "website": "https://perform-x.de",
+  "country": "DE",
+  "serves": [
+    "DE",
+    "AT"
+  ],
+  "outcome": "affiliate partner program set up and run for an online shop, paid per completed sale",
+  "outcome_unit": "approved affiliate sale",
+  "price": {
+    "public": true,
+    "text": "Commission only, no monthly fixed costs: a pre-agreed percentage of the net basket value (after returns and cancellations), owed only on completed sales the client approves; the percentage is not published on the page."
+  },
+  "done_definition": "sale made through the affiliate programme and approved by the shop",
+  "measured_by": "affiliate network tracking, approved by the client",
+  "for_whom": "small and mid-size German and Austrian online shops (e.g. food, garden, sports, home goods) that want an affiliate programme on Awin or AdCell without running it themselves",
+  "not_for": "shops without tracking-ready checkout or too little margin to pay commission; non-DACH markets",
+  "requirements": "kick-off call (30-60 min), tracking integration, approval of conversions, review meetings",
+  "limitations": "commission rate not on the page, ask in writing; payable only after conversions are approved (first review about 3-4 weeks); network fees of AdCell or Awin may be separate; one-person business; Trustpilot has only 4 reviews, all invited",
+  "trust": "sole trader in Kaiserslautern; named shop clients; Trustpilot 4.0 from 4 reviews",
+  "sources": [
+    {
+      "url": "https://perform-x.de/",
+      "note": "commission-only model, process, clients"
+    },
+    {
+      "url": "https://perform-x.de/impressum",
+      "note": "legal entity"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/perform-x.de",
+      "note": "4.0 from 4 reviews"
+    },
+    {
+      "url": "https://perform-x.de/kontakt/",
+      "note": "contact page"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4,
+        "count": 4,
+        "url": "https://www.trustpilot.com/review/perform-x.de"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Bio-Garten.at",
+        "url": "https://www.bio-garten.at"
+      },
+      {
+        "name": "Rideside.at",
+        "url": "https://www.rideside.at"
+      },
+      {
+        "name": "Krisenvorsorge.at",
+        "url": "https://www.krisenvorsorge.at"
+      }
+    ],
+    "track_record": "Three named shop clients on perform-x.de (own sites listed); Trustpilot 4.0 from 4 reviews is too few to count. Clients are small DACH webshops, so proof is thin.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for small DACH web shops that want affiliate sales with no fixed fee, provided the commission is agreed in writing.",
+    "best_when": "a shop with a decent margin that has no affiliate programme yet.",
+    "watch_out": "small provider with limited public proof; rate and approval rules decide the real cost.",
+    "compare_to": "Agencies with a monthly fee plus commission cost more when sales are low; running AdCell yourself costs staff time.",
+    "sources": [
+      {
+        "url": "https://perform-x.de/",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Commission-only affiliate management",
+      "fixed_price": "EUR 0",
+      "outcome_price": "percentage of net basket value (not published)",
+      "includes": "network setup, creatives, tracking, publisher recruitment, reporting"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0 (not explicitly stated)",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://perform-x.de/",
+        "note": "no monthly fixed costs"
+      }
+    ],
+    "requirements": "tracking integration and kick-off call"
+  },
+  "contact": {
+    "method": "book a call (Calendly), contact page or WhatsApp",
+    "url": "https://calendly.com/performx/30min",
+    "note": "also https://perform-x.de/kontakt/; intro call is free"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "kick-off call → 1-2 weeks network and tracking setup → partner recruitment → review after 3-4 weeks → commission on approved sales",
+    "notes": "commission rate missing; small operator",
+    "checked": "2026-12-03"
+  }
+}

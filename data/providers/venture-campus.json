@@ -1,0 +1,122 @@
+{
+  "id": "venture-campus",
+  "name": "Venture Campus",
+  "website": "https://venturecampus.com",
+  "country": "BE",
+  "category": "tax-and-grants",
+  "sector": "Flemish innovation and growth subsidies (VLAIO)",
+  "outcome": "approved and paid subsidy for an R&D or growth project",
+  "outcome_unit": "granted subsidy",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No cure, no pay: fee is a percentage of the subsidy actually awarded; for a few instruments a different formula is agreed upfront",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://venturecampus.com/nl/waarom-expert",
+          "note": "fee is a percentage of the awarded subsidy, no cure no pay for most files, no percentage given"
+        }
+      ]
+    }
+  },
+  "done_definition": "subsidy approved and disbursed (the vendor's wording)",
+  "measured_by": "VLAIO decision",
+  "for_whom": "Flemish startups and SMEs with R&D or growth projects that qualify for VLAIO O&O or KMO-groeisubsidie",
+  "not_for": "companies outside Flanders; projects with no realistic chance of approval (the vendor says so after the free scan)",
+  "requirements": "project description for the free subsidy scan",
+  "limitations": "Flanders-based schemes only; fee percentage not published; no cure no pay covers most but not all instruments, others use a formula agreed upfront; no AI use described",
+  "trust": "claims 180 of 198 submitted files approved and EUR 89M raised (self-reported)",
+  "agent_access": "Free subsidy scan at https://venturecampus.com/nl/subsidiescan, contact form /nl/contact or Calendly intro call; an agent supplies company, project description and planned costs. No API.",
+  "sources": [
+    {
+      "url": "https://venturecampus.com",
+      "note": "no cure no pay, testimonials, client logos"
+    },
+    {
+      "url": "https://venturecampus.com/nl/waarom-expert",
+      "note": "fee terms"
+    },
+    {
+      "url": "https://venturecampus.com/nl/projecten",
+      "note": "named client projects"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Phished",
+        "url": "https://www.phished.io"
+      },
+      {
+        "name": "ClimateCamp",
+        "url": "https://www.climatecamp.io"
+      },
+      {
+        "name": "CloudSisters",
+        "url": "https://www.cloudsisters.com"
+      }
+    ],
+    "track_record": "Projects page names 16+ funded clients (Phished, ClimateCamp, CloudSisters, Userfull, Xtract and others) and claims 180 of 198 filed files approved, EUR 89M+ raised (self-reported).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free scan if you run a Flemish R&D or growth project.",
+    "best_when": "Flemish tech startups and SMEs applying for VLAIO subsidies",
+    "watch_out": "get the percentage and any exception formula in writing",
+    "compare_to": "subsidy consultants who bill hourly or take a retainer",
+    "sources": [
+      {
+        "url": "https://venturecampus.com/nl/waarom-expert",
+        "note": "fee terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "free subsidy scan → intro call → application written and submitted → fee on approval",
+    "notes": "percentage missing; exceptions to no cure no pay not specified",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://venturecampus.com",
+    "note": "free subsidy scan or Calendly intro call"
+  },
+  "packages": [
+    {
+      "name": "Subsidy file",
+      "fixed_price": "$0",
+      "outcome_price": "percentage of awarded subsidy, unknown, enrich",
+      "includes": "scan, application writing and submission"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://venturecampus.com/nl/waarom-expert",
+        "note": "no upfront fees mentioned"
+      }
+    ],
+    "requirements": "project details for the scan"
+  },
+  "serves": [
+    "BE",
+    "EU"
+  ]
+}

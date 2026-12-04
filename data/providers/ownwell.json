@@ -1,0 +1,112 @@
+{
+  "id": "ownwell",
+  "name": "Ownwell",
+  "website": "https://www.ownwell.com",
+  "country": "US",
+  "category": "tax-and-grants",
+  "sector": "real estate / property tax",
+  "outcome": "property tax appeal filed and argued for a home or rental property",
+  "outcome_unit": "successful property tax reduction",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "25% of the property tax saved in the appeal year in most states, 35% in some states (reported for California and Florida; sources differ on New York); nothing if no saving, no upfront cost"
+  },
+  "done_definition": "assessment lowered and tax bill reduced for the appeal year",
+  "measured_by": "county assessor / appeal board decision",
+  "for_whom": "US homeowners and small rental investors in Ownwell's appeal states (at least CA, CO, FL, GA, IL, NY, PA, TX, WA; other states get a DIY packet) whose assessment looks high and who do not want to file the appeal or attend the hearing themselves",
+  "not_for": "owners outside those states; owners willing to file a simple appeal themselves (DIY costs nothing); owners whose saving is small, since the fee is a share of it",
+  "requirements": "property address and authorisation to represent the owner",
+  "limitations": "fee is 25-35% of first-year savings depending on state; service renews each year by default and bills again for each year with a saving, which reviewers say catches people off guard; some reviewers dispute how the saving was calculated (fee on assessed rather than actual bill saving); full-service appeals only in its covered states; BBB lists 100+ complaints",
+  "trust": "founded 2020 in Austin, Texas; raised a USD 30M round (Crunchbase News); claims 1M+ appeals and USD 400M+ saved with an 88% success rate (vendor figures, reported by third parties); Trustpilot 4.5 on 235 reviews, a second Trustpilot profile shows 3.3 on 73; BBB B rating",
+  "agent_access": "Partly: web sign-up by property address (no upfront payment); built for the owner, who must authorise the appeal.",
+  "sources": [
+    {
+      "url": "https://www.ownwell.com/pricing",
+      "note": "vendor pricing page: 'Only pay if you save', fee example 25% of the saving"
+    },
+    {
+      "url": "https://www.realestateskills.com/blog/ownwell-review",
+      "note": "third-party review on state-dependent rates"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/ownwell.com",
+      "note": "Trustpilot, 4.5 on 235 reviews (search snippet)"
+    },
+    {
+      "url": "https://www.appealdesk.com/blog/ownwell-reviews-complaints",
+      "note": "competitor summary of complaints, second Trustpilot profile, BBB"
+    },
+    {
+      "url": "https://news.crunchbase.com/venture/ownwell-raise-lower-homeowner-property-tax/",
+      "note": "USD 30M raise, states"
+    },
+    {
+      "url": "https://taxfightback.com/articles/competitor-comparisons/ownwell-review",
+      "note": "fee rates by state, founding 2020, claimed totals"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "sign up with property address → upload evidence in portal → Ownwell files appeal and attends hearings → invoice on proven savings",
+    "notes": "fee rate varies by region and is shown per area, not as one figure; process steps are only in the FAQ",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "US"
+  ],
+  "proof": {
+    "in_business_since": 2020,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 235,
+        "url": "https://www.trustpilot.com/review/ownwell.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Consumer service, so no business clients; vendor claims 1M+ appeals filed and USD 400M+ saved; a second Trustpilot profile (ownwell.com) averages 3.3 on 73 reviews per a competitor's tracking.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for owners in covered states who would otherwise not appeal at all; a confident owner can file a simple appeal for free.",
+    "best_when": "your assessed value is clearly above comparable sales and you lack time for evidence and hearings.",
+    "watch_out": "the yearly auto-renewal and how the saving (and so the fee) is calculated; cancel before renewal if you want a one-off appeal.",
+    "compare_to": "local contingency protest firms in Texas often charge 25-50%; filing yourself costs nothing but time."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.ownwell.com",
+    "note": "enter your property address online; no upfront payment"
+  },
+  "packages": [
+    {
+      "name": "Property tax appeal",
+      "fixed_price": "none",
+      "outcome_price": "25-35% of first-year tax savings, by state",
+      "includes": "evidence gathering, appeal filing, hearing representation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.ownwell.com/pricing",
+        "note": "vendor pricing page"
+      }
+    ],
+    "requirements": "property address and a signed authorisation for Ownwell to represent you"
+  }
+}

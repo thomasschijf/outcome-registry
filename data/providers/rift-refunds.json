@@ -1,0 +1,106 @@
+{
+  "id": "rift-refunds",
+  "name": "RIFT Refunds",
+  "website": "https://www.riftrefunds.co.uk",
+  "country": "GB",
+  "category": "tax-and-grants",
+  "sector": "tax",
+  "outcome": "UK tax refunds claimed from HMRC for PAYE workers and CIS subcontractors",
+  "outcome_unit": "tax refund paid",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "PAYE refunds: 36% of the refund incl. VAT, minimum GBP 60; CIS refunds (incl. tax return): GBP 330 incl. VAT; no refund, no charge, fee taken from the refund"
+  },
+  "done_definition": "HMRC pays the refund; RIFT deducts its fee from the refund",
+  "measured_by": "HMRC payment",
+  "for_whom": "UK PAYE employees who travel to temporary workplaces or pay their own work expenses (e.g. construction, offshore, travelling trades) and CIS subcontractors; claims go back up to 4 tax years, average claim about GBP 3,000 before fees",
+  "not_for": "people who can claim simple flat-rate expenses free via HMRC; self-employed outside CIS; anyone with a small refund, where the GBP 60 minimum fee bites",
+  "requirements": "employment and travel or expense details, a signed 64-8 agent authorisation for HMRC; CIS: payment statements for the tax return",
+  "limitations": "36% (incl. VAT) of PAYE refunds with a GBP 60 minimum is high; CIS is a flat GBP 330 per refunded return; HMRC takes 8-10 weeks after the claim is built; claims are free to make directly with HMRC; a 'Rapid Refund' advance has a cost not shown on the homepage; UK only",
+  "trust": "operating since 1999 (company 04088211, Ashford, Kent); claims over GBP 400M reclaimed for 150,000+ customers; Trustpilot 4.8 on about 10,600 reviews; RIFT guarantee repays HMRC if a refund is clawed back",
+  "agent_access": "The online questionnaire at app.riftrefunds.co.uk is public, but the claim needs the taxpayer's own identity data, Open Banking or documents and a signed 64-8 form, so an agent can only start it with the claimant present.",
+  "sources": [
+    {
+      "url": "https://www.riftrefunds.co.uk/",
+      "note": "vendor homepage with fees"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/riftrefunds.co.uk",
+      "note": "Trustpilot 4.8 on ~10,600 (search snippet)"
+    },
+    {
+      "url": "https://app.riftrefunds.co.uk/users/sign_up?questionnaire=t",
+      "note": "sign-up"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "online questionnaire → open banking and document upload → sign fee breakdown and 64-8 form → RIFT files with HMRC → payout minus fee in 8-10 weeks",
+    "notes": "HMRC 64-8 needs physical copies; Rapid Refund cost not stated; customer totals inconsistent across the page",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GB"
+  ],
+  "proof": {
+    "in_business_since": 1999,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.8,
+        "count": 10618,
+        "url": "https://www.trustpilot.com/review/riftrefunds.co.uk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Consumer service; vendor claims GBP 400M+ reclaimed for 150,000-160,000 customers over 27 years.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for travelling workers with large, multi-year expense claims they would not file themselves; poor value for small or simple claims.",
+    "best_when": "you have several years of unclaimed travel costs and want an agent to deal with HMRC.",
+    "watch_out": "36% of the refund and the GBP 60 minimum; you can claim directly from HMRC for free.",
+    "compare_to": "claiming yourself via HMRC (free); other refund agents charge roughly 25-40%."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://app.riftrefunds.co.uk/users/sign_up?questionnaire=t",
+    "note": "online questionnaire; phone 01233 628648, Mon-Fri 8:30-18:00; email and contact page also available; claim needs identity details, Open Banking or documents and a 64-8 agent authorisation from the claimant"
+  },
+  "packages": [
+    {
+      "name": "PAYE tax refund",
+      "fixed_price": "none",
+      "outcome_price": "36% of refund incl. VAT, min GBP 60",
+      "includes": "claim, HMRC liaison, aftercare"
+    },
+    {
+      "name": "CIS refund",
+      "fixed_price": "none",
+      "outcome_price": "GBP 330 incl. VAT per refund",
+      "includes": "tax return and refund claim"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.riftrefunds.co.uk/",
+        "note": "vendor homepage with fees"
+      }
+    ],
+    "requirements": "signed HMRC 64-8 form, employment and expense details"
+  }
+}

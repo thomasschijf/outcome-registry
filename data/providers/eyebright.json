@@ -1,0 +1,105 @@
+{
+  "serves": [
+    "GB"
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "agent_access": "Contact form at https://www.eyebrightutilities.co.uk/services/cost-control/revenue-recovery (name, company, email, phone, annual energy spend band, number of sites, message) or email enquiries@eyebrightutilities.co.uk; reply within one working day; a signed Letter of Authority from the client is needed to start.",
+  "id": "eyebright",
+  "name": "eyebright",
+  "website": "https://www.eyebrightutilities.co.uk",
+  "country": "GB",
+  "category": "cost-reduction",
+  "sector": "business energy and water bill audits and overcharge recovery",
+  "outcome": "Refunds of historic overcharges on business electricity, gas and water bills, found by forensic bill audit",
+  "outcome_unit": "recovered overcharge",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "an agreed percentage of what is recovered; nothing if nothing is recovered; percentage not published",
+    "estimate": {
+      "text": "share not published; performance-based energy deals are described as 20-30% of realised savings (market range, not eyebright specific)",
+      "sources": [
+        "https://energypromag.com/how-to-choose-energy-broker-europe-2026-guide/"
+      ]
+    }
+  },
+  "done_definition": "overcharge refunded by the supplier and paid out to the client",
+  "measured_by": "vendor, from supplier refunds",
+  "for_whom": "UK businesses with multi-site or high energy and water spend (electricity, gas, water; including half-hourly metered sites) that want up to 6 years of billing checked; no supplier switch needed",
+  "not_for": "businesses with a single small meter; buyers outside the UK; domestic customers",
+  "requirements": "signed Letter of Authority so eyebright can request billing data from suppliers",
+  "limitations": "percentage share is not published and must be agreed before work; UK only; recovery limited to roughly 6 years of history; Trustpilot notes the company has not invited reviews recently; AI is not mentioned on the site, so delivery is treated as human with its own audit tooling",
+  "trust": "Glasgow-based eyebright Ltd; Trustpilot 4.7 from 35 reviews (Bowmark read 2026-12-03); claims 1,600+ clients and GBP 25m+ saved (self-reported); site mentions specialist tools and human expertise, no AI",
+  "packages": [
+    {
+      "name": "Revenue recovery audit",
+      "fixed_price": "none",
+      "outcome_price": "agreed percentage of recovered amount",
+      "includes": "forensic audit of supply, network, third-party and levy charges, report, claim handling with suppliers"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.eyebrightutilities.co.uk/services/cost-control/revenue-recovery"
+    ],
+    "requirements": "Letter of Authority"
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://www.eyebrightutilities.co.uk/services/cost-control/revenue-recovery",
+    "note": "0141 530 4152; enquiries@eyebrightutilities.co.uk; reply within one working day"
+  },
+  "sources": [
+    {
+      "url": "https://www.eyebrightutilities.co.uk/services/cost-control/revenue-recovery",
+      "note": "vendor page: no win no fee, agreed percentage, 6-year look-back, 6-step process"
+    },
+    {
+      "url": "https://uk.trustpilot.com/review/eyebrightutilities.co.uk",
+      "note": "Trustpilot 4.7, 35 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 35,
+        "url": "https://uk.trustpilot.com/review/eyebrightutilities.co.uk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported GBP 25m+ saved for 1,600+ clients; anonymous multi-site retail case with GBP 94,818 recovered over 24 months (vendor page).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for UK multi-site businesses that have never had their utility bills audited; risk-free on fee, but the share is unknown until agreed.",
+    "best_when": "several sites or half-hourly meters, long-running supplier contracts, no internal energy team.",
+    "watch_out": "ask for the percentage and its duration in writing; all Trustpilot reviews are 5-star and the company has not invited reviews recently.",
+    "compare_to": "Other UK no-win-no-fee utility auditors (Utility Auditors, Brownlow) publish no percentage either; doing nothing recovers nothing.",
+    "sources": [
+      {
+        "url": "https://www.eyebrightutilities.co.uk/services/cost-control/revenue-recovery",
+        "note": "terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "sign Letter of Authority → eyebright requests billing data from suppliers → forensic audit → report of errors → refunds managed → you receive funds minus share",
+    "notes": "percentage not published; no named clients or founding year on the page; the case example is anonymous",
+    "checked": "2026-12-03"
+  }
+}

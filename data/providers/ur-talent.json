@@ -1,0 +1,114 @@
+{
+  "id": "ur-talent",
+  "name": "UR Talent",
+  "website": "https://urtalent.co",
+  "country": "IL",
+  "category": "recruiting",
+  "sector": "tech recruitment, Israeli tech companies",
+  "outcome": "a hire who accepts and starts at the client",
+  "outcome_unit": "placed hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Success-based option: no retainer, fee earned only when the hire closes; the firm's own rate is not published",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://urtalent.co",
+          "note": "site says success-based searches have no upfront cost and cites typical Israeli fees of 18-25% of first-year base salary, without stating its own rate"
+        }
+      ]
+    }
+  },
+  "done_definition": "candidate hired by the client (offer accepted and closed)",
+  "measured_by": "client",
+  "for_whom": "Israeli tech companies from seed to pre-IPO, and Israeli-founded companies hiring in Tel Aviv, New York or San Francisco, for roles from first hire to C-suite",
+  "not_for": "confidential or executive searches (these are offered on retainer only), buyers outside tech",
+  "requirements": "90-minute kickoff call to agree the brief and compensation",
+  "limitations": "retained search is also offered and is the route for confidential or executive roles, only the success-based option is listed here; own fee percentage not published; 90-day replacement guarantee only for success-based placements, specifics agreed in writing; no named founders or team on the site",
+  "trust": "says established 2010; client logos on own site, no independent reviews found",
+  "agent_access": "Email hello@urtalent.co or the contact form on https://urtalent.co; an agent supplies role, seniority, salary band and location. No API; fee agreed in writing before kickoff.",
+  "sources": [
+    {
+      "url": "https://urtalent.co",
+      "note": "pricing options, process, guarantee, clients, contact"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2010,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "monday.com",
+        "url": "https://www.monday.com"
+      },
+      {
+        "name": "Global-e",
+        "url": "https://www.global-e.com"
+      },
+      {
+        "name": "Spikerz",
+        "url": "https://spikerz.com"
+      }
+    ],
+    "track_record": "Names six of 40+ Israeli tech clients on its own site (monday.com, Global-e, Orca AI, Qbiq, hear.ai, Spikerz); the three listed were confirmed at their own domains. No independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a call if you hire senior tech roles in Israel and want to pay only on a closed hire.",
+    "best_when": "VP-level and specialist tech hires where the recruiter must push back on the brief",
+    "watch_out": "get the percentage and replacement terms in writing before kickoff; confirm you are on the success-based track",
+    "compare_to": "typical Israeli agency fees of 18-25% of first-year base salary, or an in-house recruiter",
+    "sources": [
+      {
+        "url": "https://urtalent.co",
+        "note": "success-based and retained options, typical fee range"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "90-minute kickoff → search plan in 2 days → outreach → shortlist (about 18 days) → client interviews → offer",
+    "notes": "process is spelled out with a worked example; own fee not published; placements anonymised",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "email or contact form",
+    "url": "https://urtalent.co",
+    "note": "hello@urtalent.co; Tel Aviv and New York"
+  },
+  "packages": [
+    {
+      "name": "Success-based search",
+      "fixed_price": "$0",
+      "outcome_price": "unknown, enrich",
+      "includes": "search, shortlist, interview coaching, 90-day replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://urtalent.co",
+        "note": "no upfront cost on success-based searches"
+      }
+    ],
+    "requirements": "kickoff call and an agreed brief"
+  },
+  "serves": [
+    "IL",
+    "US"
+  ]
+}

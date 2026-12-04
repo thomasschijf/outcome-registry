@@ -1,0 +1,132 @@
+{
+  "id": "it-talent-turkey",
+  "name": "IT Talent Turkey",
+  "website": "https://ittalentturkey.com",
+  "country": "TR",
+  "serves": [
+    "TR",
+    "EU",
+    "AE",
+    "KW",
+    "BH",
+    "US",
+    "CA"
+  ],
+  "category": "recruiting",
+  "sector": "IT and technology recruitment",
+  "outcome": "an IT hire who starts work",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Employer pays only once the candidate has started; no upfront payment; rate not published",
+    "estimate": {
+      "text": "Agency commissions are generally 15-30% of the placed candidate's annual salary",
+      "sources": [
+        "https://wideandwise.co/tr/blog/raas-cost-analysis-agency-commission-vs-subscription"
+      ]
+    }
+  },
+  "done_definition": "candidate starts work at the employer; 2-month guarantee on each placement",
+  "measured_by": "client (candidate start)",
+  "for_whom": "employers in Turkey, Europe (NL, DE, ES, CH, GR), the Gulf (UAE, Kuwait, Bahrain), US and Canada hiring senior IT staff (Java, .NET, cloud, DevOps, data, AI, security, SAP); also contract staffing and outsourcing",
+  "not_for": "non-IT roles; buyers who need a published price",
+  "requirements": "role brief; employer pays, candidates never pay",
+  "limitations": "rate not published; IT roles only; İŞKUR-licensed Turkish agency, candidates sourced mainly in Turkey; contract staffing and outsourcing are separate offers not covered by the start-based fee (unclear terms)",
+  "trust": "since 2018; İŞKUR permit 1387; Clutch 5.0 from 2 reviews; named client testimonials",
+  "agent_access": "Email contact@ittalentturkey.com; no API.",
+  "sources": [
+    {
+      "url": "https://ittalentturkey.com/",
+      "note": "vendor page: pay only for candidates who start, 2-month guarantee, testimonials"
+    },
+    {
+      "url": "https://clutch.co/profile/it-talent-turkey",
+      "note": "Clutch profile, 2 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2018,
+    "reviews": [
+      {
+        "platform": "Clutch",
+        "rating": 5,
+        "count": 2,
+        "url": "https://clutch.co/profile/it-talent-turkey",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Allianz Turkey",
+        "url": "https://www.allianz.com.tr"
+      },
+      {
+        "name": "PeopleCert",
+        "url": "https://www.peoplecert.org"
+      },
+      {
+        "name": "Property Finder",
+        "url": "https://www.propertyfinder.ae"
+      },
+      {
+        "name": "Kanoo Group",
+        "url": "https://www.kanoo.com"
+      }
+    ],
+    "track_record": "Testimonials from Allianz Turkey, PeopleCert, Property Finder and Kanoo on the vendor's site; 100+ clients claimed.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for tech employers wanting pay-on-start IT recruiting; proof is thin (2 Clutch reviews, testimonials) and the rate is hidden.",
+    "best_when": "you need senior developers in Turkey or want Turkish talent for European or Gulf teams within about two weeks.",
+    "watch_out": "agree the percentage and what counts as start date in writing; separate staffing/outsourcing terms.",
+    "compare_to": "Generic agencies charge 15-30% of annual salary on success; compare rate and guarantee (here 2 months).",
+    "sources": [
+      {
+        "url": "https://wideandwise.co/tr/blog/raas-cost-analysis-agency-commission-vs-subscription",
+        "note": "market range"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 0,
+    "audience": 2,
+    "value": 1,
+    "steps": "requirements → sourcing → online test → technical interview → candidate presentation within two weeks → offer; pay on start",
+    "notes": "no fee percentage published; testimonials unnamed individuals except one",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "email",
+    "url": "https://ittalentturkey.com/",
+    "note": "Istanbul office, phone +90 554 77 77 968"
+  },
+  "packages": [
+    {
+      "name": "Permanent IT recruitment",
+      "fixed_price": "$0",
+      "outcome_price": "fee when candidate starts, rate by quote",
+      "includes": "sourcing, technical test and interview, shortlist, 2-month guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://ittalentturkey.com/",
+        "note": "no upfront payment"
+      }
+    ],
+    "requirements": "role brief"
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "id": "forethought",
+  "name": "Forethought",
+  "website": "https://forethought.ai",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support",
+  "outcome": "AI agent resolves support tickets",
+  "outcome_unit": "AI resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "platform fee plus outcome charge; Vendr median ~$74.5k/year (range $35.7k to $151.4k, 69 purchases) via Macha. Owned by Zendesk since Mar 2026",
+      "sources": [
+        "https://www.getmacha.com/blog/enterprise-ai-customer-support-pricing"
+      ]
+    }
+  },
+  "done_definition": "not defined on the pricing page; outcome charges apply to resolutions by Forethought AI agents per contract; plans buy a resolution volume with overage charges beyond it",
+  "measured_by": "vendor",
+  "for_whom": "mid-market and enterprise support teams (SaaS, marketplaces, consumer apps) on Zendesk, Salesforce or similar helpdesks that need chat, email, voice and Slack agents, with budgets around $36k-151k a year",
+  "not_for": "small teams or anyone wanting public prices, a free trial or pure per-resolution pricing without a platform fee",
+  "requirements": "helpdesk integration and historical tickets for a Proof of Value on your own data; sales quote",
+  "limitations": "no public prices, every tier is quote-only; platform access fee on top of outcome charges; overage charges past purchased volume; no free trial (Proof of Value instead); owned by Zendesk since 26 March 2026, so pricing and roadmap may shift to Zendesk's model",
+  "trust": "founded 2017; acquired by Zendesk (completed 26 March 2026), sold as 'Forethought AI agents by Zendesk' since June 2026; case studies with Grammarly, Upwork and Fetch",
+  "agent_access": "No: pricing on request via https://forethought.ai/pricing-learn-more (contact form), demo or Proof of Value through sales.",
+  "sources": [
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://forethought.ai/pricing",
+      "note": "vendor pricing page: platform fee plus outcome-based cost"
+    },
+    {
+      "url": "https://forethought.ai/customers",
+      "note": "vendor case studies"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/forethought-ai-complete-guide",
+      "note": "Zendesk acquisition and resolution allowance"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "not public",
+    "recurring_fixed_cost": "Vendr median about $74.5k per year (range $35.7k-151.4k), incl. platform fee",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.getmacha.com/blog/enterprise-ai-customer-support-pricing",
+        "note": "estimate source"
+      },
+      {
+        "url": "https://forethought.ai/pricing",
+        "note": "platform fee plus outcome charge"
+      }
+    ],
+    "requirements": "helpdesk integration"
+  },
+  "clarity": {
+    "onboarding": 0,
+    "next_steps": 0,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "request demo → proof of concept → contract → connect helpdesk and knowledge → go live",
+    "notes": "enterprise sales only, no self-serve; pricing page explains platform fee plus outcome charge but shows no numbers; now part of Zendesk; good named case studies (Upwork, Cotopaxi)",
+    "checked": "2026-12-03",
+    "sales_led": true
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Grammarly",
+        "url": "https://www.grammarly.com"
+      },
+      {
+        "name": "Upwork",
+        "url": "https://www.upwork.com"
+      },
+      {
+        "name": "Fetch",
+        "url": "https://fetch.com"
+      }
+    ],
+    "track_record": "case studies on forethought.ai/customers (Grammarly 87% deflection, Upwork 50% faster resolution; vendor-reported)",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for enterprise teams already on Zendesk; opaque for others.",
+    "best_when": "you have high ticket volume and can run a Proof of Value on your data before signing.",
+    "watch_out": "platform fee plus outcome charges plus overage; resolution definition only in the contract.",
+    "compare_to": "Zendesk AI agents publish $1.50-2.00 per resolution; Intercom Fin $0.99 per resolution."
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://forethought.ai/pricing-learn-more",
+    "note": "quote and Proof of Value on your own data; demo at https://forethought.ai/view-demo"
+  },
+  "packages": [
+    {
+      "name": "Team",
+      "fixed_price": "platform fee, quote only",
+      "outcome_price": "outcome-based charge per resolution, quote only",
+      "includes": "chat and mobile agents, Autoflows, CSAT, insights, triage"
+    },
+    {
+      "name": "Professional",
+      "fixed_price": "quote only",
+      "outcome_price": "quote only",
+      "includes": "Team plus email, voice and Slack agents, 2 brands"
+    },
+    {
+      "name": "Enterprise",
+      "fixed_price": "quote only",
+      "outcome_price": "quote only",
+      "includes": "Professional plus Solve API, gap detection, Analytics API, 20 brands"
+    }
+  ]
+}

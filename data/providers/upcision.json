@@ -1,0 +1,139 @@
+{
+  "id": "upcision",
+  "name": "Upcision",
+  "website": "https://upcision.com",
+  "country": "US",
+  "category": "sales-and-leads",
+  "serves": [
+    "US"
+  ],
+  "sector": "B2B lead generation and appointment setting",
+  "outcome": "outbound email campaigns to decision-makers, with each reply screened by a live phone call, delivered as exclusive sales-qualified leads or booked appointments in the buyer's CRM",
+  "outcome_unit": "sales-qualified lead or booked appointment that meets the criteria agreed before launch",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "pay per sales-qualified lead or booked appointment, no retainer; leads outside the agreed scope can be returned within 10 days at no charge; own rates not published",
+    "estimate": {
+      "text": "estimate: about USD 130-500 per qualified lead or USD 75-1,500 per booked appointment, the market ranges Upcision cites on its own cost page; its worked example uses USD 300 per lead and USD 400 per appointment",
+      "sources": [
+        "https://upcision.com/lead-generation/b2b-lead-generation-companies-cost/",
+        "https://upcision.com/"
+      ]
+    }
+  },
+  "done_definition": "a lead or appointment that matches the qualification criteria the buyer approved before the campaign, confirmed by Upcision's phone screen and not returned within 10 days",
+  "measured_by": "vendor screens; buyer can return non-matching leads within 10 days",
+  "for_whom": "US B2B companies, from SMB to Fortune 500, with a sales team that can take meetings, especially in payroll, VoIP, group health insurance, bookkeeping, SaaS, IT services, call centres, BPO and medical billing",
+  "not_for": "consumer sales; companies without sales staff to follow up; buyers who need public price lists before talking to sales; markets outside the US (not stated)",
+  "requirements": "agreed qualification criteria and target profile before launch; CRM to receive leads; sales team to take the appointments",
+  "limitations": "own per-lead and per-appointment prices not published, quoted on a consultation call; email-only outreach channel described (no LinkedIn or calling outreach mentioned), with phone used for screening; geography not stated beyond a US base; setup fees, minimum volumes and contract length not stated; return window is 10 days",
+  "trust": "client logos (ADP, Paychex, Expensify, Nextiva, GoTo Connect, Navan, Deel) and named testimonials (CloudTask, Vccountants) on the vendor site; results such as 130 closed opportunities for Nextiva in 90 days are self-reported; no independent review score found; the vendor site does not state the countries served and says nothing about AI use (human-led verification team)",
+  "agent_access": "Partly: an agent can email support@upcision.com or book the 15-minute Calendly consultation; no self-serve sign-up or API. It must supply target profile, qualification criteria and CRM details.",
+  "packages": [
+    {
+      "name": "Sales-qualified leads",
+      "fixed_price": "none stated",
+      "outcome_price": "per qualified lead, quoted (not public)",
+      "includes": "decision-maker targeting, outbound email, live phone screen, exclusive leads, 10-day return window"
+    },
+    {
+      "name": "Appointment setting",
+      "fixed_price": "none stated",
+      "outcome_price": "per booked appointment, quoted (not public)",
+      "includes": "double-verified appointments delivered to your CRM with live notification"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "unknown, enrich (not mentioned on the site)",
+    "recurring_fixed_cost": "none (no retainer per the vendor)",
+    "is_estimate": true,
+    "sources": [
+      "https://upcision.com/",
+      "https://upcision.com/lead-generation/b2b-lead-generation-companies-cost/"
+    ],
+    "requirements": "approve qualification criteria before launch; connect CRM for lead delivery"
+  },
+  "contact": {
+    "method": "book a call or email",
+    "url": "https://calendly.com/upcision/15min",
+    "note": "email support@upcision.com; phone +1 (866) 860-7009; Miami, FL"
+  },
+  "sources": [
+    {
+      "url": "https://upcision.com/",
+      "note": "vendor homepage: pay for results only, no retainer, 10-day return window, process, client logos and testimonials, operating since 2019"
+    },
+    {
+      "url": "https://upcision.com/lead-generation/b2b-lead-generation-companies-cost/",
+      "note": "market price ranges and worked example; no own rate card"
+    },
+    {
+      "url": "https://upcision.com/case-studies/",
+      "note": "case studies"
+    },
+    {
+      "url": "https://web.archive.org/cdx/search/cdx?url=upcision.com&limit=1",
+      "note": "first Wayback capture 14 Aug 2020"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2019,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Nextiva",
+        "url": "https://www.nextiva.com"
+      },
+      {
+        "name": "CloudTask",
+        "url": "https://www.cloudtask.com"
+      },
+      {
+        "name": "Vccountants",
+        "url": "https://vccountants.com"
+      },
+      {
+        "name": "Paychex",
+        "url": "https://www.paychex.com"
+      },
+      {
+        "name": "ADP",
+        "url": "https://www.adp.com"
+      }
+    ],
+    "track_record": "Vendor site claims 130 closed opportunities in 90 days for Nextiva, 42 accounts onboarded for CloudTask and doubled revenue for Vccountants; self-reported, logos and testimonials on https://upcision.com/. No independent review profile found.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for US B2B sellers in payroll, telecom, benefits or accounting who want qualified appointments without a retainer, but you only learn the price on a call.",
+    "best_when": "one qualified appointment is worth well over the USD 75-1,500 market range and you can agree tight qualification criteria upfront.",
+    "watch_out": "check returned-lead rules (10 days only), any setup fee or minimum volume, and that the per-lead price is fixed in the contract.",
+    "compare_to": "Upcision cites retainer agencies at USD 2,000-15,000+ a month; published per-meeting agencies such as Prospectify (EUR 395-450) show prices upfront.",
+    "sources": [
+      {
+        "url": "https://upcision.com/lead-generation/b2b-lead-generation-companies-cost/",
+        "note": "retainer and per-result market ranges"
+      },
+      {
+        "url": "https://upcision.com/",
+        "note": "return window and no-retainer terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "book 15-minute consultation → approve qualification criteria → outbound email and phone screening → appointments delivered to CRM, 10-day return window",
+    "notes": "own prices not shown; setup fee, minimums and contract terms not on the site; results are self-reported case studies",
+    "checked": "2026-12-03"
+  }
+}

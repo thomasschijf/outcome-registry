@@ -1,0 +1,115 @@
+{
+  "id": "refunzo",
+  "name": "Refunzo",
+  "website": "https://www.refunzo.com",
+  "country": "US",
+  "serves": [
+    "US",
+    "GB",
+    "DE",
+    "AU"
+  ],
+  "category": "revenue-recovery",
+  "sector": "Amazon FBA reimbursements",
+  "outcome": "Money Amazon owes the seller (lost or damaged FBA stock, inbound shortages, fee errors, refunds without return) recovered through claims filed and followed up by Refunzo staff",
+  "outcome_unit": "recovered dollar",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Managed filing: 15% of what Amazon actually pays out, capped at USD 5,000 per account in total; billed only after the money arrives. The 21-point account check is free and filing claims yourself is free."
+  },
+  "done_definition": "Amazon pays the reimbursement into the seller account",
+  "measured_by": "Amazon payout",
+  "for_whom": "Amazon FBA sellers (US, UK, Germany, Australia offices) recovering roughly USD 2,000+ a year who want someone else to file and chase claims; the cap makes it cheaper than 25% providers above about USD 33,000 recovered",
+  "not_for": "Sellers recovering under about USD 2,000 a year (the vendor itself says filing yourself is cheaper); vendors on Vendor Central (1P)",
+  "requirements": "Connect Seller Central through Amazon authorisation (no password shared); a card is needed only to activate managed filing",
+  "limitations": "Supported Amazon marketplaces are not listed on the site; most claims must be filed within about 60 days; managed filing needs a card on file; fee capped at USD 5,000 per account over the life of the account",
+  "trust": "Amazon SPN partner badge and parent eStore Factory (self-reported, serving Amazon sellers since 2014); Trustpilot 4.5 from 27 reviews, but reviews date from 2021 under the former name FBA Refunds",
+  "agent_access": "Self-serve sign-up, but the Amazon seller account owner must authorise the Seller Central connection and add a card for managed filing, so an agent can start the request only with the owner's credentials. No API or public email found.",
+  "sources": [
+    {
+      "url": "https://www.refunzo.com/",
+      "note": "vendor home: free check, 15% managed filing, cap, offices"
+    },
+    {
+      "url": "https://www.refunzo.com/blog/how-fba-reimbursement-companies-charge-commissions/",
+      "note": "vendor blog: 15% with USD 5,000 cap, billed after payout"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/refunzo.com",
+      "note": "Trustpilot 4.5 (27 reviews)"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2014,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 27,
+        "url": "https://www.trustpilot.com/review/refunzo.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot reviewers report thousands of dollars recovered (one: USD 4,882); vendor claims over USD 10M recovered and a 70-person team (self-reported, https://www.refunzo.com/). Reviews are old (2021).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for Amazon sellers with meaningful FBA volume: the 15% rate with a USD 5,000 ceiling beats the usual 25% uncapped fee once recoveries are large, and the free check shows what is owed first.",
+    "best_when": "you ship steadily into FBA, recover more than about USD 5,000 a year, and have nobody to chase Seller Support cases.",
+    "watch_out": "reviews are few and old; Amazon now reimburses lost stock at cost value, which shrinks claim sizes; claims have short windows and Amazon can claw payouts back.",
+    "compare_to": "GETIDA and Seller Investigators charge 25% uncapped (vendor comparison); filing claims yourself is free.",
+    "sources": [
+      {
+        "url": "https://www.refunzo.com/",
+        "note": "rates and cap"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "connect Seller Central → free 21-checkpoint audit → choose self-filing or managed filing → Refunzo files and follows up → 15% billed after payout",
+    "notes": "pricing and cap are clear; no list of supported marketplaces; clients shown by first names only; page has odd \"2027\" wording",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://members.refunzo.com/app",
+    "note": "connect Amazon Seller Central through Amazon's own authorisation (no password shared), free 21-point check, then choose self-filing or managed filing with a card; contact page https://www.refunzo.com/contact-us/; phones US +1 818 350 5302, UK/DE +44 7496 252694, AU +61 435 014 314"
+  },
+  "packages": [
+    {
+      "name": "Free account check",
+      "fixed_price": "USD 0",
+      "outcome_price": "none",
+      "includes": "21 automated checkpoints on shipments, inventory, payments, fees and refunds; self-filing allowed"
+    },
+    {
+      "name": "Managed filing",
+      "fixed_price": "USD 0",
+      "outcome_price": "15% of Amazon payout, capped at USD 5,000 per account",
+      "includes": "staff log, substantiate and follow up each claim, proof of delivery from carriers, re-dispute of reversals"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "USD 0",
+    "recurring_fixed_cost": "USD 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.refunzo.com/",
+        "note": "no card, no contract for the check; no setup or monthly fee"
+      }
+    ],
+    "requirements": "Seller Central authorisation; card on file for managed filing"
+  },
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "id": "crescendo",
+  "name": "Crescendo",
+  "website": "https://www.crescendo.ai",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer service outsourcing",
+  "outcome": "AI agents plus human teams run customer service across voice, chat and email",
+  "outcome_unit": "resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "Crescendo blog: \"typically $1.25/resolution plus a fixed monthly fee\"; monthly fee ~$2,900 (Ringly via Macha); G2 lists $2.99 per resolution",
+      "sources": [
+        "https://www.crescendo.ai/blog/how-much-do-chatbots-cost",
+        "https://www.getmacha.com/blog/crescendo-ai-complete-guide"
+      ]
+    }
+  },
+  "done_definition": "a customer conversation resolved by the AI agent or Crescendo staff; the unit (\"solve\") is not defined on the public pricing page; reportedly not charged when the customer ends dissatisfied (third-party report)",
+  "measured_by": "vendor",
+  "for_whom": "brands that want to outsource customer service end to end",
+  "not_for": "small teams without a budget for a fixed monthly fee of about USD 2,900; brands that want to keep customer conversations fully in-house",
+  "requirements": "helpdesk and back-end integrations; demo and contract, live in about 30 days per vendor site",
+  "limitations": "fixed monthly fee on top of per-resolution price (estimate, see price sources); resolution definition not public; price listed in several versions ($2.99 older, $1.25 or $2.25 with human team); conversations handled by Crescendo staff, so less brand control; not independently verified on vendor site",
+  "trust": "US-based; acquired PartnerHero in Oct 2024 per third-party reports; named customers Etsy, SoundCloud, Miro per third-party sources",
+  "agent_access": "No: demo or sales contact only at https://www.crescendo.ai/contact (email info@crescendo.ai, phone +1.888.410.8077); enterprise contract, no self-serve sign-up or API.",
+  "sources": [
+    {
+      "url": "https://ainativeservicesmap.com/company/crescendo",
+      "note": "AI-Native Services Map listing (Eilla AI)"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://lotuslibre.com/blog/outcome-based-ai-pricing/",
+      "note": "price estimate citing Macha"
+    },
+    {
+      "url": "https://www.featurebase.app/blog/crescendo-ai-pricing",
+      "note": "third-party pricing summary: $1.25 per resolution plus $2,900 monthly"
+    },
+    {
+      "url": "https://makerstack.co/reviews/crescendo-review/",
+      "note": "review: no public pricing"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "secondary"
+  },
+  "implementation": {
+    "setup_cost": "unknown, enrich",
+    "recurring_fixed_cost": "~$2,900 per month",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.crescendo.ai/blog/how-much-do-chatbots-cost",
+        "note": "estimate source"
+      },
+      {
+        "url": "https://www.getmacha.com/blog/crescendo-ai-complete-guide",
+        "note": "estimate source"
+      },
+      {
+        "url": "https://www.featurebase.app/blog/crescendo-ai-pricing",
+        "note": "third-party pricing summary: $1.25 per resolution plus $2,900 monthly"
+      },
+      {
+        "url": "https://makerstack.co/reviews/crescendo-review/",
+        "note": "review: no public pricing"
+      }
+    ],
+    "requirements": "unknown, enrich"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 0,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "get a demo (contact form) → live in about 30 days, back-end integrations in under 30 minutes → AI concierge on voice, chat, email and text with Crescendo staff calibrating it",
+    "notes": "the pricing page shows no price, no billable-outcome definition and no terms; no onboarding steps after the demo; audience is industries (retail, connected devices, health) with no size or volume; value is headline claims (70% resolution from day one) plus logos rather than measured cases",
+    "checked": "2026-12-03",
+    "sales_led": true
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Capterra",
+        "rating": 4.9,
+        "count": 16,
+        "url": "https://www.featurebase.app/blog/crescendo-ai-pricing"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Etsy",
+        "url": "https://www.etsy.com"
+      },
+      {
+        "name": "SoundCloud",
+        "url": "https://soundcloud.com"
+      },
+      {
+        "name": "Miro",
+        "url": "https://miro.com"
+      },
+      {
+        "name": "Dr. Martens",
+        "url": "https://www.drmartens.com"
+      }
+    ],
+    "track_record": "Logos of Etsy, SoundCloud, Miro, Dr. Martens, Grindr and others on the vendor homepage (checked 2026-12-03), plus case-study quotes from Cuyana, Stewart Golf and Kiki Milk; Capterra score comes only from a third-party summary and is not counted.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Plausible for mid-size to large brands wanting full outsourced support, but the fixed fee and undefined resolution unit make it a weaker pure outcome deal.",
+    "best_when": "you have high ticket volume where USD 1.25 per resolution beats your cost per ticket and a USD 2,900 monthly fee is small.",
+    "watch_out": "get the resolution definition and dissatisfaction rule in the contract.",
+    "compare_to": "Intercom Fin at about USD 0.99 per resolution is software you configure yourself; Crescendo adds human staff."
+  },
+  "contact": {
+    "method": "book a demo",
+    "url": "https://www.crescendo.ai/contact",
+    "note": "demo form, info@crescendo.ai or +1.888.410.8077"
+  },
+  "serves": [
+    "US"
+  ],
+  "packages": [
+    {
+      "name": "Managed AI",
+      "fixed_price": "about USD 2,900 per month (third-party)",
+      "outcome_price": "about USD 1.25 per resolution (third-party)",
+      "includes": "AI agents across voice, chat, email"
+    },
+    {
+      "name": "AI plus human team",
+      "fixed_price": "about USD 2,900 per month (third-party)",
+      "outcome_price": "about USD 2.25 per resolution (third-party)",
+      "includes": "AI plus Crescendo human agents"
+    }
+  ]
+}

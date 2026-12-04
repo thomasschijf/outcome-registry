@@ -1,0 +1,111 @@
+{
+  "id": "appeal-my-rates-uk",
+  "name": "Appeal My Rates UK",
+  "website": "https://appealmyratesuk.com",
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "cost-reduction",
+  "sector": "business rates appeals (England and Wales)",
+  "outcome": "Rateable value reduction, delisting or refund for business rates",
+  "outcome_unit": "rates reduction secured",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "offers no-win-no-fee and fixed-fee options depending on the case, written fee proposal after a free appraisal; only the no-win-no-fee option qualifies",
+    "estimate": {
+      "text": "percentage of savings, figure not published; unknown, enrich",
+      "sources": [
+        "https://appealmyratesuk.com/"
+      ]
+    }
+  },
+  "done_definition": "reduction, delisting or refund confirmed by the Valuation Office or tribunal",
+  "measured_by": "Valuation Office or tribunal outcome",
+  "for_whom": "commercial occupiers in England and Wales, from single shops to 45+ property retail portfolios and large warehouses (case studies of GBP 14k to GBP 450k saved)",
+  "not_for": "Scotland and Northern Ireland; cases where the firm proposes a fixed fee instead of no-win-no-fee",
+  "requirements": "rates bill and property details; fee proposal agreed in writing",
+  "limitations": "fixed-fee option exists and is chosen case by case, so per-result pricing is not guaranteed; fee percentage not published; England and Wales only; an appeal can in rare cases raise the value; covers England and Wales only (Scotland is not mentioned); most instructions are no-win-no-fee but some carry a fixed fee, so confirm the basis in writing",
+  "trust": "Trustpilot about 4.9 from about 100 reviews (older snapshots 86 to 107); IRRV organisational member",
+  "agent_access": "Agent can submit the enquiry form at https://appealmyratesuk.com/contact-us/ (property address, rates bill); no email or API.",
+  "packages": [
+    {
+      "name": "No win, no fee (case dependent)",
+      "fixed_price": "none",
+      "outcome_price": "percentage of savings per written proposal",
+      "includes": "valuation appeal, property splits and merges, council disputes"
+    },
+    {
+      "name": "Fixed fee (not counted)",
+      "fixed_price": "per proposal",
+      "outcome_price": "none",
+      "includes": "same work, paid regardless of result"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://appealmyratesuk.com/"
+    ],
+    "requirements": "rates bill and property details; fee proposal agreed in writing"
+  },
+  "contact": {
+    "method": "enquiry form or phone",
+    "url": "https://appealmyratesuk.com/contact-us/",
+    "note": "0203 970 0111, Monday to Friday 9am-5pm; no public email; fee basis confirmed in writing after the free appraisal"
+  },
+  "sources": [
+    {
+      "url": "https://appealmyratesuk.com/",
+      "note": "fee options, case studies, credentials"
+    },
+    {
+      "url": "https://uk.trustpilot.com/review/appealmyratesuk.com",
+      "note": "reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2021,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.9,
+        "count": 119,
+        "url": "https://uk.trustpilot.com/review/appealmyratesuk.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "39 case studies on the site, anonymised by region (https://appealmyratesuk.com/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good fit for mid-size and large occupiers who want a surveyor-led appeal; insist on the no-win-no-fee option in the proposal.",
+    "best_when": "you have warehouses, retail portfolios or high rateable values and want no upfront fee.",
+    "watch_out": "the site does not say which cases get no-win-no-fee; reviewers praise honest advice including being told not to appeal.",
+    "compare_to": "RVA Surveyors (more reviews, unpublished percentage) or a fixed-fee surveyor.",
+    "sources": [
+      {
+        "url": "https://uk.trustpilot.com/review/appealmyratesuk.com",
+        "note": "reviews"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 2,
+    "steps": "free consultation → written fee proposal if there is a case → survey and appeal across stages → outcome",
+    "notes": "fee structure only described as options; no percentages; case studies anonymous; copyright 2021 footer",
+    "checked": "2026-12-03"
+  }
+}

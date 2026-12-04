@@ -1,0 +1,106 @@
+{
+  "id": "recruiting-from-scratch",
+  "name": "Recruiting From Scratch",
+  "website": "https://recruitingfromscratch.com",
+  "country": "US",
+  "category": "recruiting",
+  "sector": "tech startup hiring",
+  "outcome": "a placed hire",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Contingency: a share of first-year salary, paid only after a successful hire; no retainers or upfront fees. Percentage not published."
+  },
+  "done_definition": "candidate hired",
+  "measured_by": "client",
+  "for_whom": "venture-backed tech startups (seed to Series D) hiring engineering, GTM and leadership roles in the US",
+  "not_for": "buyers wanting a published rate card",
+  "requirements": "role brief and access to hiring team",
+  "limitations": "percentage not public; guarantee terms not checked; US-centred",
+  "trust": "claims 300+ placements, 150+ companies, 29 days average time to hire; Trustpilot has only 2 reviews",
+  "agent_access": "Public employer form at https://recruitingfromscratch.com/employer-form or email info@recruitingfromscratch.com; an agent supplies company, role and contact details. No API.",
+  "sources": [
+    {
+      "url": "https://recruitingfromscratch.com",
+      "note": "vendor homepage: contingency, no retainer, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Coda",
+        "url": "https://coda.io"
+      },
+      {
+        "name": "Scale AI",
+        "url": "https://scale.com"
+      },
+      {
+        "name": "Decagon",
+        "url": "https://decagon.ai"
+      },
+      {
+        "name": "Mercor",
+        "url": "https://mercor.com"
+      },
+      {
+        "name": "Bugcrowd",
+        "url": "https://www.bugcrowd.com"
+      }
+    ],
+    "track_record": "Logos on the vendor site of Newfront, 8 Sleep, Scale AI, Mercor, Coda, Decagon and Bugcrowd; named-company testimonial from Coda's Head of Operations; claims 150+ clients and 300+ placements (self-reported).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable contingency recruiter for US startups; ask for the rate in writing.",
+    "best_when": "hiring technical or GTM roles at a funded startup without a recruiting team",
+    "watch_out": "rate unpublished; first-year-salary basis typical of 20%+ agencies but unverified here",
+    "compare_to": "in-house recruiter or retained search"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "employer form -> intake -> shortlist -> hire",
+    "notes": "no percentage on site",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://recruitingfromscratch.com/employer-form",
+    "note": "info@recruitingfromscratch.com"
+  },
+  "packages": [
+    {
+      "name": "Contingency search",
+      "fixed_price": "none",
+      "outcome_price": "share of first-year salary on hire",
+      "includes": "sourcing, screening, shortlist"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://recruitingfromscratch.com",
+        "note": "vendor homepage: contingency, no retainer, testimonials"
+      }
+    ],
+    "requirements": "role brief and access to hiring team"
+  },
+  "serves": [
+    "US"
+  ]
+}

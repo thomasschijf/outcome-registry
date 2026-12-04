@@ -1,0 +1,123 @@
+{
+  "id": "ar-staffing-solutions",
+  "name": "AR Staffing Solutions",
+  "website": "https://arstaffing.co.nz",
+  "country": "NZ",
+  "serves": [
+    "NZ"
+  ],
+  "category": "recruiting",
+  "sector": "blue-collar and trades permanent placement",
+  "outcome": "permanent hire placed",
+  "outcome_unit": "placed hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Permanent placement: fee only when the chosen candidate starts, a percentage agreed in writing beforehand; no retainer or advertising charges",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published",
+      "sources": [
+        {
+          "url": "https://arstaffing.co.nz/permanent-recruitment.html",
+          "note": "success fee only, percentage in writing before start"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://arstaffing.co.nz/permanent-recruitment.html",
+        "note": "success fee only, percentage in writing before start"
+      }
+    ]
+  },
+  "done_definition": "chosen candidate starts work",
+  "measured_by": "candidate start date",
+  "for_whom": "NZ employers hiring permanent staff in construction, manufacturing, FMCG, engineering and other trade and white-collar roles; offices in Auckland, Wellington, Christchurch and Whangarei",
+  "not_for": "buyers who want casual or temp staff only (billed by hour, not a per-result charge)",
+  "requirements": "brief on role and salary band",
+  "limitations": "only the permanent-placement service counts here; casual and temp supply is excluded (hourly rates); fee percentage and guarantee length not published; NZ only",
+  "trust": "named managers from Smartfoods, Made NZ and Medgas give testimonials on the vendor's own site",
+  "agent_access": "Quote and contact form at arstaffing.co.nz/contact.html#hire, email support@arstaffingsolutions.co.nz or phone 0800 277 724. An agent can submit a role brief (title, location, salary range); the percentage is then confirmed in writing.",
+  "sources": [
+    {
+      "url": "https://arstaffing.co.nz/permanent-recruitment.html",
+      "note": "fee model"
+    },
+    {
+      "url": "https://arstaffing.co.nz/",
+      "note": "testimonials and client logos"
+    },
+    {
+      "url": "https://arstaffing.co.nz/case-studies.html",
+      "note": "contact and offices"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Smartfoods",
+        "url": "https://smartfoods.co.nz"
+      },
+      {
+        "name": "Medgas",
+        "url": "https://medgas.co.nz"
+      }
+    ],
+    "track_record": "Testimonials from named managers at Smartfoods, Medgas and Made NZ on the vendor site (homepage). Only Smartfoods and Medgas have confirmed own sites; Fulton Hogan and McCallum Industries were dropped as not shown as clients on the pages read. No independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for NZ employers who want to pay only on a start; compare the percentage with other agencies once quoted.",
+    "best_when": "repeat trade and operations hiring in NZ",
+    "watch_out": "percentage and guarantee period only given in writing before starting",
+    "compare_to": "traditional agencies charge a percentage of salary, often on a retainer or contingency",
+    "sources": [
+      {
+        "url": "https://arstaffing.co.nz/permanent-recruitment.html",
+        "note": "fee model"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "salary and market advice → targeted search → shortlist → fee when chosen candidate starts",
+    "notes": "percentage and guarantee length missing; site mixes temp and permanent offers",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://arstaffing.co.nz/contact.html",
+    "note": "0800 277 724 (24/7), support@arstaffingsolutions.co.nz; offices Auckland, Wellington, Christchurch, Whangarei"
+  },
+  "packages": [
+    {
+      "name": "Permanent placement",
+      "fixed_price": "$0",
+      "outcome_price": "percentage of salary agreed in writing, unknown, enrich",
+      "includes": "search, shortlist, replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://arstaffing.co.nz/permanent-recruitment.html",
+        "note": "no retainers, no advertising charges"
+      }
+    ],
+    "requirements": "role brief"
+  }
+}

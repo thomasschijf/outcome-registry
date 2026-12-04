@@ -1,0 +1,141 @@
+{
+  "id": "qureos",
+  "name": "Qureos",
+  "website": "https://www.qureos.com",
+  "country": "AE",
+  "category": "recruiting",
+  "sector": "recruiting",
+  "outcome": "sources, screens and shortlists candidates with a recruiter running each search",
+  "outcome_unit": "hire starts",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "from 12% of the hire's first-year base salary, invoiced on the hire's first day (14 days to pay); lower fee for exclusivity; no retainer, no upfront fee"
+  },
+  "done_definition": "the hired candidate starts work; if the hire leaves or is let go within 4 months, the client chooses a full refund or a free replacement",
+  "measured_by": "hire start date (client confirms)",
+  "for_whom": "employers of any size hiring single or multiple roles, strongest in the Gulf (UAE, Saudi Arabia, Bahrain), Egypt and Pakistan, plus some US clients; first shortlist claimed within 21 hours",
+  "not_for": "companies wanting an in-house ATS only; very high-volume hiring needing a fixed-fee RPO; roles where 12%+ of salary is too much",
+  "requirements": "a 30-minute intake call, job brief and salary range; feedback on shortlists (in Slack or Teams if wished)",
+  "limitations": "Gulf-focused (UAE, Saudi Arabia, Bahrain, Qatar) plus Egypt and Pakistan sourcing; one US client seen; fee from 12% of first-year base salary, lower only with exclusivity; refund or replacement only if the hire leaves within 4 months; recruiter-led with AI sourcing, not AI-run.",
+  "trust": "UAE-based, founded 2021 (G2 profile); raised a USD 5M seed; Trustpilot 4.5 on about 126 reviews, Capterra 4.4 on 13",
+  "agent_access": "Yes: free 30-minute intake call booked at https://www.qureos.com/book-a-call; agent supplies company, role brief, location and salary range. Candidates never pay; fee only on hire.",
+  "sources": [
+    {
+      "url": "https://ainativeservicesmap.com/company/qureos",
+      "note": "AI-Native Services Map listing (Eilla AI)"
+    },
+    {
+      "url": "https://www.qureos.com",
+      "note": "vendor homepage: service, clients, guarantee"
+    },
+    {
+      "url": "https://www.qureos.com/pricing",
+      "note": "vendor pricing: from 12%, terms"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/qureos.com",
+      "note": "Trustpilot 4.5 on ~126 (search snippet)"
+    },
+    {
+      "url": "https://www.capterra.com/p/10009373/qureos/reviews/",
+      "note": "Capterra 4.4 on 13"
+    },
+    {
+      "url": "https://www.g2.com/products/qureos-qureos/reviews",
+      "note": "G2 profile, founded 2021"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "book free call → calibrate role on sample profiles → shortlist within 21 hours → interviews → pay from 12% of base salary on start date",
+    "notes": "company size and target countries not stated; homepage cost claims (50% of agency) and figures self-reported; self-serve app relation unclear",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "AE",
+    "SA",
+    "BH",
+    "QA",
+    "EG",
+    "PK",
+    "US"
+  ],
+  "proof": {
+    "in_business_since": 2021,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 126,
+        "url": "https://www.trustpilot.com/review/qureos.com"
+      },
+      {
+        "platform": "Capterra",
+        "rating": 4.4,
+        "count": 13,
+        "url": "https://www.capterra.com/p/10009373/qureos/reviews/"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "CBRE",
+        "url": "https://www.cbre.com"
+      },
+      {
+        "name": "Al Hokair Group",
+        "url": "https://www.alhokair.com"
+      },
+      {
+        "name": "Gi Group Holding",
+        "url": "https://www.gigroupholding.com"
+      },
+      {
+        "name": "DP World",
+        "url": "https://www.dpworld.com"
+      }
+    ],
+    "track_record": "Trustpilot 4.6 from 126 reviews (many from candidates), Capterra 4.4 from 13; named clients with case studies.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good value against 15-20% agency fees for Gulf and South Asia hiring, with a solid 4-month guarantee.",
+    "best_when": "you hire in the Middle East or Pakistan and want fast shortlists without a retainer.",
+    "watch_out": "the rate is 'from 12%', so confirm it in writing before the search starts.",
+    "compare_to": "traditional agencies at 15-20% of salary; Tailorec at 10% for engineers only."
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.qureos.com/book-a-call",
+    "note": "free intake call, job brief and sample profiles kept even if you do not proceed"
+  },
+  "packages": [
+    {
+      "name": "Success-fee recruitment",
+      "fixed_price": "none",
+      "outcome_price": "from 12% of first-year base salary",
+      "includes": "sourcing, outreach, screening, assessed shortlists, 4-month refund or replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.qureos.com/pricing",
+        "note": "vendor pricing page"
+      }
+    ],
+    "requirements": "job brief and intake call"
+  }
+}

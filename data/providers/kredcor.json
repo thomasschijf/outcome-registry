@@ -1,0 +1,128 @@
+{
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "kredcor",
+  "name": "Kredcor",
+  "website": "https://www.kredcor.co.za",
+  "country": "ZA",
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "outcome": "recovery of overdue business debts",
+  "outcome_unit": "recovered debt",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Commission only on money recovered; no handover, monthly or admin fees (vendor site). Rate not stated.",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://www.kredcor.co.za",
+          "note": "vendor site states the per-result model but no rate"
+        }
+      ]
+    }
+  },
+  "done_definition": "debt collected",
+  "measured_by": "payments received",
+  "for_whom": "South African businesses (estates and HOAs, logistics, equipment hire, manufacturing, wholesale) with overdue commercial debts; the site also lists an Africa division (Mozambique, Zambia, Namibia) and a global division for debtors outside Africa.",
+  "not_for": "consumer debt portfolios",
+  "requirements": "hand over debtor details and invoices",
+  "limitations": "tracing and legal costs need your upfront approval; court action goes to a panel law firm at a fixed quote; commission rate not published; South Africa",
+  "trust": "client testimonial letters from Kansai Plascon, Nativa and others",
+  "agent_access": "Yes: public Get A Quote form at https://www.kredcor.co.za/contact/ or email landi@kredcorgroup.com; the agent supplies company details, debtor details and invoices. Phone and WhatsApp also listed.",
+  "sources": [
+    {
+      "url": "https://www.kredcor.co.za/",
+      "note": "vendor homepage"
+    },
+    {
+      "url": "https://www.kredcor.co.za/testimonials/",
+      "note": "client page"
+    }
+  ],
+  "proof": {
+    "in_business_since": 1999,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Bidvest Group",
+        "url": "https://bidvest.com"
+      },
+      {
+        "name": "Hilti",
+        "url": "https://www.hilti.co.za"
+      },
+      {
+        "name": "Air Liquide",
+        "url": "https://www.airliquide.com"
+      },
+      {
+        "name": "Nativa",
+        "url": "https://nativa.co.za"
+      },
+      {
+        "name": "Heineken",
+        "url": "https://www.theheinekencompany.com"
+      }
+    ],
+    "track_record": "Client list on https://www.kredcor.co.za/testimonials/ names Bidvest, Heineken, Air Liquide, Hilti, Nativa and about 40 more; recommendation letters from Kansai Plascon, Nativa and others. Operating since 1999 per the site (entity Kredcor Khuluma CC, reg. 2009/140932/23).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a try for South African B2B arrears since fees come only from recoveries.",
+    "best_when": "overdue commercial invoices with traceable debtors",
+    "watch_out": "ask for the commission rate and legal-cost quotes in writing",
+    "compare_to": "a law firm billing hourly",
+    "sources": [
+      {
+        "url": "https://www.kredcor.co.za/",
+        "note": "vendor homepage"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "request a quote → hand over accounts → collection → legal route on approval",
+    "notes": "rate not on the site; client list is long and named, but there is no process page beyond quote request",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form or email",
+    "url": "https://www.kredcor.co.za/contact/",
+    "note": "landi@kredcorgroup.com, phone 010 500 4640"
+  },
+  "packages": [
+    {
+      "name": "Debt recovery",
+      "fixed_price": "none",
+      "outcome_price": "commission on recovered money, rate not published",
+      "includes": "collection, tracing and legal route on approval"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.kredcor.co.za/",
+        "note": "no handover, monthly or admin fees"
+      }
+    ],
+    "requirements": "debtor details"
+  },
+  "serves": [
+    "ZA",
+    "MZ",
+    "ZM",
+    "NA"
+  ]
+}

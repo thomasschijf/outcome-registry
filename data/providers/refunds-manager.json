@@ -1,0 +1,128 @@
+{
+  "id": "refunds-manager",
+  "name": "Refunds Manager",
+  "website": "https://www.refundsmanager.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "revenue-recovery",
+  "sector": "Amazon and Walmart reimbursements and deduction recovery",
+  "outcome": "Recovers money Amazon or Walmart owes the seller or vendor (lost and damaged FBA inventory, shortages, deductions, fee errors)",
+  "outcome_unit": "recovered dollar",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": false,
+    "text": "vendor states a success-based fee, \"you pay only on what we recover\", rate agreed before work begins; no upfront audit cost",
+    "estimate": {
+      "text": "25% of recovered funds for Amazon Seller Central accounts, no monthly fee",
+      "sources": [
+        "https://amzbase.com/guides/amazon-fba-reimbursement-services/",
+        "https://bagengine.com/articles/best-amazon-refund-recovery-services-2026"
+      ]
+    }
+  },
+  "done_definition": "Amazon or Walmart pays the reimbursement or reverses the deduction",
+  "measured_by": "retailer payout, reported by vendor",
+  "for_whom": "Amazon FBA sellers (Seller Central) and Amazon Vendor Central or Walmart Retail Link vendors in the US with enough volume for lost-inventory or deduction claims, typically $500K+ yearly marketplace sales",
+  "not_for": "very small sellers with few FBA shipments; sellers who file their own reimbursement claims",
+  "requirements": "a user login on Seller Central, Vendor Central or Retail Link",
+  "limitations": "rate not published on the site and agreed per client; Amazon has reimbursed lost units at manufacturing cost rather than sale price since March 2025, so recoveries are smaller; competitors such as TrueOps (10%) and Refunzo (15%) charge less; Amazon US and Walmart focus, other marketplaces unknown, enrich",
+  "trust": "founded 2012, Brooklyn NY, 51-200 employees (LinkedIn); claims $1B+ recovered for 15,000+ businesses; Trustpilot 4.9 from 389 reviews",
+  "agent_access": "A public web form (free audit) can be filled by an agent with company and contact details; the retailer-portal login for the audit is then granted by a person. No API. Rate is agreed before work starts, not on the site.",
+  "packages": [
+    {
+      "name": "Amazon seller reimbursements",
+      "fixed_price": "none",
+      "outcome_price": "success fee (estimate 25% of recovered)",
+      "includes": "audit, filing and follow-up of FBA reimbursement claims"
+    },
+    {
+      "name": "Vendor deduction recovery (Amazon Vendor Central, Walmart)",
+      "fixed_price": "none",
+      "outcome_price": "success fee, rate agreed upfront",
+      "includes": "shortages, co-op fees, chargebacks, freight and returns deductions"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none (free audit)",
+    "recurring_fixed_cost": "none",
+    "is_estimate": true,
+    "sources": [
+      "https://www.refundsmanager.com",
+      "https://amzbase.com/guides/amazon-fba-reimbursement-services/"
+    ],
+    "requirements": "marketplace account access"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.refundsmanager.com/vendor-audit/?retailer=amazon-vendors",
+    "note": "free audit form (Amazon Vendor Central / Walmart Retail Link, separate retailer parameter), contact page https://www.refundsmanager.com/contact/, phone +1 877 711 5234; agent supplies company name, retailer and contact details, the human then grants one retailer-portal user"
+  },
+  "sources": [
+    {
+      "url": "https://www.refundsmanager.com",
+      "note": "vendor home page: success-based fee, scope, Trustpilot claim, client logos"
+    },
+    {
+      "url": "https://www.linkedin.com/company/refunds-manager",
+      "note": "founded 2012, Brooklyn"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.refundsmanager.com",
+      "note": "Trustpilot reviews"
+    },
+    {
+      "url": "https://amzbase.com/guides/amazon-fba-reimbursement-services/",
+      "note": "third-party fee comparison"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2012,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.9,
+        "count": 389,
+        "url": "https://www.trustpilot.com/review/www.refundsmanager.com"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Moroccanoil",
+        "url": "https://www.moroccanoil.com"
+      },
+      {
+        "name": "Crocs",
+        "url": "https://www.crocs.com"
+      },
+      {
+        "name": "Leatherman",
+        "url": "https://www.leatherman.com"
+      }
+    ],
+    "track_record": "Trustpilot 4.9 from 389 reviews confirmed on Trustpilot itself (2026-12-03); vendor claims USD 1B+ recovered, 15,000+ businesses and 13+ years; client names (Moroccanoil, Crocs, Leatherman) are logos on the vendor site.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Solid, long-running done-for-you option; worth comparing the rate with cheaper newer services.",
+    "best_when": "you ship lots of FBA inventory or face recurring vendor deductions and have no time to file claims.",
+    "watch_out": "rate is set in conversation; 25% is the market top end.",
+    "compare_to": "GETIDA (from 20%), TrueOps (10%), or filing claims yourself."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "free audit with one login → Refunds Manager files and follows claims → fee charged on recovered funds",
+    "notes": "success fee stated but no percentage on the site",
+    "checked": "2026-12-03"
+  }
+}

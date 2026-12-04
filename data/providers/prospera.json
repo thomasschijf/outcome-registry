@@ -1,0 +1,121 @@
+{
+  "id": "prospera",
+  "name": "Prospera",
+  "website": "https://prosperas.no",
+  "country": "NO",
+  "serves": [
+    "NO"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B meeting booking",
+  "outcome": "qualified B2B sales meetings with decision-makers",
+  "outcome_unit": "completed qualified meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "unknown, enrich",
+    "estimate": {
+      "text": "NOK 2,500-8,000 per booked meeting is the Norwegian market range; Prospera publishes no price",
+      "sources": [
+        {
+          "url": "https://boraai.no/blogg/motebooking-guide-2026.html",
+          "note": "market price range per booked meeting in Norway"
+        }
+      ]
+    }
+  },
+  "done_definition": "meeting held with a decision-maker who meets criteria agreed with the client",
+  "measured_by": "agreed criteria; only held and qualified meetings are paid",
+  "for_whom": "Norwegian B2B companies (software, consulting, accounting and services firms) selling to decision-makers in Norway that want meetings booked by consultants instead of hiring SDRs; client logos include BDO, Knowit, Monitor ERP and Findable",
+  "not_for": "buyers who want a published per-meeting price or a self-serve tool; companies selling outside Norway",
+  "requirements": "agree qualification criteria (target roles, companies, need) with Prospera; call to arrange start",
+  "limitations": "price per meeting not public; site also lists a time-based relationship-building option and an insight-based Account Intelligence option with no terms, only the per-meeting option is counted; binding period and payment terms not on the main page; Norway only; young company (established 2024)",
+  "trust": "established in Oslo in 2024, 9 employees; 16 client logos and one named testimonial on its own site",
+  "agent_access": "No API or self-serve sign-up; contact form or email",
+  "sources": [
+    {
+      "url": "https://prosperas.no/",
+      "note": "pay only for completed qualified meetings; clients; team"
+    },
+    {
+      "url": "https://boraai.no/blogg/motebooking-guide-2026.html",
+      "note": "market price range"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2024,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Verdiskaper1",
+        "url": "https://verdiskaper1.no"
+      },
+      {
+        "name": "Knowit",
+        "url": "https://www.knowit.no"
+      },
+      {
+        "name": "Monitor ERP",
+        "url": "https://www.monitorerp.com"
+      },
+      {
+        "name": "Findable",
+        "url": "https://www.findable.no"
+      }
+    ],
+    "track_record": "Testimonial from Verdiskaper1's owner on prosperas.no; Verdiskaper1, Orgbrain, Knowit and Monitor ERP are selectable in its customer feedback section. No independent review found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible for Norwegian B2B firms that want meetings without hiring; no price transparency and young.",
+    "best_when": "you sell to Norwegian decision-makers and can define a qualified meeting clearly",
+    "watch_out": "ask for the per-meeting price, what happens with no-shows and the binding period in writing; criteria are set jointly, so vague criteria shift risk to you",
+    "compare_to": "hiring an SDR or a monthly-fee booking agency in Norway (Bora AI guide cites NOK 25,000-80,000 per month)",
+    "sources": [
+      {
+        "url": "https://boraai.no/blogg/motebooking-guide-2026.html",
+        "note": "market prices"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "call to agree criteria → consultants contact decision-makers → qualified meetings booked → pay for held meetings",
+    "notes": "no price, no process steps or FAQ content on the main page; young company",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://prosperas.no/",
+    "note": "kevin@prosperas.no, +47 93 29 99 57"
+  },
+  "packages": [
+    {
+      "name": "Meeting booking (result-based)",
+      "fixed_price": "none listed",
+      "outcome_price": "per completed qualified meeting, price on request",
+      "includes": "qualification against agreed criteria, booking with decision-makers"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://prosperas.no/",
+        "note": "no fixed fees mentioned"
+      }
+    ],
+    "requirements": "criteria workshop with the client"
+  }
+}

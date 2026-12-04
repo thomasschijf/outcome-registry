@@ -1,0 +1,158 @@
+{
+  "id": "chargeflow",
+  "name": "Chargeflow",
+  "website": "https://www.chargeflow.io",
+  "country": "US",
+  "category": "revenue-recovery",
+  "sector": "payments",
+  "outcome": "automated chargeback disputes",
+  "outcome_unit": "recovered chargeback",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "25% of each recovered chargeback (excludes the card network dispute fee); nothing if not recovered; no contract or minimum. Optional separate products: Alerts $29 per alert (matching and refund) and Prevent $0.10 per scanned transaction (first 1,000 free)"
+  },
+  "done_definition": "chargeback won and funds returned",
+  "measured_by": "payment processor outcome",
+  "for_whom": "online merchants with chargebacks",
+  "not_for": "merchants with very few or tiny chargebacks (25% is steep against in-house time only on large disputes); non-winnable disputes such as clear fraud or friendly fraud with no evidence; large enterprises with unusual needs, who must go through a sales demo",
+  "requirements": "connect store and payment processor (Shopify, Stripe, PayPal and others) so it can pull order and delivery data",
+  "limitations": "fee uncapped; works only on disputes the processor lets you contest; no country restrictions listed but site languages are English, Spanish, French, Dutch, Portuguese; EU data hosting and SOC 2 only on Enterprise; Alerts ($29 per alert) and Prevent ($0.10 per scan) are separate non-outcome charges; startup discount up to 70% only via accelerator",
+  "trust": "founded 2021; 20,000+ merchants and USD 200M+ recovered (self-reported); Shopify App Store 4.4 (437 reviews)",
+  "agent_access": "Self-serve: an agent (or its operator) can create an account at https://app.chargeflow.io/auth/sign-up, or install the Shopify or Stripe app, and connect a payment processor; no sales call needed for the 25% Automation plan. No public API for ordering was found; Enterprise needs a demo request at https://www.chargeflow.io/request-demo.",
+  "sources": [
+    {
+      "url": "https://insights.euclid.vc/p/vertical-ai-outcome-pricing",
+      "note": "Euclid VC, False Profits"
+    },
+    {
+      "url": "https://www.chargeflow.io/pricing",
+      "note": "vendor pricing page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2021,
+    "reviews": [
+      {
+        "platform": "Shopify App Store",
+        "rating": 4.4,
+        "count": 437,
+        "url": "https://apps.shopify.com/chargeflow",
+        "checked": "2026-12-03"
+      },
+      {
+        "platform": "G2",
+        "rating": 4.7,
+        "count": 302,
+        "url": "https://www.g2.com/products/chargeflow-inc-chargeflow/reviews"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Fanatics",
+        "url": "https://www.fanatics.com"
+      },
+      {
+        "name": "HexClad",
+        "url": "https://hexclad.com"
+      },
+      {
+        "name": "TruHeight",
+        "url": "https://truheight.com"
+      },
+      {
+        "name": "The Beard Club",
+        "url": "https://www.beardclub.com"
+      },
+      {
+        "name": "Obvi",
+        "url": "https://www.obvi.com"
+      },
+      {
+        "name": "Wordtune",
+        "url": "https://www.wordtune.com"
+      }
+    ],
+    "track_record": "Self-reported: USD 200M+ recovered and 20,000+ merchants; Fanatics USD 800K+ recovered in year one (https://www.chargeflow.io/pricing).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for Shopify or Stripe merchants with a steady flow of winnable chargebacks and no one in-house to fight them; the 25% cut is cheaper than staff time on small disputes but stings on large ones.",
+    "best_when": "dozens of disputes a month, mostly 'item not received' or 'not as described' where delivery and order data win the case, and your current win rate is low.",
+    "watch_out": "25% is uncapped (a USD 5,000 win costs USD 1,250) and is on top of the processor's dispute fee; Alerts are sold separately at $29 per alert, and reviewers report surprise charges (alerts, a $52 cancellation fee) and billing disputes; complaints about the app connecting to Stripe without clear consent and AI-written evidence being submitted before the merchant could check it; Trustpilot reportedly removed its public score over a fake-review breach; the processor decides the outcome, so wins count when the issuer rules in your favour.",
+    "compare_to": "Fighting disputes yourself in the Shopify or Stripe dashboard costs staff time per case for evidence gathering (Chargeflow's own case studies claim 25-40+ hours a week saved at larger merchants); competing automated services mostly also charge a success fee or a monthly fee, compare the percentage and whether alerts are bundled.",
+    "sources": [
+      {
+        "url": "https://www.chargeflow.io/pricing",
+        "note": "25% per recovered chargeback, excludes dispute fee; Alerts $29; customer results"
+      },
+      {
+        "url": "https://ecom-tools.de/en/chargeflow-review/",
+        "note": "founded 2021 by Ariel and Avia Chen; uncapped fee example"
+      },
+      {
+        "url": "https://www.rfp.wiki/payments-fraud/chargeback-management/disputifier/chargeflow",
+        "note": "Trustpilot score removed, Stripe access complaints"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/chargeflow.io",
+        "note": "billing complaints"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "self-serve sign-up (or Shopify app / Stripe Marketplace) → one-click connect to payment processors → Chargeflow builds and submits evidence for each chargeback → 25% of recovered amounts billed",
+    "notes": "no onboarding timeline or step list beyond testimonials; audience is broad eCommerce and SaaS merchants with no volume threshold except the alerts tier; the 4x ROI guarantee terms are not explained on the pricing page",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://app.chargeflow.io/auth/sign-up",
+    "note": "self-serve sign-up with email and processor connection (Shopify, Stripe, PayPal and others); demo for Enterprise: https://www.chargeflow.io/request-demo"
+  },
+  "packages": [
+    {
+      "name": "Automation",
+      "fixed_price": "$0",
+      "outcome_price": "25% of each recovered chargeback, excluding the processor dispute fee",
+      "includes": "automated evidence and dispute submission, Insights analytics, PayPal/Klarna/Afterpay inquiries, 4x ROI guarantee"
+    },
+    {
+      "name": "Insights",
+      "fixed_price": "$0",
+      "outcome_price": "none",
+      "includes": "analytics only (not a per-result service)"
+    },
+    {
+      "name": "Enterprise",
+      "fixed_price": "custom",
+      "outcome_price": "custom",
+      "includes": "success manager, SSO, EU data centers, SOC 2 Type 2, DPA/TOS redlines"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none for the Automation plan",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.chargeflow.io/pricing",
+        "note": "no setup fee, no minimum commitment, usage-based"
+      }
+    ],
+    "requirements": "connect Shopify, Stripe, PayPal or another of 100+ integrations"
+  },
+  "serves": [
+    "GLOBAL"
+  ]
+}

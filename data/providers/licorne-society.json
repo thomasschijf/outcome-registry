@@ -1,0 +1,127 @@
+{
+  "id": "licorne-society",
+  "name": "Licorne Society",
+  "website": "https://www.licornesociety.com",
+  "country": "FR",
+  "serves": [
+    "FR",
+    "EU"
+  ],
+  "category": "recruiting",
+  "sector": "tech, digital and startup recruitment, including executive search",
+  "outcome": "a placed permanent hire who accepts the offer",
+  "outcome_unit": "placement (candidate accepts the offer)",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Percentage of the candidate's gross annual package (fixed plus variable); the site says the market range is 20 to 27 % and the exact rate is set at scoping and written in the contract. No fee at signing; invoice when the candidate accepts the offer, payable in 30 days; nothing is owed if nobody is hired.",
+    "sources": [
+      "https://www.licornesociety.com/recrutement/au-succes"
+    ]
+  },
+  "done_definition": "the candidate accepts the offer; a replacement guarantee in the contract restarts the search at no extra fee if the hire leaves in the covered period (duration not stated)",
+  "measured_by": "employer (offer accepted)",
+  "for_whom": "French startups, scale-ups and innovative SMEs hiring tech, data, product, sales, marketing, finance or HR profiles, from junior to C-level; shortlist of 3 to 4 profiles in about 7 days; remote roles covered",
+  "not_for": "buyers who need a published fixed rate before scoping; C-level and executive searches, which usually run as a three-instalment mandate (launch, shortlist, hire) and so include fees before the hire",
+  "requirements": "scoping call to define the need; contract with the agreed percentage and guarantee",
+  "limitations": "exact percentage only fixed at scoping (20-27 % range); guarantee duration not stated on the page; executive searches use instalments rather than pure success fee; France-focused; the AI part is its own ATS/CRM (Leonar), sourcing and phone qualification are done by recruiters",
+  "trust": "Google rating 5.0 from 217 reviews and named client testimonials, both on the vendor's own site",
+  "agent_access": "Partly: an agent can submit the contact form at https://www.licornesociety.com/contact (no email or phone published); a scoping call with a person follows.",
+  "sources": [
+    {
+      "url": "https://www.licornesociety.com/recrutement/au-succes",
+      "note": "fee terms, no upfront, clients, reviews"
+    },
+    {
+      "url": "https://www.licornesociety.com/",
+      "note": "roles, process, Leonar ATS, 217 Google reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "2021 (per vendor: 200+ companies have recruited with it since 2021)",
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 5,
+        "count": 217,
+        "url": "https://www.licornesociety.com/recrutement/au-succes"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Swile",
+        "url": "https://www.swile.co"
+      },
+      {
+        "name": "Agicap",
+        "url": "https://agicap.com"
+      },
+      {
+        "name": "Payfit",
+        "url": "https://payfit.com"
+      },
+      {
+        "name": "Withings",
+        "url": "https://www.withings.com"
+      },
+      {
+        "name": "Brevo",
+        "url": "https://www.brevo.com"
+      }
+    ],
+    "track_record": "Client logos and named HR testimonials (Aristid, Biogroup, Trace For Good) on the vendor page; Google rating is quoted by the vendor, not checked on Google itself. Trustpilot has no page for the domain.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Credible success-fee tech recruiter for French startups: no money before the offer is accepted.",
+    "best_when": "you hire tech or sales profiles in France and want to pay nothing until the offer is accepted.",
+    "watch_out": "percentage is agreed only at scoping; executive searches are not pure success fee; rating figure comes from the vendor's site.",
+    "compare_to": "French market success fees run 15-25 % of annual gross salary (https://www.talentprogram.fr/vrai-tarif-cabinet-recrutement/).",
+    "sources": [
+      {
+        "url": "https://www.licornesociety.com/recrutement/au-succes",
+        "note": "terms"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.licornesociety.com/contact",
+    "note": "contact form only; agent supplies company, role to hire, contact details"
+  },
+  "packages": [
+    {
+      "name": "Success-fee search",
+      "fixed_price": "0 EUR at signing",
+      "outcome_price": "20-27 % of gross annual package, invoiced at offer acceptance",
+      "includes": "scoping, sourcing, phone qualification, shortlist of 3-4, replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.licornesociety.com/recrutement/au-succes",
+        "note": "0 EUR at signing, no launch costs"
+      }
+    ],
+    "requirements": "scoping call and contract"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "scoping → targeted sourcing → phone qualification → shortlist in about 7 days → offer accepted → invoice",
+    "notes": "clear fee page with named clients; guarantee length and exact rate not given",
+    "checked": "2026-12-03"
+  }
+}

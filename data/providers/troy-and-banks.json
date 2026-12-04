@@ -1,0 +1,125 @@
+{
+  "id": "troy-and-banks",
+  "name": "Troy & Banks",
+  "website": "https://troybanks.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "cost-reduction",
+  "sector": "utility and telecom bill audits",
+  "outcome": "Refunds and lower recurring costs from audits of electric, gas, water, sewer, steam and telecom bills",
+  "outcome_unit": "refund or saving recovered",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "vendor states contingency only: paid only when the client gets a refund or a cost reduction, no upfront fees",
+    "estimate": {
+      "text": "usually 50% of refunds (per Buffalo comptroller and a Town of Dryden contract); competitively bid public contracts have been lower, e.g. 24% in a 2015 city contract; fee often based on first-year savings",
+      "sources": [
+        "https://www.buffalony.gov/m/newsflash/Home/Detail/82",
+        "https://www.townofdrydenny.gov/media/6536",
+        "https://deaudits.com/compare/utility-bill-audit-firms/",
+        "https://citizenportal.ai/articles/11072901/pennsylvania/delaware-county/lansdowne/finance-committee-reviews-utility-audit-proposal-borough-to-base-fee-on-first-year-savings"
+      ]
+    }
+  },
+  "done_definition": "the utility or carrier issues a refund or credit, or a documented reduction in charges takes effect",
+  "measured_by": "utility or carrier refund or credit; savings calculated by vendor",
+  "for_whom": "US municipalities, counties, school districts, hospitals, banks and multi-site businesses with many utility and telecom accounts (hundreds of meters or lines) who lack staff to audit up to six years of bills",
+  "not_for": "small businesses with a few accounts; buyers outside the US",
+  "requirements": "copies of utility and telecom bills or authorization to obtain them from providers",
+  "limitations": "fee rate not published and can reach 50% of refunds; future-savings share may run for a period after the audit, terms unknown, enrich; recovery depends on each state's utility rules and lookback limits (up to six years); waste and freight audits not offered per its home page; no independent customer reviews found (BBB shows 0 reviews)",
+  "trust": "founded 1991, Buffalo NY; used by the City of Buffalo (about $1 million refund from National Grid) and Ulster County NY",
+  "agent_access": "No form or email found: contact is by phone (800) 499-8599 or the free savings assessment request on https://troybanks.com; an agent cannot complete it alone.",
+  "packages": [
+    {
+      "name": "Utility and telecom audit",
+      "fixed_price": "none",
+      "outcome_price": "share of refunds and savings (estimate up to 50%)",
+      "includes": "bill review for errors, overcharges, rate and tariff optimisation, refund claims"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": true,
+    "sources": [
+      "https://troybanks.com/",
+      "https://www.townofdrydenny.gov/media/6536"
+    ],
+    "requirements": "bill copies or letter of authorization"
+  },
+  "contact": {
+    "method": "phone",
+    "url": "https://troybanks.com/",
+    "note": "free savings assessment; phone (800) 499-8599"
+  },
+  "sources": [
+    {
+      "url": "https://troybanks.com/",
+      "note": "vendor home page: contingency audits, services, client logos"
+    },
+    {
+      "url": "https://troybanks.com/utility-audit",
+      "note": "utility audit page"
+    },
+    {
+      "url": "https://www.buffalony.gov/m/newsflash/Home/Detail/82",
+      "note": "City of Buffalo: $1M refund, usual 50% fee"
+    },
+    {
+      "url": "https://comptroller.ulstercountyny.gov/powering-up-comptroller-surveys-dollars-behind-countys-telecommunication-and-utility-services/",
+      "note": "Ulster County engagement, no recovery no charge"
+    },
+    {
+      "url": "https://www.bbb.org/us/ny/buffalo/profile/public-utility-consultants/troy-banks-inc-0041-46000852/customer-reviews",
+      "note": "BBB profile"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1991,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "City of Buffalo",
+        "url": "https://www.buffalony.gov/m/newsflash/Home/Detail/82"
+      },
+      {
+        "name": "Ulster County, NY",
+        "url": "https://comptroller.ulstercountyny.gov/powering-up-comptroller-surveys-dollars-behind-countys-telecommunication-and-utility-services/"
+      },
+      {
+        "name": "Town of Dryden, NY",
+        "url": "https://www.townofdrydenny.gov/media/6536"
+      },
+      {
+        "name": "M&T Bank",
+        "url": "https://www.mtb.com"
+      }
+    ],
+    "track_record": "public-sector engagements documented by the clients themselves; vendor home page also shows logos of USPS, HSBC, Amtrak, City of Phoenix, Dunkin' and Pfizer; M&T Bank testimonial reports $1M+ telecom refunds and savings",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Low-risk way for organisations with many accounts to recover old overcharges, but negotiate the percentage.",
+    "best_when": "you have many utility and telecom accounts across sites and years of unaudited bills.",
+    "watch_out": "a 50% share is high; public bids have won rates around 24%.",
+    "compare_to": "Cost Analysts and Utility Audit Inc. work on similar contingency terms; an in-house review costs staff time but keeps the full refund."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 0,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "request free savings assessment → provide bills or authorization → audit and refund claims → fee from refunds and savings",
+    "notes": "site states contingency but no rate, terms or process detail",
+    "checked": "2026-12-03"
+  }
+}

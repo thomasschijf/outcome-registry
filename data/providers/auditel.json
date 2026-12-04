@@ -1,0 +1,117 @@
+{
+  "serves": [
+    "US"
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "agent_access": "Email (info@auditelinc.com) or phone 800-473-5655; no web form or self-serve sign-up, so an agent can only send an email asking for a free bill review.",
+  "id": "auditel",
+  "name": "Auditel",
+  "website": "https://auditelinc.com",
+  "country": "US",
+  "category": "cost-reduction",
+  "sector": "telecom bill audit and expense management",
+  "outcome": "Refunds of telecom overcharges and ongoing telecom savings found by auditing carrier invoices",
+  "outcome_unit": "documented telecom refund or saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Contingency fee: a percentage of realized savings shown on the carrier invoices, no set monthly fee, no investment; the percentage is not published (https://auditelinc.com)."
+  },
+  "done_definition": "refund or saving reflected on the carrier invoices",
+  "measured_by": "vendor, verified on carrier invoices",
+  "for_whom": "US multi-location businesses with many telecom lines and carriers (voice, data, MPLS, wireless, VoIP), e.g. hospitals, retailers, banks and distributors",
+  "not_for": "businesses with one or two simple phone lines",
+  "requirements": "carrier invoices and contracts; no telecom software purchase needed",
+  "limitations": "percentage and fee period not published; the company says it covers other regions but is US-based; almost all proof is vendor-published; no independent review platform ratings found",
+  "trust": "Altamonte Springs, Florida; in business since about 1993 per vendor; claims USD 125M in refunds (self-reported)",
+  "packages": [
+    {
+      "name": "Contingency telecom audit",
+      "fixed_price": "none",
+      "outcome_price": "contingency share of refunds and savings",
+      "includes": "full telecom inventory, invoice audit of tariffs, taxes and fees, claims to carriers"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://auditelinc.com/telecom-audit-services/"
+    ],
+    "requirements": "invoices and contracts"
+  },
+  "contact": {
+    "method": "email or phone",
+    "url": "https://auditelinc.com/auditel-challenge/",
+    "note": "info@auditelinc.com, 800-473-5655; free review of your bills before any agreement; agent supplies company name, carriers, monthly telecom spend"
+  },
+  "sources": [
+    {
+      "url": "https://auditelinc.com/telecom-audit-services/",
+      "note": "contingency, bills after savings appear, no fee if none found"
+    },
+    {
+      "url": "https://auditelinc.com/company-info/auditel-clients/",
+      "note": "client list"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/125-million-in-telecom-refunds-and-25-years-later-with-auditel-inc-telecom-expense-management-company-300735730.html",
+      "note": "self-published press release"
+    }
+  ],
+  "proof": {
+    "in_business_since": 1993,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Airgas",
+        "url": "https://www.airgas.com"
+      },
+      {
+        "name": "Pier 1 Imports",
+        "url": "https://www.pier1.com"
+      },
+      {
+        "name": "Rent-A-Center",
+        "url": "https://www.rentacenter.com"
+      },
+      {
+        "name": "Orlando Sentinel",
+        "url": "https://www.orlandosentinel.com"
+      },
+      {
+        "name": "Culligan",
+        "url": "https://www.culligan.com"
+      }
+    ],
+    "track_record": "Named clients on vendor site (client list page, testimonials, case study); USD 125M refunds claimed (self-reported).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Plausible for US multi-site firms with a messy carrier estate; free to try, but the share is undisclosed.",
+    "best_when": "many carriers and sites, bills never audited, no telecom expense tool in place.",
+    "watch_out": "clients are vendor-named only, so confirm references; agree the percentage and its duration upfront.",
+    "compare_to": "Cost Analysts takes 50% for 12-60 months; compare Auditel's share and period.",
+    "sources": [
+      {
+        "url": "https://auditelinc.com/telecom-audit-services/",
+        "note": "terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free Challenge review → inventory and audit of invoices → claims to carriers → invoiced once savings appear on invoices",
+    "notes": "percentage not published; claims are self-reported; site looks dated but vendor is established",
+    "checked": "2026-12-03"
+  }
+}

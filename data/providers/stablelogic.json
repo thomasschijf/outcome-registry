@@ -1,0 +1,100 @@
+{
+  "id": "stablelogic",
+  "name": "StableLogic",
+  "website": "https://stablelogic.com",
+  "country": "GB",
+  "serves": [
+    "GB",
+    "DK",
+    "US",
+    "EU"
+  ],
+  "category": "cost-reduction",
+  "sector": "telecom and network cost",
+  "outcome": "validated savings on enterprise telecom, mobile and network spend",
+  "outcome_unit": "validated saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "a percentage of the validated savings delivered; no saving, no fee; no upfront cost, retainer or fixed fee (vendor page). The percentage is not published."
+  },
+  "done_definition": "savings validated against the baseline built from carrier billing data and approved by the client",
+  "measured_by": "vendor and client jointly (spend baseline from carrier data)",
+  "for_whom": "enterprises with large multi-country telecom, mobile and WAN estates (customers named include ASOS, Boston Scientific, Clarion Housing); form spend bands are in GBP, so mid-six-figure telecom spend and up is the likely floor",
+  "not_for": "small businesses with a handful of phone lines",
+  "requirements": "NDA, access to carrier billing data and contracts; client approves each commercial change",
+  "limitations": "fee percentage not published; savings baseline defined by the vendor; no explicit country list (offices in London, Copenhagen, Boston); sales-led process starting with a discovery call; only the telecoms cost audit is confirmed no-win-no-fee, other services (AWS, software) are not per-result",
+  "trust": "StableLogic Ltd, offices London, Copenhagen and Boston; AWS Advanced Tier partner; ISO/IEC 27001",
+  "agent_access": "An agent can submit the telecoms assessment form at https://stablelogic.com/services/telecoms-cost-optimisation/#advisory-form or email sales@stablelogic.com (company, spend band).",
+  "sources": [
+    {
+      "url": "https://stablelogic.com/solutions/veroxos/telecom-cost-saving/",
+      "note": "no saving no fee, percentage of validated savings, no upfront cost or retainer"
+    },
+    {
+      "url": "https://stablelogic.com/case-studies/asos/",
+      "note": "ASOS case: GBP 2.7M saved"
+    },
+    {
+      "url": "https://stablelogic.com/services/telecom-cost-optimisation",
+      "note": "23% average saving claim"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "ASOS",
+        "url": "https://www.asos.com"
+      },
+      {
+        "name": "Boston Scientific",
+        "url": "https://www.bostonscientific.com"
+      },
+      {
+        "name": "Clarion Housing Group",
+        "url": "https://www.clarionhg.com"
+      },
+      {
+        "name": "Arjo (via Veroxos)",
+        "url": "https://www.arjo.com"
+      }
+    ],
+    "track_record": "Vendor case studies: ASOS GBP 2.7M saved over the contract; Clarion Housing 35% reduction; Boston Scientific 19% annual saving (Veroxos). Self-reported, not confirmed by clients.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a discovery call for large enterprises with complex telecom estates: no upfront cost, and the claimed 23% average saving is typical for the sector.",
+    "best_when": "multi-country carrier contracts, mobile fleets or WAN circuits that have never been independently benchmarked",
+    "watch_out": "the fee percentage and baseline rules are only revealed in the contract; ask how past-year savings and avoided cost are counted",
+    "compare_to": "Auditel and Cost Analysts in this registry cover US-style bill audits; StableLogic is Europe-centred and enterprise-scale",
+    "sources": [
+      {
+        "url": "https://stablelogic.com/solutions/veroxos/telecom-cost-saving/",
+        "note": "model and process"
+      }
+    ]
+  },
+  "contact": {
+    "method": "assessment form or email",
+    "url": "https://stablelogic.com/services/telecoms-cost-optimisation/#advisory-form",
+    "note": "sales@stablelogic.com, +44 207 365 4777; no-win-no-fee applies to the telecoms cost audit"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "discovery call and NDA → pull billing data from carriers → benchmark every line and circuit → implement savings with client approval → optional quarterly monitoring",
+    "notes": "percentage not stated; enterprise sales-led",
+    "sales_led": true,
+    "checked": "2026-12-03"
+  },
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  }
+}

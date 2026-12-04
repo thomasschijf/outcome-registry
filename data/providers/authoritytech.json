@@ -1,0 +1,116 @@
+{
+  "id": "authoritytech",
+  "name": "AuthorityTech",
+  "website": "https://authoritytech.io",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "marketing",
+  "sector": "PR / earned media",
+  "outcome": "a published media placement",
+  "outcome_unit": "placement",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "PR from $2,000 per placement depending on outlet and story, top-tier features such as Inc. about $15,000; no monthly retainer; fee held in escrow and released on publication (reputation management is separate, from $15,000 per engagement)"
+  },
+  "done_definition": "the piece is published in the agreed outlet",
+  "measured_by": "publication of the article (escrow release)",
+  "for_whom": "funded B2B tech and consumer startups in the US wanting earned coverage in named outlets, with budget of $2,000-15,000 per placement; engagement is invite-only",
+  "not_for": "buyers who need a monthly strategic PR programme or analyst relations; the company's own pitch is AI-search visibility",
+  "requirements": "approve scope and fee per placement, fund escrow before work starts",
+  "limitations": "invite-only access; budget is funded into escrow before work, refunded or replaced only if the 90-day window is missed; no client websites or independent reviews published; 'Machine Relations' framing is marketing and AI use in delivery is not described; self-reported figures (10,000+ placements, one refund in 8 years)",
+  "trust": "founded 2018 (Jaxon Parrott); self-reported 10,000+ placements",
+  "agent_access": "No form or email on the site: intake is a cal.com booking page (invite-only) plus a free AI visibility audit at app.authoritytech.io/visibility-audit; an agent can run the audit form but not order placements without a human call.",
+  "sources": [
+    {
+      "url": "https://authoritytech.io/",
+      "note": "pricing per placement, escrow, clients"
+    },
+    {
+      "url": "https://authoritytech.io/results.md",
+      "note": "published results per client"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2018,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Firecrawl",
+        "url": "https://www.firecrawl.dev"
+      },
+      {
+        "name": "Boxabl",
+        "url": "https://www.boxabl.com"
+      },
+      {
+        "name": "EcoFlow",
+        "url": "https://www.ecoflow.com"
+      },
+      {
+        "name": "iTrustCapital",
+        "url": "https://www.itrustcapital.com"
+      },
+      {
+        "name": "Fathom",
+        "url": "https://fathom.video"
+      }
+    ],
+    "track_record": "Results page lists 81 placements for 34 clients (e.g. 1mind and Common Room in TechCrunch); only three link to the live article. No Clutch or Trustpilot reviews found (searched). Wayback first capture January 2021.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Useful for startups that want named-outlet coverage priced per article with no retainer, but proof is thin and self-published.",
+    "best_when": "you need one or a few tier-1/tier-2 placements and accept funding escrow upfront.",
+    "watch_out": "money is committed before publication; coverage may be contributor or sponsored content in some outlets; check each outlet and the refund terms in writing.",
+    "compare_to": "Place & Pay Media quotes EUR 2,400-8,900 per placement (https://placepaymedia.com/).",
+    "sources": [
+      {
+        "url": "https://authoritytech.io/",
+        "note": "terms"
+      }
+    ]
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://cal.com/christian-lehman-at/30min",
+    "note": "invite-only; free AI visibility audit at https://app.authoritytech.io/visibility-audit"
+  },
+  "packages": [
+    {
+      "name": "PR placement",
+      "fixed_price": "none (escrow per approved placement)",
+      "outcome_price": "from $2,000 per placement; top-tier about $15,000",
+      "includes": "pitching and placement, 90-day delivery guarantee with refund or replacement"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none (no retainer)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://authoritytech.io/",
+        "note": "no monthly retainer"
+      }
+    ],
+    "requirements": "escrow funding per placement"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "book call → agree placements and fee → fund escrow → publication releases fee",
+    "notes": "no pricing page; refund policy not linked; no client websites; looks marketing-heavy",
+    "checked": "2026-12-03"
+  }
+}

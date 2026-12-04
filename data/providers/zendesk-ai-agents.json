@@ -1,0 +1,119 @@
+{
+  "id": "zendesk-ai-agents",
+  "name": "Zendesk AI agents",
+  "website": "https://www.zendesk.com",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support",
+  "outcome": "AI agent resolves tickets without a human",
+  "outcome_unit": "automated resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "$1.50 committed, $2.00 pay-as-you-go per automated resolution"
+  },
+  "done_definition": "a customer request the AI agent resolves fully with no escalation to a human; confirmed by the customer or assumed after up to 72 hours of inactivity plus AI review of the transcript",
+  "measured_by": "vendor",
+  "for_whom": "companies already on (or moving to) Zendesk Suite or Support, from small teams to enterprise, that want AI to resolve messaging, email or voice requests inside Zendesk",
+  "not_for": "teams not on Zendesk (AI agents need a Zendesk seat plan); teams wanting no seat fees",
+  "requirements": "Zendesk Suite or Support plan with agent seats; messaging for AI agents on Support Team; Zendesk voice for voice AI agents; help-centre content",
+  "limitations": "per-result price comes on top of seat fees ($19-115 per agent per month annual); only 5-10 automated resolutions per agent per month included (max 10k a year); overages auto-billed at $2.00 unless you pause AI at the limit; vendor decides what counts as resolved, including assumed resolutions after 72 hours",
+  "trust": "public company until 2022 buyout, founded 2007; logos include Discord, Grubhub, Shopify, OpenTable, Squarespace, Airbnb, Slack",
+  "agent_access": "Yes: self-serve 14-day free trial and sign-up at https://www.zendesk.com/pricing/; an agent can register with a business email, company name and plan choice; Enterprise needs sales.",
+  "sources": [
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://thepricingconundrum.substack.com/p/outcome-based-pricing-in-practice",
+      "note": "definition of resolution"
+    },
+    {
+      "url": "https://www.zendesk.com/pricing/",
+      "note": "vendor pricing page: seats, $1.50/$2.00 per automated resolution, included resolutions"
+    },
+    {
+      "url": "https://www.customerly.io/blog/zendesk-pricing/",
+      "note": "pricing summary, Oct 2026"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free trial or buy a Suite or Support plan per agent seat → set up AI agents with the builder → billed per automated resolution beyond the plan allowance",
+    "notes": "pricing page shows seat prices and says AI agents are billed per automated resolution, but the per-resolution rate is not on it; audience is every support team; value is 'up to 80%' plus a calculator",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.zendesk.com/pricing/",
+    "note": "self-serve trial; supply business email, company name, plan and seat count; sales for Enterprise"
+  },
+  "packages": [
+    {
+      "name": "Support Team",
+      "fixed_price": "$19/agent/month (annual)",
+      "outcome_price": "$1.50 committed or $2.00 pay-as-you-go per automated resolution",
+      "includes": "5 automated resolutions per agent per month"
+    },
+    {
+      "name": "Suite Team",
+      "fixed_price": "$55/agent/month (annual)",
+      "outcome_price": "$1.50 / $2.00 per automated resolution",
+      "includes": "5 automated resolutions per agent per month"
+    },
+    {
+      "name": "Suite Professional",
+      "fixed_price": "$115/agent/month (annual)",
+      "outcome_price": "$1.50 / $2.00 per automated resolution",
+      "includes": "10 automated resolutions per agent per month"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none (self-serve)",
+    "recurring_fixed_cost": "$19-115 per agent per month (annual), Enterprise on request",
+    "is_estimate": false,
+    "sources": [
+      "https://www.zendesk.com/pricing/"
+    ],
+    "requirements": "Zendesk seat plan"
+  },
+  "proof": {
+    "in_business_since": 2007,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Discord",
+        "url": "https://discord.com"
+      },
+      {
+        "name": "Grubhub",
+        "url": "https://www.grubhub.com"
+      },
+      {
+        "name": "Squarespace",
+        "url": "https://www.squarespace.com"
+      }
+    ],
+    "track_record": "named logos on zendesk.com (Discord, Grubhub, Squarespace); G2 rating not verified",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Sensible if you are already on Zendesk; the per-resolution price is higher than Fin and seat fees still apply.",
+    "best_when": "your team already runs on Zendesk and wants native AI without another vendor.",
+    "watch_out": "uncapped overage billing at $2.00 and the 72-hour assumed-resolution rule.",
+    "compare_to": "Intercom Fin ($0.99 per resolution) or add-ons like Pluno (EUR 0.90 plus platform fee) on top of Zendesk."
+  }
+}

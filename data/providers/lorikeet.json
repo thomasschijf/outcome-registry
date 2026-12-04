@@ -1,0 +1,140 @@
+{
+  "id": "lorikeet",
+  "name": "Lorikeet",
+  "website": "https://www.lorikeetcx.ai",
+  "country": "AU",
+  "category": "customer-support",
+  "sector": "customer support",
+  "outcome": "AI concierge resolves chat, email, SMS and voice conversations",
+  "outcome_unit": "resolved conversation",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "Start $2,100/month or Scale $5,100/month (annual) plus $0.99/$0.90 per resolved chat/email/SMS and $1.50/$1.20 per voice resolution; unresolved and handoffs free"
+  },
+  "done_definition": "ticket resolved by the AI concierge without escalation to a person; escalations and unresolved tickets are not charged (exact definition not on the pricing page)",
+  "measured_by": "customer has a veto on what counts as resolved (per vendor-written source)",
+  "for_whom": "mid-market and enterprise support teams, regulated sectors",
+  "not_for": "small teams that cannot carry a $2,100/month platform fee",
+  "requirements": "helpdesk or channel integration (Zendesk, Intercom, HubSpot, Front, Help Scout, Salesforce, Genesys Cloud, Slack or Lorikeet SDK); telephony integration for voice (Amazon Connect, Twilio, Vonage, Five9, Aircall, Dialpad)",
+  "limitations": "platform fee of $2,100 or $5,100 per month billed annually on top of per-resolution charges; Signature tier adds a $75K platform fee; data hosted in the US unless Signature custom residency; resolution definition not published on pricing page; triage and QA add-ons billed per ticket",
+  "trust": "ISO 27001 and SOC 2 Type 2; DPA or BAA (HIPAA) available; zero data retention by inference providers; named customers in fintech and health",
+  "agent_access": "Yes: self-serve 30-day free trial at https://app.lorikeetcx.ai/sign-up (account, then connect helpdesk); demo form at https://www.lorikeetcx.ai/get-a-demo.",
+  "sources": [
+    {
+      "url": "https://www.lorikeetcx.ai/articles/best-per-resolution-priced-ai-support-2026",
+      "note": "vendor page"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://www.lorikeetcx.ai/pricing",
+      "note": "vendor pricing page: integrations, compliance, trial"
+    },
+    {
+      "url": "https://www.lorikeetcx.ai/customer-stories",
+      "note": "vendor customer stories"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "No separate setup fee on Start and Scale; Signature has a $75k platform fee and a $25k+ support package",
+    "recurring_fixed_cost": "$2,100 per month (Start) or $5,100 per month (Scale), annual",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.lorikeetcx.ai/articles/best-per-resolution-priced-ai-support-2026",
+        "note": "vendor page"
+      },
+      {
+        "url": "https://www.lorikeetcx.ai/pricing",
+        "note": "pricing page, checked 2026-12-02"
+      }
+    ],
+    "requirements": "helpdesk integration (Zendesk, Intercom, HubSpot, Front, Help Scout, Salesforce and others) and telephony for voice; annual billing"
+  },
+  "packages": [
+    {
+      "name": "Start",
+      "fixed_price": "$2,100 per month, paid annually (platform included)",
+      "outcome_price": "$0.99 per resolved chat, email or SMS; $1.50 per voice resolution (3 min average)",
+      "includes": "For under 5,000 tickets a month. Integrations with Zendesk, Intercom, HubSpot, Front, Help Scout, Salesforce, Genesys and telephony (Twilio, Amazon Connect, Aircall and others); guardrails, testing and simulations, standard analytics; standard forward-deployed support by email/Slack; US data residency; 30-day free trial. Optional per-ticket add-ons: triage/tagging $0.30, automated QA $0.30.",
+      "source": "https://www.lorikeetcx.ai/pricing"
+    },
+    {
+      "name": "Scale",
+      "fixed_price": "$5,100 per month, paid annually (platform included)",
+      "outcome_price": "$0.90 per resolved chat, email or SMS; $1.20 per voice resolution",
+      "includes": "For 5,000 to 20,000 tickets a month. Same features as Start with the FDE Plus support package. Optional add-ons: triage/tagging $0.27, automated QA $0.27 per ticket.",
+      "source": "https://www.lorikeetcx.ai/pricing"
+    },
+    {
+      "name": "Signature",
+      "fixed_price": "$75k platform fee plus custom annual plan; Platinum support package $25k+",
+      "outcome_price": "custom",
+      "includes": "For 20,000+ tickets a month: dedicated deployment, lifetime forward-deployed support, quarterly business reviews, custom data residency, integrations and contract.",
+      "source": "https://www.lorikeetcx.ai/pricing"
+    }
+  ],
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "self-serve 30-day trial or demo → connect helpdesk and APIs → test on historical tickets → go live topic by topic (avg under 29 days)",
+    "notes": "pricing page lists platform and per-resolution fees per tier but does not define what counts as resolved; annual contracts only",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "US",
+    "AU",
+    "GB",
+    "EU"
+  ],
+  "contact": {
+    "method": "book a demo or 30-day free trial",
+    "url": "https://www.lorikeetcx.ai/get-a-demo",
+    "note": "trial sign-up at app.lorikeetcx.ai/sign-up"
+  },
+  "proof": {
+    "in_business_since": null,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Eucalyptus",
+        "url": "https://www.eucalyptus.health"
+      },
+      {
+        "name": "Linktree",
+        "url": "https://linktr.ee"
+      },
+      {
+        "name": "Taptap Send",
+        "url": "https://www.taptapsend.com"
+      },
+      {
+        "name": "Breeze",
+        "url": "https://lorikeetcx.ai/case-studies/how-breeze-used-lorikeet-to-build-for-support-scale-from-the-start"
+      },
+      {
+        "name": "Self Financial",
+        "url": "https://www.self.inc"
+      }
+    ],
+    "track_record": "customer stories on vendor site (Breeze 40% of complex volume resolved; Eucalyptus 60-70%); figures self-reported Trustpilot shows only 2 reviews (2.9), too few to count; proof rests on named clients. Pricing page rechecked 2026-12-03: Start/Scale base $2,100/$5,100 per month annual, resolution $0.99/$0.90 chat, $1.50/$1.20 voice; Signature $75K platform fee.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Strong fit for regulated, complex support (fintech, health) with 1,000+ tickets a month.",
+    "best_when": "you need an agent that takes actions (KYC, transaction status) with compliance certifications.",
+    "watch_out": "platform fee is a real minimum; ask who decides what counts as resolved.",
+    "compare_to": "Intercom Fin $0.99 per resolution without a platform fee but less depth for regulated workflows."
+  }
+}

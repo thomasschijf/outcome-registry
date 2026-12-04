@@ -1,0 +1,115 @@
+{
+  "id": "claimbee",
+  "name": "ClaimBee",
+  "website": "https://claimbee.com",
+  "country": "RO",
+  "serves": [
+    "EU"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "air passenger rights (EU flight delay, cancellation and denied-boarding compensation)",
+  "outcome": "flight compensation recovered from the airline",
+  "outcome_unit": "recovered compensation",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "29% of the compensation recovered (VAT included), deducted from the payout; no upfront cost and nothing owed when the claim fails"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "payment received from the airline",
+  "for_whom": "consumers (Portuguese-language page shown, other languages exist) with a delayed (3h+), cancelled or overbooked EU261 flight who want the claim, lawyers and court steps handled without paying in advance",
+  "not_for": "flights outside EU261 scope; delays caused by extraordinary circumstances; people who want to keep more than about 71% of the payout",
+  "requirements": "flight details and booking proof via an online form; boarding pass barcode scan fills in the data",
+  "limitations": "fee is a flat 29% of any payout including when court is needed (vendor says it advances lawyer and court costs); countries served are not listed on the pages read; legal entity (Badger Claim S.R.L., Romania) is not stated on the site itself; claiming directly from the airline is free",
+  "trust": "Trustpilot 4.5 from 196 reviews (search snippet); some reviews call it a scam",
+  "agent_access": "Partly: an agent can submit a claim through the public online claim form at https://claimbee.com/ (flight details, passenger data, e-signed assignment) or email office@claimbee.com; no API.",
+  "sources": [
+    {
+      "url": "https://claimbee.com/pt",
+      "note": "29% VAT incl., no win no fee, costs advanced, 98% success claim"
+    },
+    {
+      "url": "https://claimbee.com/about-us",
+      "note": "founded by lawyers, specialised lawyers for court, tech and automation"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/claimbee.com",
+      "note": "Trustpilot 4.5, 196 reviews per search snippet"
+    },
+    {
+      "url": "https://www.dynamsoft.com/company/case-study-claimbee/",
+      "note": "Romania-based legal tech startup"
+    },
+    {
+      "url": "https://claimbee.com/",
+      "note": "29% VAT included, no win no fee, costs advanced (read 2026-12-03)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 210,
+        "url": "https://www.trustpilot.com/review/claimbee.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot TrustScore 4.6 from 210 reviews (188 five-star, 12 one-star; read 2026-12-03); some one-star reviews allege a scam, most report payouts; operated by Badger Claim S.R.L. (Romania). Weigh the scam allegations: they are a minority (about 6%).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Cheaper than AirHelp (35%) and Air Indemnité (35%, 50% in court) for a clear EU261 case; still more than claiming directly.",
+    "best_when": "you want zero risk and no paperwork on a clear delay or cancellation case",
+    "watch_out": "29% of the payout even for a simple claim; mixed minority of scam complaints on Trustpilot; no payout when extraordinary circumstances apply",
+    "compare_to": "AirHelp 35% on the Portuguese market, direct claim to the airline or the national enforcement body is free",
+    "sources": [
+      {
+        "url": "https://atrasodevoo.pt/greves/",
+        "note": "AirHelp 35% VAT incl. in Portugal"
+      },
+      {
+        "url": "https://claimbee.com/pt",
+        "note": "vendor fee"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win, no fee claim",
+      "fixed_price": "none",
+      "outcome_price": "29% of compensation received (VAT incl.)",
+      "includes": "claim handling, negotiation and court proceedings if the airline refuses; all costs advanced"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://claimbee.com/pt"
+    ],
+    "requirements": "online claim form with flight details"
+  },
+  "contact": {
+    "method": "online claim form or email",
+    "url": "https://claimbee.com/",
+    "note": "enter flight details to start; office@claimbee.com; the agent needs flight number, date, booking reference and passenger identity data"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "scan boarding pass or enter flight → claim sent to airline → court if refused → payout minus 29%",
+    "notes": "fee and no-win-no-fee are clear; entity, founding year and served countries are not stated on the site",
+    "checked": "2026-12-03"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "eagle-eye",
+  "name": "Eagle Eye",
+  "website": "https://www.eagle-eye.software",
+  "country": "PL",
+  "category": "revenue-recovery",
+  "sector": "ecommerce",
+  "outcome": "Amazon FBA reimbursement claims filed and recovered for European sellers",
+  "outcome_unit": "euro refunded by Amazon",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "20% commission on refunds Amazon pays out, plus a small monthly platform fee: 5.90 EUR for sellers up to 500,000 EUR yearly revenue, 34.90 EUR above that (excl. VAT); 60-day trial waives only the monthly fee."
+  },
+  "done_definition": "Amazon has paid out the claimed reimbursement to the seller account",
+  "measured_by": "Amazon payout",
+  "for_whom": "Amazon FBA sellers and agencies in Europe (Italian and Dutch pages and reviews stand out) who want claims for lost, damaged or unreturned stock filed for them; larger plan above 500,000 EUR yearly revenue",
+  "not_for": "sellers who want to file claims themselves; sellers with very little FBA volume where 20% of small refunds is not worth the monthly fee",
+  "requirements": "authorise the seller account (Amazon access) so inventory and return data can be analysed; optional photo scans of returned items by the warehouse team",
+  "limitations": "monthly platform fee is charged regardless of result (small); Amazon refunds at cost price since 2025, which lowers recoverable amounts; no named clients on site; only about 25 Trustpilot reviews; delivery partly by software, partly by team via WhatsApp group per seller",
+  "trust": "operated since 2021 by Zonware Sp. z o.o., Wroclaw; Trustpilot about 4.1 (25 reviews)",
+  "agent_access": "Sign-up through the vendor site; no public API found.",
+  "sources": [
+    {
+      "url": "https://www.eagle-eye.software/pricing",
+      "note": "20% on refunds, monthly fee, trial"
+    },
+    {
+      "url": "https://www.eagle-eye.software/it/blog/how-agencies-can-outsource-fba-reimbursements-safely",
+      "note": "team does the claims work; company details"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2021,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.1,
+        "count": 25,
+        "url": "https://ca.trustpilot.com/review/eagle-eye.software",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Vendor case page reports an Italian seller (3M+ EUR revenue) recovering 14,404 EUR in two years (self-reported).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for European FBA sellers wanting hands-off claims; the 20% cut is in line with the market (15-25%).",
+    "best_when": "FBA revenue of tens of thousands of EUR a month with returns and inventory discrepancies you do not have time to chase.",
+    "watch_out": "Few reviews, nearly all 5-star; vendor-claimed Trustpilot rating differs from the actual page; monthly fee is payable even with no refund.",
+    "compare_to": "Refunzo charges 15% (capped), SellerLogic 25%; doing claims yourself costs staff time.",
+    "sources": [
+      {
+        "url": "https://www.eagle-eye.software/pricing",
+        "note": "price"
+      },
+      {
+        "url": "https://ca.trustpilot.com/review/eagle-eye.software",
+        "note": "rating"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "start trial and connect the Amazon account, Eagle Eye finds and files claims, team follows up via WhatsApp, 20% of refunds billed",
+    "notes": "pricing clear; no named clients; claims of rating differ from Trustpilot",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.eagle-eye.software",
+    "note": "60-day trial"
+  },
+  "packages": [
+    {
+      "name": "StartUp",
+      "fixed_price": "5.90 EUR/month",
+      "outcome_price": "20% of refunds",
+      "includes": "for revenue up to 500,000 EUR/year"
+    },
+    {
+      "name": "Enterprise",
+      "fixed_price": "34.90 EUR/month",
+      "outcome_price": "20% of refunds",
+      "includes": "for revenue above 500,000 EUR/year"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "5.90 or 34.90 EUR per month",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.eagle-eye.software/pricing",
+        "note": "monthly fee"
+      }
+    ],
+    "requirements": "Amazon seller account access"
+  },
+  "serves": [
+    "IT",
+    "NL",
+    "DE",
+    "FR",
+    "ES",
+    "PL",
+    "EU"
+  ]
+}

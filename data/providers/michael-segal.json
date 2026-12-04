@@ -1,0 +1,113 @@
+{
+  "id": "michael-segal",
+  "name": "Michael Segal & Co",
+  "website": "https://michaelsegal.co.il",
+  "country": "IL",
+  "category": "tax-and-grants",
+  "sector": "municipal property tax (arnona) and levy reductions",
+  "outcome": "reduction of municipal property tax, building fees, levies, waste and water charges",
+  "outcome_unit": "saving achieved",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Success-based only: if nothing is saved, nothing is paid",
+    "estimate": {
+      "text": "unknown, enrich: rate not published",
+      "sources": [
+        {
+          "url": "https://michaelsegal.co.il",
+          "note": "success-only claim, no rate"
+        }
+      ]
+    }
+  },
+  "done_definition": "municipality accepts the objection or lowers the charge",
+  "measured_by": "municipal decision",
+  "for_whom": "Israeli businesses, nonprofits, developers and office-building managers paying large municipal charges (the intake form asks about monthly charges above NIS 10,000)",
+  "not_for": "private households; businesses outside Israel",
+  "requirements": "municipal bills and property details; objections must be filed within 90 days of the annual bill",
+  "limitations": "Israel only; fee percentage not published; costs if a case goes to court not stated; success statistics are self-reported; site is Hebrew only",
+  "trust": "law firm led by attorney Michael Segal; claims 20+ years and 1,750 successes (self-reported)",
+  "agent_access": "Yes: public Hebrew form on https://michaelsegal.co.il (name, phone, email, business field, monthly charge above NIS 10,000 yes/no, upload up to 5 recent bills); also info@michaelsegal.co.il, phone/WhatsApp 054-799-9435. No English version.",
+  "sources": [
+    {
+      "url": "https://michaelsegal.co.il",
+      "note": "success-only fees, services, client testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Wingate Institute",
+        "url": "https://wingate.org.il"
+      },
+      {
+        "name": "Ariel University",
+        "url": "https://www.ariel.ac.il"
+      },
+      {
+        "name": "IDI Ventures",
+        "url": "https://www.idivts.com"
+      }
+    ],
+    "track_record": "Seven named testimonials with title and logo on https://michaelsegal.co.il (Elazraki Children's Home, IDI Ventures, Wingate Institute, Ariel University, Mr.ICE, Beit Avraham nursing home, Focus Publishing); no independent reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free review if your organisation pays large arnona or levy bills in Israel.",
+    "best_when": "a large property or institution that may be over-classified",
+    "watch_out": "get the percentage in writing",
+    "compare_to": "paying the municipal bill unchallenged or hiring an hourly consultant",
+    "sources": [
+      {
+        "url": "https://michaelsegal.co.il",
+        "note": "client results"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact form → review of bills → objection → reduction",
+    "notes": "Hebrew-only site; no fee rate; form asks for bills upfront",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form, email, phone",
+    "url": "https://michaelsegal.co.il",
+    "note": "info@michaelsegal.co.il, 054-799-9435, Jerusalem; Hebrew only"
+  },
+  "packages": [
+    {
+      "name": "Arnona and levy reduction",
+      "fixed_price": "NIS 0",
+      "outcome_price": "unknown, enrich",
+      "includes": "objection, measurement, negotiation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://michaelsegal.co.il",
+        "note": "success-only"
+      }
+    ],
+    "requirements": "municipal bills"
+  },
+  "serves": [
+    "IL"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "actiscale",
+  "name": "ActiScale",
+  "website": "https://actiscale.com",
+  "country": "DE",
+  "serves": [
+    "DE",
+    "AT",
+    "CH",
+    "PL",
+    "EU",
+    "US"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting (cold email and LinkedIn)",
+  "outcome": "qualified first meeting with a decision maker in the agreed target group that actually takes place",
+  "outcome_unit": "held qualified appointment",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": false,
+    "text": "one-time setup fee of USD 2,800, then a custom fee per held qualified appointment; no retainer",
+    "estimate": {
+      "text": "about USD 200 per qualified appointment, as reported in a German press release and search snippets",
+      "sources": [
+        "https://www.pr-echo.de/actiscale-b2b-leadgenerierung-agentur-fuer-dach-rechnet-pro-stattgefundenem-termin-ab/"
+      ]
+    }
+  },
+  "done_definition": "the appointment takes place and the attendee is a decision maker matching the target group agreed at onboarding (industry, size, role); need and timing confirmed by the co-founder before booking",
+  "measured_by": "vendor against onboarding criteria; no-shows and off-target attendees not billed",
+  "for_whom": "B2B firms in DACH, Poland and wider EU or US markets (logistics, freight, marketing agencies, manufacturing, software) with deal values that justify a USD 2,800 setup and that can take meetings in German or English",
+  "not_for": "small firms that cannot absorb the USD 2,800 setup fee, buyers wanting phone outreach, or those needing a public per-meeting price",
+  "requirements": "60-minute onboarding call, ICP definition, calendar link; vendor builds domains, mailboxes and lead lists",
+  "limitations": "setup fee of USD 2,800 owed before any result; per-meeting fee not published; email and LinkedIn only, no phone; contracting entity is a US LLC (Albuquerque) with a Frankfurt office, so check governing law and data processing terms; no independent review ratings found",
+  "trust": "ACTISCALE LLC with a Frankfurt office; claims 3,000+ appointments and 40+ partnerships; video case studies from Sopi.pl, F5 and NK Media",
+  "agent_access": "Book a 30-minute call via the form on https://actiscale.com/ or email thomas@actiscale.com with target group, region and offer; no self-serve sign-up or API, onboarding (USD 2,800 setup) follows a human call.",
+  "packages": [
+    {
+      "name": "Pay per held appointment",
+      "fixed_price": "USD 2,800 one-off setup",
+      "outcome_price": "custom per held qualified appointment (about USD 200 reported)",
+      "includes": "ICP analysis, 10,000+ contact lead list, sending infrastructure and warm-up, copywriting, email and LinkedIn campaigns, personal qualification, calendar booking with briefing"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "USD 2,800 one-off",
+    "recurring_fixed_cost": "none (no retainer)",
+    "is_estimate": false,
+    "sources": [
+      "https://actiscale.com/"
+    ],
+    "requirements": "onboarding call; campaigns launch from about day 7"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://actiscale.com/",
+    "note": "30-minute booking form on the homepage; email thomas@actiscale.com; site in English and German, US LLC with Frankfurt office"
+  },
+  "sources": [
+    {
+      "url": "https://actiscale.com/",
+      "note": "vendor homepage: setup fee, billing per held appointment, no-show rule, clients, process"
+    },
+    {
+      "url": "https://www.pr-echo.de/actiscale-b2b-leadgenerierung-agentur-fuer-dach-rechnet-pro-stattgefundenem-termin-ab/",
+      "note": "press release on per-held-appointment billing in DACH"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Sopi.pl",
+        "url": "https://sopi.pl"
+      },
+      {
+        "name": "iContainers",
+        "url": "https://www.icontainers.com"
+      },
+      {
+        "name": "levelpartner.ai",
+        "url": "https://levelpartner.ai"
+      }
+    ],
+    "track_record": "Client logos and three video case studies on the vendor site; site claims 3+ years running outbound and 3,000+ appointments.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for EU B2B sellers with high deal values who want no-show risk carried by the agency, once the setup fee is accepted.",
+    "best_when": "a won deal is worth well over USD 3,000 and you sell into logistics, manufacturing or agency markets in DACH or Poland.",
+    "watch_out": "the setup fee is paid before any meeting; get the per-meeting price and target criteria in writing.",
+    "compare_to": "Rentwork and other DACH pay-per-meeting agencies skip the setup fee; retainer agencies charge monthly with no meeting guarantee."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "book call → 60-minute onboarding → ICP and lead list → domains and mailboxes warmed (days 0-4) → email and LinkedIn launch from day 7 → replies qualified → meeting in calendar with briefing",
+    "notes": "per-meeting price not on site; no explicit service regions; tooling is named but AI use is not described",
+    "checked": "2026-12-03"
+  }
+}

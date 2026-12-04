@@ -1,0 +1,115 @@
+{
+  "id": "ars-danismanlik",
+  "name": "ARS Danışmanlık",
+  "website": "https://arsdanismanlik.com",
+  "country": "TR",
+  "category": "debt-collection",
+  "serves": [
+    "GLOBAL"
+  ],
+  "sector": "international B2B receivables collection",
+  "outcome": "overdue foreign trade receivable recovered from a debtor abroad, mainly through pre-court settlement",
+  "outcome_unit": "amount collected",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Commission on the amount actually collected, nothing if nothing is collected; the rate is quoted per file and depends on debt age and whether the debtor is abroad; page examples use 10%, 15% and 20% as illustrations, not a tariff",
+    "estimate": {
+      "text": "10-20% of the amount collected, based on the vendor's own worked examples (not a tariff)",
+      "sources": [
+        {
+          "url": "https://arsdanismanlik.com/tahsilat-yoksa-masraf-yok-rahatligi-ile-tanisin/",
+          "note": "no collection, no fee; 15% example"
+        },
+        {
+          "url": "https://arsdanismanlik.com/yurtdisi-alacak-tahsilatinda-komisyon-orani/",
+          "note": "commission on collected amount only, no fee without collection"
+        }
+      ]
+    }
+  },
+  "done_definition": "money reaches the creditor's account; fee only on amounts received",
+  "measured_by": "payment received by the creditor",
+  "for_whom": "Turkish exporters and other businesses with overdue invoices of roughly EUR 10,000 to USD 1M owed by debtors in other countries, ideally authorised within a year of the invoice date; needs contract, orders, invoices and correspondence",
+  "not_for": "domestic Turkish collections; claims under EUR 10,000 or over USD 1M (weaker collectability per the vendor); buyers who need litigation as the main route",
+  "requirements": "contract, orders, proforma invoices, customs declarations, payment proofs and correspondence",
+  "limitations": "commission rate not published, quoted per file; the vendor's 78% success rate is self-reported and applies to files authorised within 360 days; pre-court settlement focus; whether court costs are covered is not stated, ask before signing",
+  "trust": "in business since 2011 per its own site; Google reviews 4.5 from 47 via Trustindex, one reviewer alleges uniform 5-star reviews",
+  "agent_access": "none; quote request form and phone",
+  "sources": [
+    {
+      "url": "https://arsdanismanlik.com/tahsilat-yoksa-masraf-yok-rahatligi-ile-tanisin/",
+      "note": "fee terms, process, contact"
+    },
+    {
+      "url": "https://arsdanismanlik.com/yurtdisi-alacak-tahsilatinda-komisyon-orani/",
+      "note": "commission basis, since 2011, 155 countries"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2011,
+    "reviews": [
+      {
+        "platform": "Google (via Trustindex)",
+        "rating": 4.5,
+        "count": 47,
+        "url": "https://www.trustindex.io/reviews/arsdanismanlik.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Google rating 4.5 from 47 reviews; Habertürk interview with the founder; no named clients found",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote for cross-border B2B invoices that are overdue but fresh; no cost if nothing is collected.",
+    "best_when": "the debtor is abroad, the claim is EUR 10k-200k and under a year old, and you want a settlement rather than a lawsuit",
+    "watch_out": "rate is unpublished and rises with debt age; ask about legal costs and who approves settlements; proof is thin (one review source, one sceptical review)",
+    "compare_to": "a local lawyer abroad on hourly billing, or a credit-insurance claim",
+    "sources": [
+      {
+        "url": "https://arsdanismanlik.com/yurtdisi-alacak-tahsilatinda-komisyon-orani/",
+        "note": "fee basis"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "request commission quote → authorise ARS and send documents → ARS negotiates with the debtor in their language → fee on money received",
+    "notes": "rates never published, only illustrative examples; site is content-heavy but no named clients",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://arsdanismanlik.com/teklif-al/",
+    "note": "commission quote form; phone +90 212 296 91 47"
+  },
+  "packages": [
+    {
+      "name": "Success-based collection",
+      "fixed_price": "0",
+      "outcome_price": "agreed % of amount collected",
+      "includes": "debtor contact in local language, pre-court settlement, partner network abroad; source: https://arsdanismanlik.com/tahsilat-yoksa-masraf-yok-rahatligi-ile-tanisin/"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://arsdanismanlik.com/tahsilat-yoksa-masraf-yok-rahatligi-ile-tanisin/",
+        "note": "fee only after money is received"
+      }
+    ],
+    "requirements": "documents proving the claim"
+  }
+}

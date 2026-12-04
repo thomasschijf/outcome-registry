@@ -1,0 +1,122 @@
+{
+  "id": "refund-retriever",
+  "name": "Refund Retriever",
+  "website": "https://www.refundretriever.com",
+  "country": "US",
+  "category": "revenue-recovery",
+  "sector": "logistics",
+  "outcome": "UPS and FedEx invoices audited and refunds claimed for late deliveries and billing errors",
+  "outcome_unit": "refund credited to the shipping account",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "50% of credited refunds (shipping spend up to USD 250k/yr), 45% (up to 500k), 40% (up to 1M), custom above; no setup or monthly fee; no refund, no charge"
+  },
+  "done_definition": "carrier credit appears on the shipping account",
+  "measured_by": "carrier invoice credit",
+  "for_whom": "US e-commerce and B2B shippers on UPS and FedEx (Ground and Home Delivery included) with up to about USD 1M a year in parcel spend that do not audit invoices; larger, express-heavy or international shippers get a custom rate",
+  "not_for": "shippers on DHL, USPS or regional carriers; large shippers with in-house auditing or negotiated money-back-guarantee waivers; buyers unwilling to give up 40-50% of recoveries",
+  "requirements": "login access to your UPS and FedEx online billing accounts (about five minutes to set up)",
+  "limitations": "40-50% of each refund is high next to audit firms charging 25-50%; UPS and FedEx only (freight and Amazon seller refunds sold separately); carriers have narrowed money-back guarantees, which limits late-delivery refunds; reviewers want clearer explanations of each refund; no contract, cancel anytime",
+  "trust": "Houston, Texas company operating since 2006; Capterra 4.9 on 57 reviews (some incentivised, per Capterra)",
+  "agent_access": "Partly: web sign-up at https://www.refundretriever.com/create-account (company details, carrier account numbers); granting carrier billing access needs a human with account credentials.",
+  "sources": [
+    {
+      "url": "https://www.refundretriever.com/pricing/",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://www.capterra.com/p/181112/Refund-Retriever/reviews/",
+      "note": "Capterra 4.9 on 57 (search snippet via GetApp)"
+    },
+    {
+      "url": "https://www.getapp.ca/software/91766/refund-retriever-shipping-refunds",
+      "note": "GetApp 4.9 on 57"
+    },
+    {
+      "url": "https://www.yelp.com/biz/refund-retriever-houston",
+      "note": "Houston location"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "create account (multi-step form) → grant carrier billing access → daily audits → refunds credited → monthly statement and invoice",
+    "notes": "pricing tiers carry template leftovers (\"per month\", all \"most popular\"); no case studies; sign-up page returns 403 to scripts but loads in a browser fetch",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "US"
+  ],
+  "proof": {
+    "in_business_since": 2006,
+    "reviews": [
+      {
+        "platform": "Capterra",
+        "rating": 4.9,
+        "count": 57,
+        "url": "https://www.capterra.com/p/181112/Refund-Retriever/reviews/"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Capterra 4.9 from 57 reviews (via GetApp snippet); operating since 2006; no named clients.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for small and mid-size shippers that audit nothing today; the share is steep once spend grows.",
+    "best_when": "you ship under USD 1M a year on UPS or FedEx and want zero effort.",
+    "watch_out": "you give up 40-50% of every credit; compare with lower-share auditors once spend is large.",
+    "compare_to": "other parcel auditors (e.g. 5-50% contingency) and doing the claims yourself."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.refundretriever.com/create-account",
+    "note": "about 5 minutes; grant access to UPS/FedEx billing accounts; phone 800-441-8085"
+  },
+  "packages": [
+    {
+      "name": "Up to USD 250k shipping spend/yr",
+      "fixed_price": "none",
+      "outcome_price": "50% of credited refunds",
+      "includes": "UPS/FedEx invoice audit, claims, reports"
+    },
+    {
+      "name": "Up to USD 500k",
+      "fixed_price": "none",
+      "outcome_price": "45%",
+      "includes": "same"
+    },
+    {
+      "name": "Up to USD 1M",
+      "fixed_price": "none",
+      "outcome_price": "40%",
+      "includes": "same"
+    },
+    {
+      "name": "Over USD 1M",
+      "fixed_price": "none",
+      "outcome_price": "custom",
+      "includes": "same"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.refundretriever.com/pricing/",
+        "note": "vendor pricing page"
+      }
+    ],
+    "requirements": "carrier billing account access"
+  }
+}

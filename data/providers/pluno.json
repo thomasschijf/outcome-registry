@@ -1,0 +1,113 @@
+{
+  "id": "pluno",
+  "name": "Pluno (Deflection AI)",
+  "website": "https://pluno.ai",
+  "country": "DE",
+  "category": "customer-support",
+  "sector": "customer support (B2B helpdesk tickets)",
+  "outcome": "AI auto-resolves support tickets",
+  "outcome_unit": "resolved ticket",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "EUR 0.90 per resolved ticket, never charged for escalations, on top of a volume-based platform fee (EUR 210/month annual for up to 500 tickets to EUR 3,950/month for 20-30K)"
+  },
+  "done_definition": "Pluno closes the ticket with no human involvement; counted as resolved 72 hours after its last reply if the customer does not respond; reopened tickets are not billed twice",
+  "measured_by": "vendor, verifiable through a helpdesk tag, dashboard and exportable ID list",
+  "for_whom": "B2B software and hardware companies on Zendesk, Intercom, Salesforce Service Cloud, HubSpot, JSM or Freshdesk with 500 to 30,000+ tickets a month; EU data processing",
+  "not_for": "very small teams for whom the EUR 210+ monthly platform fee outweighs savings; buyers wanting pure pay-per-resolution with no base fee",
+  "requirements": "helpdesk connection, past tickets and help centre content; self-serve on Zendesk and Intercom, assisted setup for others",
+  "limitations": "flat platform fee on top of per-resolution price; annual plans are a 12-month commitment; 65% average resolution rate is an average, not a guarantee; custom pricing above 30K tickets a month; Troubleshooting Agent credits billed separately; 72-hour no-reply rule counts as resolved",
+  "trust": "Unbrained GmbH registered July 2022 (formerly AwesomeQA); G2 4.9 and Zendesk Marketplace 5.0 (self-reported counts 81-87)",
+  "agent_access": "Yes for Zendesk and Intercom: self-serve 14-day trial without card via the Pluno app in Zendesk or Intercom App Store; other helpdesks need the demo form at https://pluno.ai/request-a-demo. Agent must supply helpdesk access, company and volume. Setup in the helpdesk needs a human admin.",
+  "packages": [
+    {
+      "name": "Deflection AI plus platform plan",
+      "fixed_price": "EUR 210 to 3,950 per month by volume (annual billing)",
+      "outcome_price": "EUR 0.90 per resolved ticket",
+      "includes": "auto-resolution, 50+ languages, email, chat and WhatsApp"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "EUR 210-3,950 per month on annual billing (EUR 249-4,649 monthly) by ticket volume; AI Copilot is a separate EUR 49 per seat",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://pluno.ai/pricing",
+        "note": "EUR 0.90 per resolution; platform fee tiers EUR 249 monthly or 210 annual (to 500 tickets) up to 4,649/3,950 (20-30K)"
+      }
+    ],
+    "requirements": "helpdesk access"
+  },
+  "contact": {
+    "method": "book a demo or start 14-day free trial",
+    "url": "https://pluno.ai/request-a-demo",
+    "note": "free simulation on your 50 latest tickets on request"
+  },
+  "sources": [
+    {
+      "url": "https://pluno.ai/pricing",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://pluno.ai/facts",
+      "note": "company facts, Zendesk ratings"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2021,
+    "reviews": [
+      {
+        "platform": "Zendesk Marketplace",
+        "rating": 5,
+        "count": 87,
+        "url": "https://www.zendesk.com/marketplace/apps/support/1191826/deflection-ai-by-pluno/"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Lightspeed",
+        "url": "https://www.lightspeedhq.com"
+      },
+      {
+        "name": "Lovable",
+        "url": "https://lovable.dev"
+      },
+      {
+        "name": "MaintainX",
+        "url": "https://www.getmaintainx.com"
+      },
+      {
+        "name": "Velotric",
+        "url": "https://www.velotric.com"
+      }
+    ],
+    "track_record": "Seven Pluno apps on the Zendesk Marketplace, 5 stars, 87 reviews combined (vendor-reported on pluno.ai/facts, Nov 2026; one reviewer is reportedly on Pluno's team, the Deflection AI app alone has 11 reviews); case studies for Lightspeed, Velotric, Smartness, Kojo, Innovorder; 200+ customers claimed. Founded 2021 (AwesomeQA, renamed Pluno Jan 2025).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for mid-size B2B support teams with steady volume; the base fee makes it poor value at very low volume.",
+    "best_when": "you have 1,000+ tickets a month of documentable questions.",
+    "watch_out": "Base fee is owed even when resolutions are low; 72-hour silence counts as resolved.",
+    "compare_to": "Fin ($0.99 per resolution, no per-ticket base) is simpler; Pluno is cheaper per resolution but adds a platform fee."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "Zendesk/Intercom self-serve trial (14 days, no card) or free simulation on last 50 tickets → onboarding (helpdesk, knowledge) → go live, billed per resolved ticket",
+    "notes": "clear resolution definition incl. 72h rule; per-resolution fee sits on a volume-based platform fee and optional seat fees",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ]
+}

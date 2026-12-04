@@ -1,0 +1,104 @@
+{
+  "id": "gorgias",
+  "name": "Gorgias AI Agent",
+  "website": "https://www.gorgias.com",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support (e-commerce)",
+  "outcome": "AI agent resolves shopper questions",
+  "outcome_unit": "automated resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "$0.90 per automated interaction on annual plans, $1.00 on monthly plans, $1.50 overage above the plan allowance; each automated interaction also counts as a billable helpdesk ticket on top of the helpdesk plan ($10-$900 per month, Enterprise custom). Source: https://www.gorgias.com/pricing"
+  },
+  "done_definition": "AI Agent or another automation (Flows, Order Management, Article Recommendations) fully handles the request and no human agent replies within 72 hours; handed-over conversations are billed only as helpdesk tickets",
+  "measured_by": "vendor",
+  "for_whom": "Shopify, BigCommerce and Magento brands already on (or moving to) the Gorgias helpdesk, with roughly 100 to 2,500+ automated interactions a month",
+  "not_for": "non-commerce support teams; teams not willing to use Gorgias as their helpdesk",
+  "requirements": "Gorgias helpdesk subscription; store connection (Shopify or other e-commerce platform); help centre and policy content",
+  "limitations": "requires a paid Gorgias helpdesk plan, and each AI-resolved conversation also counts as a billable ticket, so you pay twice; 'automated interaction' also covers rule-based Flows and Order Management, not only AI; overage above the plan's allowance reported at $1.50; built for e-commerce",
+  "trust": "founded 2015; Shopify App Store 4.3 from 709 reviews",
+  "agent_access": "Self-serve sign-up and free trial at https://www.gorgias.com/pricing (Shopify or other store connection needed); no public API to order the service itself, Enterprise via sales.",
+  "sources": [
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://www.gorgias.com/blog/ai-agent-pricing",
+      "note": "vendor: $0.90/$1.00 per interaction, also a ticket, handover rules"
+    },
+    {
+      "url": "https://apps.shopify.com/helpdesk",
+      "note": "Shopify App Store rating"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/gorgias-ai-agent-explained",
+      "note": "72-hour rule and overage"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none published",
+    "recurring_fixed_cost": "Gorgias helpdesk plan (per ticket volume); AI interactions also count as tickets",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.gorgias.com/blog/ai-agent-pricing",
+        "note": "vendor blog on AI Agent pricing"
+      }
+    ],
+    "requirements": "Gorgias helpdesk and store connection"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "free trial, no card → connect Shopify store and help center → train brand voice → test → deploy (under an hour) → pay $0.85-1.00 per automated interaction on top of the helpdesk plan",
+    "notes": "billing unit is called automated interaction, not resolution; AI Agent requires a Gorgias helpdesk plan",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "proof": {
+    "in_business_since": 2015,
+    "reviews": [
+      {
+        "platform": "Shopify App Store",
+        "rating": 4.3,
+        "count": 709,
+        "url": "https://apps.shopify.com/helpdesk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Shopify App Store 4.3 from 709 reviews (December 2026)",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good fit for Shopify brands already on Gorgias; the double charge makes it pricier than it looks.",
+    "best_when": "you run e-commerce support on Gorgias with many order-status and return questions.",
+    "watch_out": "every AI resolution also uses a paid ticket; the 72-hour no-human rule decides billing.",
+    "compare_to": "Intercom Fin at $0.99 per resolution; Zendesk AI agents at $1.50-2.00."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.gorgias.com/pricing",
+    "note": "free trial or demo from the pricing page"
+  },
+  "packages": [
+    {
+      "name": "AI Agent add-on",
+      "fixed_price": "Gorgias helpdesk plan by ticket volume",
+      "outcome_price": "$0.90 per automated interaction (annual) or $1.00 (monthly)",
+      "includes": "AI Agent, Flows, Order Management, Article Recommendations"
+    }
+  ]
+}

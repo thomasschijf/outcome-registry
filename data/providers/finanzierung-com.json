@@ -1,0 +1,95 @@
+{
+  "id": "finanzierung-com",
+  "name": "Finanzierung.com",
+  "website": "https://finanzierung.com",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "category": "deals-and-financing",
+  "sector": "SME financing broker",
+  "outcome": "business financing arranged and paid out by a lender",
+  "outcome_unit": "financing paid out",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "commission owed by the client only when the arranged financing is legally concluded; due on payout by the lender, payable within 30 days; nothing otherwise. The rate is set in the individual brokerage agreement and is not published. The broker may also be paid by lenders.",
+    "estimate": {
+      "text": "unknown, enrich; commission rate is set in the individual brokerage agreement and is not published",
+      "sources": [
+        {
+          "url": "https://finanzierung.com/vermittlungsbedingungen/",
+          "note": "terms refer to contractually agreed commission rates"
+        }
+      ]
+    }
+  },
+  "done_definition": "lender has paid out the arranged financing",
+  "measured_by": "lender payout",
+  "for_whom": "German SMEs, start-ups and self-employed businesses needing corporate loans, commercial real estate finance, renewable-energy finance or grant and KfW programmes; the broker compares 400+ financing partners",
+  "not_for": "consumers (terms apply to business clients and public bodies only)",
+  "requirements": "online inquiry with key figures, then documents for lender review",
+  "limitations": "commission rate unpublished and negotiated per case; commission also due on an economically equivalent replacement deal or if the broker's information leads a third party to close; terms from October 2022; broker may receive lender-side payments as well (dual broker clause)",
+  "trust": "Finanzierung.com GmbH, Munich; Google 4.9 from 15 reviews",
+  "agent_access": "Online request form on https://finanzierung.com/ (menu Anfragen) or email anfrage@finanzierung.com, phone 089 215 2953 0; an agent can submit the financing need and key figures, then a human consultation follows.",
+  "sources": [
+    {
+      "url": "https://finanzierung.com/vermittlungsbedingungen/",
+      "note": "terms: success-based commission due on payout"
+    },
+    {
+      "url": "https://finanzierung.com/",
+      "note": "financing types, five-step process, Google 4.9 (15)"
+    },
+    {
+      "url": "https://www.provenexpert.com/de-de/finanzierung-com-gmbh/",
+      "note": "15 Google Maps reviews, 4.90"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Google",
+        "rating": 4.9,
+        "count": 15,
+        "url": "https://www.provenexpert.com/de-de/finanzierung-com-gmbh/"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Google 4.9 from 15 reviews as reported on ProvenExpert and the vendor site (small sample, Google page not fetched); one named testimonial (Veil Energy); site claims 20+ years, not independently confirmed.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for German SMEs that want a broker to canvass many lenders at no upfront cost; worth asking for the rate in writing first.",
+    "best_when": "a financing need where your bank said no or you lack time to compare lenders",
+    "watch_out": "the commission percentage is not public and a replacement-deal clause can trigger it; the review sample is small; the broker may also be paid by lenders (double broker clause) and the client's commission still applies",
+    "compare_to": "going directly to your house bank or a KfW programme costs no broker fee",
+    "sources": [
+      {
+        "url": "https://finanzierung.com/vermittlungsbedingungen/",
+        "note": "commission clauses"
+      }
+    ]
+  },
+  "contact": {
+    "method": "online request form, email or phone",
+    "url": "https://finanzierung.com/",
+    "note": "anfrage@finanzierung.com; phone 089 215 2953 0"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "online inquiry → personal consultation → document review → matching across 400+ partners → payout and aftercare",
+    "notes": "cost to client not shown on the home page; rate only in the agreement",
+    "checked": "2026-12-03"
+  },
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  }
+}

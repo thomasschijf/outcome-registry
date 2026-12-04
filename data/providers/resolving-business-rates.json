@@ -1,0 +1,105 @@
+{
+  "id": "resolving-business-rates",
+  "name": "Resolving Business Rates",
+  "website": "https://www.resolvingbusinessrates.co.uk",
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "cost-reduction",
+  "sector": "business rates reduction (England and North Wales)",
+  "outcome": "Business rates refund and lower future rates via Check, Challenge, Appeal",
+  "outcome_unit": "rates refund secured",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "no win, no fee agreement; billed an agreed percentage only after the refund reaches your account; percentage not published",
+    "estimate": {
+      "text": "agreed percentage of the refund, figure not published; unknown, enrich",
+      "sources": [
+        "https://www.resolvingbusinessrates.co.uk/"
+      ]
+    }
+  },
+  "done_definition": "refund received in the client account after a successful challenge",
+  "measured_by": "refund received, then vendor bills the agreed percentage",
+  "for_whom": "businesses in England and North Wales paying business rates on any commercial premises, from small shops to larger sites; savings listed on the site range from about GBP 530 to GBP 153,000",
+  "not_for": "Scotland, Northern Ireland and most of Wales; buyers wanting a published fee percentage",
+  "requirements": "rates details and property address; authority to act; a 15-minute call to start",
+  "limitations": "fee percentage not published; young firm (site states 4 years of incorporation, Isle of Man registered); no named clients; England and North Wales only; coverage shown on the site is England and North Wales, Scotland not mentioned (checked 2026-12-03)",
+  "trust": "Trustpilot 4.5 to 4.6 from 17 reviews; 72 retained clients and GBP 3M+ returned (self-reported)",
+  "agent_access": "An agent can email enquiries@resolvingbusinessrates.co.uk or book the free 15-minute Calendly call; supply business name, property address and the latest business rates bill.",
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "none",
+      "outcome_price": "agreed percentage of the refund",
+      "includes": "MRICS surveyor as single contact, Check Challenge Appeal"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.resolvingbusinessrates.co.uk/"
+    ],
+    "requirements": "rates details and property address; authority to act; a 15-minute call to start"
+  },
+  "contact": {
+    "method": "email or book a call",
+    "url": "https://calendly.com/tom-resolvingbusinessrates/15min",
+    "note": "enquiries@resolvingbusinessrates.co.uk, +44 7774 845351 (Mon-Sat 08:30-18:00); agent supplies property address, business name and latest rates bill; no web form"
+  },
+  "sources": [
+    {
+      "url": "https://www.resolvingbusinessrates.co.uk/",
+      "note": "no win no fee, process, stats"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/resolvingbusinessrates.co.uk",
+      "note": "reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2022,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 22,
+        "url": "https://www.trustpilot.com/review/resolvingbusinessrates.co.uk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported 72 retained clients and GBP 3M+ returned (https://www.resolvingbusinessrates.co.uk/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Reasonable low-risk try for small and mid-size England and North Wales occupiers; thin review base, so confirm the percentage in writing.",
+    "best_when": "you want one named chartered surveyor and no upfront cost.",
+    "watch_out": "only 17 reviews; fee percentage unpublished; site dates are inconsistent (4 years incorporation vs 2024 footer).",
+    "compare_to": "larger agents such as RVA Surveyors with far more reviews, or doing the free VOA process yourself.",
+    "sources": [
+      {
+        "url": "https://www.trustpilot.com/review/resolvingbusinessrates.co.uk",
+        "note": "reviews"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free 15-minute call → surveyor assesses property → check/challenge/appeal filed → refund received → percentage billed",
+    "notes": "no fee percentage; no named clients; savings listed by town only; looks small",
+    "checked": "2026-12-03"
+  }
+}

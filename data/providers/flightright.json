@@ -1,0 +1,101 @@
+{
+  "id": "flightright",
+  "name": "Flightright",
+  "website": "https://www.flightright.com",
+  "country": "DE",
+  "category": "claims-and-disputes",
+  "serves": [
+    "EU",
+    "GB"
+  ],
+  "sector": "consumer claims / travel",
+  "outcome": "flight delay, cancellation or denied-boarding compensation enforced against the airline, including in court",
+  "outcome_unit": "compensation paid out",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "30% success fee plus VAT; plus 14% lawyer surcharge (plus VAT) when lawyers are needed; nothing if unsuccessful, court costs borne by Flightright"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "airline payment",
+  "for_whom": "air passengers in Europe with a claim the airline refuses or ignores",
+  "not_for": "passengers who can get paid by claiming directly (free); claims outside EU261 scope",
+  "requirements": "flight details and booking confirmation, assignment of the claim",
+  "limitations": "with VAT and the lawyer surcharge the effective share can exceed 50%; the 14% lawyer surcharge applies when the airline refuses and lawyers are needed; settlements only with your consent; costs page does not name the regulations covered (it refers to EU air passenger rights)",
+  "trust": "active since 2010; reports over EUR 700 million in compensation secured and 99% success in court; Trustpilot 4.7 from about 4,675 reviews on flightright.com (larger German profile)",
+  "agent_access": "Self-serve online claim check and registration at https://www.flightright.com/check/ (flight details, passenger data, claim assignment); an agent can fill it for the passenger.",
+  "sources": [
+    {
+      "url": "https://www.flightright.com/costs",
+      "note": "vendor costs page with worked examples"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.flightright.com",
+      "note": "Trustpilot reviews"
+    },
+    {
+      "url": "https://www.flightright.com/check/",
+      "note": "claim check"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "enter flight details (2 minutes) → Flightright claims from the airline, goes to court if needed → payout minus 30% + VAT (plus 14% when lawyers are needed)",
+    "notes": "clear and mature; the 14% lawyer surcharge only appears on the costs page",
+    "checked": "2026-12-03"
+  },
+  "proof": {
+    "in_business_since": 2010,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 4676,
+        "url": "https://www.trustpilot.com/review/www.flightright.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "vendor reports over EUR 700M secured since 2010; separate Trustpilot profiles per country (UK 4.5 from 3,444; FR 4.7 from 7,382)",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Strong choice when the airline will not pay; costly when it would have paid you directly.",
+    "best_when": "the airline refuses or ignores your claim and court is likely.",
+    "watch_out": "30% plus VAT, plus 14% if lawyers are needed; claim directly first.",
+    "compare_to": "EUclaim (31% incl. VAT plus EUR 33 per person); AirHelp; a direct airline claim is free."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.flightright.com/check/",
+    "note": "free claim check online, then register; no upfront payment; fee 30% plus VAT (+14% if lawyers needed), source https://www.flightright.com/costs"
+  },
+  "packages": [
+    {
+      "name": "Flight claim",
+      "fixed_price": "none",
+      "outcome_price": "30% plus VAT; plus 14% when lawyers are needed",
+      "includes": "airline correspondence, court action with costs borne by Flightright"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.flightright.com/costs",
+        "note": "vendor costs page"
+      }
+    ],
+    "requirements": "flight details and assignment of the claim"
+  }
+}

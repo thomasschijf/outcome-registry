@@ -1,0 +1,122 @@
+{
+  "id": "ecomstream",
+  "name": "EcomStream",
+  "website": "https://www.ecomstream.eu",
+  "country": "NL",
+  "category": "cost-reduction",
+  "sector": "payments (PSP costs)",
+  "outcome": "lower payment service provider (PSP) costs for e-commerce merchants",
+  "outcome_unit": "contracted saving on PSP fees",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No fixed cost for cost and payment RFP projects: the fee comes out of the saving and is degressive over a fixed period, after which the whole saving is the merchant's. No percentage is published."
+  },
+  "done_definition": "saving contracted with the PSP, measured against the merchant's own volumes and current cost base",
+  "measured_by": "benchmark of merchant invoices and PSP contract",
+  "for_whom": "e-commerce merchants with roughly EUR 10-15 million a year processed through a PSP, in Europe, who can share PSP invoices and contract",
+  "not_for": "merchants below that volume; merchants who want a PSP switch or checkout change (integration stays unchanged)",
+  "requirements": "one data pull: PSP invoices and contract; optional fee-line settlement data for pass-through verification",
+  "limitations": "fee percentage and duration of the degressive success-fee period are only revealed in the quote; no-cure-no-pay covers only PSP cost optimisation and payment RFP projects, while Managed Performance Optimisation is a fixed monthly fee and interim work is a day rate; guideline minimum EUR 10-15M annual PSP volume; Europe only",
+  "trust": "EcomStream B.V., Zeist, NL (KvK 69283265); named clients such as Versuni, Swiss Sense, vidaXL, Bugaboo",
+  "agent_access": "Book a call at https://cal.com/ecomstream/payment-set-up, email ramon@ecomstream.nl or use the contact form / free second-opinion page https://www.ecomstream.eu/second-opinion/; an agent can submit a request but needs the merchant's PSP invoices and contract to continue.",
+  "sources": [
+    {
+      "url": "https://www.ecomstream.eu/faq/",
+      "note": "no cure no pay for cost and RFP work, flat monthly fee for other services, clients, volume"
+    },
+    {
+      "url": "https://www.ecomstream.eu/psp-cost-optimisation/",
+      "note": "fee mechanics, steps, data needed"
+    },
+    {
+      "url": "https://www.ecomstream.eu/second-opinion/",
+      "note": "free second opinion intake"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "vidaXL",
+        "url": "https://www.vidaxl.nl"
+      },
+      {
+        "name": "Bugaboo",
+        "url": "https://www.bugaboo.com"
+      },
+      {
+        "name": "Kwantum",
+        "url": "https://www.kwantum.nl"
+      },
+      {
+        "name": "Swiss Sense",
+        "url": "https://www.swisssense.nl"
+      },
+      {
+        "name": "Leen Bakker",
+        "url": "https://www.leenbakker.nl"
+      },
+      {
+        "name": "Belvilla",
+        "url": "https://www.belvilla.nl"
+      },
+      {
+        "name": "Versuni",
+        "url": "https://www.versuni.com"
+      }
+    ],
+    "track_record": "Vendor FAQ names 20 clients (e.g. Versuni, vidaXL, Bugaboo, Kwantum, Swiss Sense, Staples) with savings of 20-30%+; engagements are self-reported by the vendor and not confirmed on the clients' own sites. Company registered since 2017 (copyright line; KvK 69283265).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a free review for merchants above about EUR 10 million PSP volume: no upfront cost and nothing due if no saving.",
+    "best_when": "you have not renegotiated PSP rates in years and have invoices and contract at hand.",
+    "watch_out": "fee share and its duration are only revealed in the quote; measurement is against your own cost base.",
+    "compare_to": "doing a PSP RFP yourself costs staff time; a flat-fee consultant is paid whatever the result."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "intake → data pull (invoices and contract) → benchmark and achievable saving → renegotiation on your mandate → sign, fee due only after savings are contracted",
+    "notes": "fee percentage not public; mixed with flat-fee services on the same site",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://cal.com/ecomstream/payment-set-up",
+    "note": "or ramon@ecomstream.nl; free second opinion at https://www.ecomstream.eu/second-opinion/"
+  },
+  "packages": [
+    {
+      "name": "Cost and RFP project",
+      "fixed_price": "$0",
+      "outcome_price": "degressive share of contracted saving (percentage not public)",
+      "includes": "benchmark, renegotiation, optional silent-partner mode"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none for this service",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.ecomstream.eu/psp-cost-optimisation/",
+        "note": "no upfront fee, retainer or fixed cost"
+      }
+    ],
+    "requirements": "PSP invoices and contract"
+  },
+  "serves": [
+    "EU"
+  ]
+}

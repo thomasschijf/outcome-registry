@@ -1,0 +1,103 @@
+{
+  "id": "off-your-list",
+  "name": "Off Your List",
+  "website": "https://offyourlist.us",
+  "country": "US",
+  "category": "sales-and-leads",
+  "sector": "B2B software outbound",
+  "outcome": "a held qualified meeting",
+  "outcome_unit": "held qualified meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "From $1,000 per qualified meeting, set by ICP and account difficulty, billed only after the meeting is held; no retainer, setup fee or minimum; no-shows not billed and rebooked free. If 10 meetings are missed in 30 days, the next two are free."
+  },
+  "done_definition": "meeting held that matches four written criteria (title, company size, industry, confirmed pain); client has 48 hours to accept or dispute",
+  "measured_by": "client acceptance within 48 hours",
+  "for_whom": "B2B software companies from seed to Series D wanting outbound meetings",
+  "not_for": "low-ACV products ($1,000+ per meeting)",
+  "requirements": "ICP definition and criteria on a first call",
+  "limitations": "exact price quoted on call (from $1,000 per meeting); the acceptance figures conflict (82% of held meetings in 60 days vs 63% over 12 months); sister brand of Nurturance; site describes human callers, a dialler and LinkedIn outreach, no AI",
+  "trust": "claims 184 B2B software teams",
+  "agent_access": "Partly: only a 15-minute booking call on https://offyourlist.us (offices in New York and London); email is obfuscated. The agent supplies ICP, title, company size, industry and pain criteria.",
+  "sources": [
+    {
+      "url": "https://offyourlist.us",
+      "note": "homepage: per held meeting pricing, no retainer"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Starbridge",
+        "url": "https://starbridge.ai"
+      },
+      {
+        "name": "ZenGRC",
+        "url": "https://www.zengrc.com"
+      },
+      {
+        "name": "Halo Security",
+        "url": "https://halosecurity.com"
+      },
+      {
+        "name": "Verkada",
+        "url": "https://www.verkada.com"
+      }
+    ],
+    "track_record": "Logo strip of 24 B2B software companies with meeting counts (OnSite 1,461, DocJuris 672, Starbridge 630, ZenGRC 585, Halo Security 348) on https://offyourlist.us; the testimonials on the page belong to the sister brand Nurturance and do not count.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Pay-per-held-meeting is clean, but at $1,000+ it suits high-ACV software only.",
+    "best_when": "ACV above roughly $20k and you want meetings, not tools",
+    "watch_out": "inconsistent acceptance stats; quote only on call",
+    "compare_to": "in-house SDR team cost"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "15-minute call -> ICP and criteria -> meetings booked -> accept within 48h -> invoice",
+    "notes": "price floor only; logos are shown with meeting counts but no named client quotes; stat counters did not render; no AI mentioned",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://offyourlist.us",
+    "note": "15-minute booking call; offices New York and London"
+  },
+  "packages": [
+    {
+      "name": "Per held meeting",
+      "fixed_price": "$0",
+      "outcome_price": "from $1,000 per qualified meeting",
+      "includes": "outbound, booking, free rebook of no-shows"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://offyourlist.us",
+        "note": "homepage: per held meeting pricing, no retainer"
+      }
+    ],
+    "requirements": "ICP definition and criteria on a first call"
+  },
+  "serves": [
+    "US",
+    "GB"
+  ]
+}

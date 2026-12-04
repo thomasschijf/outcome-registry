@@ -1,0 +1,102 @@
+{
+  "category": "debt-collection",
+  "sector": "commercial debt collection",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Web form or phone 0800 445 870 (info@slaterbyrne.co.nz); creditors lodge debts via the Start Collecting page. No API.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "slater-byrne-recoveries",
+  "name": "Slater Byrne Recoveries",
+  "website": "https://www.slaterbyrne.co.nz",
+  "country": "NZ",
+  "serves": [
+    "NZ"
+  ],
+  "outcome": "overdue business debt collected from the debtor",
+  "outcome_unit": "collected debt",
+  "price": {
+    "public": true,
+    "text": "\"No win, no fee\": commission is a percentage of the debt collected and nothing is charged when nothing is collected; no joining, administration or letter fees. The percentage is not published. If a matter goes to court the legal cost is quoted in advance."
+  },
+  "done_definition": "debtor pays all or part of the debt; commission is taken on the amount collected",
+  "measured_by": "payment received",
+  "for_whom": "New Zealand businesses of any size with overdue invoices, guarantees or dishonoured cheques who can supply the written agreement and invoices; debtor can be a company or an individual/sole trader",
+  "not_for": "creditors who want a published commission rate before contact; debts without paperwork",
+  "requirements": "engagement form (appointment of commercial agent), invoices or statements, written agreement or director's guarantee, debtor details",
+  "limitations": "commission rate not published, ask in writing; legal costs are separate, pre-quoted and recoverable only at the court's discretion; it advises against litigation when no assets are found; Trustpilot profile sits on the Australian domain and shows some 1-star complaints about a no-win-no-fee case; NZ only",
+  "trust": "Auckland office (NZBN 9429043413584); Trustpilot 4.5 from about 600 reviews on the group's profile",
+  "sources": [
+    {
+      "url": "https://www.slaterbyrne.co.nz/",
+      "note": "no win no fee, no joining or admin fees, process, legal costs pre-quoted"
+    },
+    {
+      "url": "https://nz.trustpilot.com/review/slaterbyrne.com.au",
+      "note": "TrustScore 4.5, about 600 reviews (shared AU/NZ brand profile)"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 598,
+        "url": "https://nz.trustpilot.com/review/slaterbyrne.com.au"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "About 600 Trustpilot reviews on the brand profile (slaterbyrne.com.au); some 1-star reviews cite misleading service or fee disputes.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for NZ businesses with documented overdue B2B debts and no appetite for upfront cost.",
+    "best_when": "invoices are overdue, paperwork exists and your own reminders failed.",
+    "watch_out": "commission rate and legal costs are not public; get both in writing, and read the engagement form before signing.",
+    "compare_to": "Compared with NZ Debt Recoveries (published sliding commission scale) the rate is less transparent; a lawyer's letter costs money upfront.",
+    "sources": [
+      {
+        "url": "https://www.slaterbyrne.co.nz/",
+        "note": "fee model"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win no fee collection",
+      "fixed_price": "NZD 0",
+      "outcome_price": "commission on amount collected (not published)",
+      "includes": "demand letters, negotiation, tracing; litigation assessment with pre-quoted legal costs if needed"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "NZD 0",
+    "recurring_fixed_cost": "NZD 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.slaterbyrne.co.nz/",
+        "note": "no joining or administration fees"
+      }
+    ],
+    "requirements": "signed engagement form and supporting documents"
+  },
+  "contact": {
+    "method": "web form or phone",
+    "url": "https://www.slaterbyrne.co.nz/start-collection/",
+    "note": "0800 445 870, info@slaterbyrne.co.nz"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "call or submit form → agent contacts you → sign engagement form and send documents → file assessed → collection, commission on recovered money",
+    "notes": "five-step process is spelled out; commission rate and minimums missing",
+    "checked": "2026-12-04"
+  }
+}

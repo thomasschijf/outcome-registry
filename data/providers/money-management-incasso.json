@@ -1,0 +1,102 @@
+{
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "Yes: public online claim form (mmincasso.nl/indienen-vordering/) and email info@mmincasso.nl; the agent supplies creditor and debtor details plus the invoice(s).",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "money-management-incasso",
+  "name": "Money Management",
+  "website": "https://www.mmincasso.nl",
+  "country": "NL",
+  "serves": [
+    "NL"
+  ],
+  "outcome": "overdue invoices (B2B and B2C) collected out of court",
+  "outcome_unit": "collected claim",
+  "price": {
+    "public": true,
+    "text": "No fixed costs, no subscription and no financial risk; collection costs are charged to the debtor. Optional pre-collection final reminder may carry administration costs. Court work via partner lawyers is not priced on the page."
+  },
+  "done_definition": "the debtor pays after amicable collection",
+  "measured_by": "payment received",
+  "for_whom": "Dutch SMEs and freelancers with overdue invoices wanting a lower DSO",
+  "not_for": "creditors who need court steps at fixed known prices",
+  "requirements": "online claim with invoice and debtor data",
+  "limitations": "no fee percentage, partial-payment rule or court costs published; reviews are on the vendor site and a paid Trustoo premium listing; Trustoo count is small (35 to 43)",
+  "trust": "Amsterdam, incassoregister no. 00065; Trustoo 9.4 from 35 reviews (Premium Partner)",
+  "sources": [
+    {
+      "url": "https://www.mmincasso.nl/",
+      "note": "no cure no pay B2B and B2C, register no. 00065"
+    },
+    {
+      "url": "https://trustoo.nl/noord-holland/amsterdam/incassobureau/money-management/",
+      "note": "Trustoo 9.4 from 35 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustoo",
+        "rating": 4.7,
+        "count": 35,
+        "url": "https://trustoo.nl/noord-holland/amsterdam/incassobureau/money-management/"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported 91% out-of-court success and 34% DSO reduction (https://www.mmincasso.nl/). Trustoo 9.4/10 converted to 4.7/5; partly Google reviews 2024.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Plausible low-risk option for small Dutch creditors; thin on published terms.",
+    "best_when": "small undisputed invoices and you want a quick portal with no cost.",
+    "watch_out": "ask for the commission and court terms in writing; the Trustoo listing is a paid Premium Partner profile.",
+    "compare_to": "Bill Incasso publishes WIK scale and partial-payment rule.",
+    "sources": [
+      {
+        "url": "https://www.mmincasso.nl/",
+        "note": "terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No cure no pay collection",
+      "fixed_price": "EUR 0",
+      "outcome_price": "debtor pays costs; nothing if nothing collected",
+      "includes": "amicable collection, client portal"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.mmincasso.nl/",
+        "note": "no fixed costs, no subscription"
+      }
+    ],
+    "requirements": "invoice and debtor data"
+  },
+  "contact": {
+    "method": "online claim form or email",
+    "url": "https://www.mmincasso.nl/indienen-vordering/",
+    "note": "info@mmincasso.nl, +31 20 851 5210; says it acts within 24 hours"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "submit claim → action within 24 hours → collection",
+    "notes": "prices for court and pre-collection not shown; founding year absent",
+    "checked": "2026-12-03"
+  }
+}

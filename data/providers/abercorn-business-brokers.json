@@ -1,0 +1,109 @@
+{
+  "category": "deals-and-financing",
+  "sector": "sell-side business brokerage for small businesses",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "A person or agent can submit the public contact form (name, email, subject, message) or request a callback at https://www.abercornbusinessbrokers.com/, or email info@abercornbusinessbrokers.com with business type, turnover and asking price; no API or self-serve sign-up.",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "abercorn-business-brokers",
+  "name": "Abercorn Business Brokers",
+  "website": "https://www.abercornbusinessbrokers.com",
+  "country": "GB",
+  "serves": [
+    "GB",
+    "IE"
+  ],
+  "outcome": "owner-managed business sold to a buyer",
+  "outcome_unit": "completed business sale",
+  "price": {
+    "public": true,
+    "text": "No-sale, no-fee: no valuation, listing, marketing or retainer charges; a success-based commission is due on completion. The percentage and any minimum fee are not published."
+  },
+  "done_definition": "sale completes",
+  "measured_by": "completion of the sale",
+  "for_whom": "owners of owner-managed businesses valued under about GBP 2m (care agencies, retail, garages, online businesses) in the UK, and some in Ireland",
+  "not_for": "larger businesses above GBP 2m; owners who want a paid valuation only",
+  "requirements": "business financials and information for the listing",
+  "limitations": "commission percentage, minimum fee, exclusivity and tail terms not on the site, ask in writing; sale agreement terms are only shown at onboarding; Irish coverage is stated but its depth is not shown; Trustpilot has only 19 reviews",
+  "trust": "Abercorn Limited (company no. 06655191), founded 2008, team selling businesses since 1979; Trustpilot 4.5 from 19 reviews; Google 5.0 from 34",
+  "sources": [
+    {
+      "url": "https://www.abercornbusinessbrokers.com/",
+      "note": "no-sale-no-fee, company details, sold businesses"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/abercornbusinesssales.com",
+      "note": "Trustpilot 4.5 from 19 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2008,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 19,
+        "url": "https://www.trustpilot.com/review/abercornbusinesssales.com"
+      },
+      {
+        "platform": "Google",
+        "rating": 5,
+        "count": 34,
+        "url": "https://www.google.com/maps/place//data=!4m3!3m2!1s0x48766ff769b80b79:0x1cdfe8953fd3de58"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Sold businesses named on the site include a care agency, a garage and online businesses; typically 80-100 active listings (https://www.abercornbusinessbrokers.com/).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for small UK owners who want to sell without paying upfront broker fees.",
+    "best_when": "a profitable owner-managed business under GBP 2m and a seller who wants a broker paid only at completion.",
+    "watch_out": "ask for the commission scale, minimum fee and tie-in period before signing the sale agreement.",
+    "compare_to": "Retainer brokers ask GBP 3,000 to 10,000 upfront; listing portals leave the selling work to you.",
+    "sources": [
+      {
+        "url": "https://www.abercornbusinessbrokers.com/",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No-sale no-fee brokerage",
+      "fixed_price": "GBP 0",
+      "outcome_price": "commission on completion (not published)",
+      "includes": "listing, buyer enquiries, negotiation, sale agreement and onboarding to completion"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "GBP 0",
+    "recurring_fixed_cost": "GBP 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.abercornbusinessbrokers.com/",
+        "note": "no retainer or advance charges"
+      }
+    ],
+    "requirements": "business information for listing"
+  },
+  "contact": {
+    "method": "contact form, callback request, email or phone",
+    "url": "https://www.abercornbusinessbrokers.com/",
+    "note": "info@abercornbusinessbrokers.com, 0800 246 1313; the site confirms sales across the UK and the Republic of Ireland"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact and sale agreement/onboarding → listing and buyer enquiries → negotiation → completion and commission",
+    "notes": "percentage not shown",
+    "checked": "2026-12-03"
+  }
+}

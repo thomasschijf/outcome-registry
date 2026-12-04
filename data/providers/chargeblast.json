@@ -1,0 +1,134 @@
+{
+  "id": "chargeblast",
+  "name": "Chargeblast",
+  "website": "https://www.chargeblast.com",
+  "country": "US",
+  "category": "revenue-recovery",
+  "sector": "payments",
+  "outcome": "chargeback representment (recovery) and pre-dispute alerts that stop chargebacks",
+  "outcome_unit": "recovered chargeback",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "Recovery: 15% of the amount recovered; nothing on lost disputes. Also per-result: $29 per Ethoca alert, $19 per Visa RDR/CDRN alert (billed only for successfully prevented chargebacks), $14 per deflected chargeback. No setup or monthly fees."
+  },
+  "done_definition": "dispute won and funds returned (recovery) or chargeback prevented by a refunded alert",
+  "measured_by": "card network and processor outcome",
+  "for_whom": "subscription, app, nutraceutical, telehealth, iGaming and other high-risk online merchants, plus ISOs, ISVs and merchants of record, on Stripe, Shopify, Adyen, Checkout.com, Braintree and about 40 other processors; Visa and Mastercard disputes",
+  "not_for": "merchants wanting a fully human-run service (recovery evidence is AI-generated with expert review); merchants whose processor is not among the integrations",
+  "requirements": "connect the payment processor with one-click integration (about 5 minutes); alerts start within about 2 hours",
+  "limitations": "country and founding year not stated on the site; deflection covers Visa and Mastercard only; fees per alert and per deflection apply on top of the recovery percentage when those products are used; recovery fee has no stated cap",
+  "trust": "Trustpilot 4.4 from 162 reviews; G2 4.8 from 19 reviews; claims 10,000+ companies (self-reported); verified Stripe partner and Ethoca/Verifi reseller (self-reported)",
+  "agent_access": "Self-serve sign-up at https://www.chargeblast.com/ and a documented API; demo via HubSpot link. An agent needs the merchant processor credentials (Stripe, Adyen, PayPal etc.).",
+  "serves": [
+    "US",
+    "EU",
+    "GB"
+  ],
+  "sources": [
+    {
+      "url": "https://www.chargeblast.com/pricing",
+      "note": "vendor pricing: 15% of recovered, per-alert and per-deflection prices, no fixed fees"
+    },
+    {
+      "url": "https://www.chargeblast.com/",
+      "note": "products, onboarding steps, integrations"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/www.chargeblast.com",
+      "note": "Trustpilot reviews"
+    },
+    {
+      "url": "https://www.g2.com/products/chargeblast/reviews",
+      "note": "G2 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2023,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 162,
+        "url": "https://www.trustpilot.com/review/www.chargeblast.com"
+      },
+      {
+        "platform": "G2",
+        "rating": 4.8,
+        "count": 19,
+        "url": "https://www.g2.com/products/chargeblast/reviews"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Founding year 2023 comes from a third-party listing (chargebackswatch.com), not the vendor site. Trustpilot reviews mention fast support; a few mention slow onboarding.",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for high-chargeback online merchants that want one vendor for alerts, deflection and representment with no fixed fees; 15% is below the 20-25% typical for recovery-only services.",
+    "best_when": "you run subscriptions or digital goods on Stripe or Adyen and see a steady flow of Visa and Mastercard disputes.",
+    "watch_out": "alert and deflection fees add up per event; the vendor decides what counts as prevented; the site names no customers and no country.",
+    "compare_to": "Chargeflow charges 25% of recovered chargebacks; Disputifier charges 20% capped at $250 per win (per third-party comparisons).",
+    "sources": [
+      {
+        "url": "https://www.chargeblast.com/pricing",
+        "note": "15% recovery"
+      },
+      {
+        "url": "https://www.chargeflow.io/pricing",
+        "note": "25% for comparison"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Recovery",
+      "fixed_price": "$0",
+      "outcome_price": "15% of recovered amount",
+      "includes": "AI-built evidence, automated submission, expert review"
+    },
+    {
+      "name": "Alerts",
+      "fixed_price": "$0",
+      "outcome_price": "$29 per Ethoca alert, $19 per RDR or CDRN alert, billed on prevented chargebacks",
+      "includes": "refund before a dispute becomes a chargeback"
+    },
+    {
+      "name": "Deflection",
+      "fixed_price": "$0",
+      "outcome_price": "$14 per deflected chargeback",
+      "includes": "Visa and Mastercard subscription disputes"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "$0",
+    "recurring_fixed_cost": "$0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.chargeblast.com/pricing",
+        "note": "no setup fees, monthly retainers or other fees"
+      }
+    ],
+    "requirements": "processor connection; onboarding information form"
+  },
+  "contact": {
+    "method": "sign-up or book a demo",
+    "url": "https://www.chargeblast.com/",
+    "note": "self-serve sign-up; demo via HubSpot link; account manager per account"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "sign up (about 5 minutes) → submit onboarding info → one-click processor connection → alerts start in about 2 hours → recovery submissions run automatically",
+    "notes": "no named customers, country or founding year on the site; headline claims (99% reduction, 70-75% win rate) are not backed by cases",
+    "checked": "2026-12-03"
+  }
+}

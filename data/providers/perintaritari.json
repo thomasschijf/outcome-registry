@@ -1,0 +1,138 @@
+{
+  "id": "perintaritari",
+  "name": "Perintäritari",
+  "website": "https://perintaritari.fi",
+  "country": "FI",
+  "serves": [
+    "FI"
+  ],
+  "category": "debt-collection",
+  "sector": "B2B receivables, voluntary collection",
+  "outcome": "collected overdue B2B invoice",
+  "outcome_unit": "recovered euro of receivable",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Commission of 1-10% of the collected amount (minimum EUR 25), excl. 25.5% VAT; nothing if collection fails; no annual fee or commitment. Court-stage steps are separate flat fees (bankruptcy-threat demand EUR 185, summons application EUR 120, rent claims EUR 250, each incl. official fee)."
+  },
+  "done_definition": "debtor pays the receivable (voluntary collection)",
+  "measured_by": "payment received",
+  "for_whom": "Finnish companies with overdue B2B invoices that want a phone-first voluntary collection partner; assignments by email, web form or integration with Fennoa, Aster, LemonAid or APIX Laskumap.",
+  "not_for": "individual consumer receivables (not collected since 1 Jan 2023); creditors wanting mainly litigation",
+  "requirements": "submit the assignment (email, form or accounting-software integration) with invoice and debtor details",
+  "limitations": "Finland only; focus is voluntary collection, court steps carry separate flat fees (who bears them is not stated on the pricing page; terms page not read); EUR 40 fee if an assignment is withdrawn after being started; B2B reminder service has a EUR 20 client fee; commission percentage within 1-10% is not stated per case",
+  "trust": "family business since 1989 (self-reported); Trustmary 4.7 average over 346 reviews",
+  "agent_access": "Assignment form https://perintaritari.fi/toimeksianto/ or email info@perintaritari.fi; no public API found.",
+  "sources": [
+    {
+      "url": "https://perintaritari.fi/hinnasto/",
+      "note": "pricing: 1-10% min EUR 25, free if no result, flat court fees"
+    },
+    {
+      "url": "https://perintaritari.fi/",
+      "note": "how it works, B2B focus, 1989, integrations"
+    },
+    {
+      "url": "https://perintaritari.fi/asiakkaitamme/",
+      "note": "named client testimonials"
+    },
+    {
+      "url": "https://trustmary.com/review/perintaritari.fi",
+      "note": "4.7 / 346 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1989,
+    "reviews": [
+      {
+        "platform": "Trustmary",
+        "rating": 4.7,
+        "count": 346,
+        "url": "https://trustmary.com/review/perintaritari.fi",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Fennoa",
+        "url": "https://fennoa.com/"
+      },
+      {
+        "name": "Mattokymppi Oy",
+        "url": "https://mattokymppi.fi/"
+      },
+      {
+        "name": "VV-Kuivaus Oy",
+        "url": "https://www.vv-kuivaus.fi/"
+      },
+      {
+        "name": "Seinäjoen Jalkapallokerho Oy",
+        "url": "https://sjk.fi/"
+      }
+    ],
+    "track_record": "Reviews are collected by the vendor itself via Trustmary and Google (about 266 Trustmary, 26 Google), so they may skew positive; no scam complaints found; no new reviews in the last 3 months.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a try for Finnish SMEs with unpaid B2B invoices: cost only on success and a low top rate of 10%.",
+    "best_when": "invoices are undisputed, debtor is a Finnish company, and a polite phone approach is likely to get payment without court.",
+    "watch_out": "flat fees when a case moves to bankruptcy threat or summons; check the terms page for who bears them; no guarantee of success.",
+    "compare_to": "Other Finnish agencies charge 5-20% success fees (Ykkös Perintä overview), some add intake fees (Heikkilä & Co); in-house chasing costs staff time.",
+    "sources": [
+      {
+        "url": "https://www.ykkosperinta.fi/mita-perinta-maksaa-yrittajalle-selkokielinen-opas-kulurakenteeseen-ja-piilokuluihin",
+        "note": "typical 5-20% success fees"
+      },
+      {
+        "url": "https://www.heikkilaco.fi/palvelut/yritysjuridiikka/yksittaisen-laskun-perinta-yritykselta/",
+        "note": "competitor with intake fee plus success fee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "submit assignment (email, form or accounting software) → phone call to debtor before demand falls due → collection → commission on collected amount",
+    "notes": "established vendor; percentage within 1-10% not explained per case; court-stage cost bearer unclear on the pricing page",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://perintaritari.fi/toimeksianto/",
+    "note": "assignment form; email info@perintaritari.fi"
+  },
+  "packages": [
+    {
+      "name": "Voluntary collection",
+      "fixed_price": "EUR 0",
+      "outcome_price": "1-10% of collected amount, min EUR 25, excl. VAT",
+      "includes": "phone and written collection of B2B receivable"
+    },
+    {
+      "name": "Reminder service (B2B)",
+      "fixed_price": "EUR 20 service fee",
+      "outcome_price": "debtor pays interest and EUR 20 compensation",
+      "includes": "reminders before collection"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none; EUR 40 if an assignment is stopped after being started",
+    "recurring_fixed_cost": "none (no annual fee)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://perintaritari.fi/hinnasto/",
+        "note": "no annual fee or commitment"
+      }
+    ],
+    "requirements": "invoice and debtor details"
+  }
+}

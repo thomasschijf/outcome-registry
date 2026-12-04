@@ -1,0 +1,132 @@
+{
+  "id": "yuma-ai",
+  "name": "Yuma AI",
+  "website": "https://yuma.ai",
+  "country": "US",
+  "category": "customer-support",
+  "sector": "customer support (e-commerce)",
+  "outcome": "AI agent resolves e-commerce tickets",
+  "outcome_unit": "resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "annual bundles: Starter $14,400/yr for 12,000 resolutions (~$1.20 each), Growth $40,000/yr for ~48,000 (~$0.83), Scale $90,000/yr for ~120,000 (~$0.75), falling toward $0.55; monthly plans $1.50 per resolution above quota"
+  },
+  "done_definition": "a ticket Yuma handles end to end with no human involved at any point, counted once per ticket; escalated tickets are free",
+  "measured_by": "vendor",
+  "for_whom": "Shopify e-commerce brands (mid-market to enterprise, typically $10M+ revenue) on Gorgias, Zendesk or another helpdesk with 1,000+ tickets a month and budget for a $14,400+ annual bundle",
+  "not_for": "small stores with a few hundred tickets a month (minimum bundle $14,400/yr); B2B SaaS support; teams wanting pay-as-you-go without commitment",
+  "requirements": "helpdesk and Shopify access, support SOPs, order and shipping integrations",
+  "limitations": "12-month commitment on every plan; annual bundles are prepaid and usage pauses when the bundle runs out; vendor alone decides what counts as a resolution; add-ons (Voice, Social, Sales AI, custom integrations) priced separately; e-commerce focus; pricing page does not say whether unused prepaid resolutions roll over or are refunded; monthly plans exist ($1.50 per resolution) but still need 12 months",
+  "trust": "named customers with results (EvryJewels, Cabaia, Tediber, MFI Medical); Shopify App Store 5.0 from 9 reviews; G2 4.8 from 19 reviews",
+  "agent_access": "Partly: contact/demo form at https://yuma.ai/contact-us (account executive replies within one business day); an agent can submit company details and ticket volume, but a 12-month contract is signed with a human.",
+  "sources": [
+    {
+      "url": "https://www.getmacha.com/blog/ai-agent-pricing-models-explained",
+      "note": "Macha pricing index, Sep 2026"
+    },
+    {
+      "url": "https://yuma.ai/pricing",
+      "note": "vendor pricing page: bundles, resolution definition, customers"
+    },
+    {
+      "url": "https://www.getmacha.com/blog/best-ai-agents-chatbots-for-gorgias",
+      "note": "Shopify App Store and G2 ratings"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "book a demo or free CX audit → choose a 12-month bundle → connect helpdesk (Gorgias, Zendesk) and upload your SOP → Yuma writes and tests playbooks → go live, first 30 days free → billed per full resolution",
+    "notes": "demo-gated with a 12-month commitment; onboarding steps after signing are only sketched ('30% automation in 30 days, depends on your processes')",
+    "checked": "2026-12-03"
+  },
+  "serves": [
+    "GLOBAL"
+  ],
+  "contact": {
+    "method": "book a demo",
+    "url": "https://yuma.ai/contact-us",
+    "note": "demo or free CX audit via contact form; reply within one business day; first 30 days free; supply store, helpdesk, monthly ticket volume"
+  },
+  "packages": [
+    {
+      "name": "Starter",
+      "fixed_price": "$14,400/yr prepaid",
+      "outcome_price": "~$1.20 per resolution (12,000 included)",
+      "includes": "AI agent, no implementation fee"
+    },
+    {
+      "name": "Growth",
+      "fixed_price": "$40,000/yr prepaid",
+      "outcome_price": "~$0.83 per resolution (~48,000 included)",
+      "includes": "target 30% automation in 30 days"
+    },
+    {
+      "name": "Scale",
+      "fixed_price": "$90,000/yr prepaid",
+      "outcome_price": "~$0.75 per resolution (~120,000 included)",
+      "includes": "lower rates beyond, toward $0.55"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "prepaid annual bundle from $14,400; 12-month commitment",
+    "is_estimate": false,
+    "sources": [
+      "https://yuma.ai/pricing"
+    ],
+    "requirements": "helpdesk connection, SOPs"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.8,
+        "count": 19,
+        "url": "https://www.g2.com/products/yuma-ai/reviews"
+      },
+      {
+        "platform": "Shopify App Store",
+        "rating": 5,
+        "count": 9,
+        "url": "https://apps.shopify.com/yuma"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "EvryJewels",
+        "url": "https://www.evryjewels.com"
+      },
+      {
+        "name": "Cabaia",
+        "url": "https://www.cabaia.com"
+      },
+      {
+        "name": "Tediber",
+        "url": "https://www.tediber.com"
+      },
+      {
+        "name": "MFI Medical",
+        "url": "https://mfimedical.com"
+      }
+    ],
+    "track_record": "named customer results on yuma.ai/pricing (EvryJewels 89% automation on 150k+ tickets); review counts from search snippets (Macha, eesel)",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Good per-resolution rates for larger Shopify brands, but the prepaid annual bundle makes it a fixed commitment rather than pure pay-per-result.",
+    "best_when": "you have 1,000+ tickets a month of order-status, returns and shipping questions.",
+    "watch_out": "bundle is prepaid, unused resolutions are lost, and usage pauses when it runs out.",
+    "compare_to": "Gorgias AI Agent (per resolution inside Gorgias) or Fin ($0.99 per resolution, no bundle)."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "id": "jumpstart-uk",
+  "name": "Jumpstart",
+  "website": "https://jumpstart-uk.com",
+  "country": "GB",
+  "serves": [
+    "GB"
+  ],
+  "category": "recruiting",
+  "sector": "startup hiring (non-engineering roles)",
+  "outcome": "a vetted candidate hired by a startup",
+  "outcome_unit": "hire (candidate starts)",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "15% of the hire's first-year base salary plus VAT, invoiced only after the hire starts and due within 14 days; no upfront fee or retainer; free replacement if the hire leaves within 90 days"
+  },
+  "done_definition": "the candidate starts work with the employer",
+  "measured_by": "employer (start date)",
+  "for_whom": "Seed to Series B startups and scale-ups in the UK hiring operations, finance, sales/GTM, RevOps, marketing, data/AI or chief-of-staff roles, from first hires to 10+ years of experience",
+  "not_for": "software engineering roles (not covered); employers that want contract or interim staff",
+  "requirements": "sign up with a work email, describe the role; employer interviews candidates directly and makes the offer",
+  "limitations": "non-engineering roles only; UK-focused; 15% fee is a percentage of base salary plus VAT; replacement (not refund) if the hire leaves within 90 days; candidates are active job seekers on its own platform",
+  "trust": "company registered in England and Wales (no. 12416412); 239 founder reviews hosted on its own site (not independent); named startup clients such as Encord, Ledgy, Attio and AutogenAI",
+  "agent_access": "partly: web form with work email gives instant access to browse candidates and request interviews; no API; a person must interview and hire",
+  "sources": [
+    {
+      "url": "https://jumpstart-uk.com/for-startups/",
+      "note": "vendor page: fee, guarantee, process, client logos, 99% of applicants rejected"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2020,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Encord",
+        "url": "https://encord.com"
+      },
+      {
+        "name": "AutogenAI",
+        "url": "https://autogenai.com"
+      },
+      {
+        "name": "Ledgy",
+        "url": "https://ledgy.com"
+      },
+      {
+        "name": "Omnea",
+        "url": "https://omnea.io"
+      },
+      {
+        "name": "Humaans",
+        "url": "https://humaans.io"
+      },
+      {
+        "name": "Attio",
+        "url": "https://attio.com"
+      }
+    ],
+    "track_record": "Vendor page lists clients with repeat hiring (for example Encord 13 hires, AutogenAI 12 hires per its own page); client names are from https://jumpstart-uk.com/for-startups/, the URLs are the clients' own sites. Founding year inferred from company number 12416412 (not stated on site).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for UK startups that hire non-engineering staff and want vetted candidates without paying unless someone starts.",
+    "best_when": "you need several GTM, ops or finance hires and prefer to interview candidates directly instead of briefing a recruiter",
+    "watch_out": "15% of base salary is cheaper than the 20-25% agencies often charge but still large for senior roles; only a replacement, not a refund, after an early exit; engineering hires are out of scope",
+    "compare_to": "a contingent agency at 20-25% of salary, or an AI recruiter such as Jack & Jill at 10% of salary",
+    "sources": [
+      {
+        "url": "https://jumpstart-uk.com/for-startups/",
+        "note": "15% fee and 90-day replacement"
+      }
+    ]
+  },
+  "contact": {
+    "method": "self-serve sign-up (work email form), book a demo or email",
+    "url": "https://jumpstart-uk.com/for-startups/",
+    "note": "form asks for X/Twitter handle and work email (\"Get access to candidates\"); email operations@jumpstart-uk.com"
+  },
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://jumpstart-uk.com/for-startups/",
+        "note": "no upfront fees or retainers"
+      }
+    ],
+    "requirements": "work-email sign-up, role description"
+  },
+  "packages": [
+    {
+      "name": "Per hire",
+      "fixed_price": "0",
+      "outcome_price": "15% of first-year base salary + VAT",
+      "includes": "access to vetted candidates, AI ranking from a role description, 90-day replacement"
+    }
+  ],
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "sign up with work email → describe the role or browse profiles (AI ranking) → request interviews directly → hire → fee invoiced on start",
+    "notes": "reviews are only on its own site (239 founder reviews), no independent platform rating; proof rests on named clients",
+    "checked": "2026-12-03"
+  }
+}

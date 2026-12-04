@@ -1,0 +1,114 @@
+{
+  "category": "recruiting",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "signed employment contract (and start of work)",
+  "agent_access": "Yes: vacancy form, WhatsApp or 15-minute call booking via https://www.wr.nl/ons-aanbod/; an agent supplies the vacancy brief (role, salary, location).",
+  "verified": {
+    "date": "2026-12-03",
+    "level": "vendor_page"
+  },
+  "id": "wr-nl",
+  "name": "WR.nl",
+  "website": "https://www.wr.nl",
+  "country": "NL",
+  "serves": [
+    "NL"
+  ],
+  "sector": "permanent recruitment (finance, technical, IT sales, logistics, accountancy)",
+  "outcome": "a permanent hire placed with the employer",
+  "outcome_unit": "placed permanent hire",
+  "price": {
+    "public": true,
+    "text": "24% of gross annual salary (incl. holiday pay and 13th month), paid in four 6% instalments: at contract signing, first working day, one month later and three months later; no upfront, subscription or advertising costs; nothing if no contract is signed"
+  },
+  "done_definition": "candidate signs an employment contract; later instalments fall away if the placement fails within the first 90 days",
+  "for_whom": "Dutch employers hiring permanent staff in finance and administration, technical and engineering roles, ICT sales, supply chain and accountancy; 28 offices across the Netherlands; works for SMEs and larger firms with no volume minimum stated",
+  "not_for": "interim, secondment or freelance (ZZP) roles; hires outside the Netherlands",
+  "requirements": "vacancy brief via form or intake call; no exclusivity needed",
+  "limitations": "permanent positions only; 24% is at the top of the 20-25% Dutch range; part-time below 32 hours is billed at the 32-hour rate; free-guarantee length beyond the 90-day onboarding window is not stated",
+  "trust": "recruiting since 1989 (only recruitment since 2008); 8,500+ clients claimed; Kiyoh 9.8/10 over 106 reviews",
+  "sources": [
+    {
+      "url": "https://www.wr.nl/",
+      "note": "homepage: no cure no pay, 24% fee, Google 4.9 (84)"
+    },
+    {
+      "url": "https://www.wr.nl/ons-aanbod/prijsplan/",
+      "note": "instalment schedule, first invoice only at signed contract"
+    },
+    {
+      "url": "https://www.wr.nl/werving-en-selectie/",
+      "note": "process, sectors, guarantee, no exclusivity"
+    },
+    {
+      "url": "https://www.kiyoh.com/location-group/WR_nl_Werving_en_Selectie",
+      "note": "Kiyoh group score 9.8 over 106 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": 1989,
+    "reviews": [
+      {
+        "platform": "Kiyoh",
+        "rating": 4.9,
+        "count": 106,
+        "url": "https://www.kiyoh.com/location-group/WR_nl_Werving_en_Selectie"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Kiyoh group score 9.8/10 (= 4.9/5) over 106 client reviews, many dated 2022-2023; self-reported 8,500+ clients and 27,800+ vacancies since 2010; Google 4.9 (84) is quoted on its own site only. Kiyoh page shows 0 reviews in the last 12 months (read 2026-12-03).",
+    "checked": "2026-12-03"
+  },
+  "worth_it": {
+    "verdict": "Worth it for Dutch SMEs that want a risk-free permanent hire in finance, technical or IT-sales roles and accept a high percentage.",
+    "best_when": "you hire one to a few permanent employees and want no upfront cost and a staggered fee that stops if the hire leaves early.",
+    "watch_out": "24% is above the typical 20% of other no-cure-no-pay agencies; the first 6% is due at signing even if the hire later leaves before the first working day.",
+    "compare_to": "Dutch no-cure-no-pay agencies at 20% (Sales Recruitment Group) or fixed 6,950-7,950 EUR (Tulpiaan, not listed); in-house hiring.",
+    "sources": [
+      {
+        "url": "https://www.wr.nl/ons-aanbod/prijsplan/",
+        "note": "fee schedule"
+      },
+      {
+        "url": "https://www.herohunt.ai/blog/recruitment-agency-fees-2026-real-rates-vs-ai-recruiters/",
+        "note": "market fee ranges"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "submit vacancy or book 15-minute call → WR sources and screens → shortlist interviews → contract signed (first 6%) → start, +1 month, +3 months instalments",
+    "notes": "clear pricing and process; named clients are almost absent (one video case), so value rests on aggregate claims and Kiyoh",
+    "checked": "2026-12-03"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.wr.nl/ons-aanbod/",
+    "note": "vacancy form, WhatsApp or 15-minute call; same-day callback"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay placement",
+      "fixed_price": "none",
+      "outcome_price": "24% of gross annual salary in four 6% instalments",
+      "includes": "sourcing, screening, interviews, onboarding follow-up of 90 days; instalments stop if placement fails"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.wr.nl/ons-aanbod/prijsplan/",
+        "note": "no advance, subscription or setup cost"
+      }
+    ],
+    "requirements": "vacancy brief and intake call"
+  }
+}
