@@ -1,0 +1,102 @@
+{
+  "id": "claimo",
+  "name": "Claimo",
+  "website": "https://claimo.com.au",
+  "country": "AU",
+  "serves": [
+    "AU"
+  ],
+  "category": "revenue-recovery",
+  "sector": "Junk insurance refunds",
+  "outcome": "Refund of unfair add-on insurance (consumer credit, GAP, mechanical breakdown, tyre and rim) sold with Australian loans and credit cards",
+  "outcome_unit": "refunded dollar",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "30% plus GST of any successful refund; no fee if the claim fails or no money is found."
+  },
+  "done_definition": "The bank or insurer pays the refund; Claimo pays the client first and invoices its fee afterwards",
+  "measured_by": "Refund received from the bank or insurer",
+  "for_whom": "Australian consumers who took a car loan, personal loan or credit card with add-on insurance and want the refund claimed for them",
+  "not_for": "People willing to claim directly from their bank or insurer, which is free; people who had no such insurance",
+  "requirements": "Name of loan or credit card provider; free Junk Insurance Check; signed authority and loan details",
+  "limitations": "Australia only; typical turnaround 4-16 weeks depending on bank; 30% plus GST is high for a claim you can lodge yourself; founding year not stated on site",
+  "trust": "Trustpilot 4.5 from 1,427 reviews (search snapshot); founder previously worked at AFCA",
+  "agent_access": "Free check and Claim Now form on the site; the person must provide loan details and sign authority. No API found.",
+  "sources": [
+    {
+      "url": "https://claimo.com.au/how-does-the-claimo-process-work/",
+      "note": "30% plus GST, no win no fee, steps, 4-16 weeks"
+    },
+    {
+      "url": "https://au.trustpilot.com/review/claimo.com.au",
+      "note": "Trustpilot rating and count"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 1427,
+        "url": "https://au.trustpilot.com/review/claimo.com.au"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Says it helped Australians claim over AUD 10 million in refunds (self-reported); 92% of Trustpilot reviews are 5-star.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth it if you do not want to deal with banks and insurers; the same claim can be made free by yourself.",
+    "best_when": "you had a car loan, personal loan or credit card with add-on insurance and want it handled end to end",
+    "watch_out": "30% plus GST of the refund; slow turnaround; self-lodging is free",
+    "compare_to": "Complaining directly to the bank or insurer, then AFCA, costs nothing.",
+    "sources": [
+      {
+        "url": "https://claimo.com.au/how-does-the-claimo-process-work/",
+        "note": "fee and process"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free Junk Insurance Check → Claimo gathers loan details and dates → submits refund request → refund paid to you → Claimo invoices 30% plus GST",
+    "notes": "fee and steps clear; no founding year or named clients",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://claimo.com.au/how-to-claimo/",
+    "note": "phone 1300 879 071, Mon-Fri 9am-5pm"
+  },
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "AUD 0",
+      "outcome_price": "30% plus GST of refund",
+      "includes": "check, claim lodging, follow-up, escalation to AFCA if refused"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "AUD 0",
+    "recurring_fixed_cost": "AUD 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://claimo.com.au/how-does-the-claimo-process-work/",
+        "note": "no fee unless refund"
+      }
+    ],
+    "requirements": "Loan or card provider name and signed authority"
+  },
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "category": "sales-and-leads",
+  "sector": "AI lead generation and appointment booking paid on signed deals",
+  "ai_delivery": "ai_native",
+  "pricing_model": "success_fee",
+  "agent_access": "Free audit and intro meeting via https://actyve.ai; the buyer connects its CRM and ad accounts. No API.",
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "id": "actyve",
+  "name": "Actyve",
+  "website": "https://actyve.ai",
+  "country": "BE",
+  "serves": [
+    "BE",
+    "FR",
+    "EU"
+  ],
+  "outcome": "signed deals from paid-ad leads that an AI qualifies, routes and books into salespeople's calendars",
+  "outcome_unit": "signed deal",
+  "price": {
+    "public": true,
+    "text": "Commission on deals actually signed; no monthly retainer and no cut of ad spend. The ad budget stays with the client and is billed by the ad platforms without markup. Rates are not published; they are set verbally after a potential estimate."
+  },
+  "done_definition": "deal signed by the client's salesperson",
+  "measured_by": "signed deals in the client's CRM",
+  "for_whom": "Belgian and French-speaking B2C and B2B businesses with a sales team and a high-value offer (cars, energy, installation, real estate, insurance and credit brokerage), able to fund their own ad budget",
+  "not_for": "businesses without their own salespeople to close deals; very low-ticket products where a commission would not cover the work",
+  "requirements": "own ad budget; CRM access (HubSpot, Salesforce, Odoo and others); salespeople who close the booked appointments",
+  "limitations": "commission rate and terms not published; Actyve does not close the sale and makes no result guarantee; each client is vetted by its management committee, so not everyone is accepted; no third-party reviews; ad spend is paid on top and is at risk",
+  "trust": "Liège-registered company in Oupeye; named clients on the site; self-reported EUR 50M+ revenue generated",
+  "sources": [
+    {
+      "url": "https://actyve.ai/",
+      "note": "client logos, how the AI works, commission model"
+    },
+    {
+      "url": "https://actyve.ai/blog/modele-commission-vs-agence",
+      "note": "no retainer, no cut of ad spend, commission on signed deals"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "OCTA+",
+        "url": "https://www.octaplus.be"
+      },
+      {
+        "name": "Solidas",
+        "url": "https://www.solidas.be"
+      },
+      {
+        "name": "Evercar",
+        "url": "https://www.evercar.be"
+      },
+      {
+        "name": "HomeServe Belgium",
+        "url": "https://www.homeserve.be"
+      }
+    ],
+    "track_record": "Client logos and three case blurbs (Car Avenue Mercedes-Benz, Azimut Energy, EasyHome) on https://actyve.ai/; no hard results given.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for Belgian sales-led businesses that want to pay only when deals sign.",
+    "best_when": "you have salespeople and ad budget but little lead handling capacity.",
+    "watch_out": "the commission rate is verbal; get it in writing, plus how a signed deal is counted; ad spend is not covered by the commission model.",
+    "compare_to": "Compared with a retainer agency you carry less fixed cost; compared with an appointment-setting firm paid per meeting, you pay only on signature.",
+    "sources": [
+      {
+        "url": "https://actyve.ai/blog/modele-commission-vs-agence",
+        "note": "model"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Commission on signed deals",
+      "fixed_price": "EUR 0",
+      "outcome_price": "commission per signed deal (not published)",
+      "includes": "ad campaigns, AI lead qualification on WhatsApp, email, Messenger and Instagram, routing, appointment booking, follow-up, CRM fill"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0 fee; ad budget paid directly to the ad platforms",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://actyve.ai/blog/modele-commission-vs-agence",
+        "note": "no retainer, no ad-spend cut"
+      }
+    ],
+    "requirements": "ad budget and CRM access"
+  },
+  "contact": {
+    "method": "free audit and intro meeting",
+    "url": "https://actyve.ai/",
+    "note": "request the audit on the site; terms follow after the potential estimate"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free audit → intro meeting → management committee approval → campaigns and AI qualification → booked appointments → commission on signed deals",
+    "notes": "rates and results not published; founding year not stated",
+    "checked": "2026-12-05"
+  }
+}

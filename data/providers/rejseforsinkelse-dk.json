@@ -1,0 +1,101 @@
+{
+  "category": "claims-and-disputes",
+  "outcome": "EU261 flight compensation recovered from the airline",
+  "outcome_unit": "compensation received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "payment received from the airline",
+  "done_definition": "airline pays the compensation",
+  "not_for": "passengers whose delay was caused by extraordinary circumstances (weather, strikes); people who would rather claim directly from the airline for free and keep the full amount",
+  "requirements": "online claim form with booking and flight details; authorisation or assignment of the claim",
+  "agent_access": "Online claim form on the website.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [],
+    "requirements": "flight details and booking confirmation"
+  },
+  "id": "rejseforsinkelse-dk",
+  "name": "Rejseforsinkelse.dk",
+  "website": "https://rejseforsinkelse.dk",
+  "country": "DK",
+  "serves": [
+    "DK"
+  ],
+  "sector": "flight delay and cancellation compensation (EU261)",
+  "price": {
+    "public": true,
+    "text": "Customer receives 65% of the compensation collected before the claim goes to debt collection, 50% after; nothing if the airline does not pay. DKK 50 incl. VAT bank transfer fee."
+  },
+  "for_whom": "Danish-speaking passengers with a flight delayed 3+ hours, cancelled or denied boarding on an EU261 flight (up to EUR 600 per passenger)",
+  "limitations": "effective fee 35% or 50% of the compensation; claim is assigned to the company (kreditorskifte); DKK 50 transfer fee; reviewers mention cases the firm chose not to pursue; Danish-based claims only",
+  "trust": "Trustpilot about 4.8 from 1,296 reviews; ApS with state-authorised collection agency (CVR 38636235)",
+  "sources": [
+    {
+      "url": "https://rejseforsinkelse.dk/betingelser-og-vilkaar/",
+      "note": "fee 65%/50%, transfer fee"
+    },
+    {
+      "url": "https://rejseforsinkelse.dk/",
+      "note": "no compensation, no cost"
+    },
+    {
+      "url": "https://dk.trustpilot.com/review/rejseforsinkelse.dk",
+      "note": "Trustpilot"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.8,
+        "count": 1296,
+        "url": "https://dk.trustpilot.com/review/rejseforsinkelse.dk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "1,296 Trustpilot reviews, 90% five-star (search snippet of the review page); a few complaints about fee and unpursued cases, no fraud claims.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Convenient for Danes who do not want to chase the airline, at a steep 35 to 50% share.",
+    "best_when": "an airline has already refused and you lack time to escalate",
+    "watch_out": "fee jumps from 35% to 50% once the case goes to collection",
+    "compare_to": "claiming directly or via the Danish Transport Authority is free",
+    "sources": [
+      {
+        "url": "https://rejseforsinkelse.dk/betingelser-og-vilkaar/",
+        "note": "terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "none",
+      "outcome_price": "35% (50% after collection starts) of compensation received",
+      "includes": "claim handling, collection, court if needed"
+    }
+  ],
+  "contact": {
+    "method": "online claim form",
+    "url": "https://rejseforsinkelse.dk/",
+    "note": "Aarhus"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "enter flight → sign assignment → company collects → payout minus fee",
+    "notes": "fee only in the terms page, not on the homepage",
+    "checked": "2026-12-04"
+  }
+}

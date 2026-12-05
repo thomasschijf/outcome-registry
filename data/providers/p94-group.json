@@ -1,0 +1,109 @@
+{
+  "id": "p94-group",
+  "name": "P94 Group",
+  "website": "https://p94group.se",
+  "country": "SE",
+  "serves": [
+    "SE"
+  ],
+  "category": "sales-and-leads",
+  "outcome_unit": "qualified meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "sector": "B2B meeting booking (Nordics, SaaS and services)",
+  "outcome": "Held, qualified sales meetings booked by phone for B2B companies",
+  "price": {
+    "public": false,
+    "text": "Per held and qualified meeting; no price published, no commitment period",
+    "estimate": {
+      "text": "Swedish meeting booking typically costs SEK 2,000-5,000 per booked meeting",
+      "sources": [
+        "https://stalar.ai/sv/guider/leadsgenerering/"
+      ]
+    }
+  },
+  "done_definition": "A meeting that took place and meets the qualification criteria agreed before start; no-shows are not billed",
+  "measured_by": "agreed criteria before start; vendor invoices held meetings",
+  "for_whom": "Nordic B2B companies (SaaS, digital marketing, cleaning, property) wanting outsourced phone-based meeting booking without hiring an SDR; volume can be raised, cut or paused monthly",
+  "not_for": "buyers who want a published price list; non-Nordic markets",
+  "requirements": "ICP analysis and call list (included); agreed definition of a qualified meeting",
+  "limitations": "price not public; founded about 2023 so a short track record; human callers, no AI delivery stated; qualification criteria must be agreed in writing",
+  "trust": "Kista, Sweden; logos and named case (Vaam) on the vendor site; no third-party rating found",
+  "agent_access": "No API; contact form",
+  "packages": [
+    {
+      "name": "Pay per qualified meeting",
+      "fixed_price": "none stated (no start-up fee)",
+      "outcome_price": "per held and qualified meeting; price on request",
+      "includes": "ICP analysis, call list, calling, booking"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://p94group.se/motesbokning"
+    ],
+    "requirements": "ICP and criteria agreed before start"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://p94group.se/",
+    "note": "request an offer"
+  },
+  "sources": [
+    {
+      "url": "https://p94group.se/",
+      "note": "homepage: logos, testimonials, Vaam case, pay per held qualified meeting"
+    },
+    {
+      "url": "https://p94group.se/motesbokning",
+      "note": "how it works"
+    }
+  ],
+  "proof": {
+    "in_business_since": "2023 (site says clients since 2023)",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Vaam",
+        "url": "https://vaam.io"
+      },
+      {
+        "name": "Profina",
+        "url": "https://profina.se"
+      },
+      {
+        "name": "Qnova",
+        "url": "https://qnova.se"
+      },
+      {
+        "name": "Orimlig Hyra",
+        "url": "https://orimlighyra.se"
+      }
+    ],
+    "track_record": "Client logos on the vendor site; Vaam named case with its founder; client sites fetched 2026-12-04",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "No-risk way to test Swedish phone meeting booking: only held, qualified meetings are billed.",
+    "best_when": "you sell B2B in the Nordics and can follow up booked meetings quickly",
+    "watch_out": "price unknown until quoted; define 'qualified' in writing",
+    "compared_with_alternative": "cheaper in risk than a retainer SDR agency"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "intro call → ICP analysis and call list → agree criteria → start calling → pay per held meeting",
+    "notes": "no prices published",
+    "checked": "2026-12-04"
+  }
+}

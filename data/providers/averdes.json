@@ -1,0 +1,119 @@
+{
+  "category": "revenue-recovery",
+  "sector": "recovery audit of duplicate and wrong supplier payments",
+  "ai_delivery": "ai_assisted",
+  "pricing_model": "success_fee",
+  "agent_access": "Request a consultation at https://www.averdes.com/en/beratungstermin/ or email info@averdes.com; the buyer exports payment data, Averdes runs the analysis. No API.",
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "id": "averdes",
+  "name": "Averdes",
+  "website": "https://www.averdes.com",
+  "country": "DE",
+  "serves": [
+    "DE",
+    "AT",
+    "CH",
+    "EU"
+  ],
+  "outcome": "overpayments to suppliers (duplicate payments, wrong recipients, missing credit notes, unclaimed input tax) found and recovered",
+  "outcome_unit": "recovered overpayment",
+  "price": {
+    "public": true,
+    "text": "Purely success-based: Averdes takes a share of the recoveries it generates and sends no invoice if nothing is found. The percentage is not published; it is given in a personal consultation."
+  },
+  "done_definition": "overpayment identified and reclaimed or credited for the client",
+  "measured_by": "recovery documented in the final report",
+  "for_whom": "mid-size and large companies with many supplier invoices and payments (own SAP or similar accounts-payable data), mainly in Germany, Austria and Switzerland, whose finance team can export payment and invoice data once",
+  "not_for": "small firms with few supplier payments, where recoveries would be too small to share",
+  "requirements": "one-time export of payment and invoice data from accounting or ERP; finance staff to confirm findings and reclaim from suppliers",
+  "limitations": "fee percentage, definition of success (cash versus credit note) and contract terms not public, ask in writing; the client reclaims with Averdes's support; small team; no third-party review ratings",
+  "trust": "founded 2012, over 500 clients and 900 projects claimed; named client testimonials",
+  "sources": [
+    {
+      "url": "https://www.averdes.com/en/",
+      "note": "success-only model, testimonials"
+    },
+    {
+      "url": "https://www.averdes.com/en/loesungen/preise/",
+      "note": "no invoice if nothing is found"
+    },
+    {
+      "url": "https://www.averdes.com/en/unternehmen/ueber-uns/",
+      "note": "founded 2012"
+    }
+  ],
+  "proof": {
+    "in_business_since": "2012",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Alnatura (CFO testimonial)",
+        "url": "https://www.alnatura.de"
+      },
+      {
+        "name": "Lindner Group (testimonial)",
+        "url": "https://www.lindner-group.com"
+      },
+      {
+        "name": "Zott (testimonial)",
+        "url": "https://www.zott-dairy.com/de/"
+      },
+      {
+        "name": "Haworth (testimonial)",
+        "url": "https://www.haworth.com"
+      }
+    ],
+    "track_record": "Self-reported 900+ projects over 12 years; four named company testimonials on the vendor site (https://www.averdes.com/en/).",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a free analysis for a mid-size company that has never run a recovery audit.",
+    "best_when": "you pay thousands of supplier invoices a year and want money found without upfront cost or internal effort.",
+    "watch_out": "the share is not published; get it and the success definition in writing before sharing data.",
+    "compare_to": "Compared with an in-house audit it costs no staff time; compared with Sindelar Revision or EVV it is the one with named testimonials.",
+    "sources": [
+      {
+        "url": "https://www.averdes.com/en/",
+        "note": "model and testimonials"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Success-based recovery audit",
+      "fixed_price": "EUR 0",
+      "outcome_price": "share of recoveries (not published)",
+      "includes": "data analysis with own algorithm, supplier account reconciliation, support reclaiming funds, final report with root causes"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 0",
+    "recurring_fixed_cost": "EUR 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.averdes.com/en/loesungen/preise/",
+        "note": "no upfront cost"
+      }
+    ],
+    "requirements": "payment data export"
+  },
+  "contact": {
+    "method": "book a consultation",
+    "url": "https://www.averdes.com/en/beratungstermin/",
+    "note": "info@averdes.com, +49 7253 989 4499; process takes a few weeks"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "consultation → data export → algorithm analysis → reconcile supplier accounts and reclaim → final report",
+    "notes": "percentage not public",
+    "checked": "2026-12-05"
+  }
+}

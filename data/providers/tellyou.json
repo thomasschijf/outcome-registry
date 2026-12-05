@@ -1,0 +1,110 @@
+{
+  "id": "tellyou",
+  "name": "Tellyou",
+  "website": "https://www.tellyou.ai",
+  "country": "SE",
+  "category": "customer-support",
+  "sector": "customer support (chat and phone AI agent)",
+  "outcome": "AI agent resolves customer support conversations without a human",
+  "outcome_unit": "resolved ticket",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "SEK 2.99 per resolved ticket, billed at most once per conversation, plus a monthly platform fee (Core SEK 1,995, Pro SEK 3,495)"
+  },
+  "done_definition": "Resolved when the customer confirms the answer helped or asks for nothing more after the agent's last reply; not resolved if the customer asks follow-ups, says the problem persists or asks for a human.",
+  "measured_by": "vendor",
+  "for_whom": "Small and mid-size Swedish and Nordic businesses (clinics, property managers, e-commerce brands) that want an AI agent on website chat, email, WhatsApp or Instagram, or on top of an existing helpdesk such as Zendesk or Salesforce; setup starts from the website address",
+  "not_for": "buyers who want no fixed monthly fee; large enterprises needing custom terms until they get an Enterprise quote",
+  "requirements": "a website or knowledge base for the agent to learn from; optional helpdesk or CRM connection",
+  "limitations": "monthly platform fee (includes helpdesk) is charged regardless of resolutions; vendor decides what counts as resolved, silence after the last answer counts as resolved; usage invoiced separately; no independent review scores found; Enterprise pricing quote-only",
+  "trust": "8 named client logos and 3 named testimonials on the vendor site; no funding or review-platform proof found",
+  "agent_access": "Partly: 7-day free trial via https://www.tellyou.ai/app/start (self-serve sign-up starting from a website address).",
+  "packages": [
+    {
+      "name": "Core",
+      "fixed_price": "SEK 1,995 per month, 3 users (16% less billed yearly)",
+      "outcome_price": "SEK 2.99 per resolved ticket",
+      "includes": "AI agent, helpdesk, live chat, insights, knowledge base"
+    },
+    {
+      "name": "Pro",
+      "fixed_price": "SEK 3,495 per month, 5 users",
+      "outcome_price": "SEK 2.99 per resolved ticket",
+      "includes": "Core plus co-pilot, help center, analytics, email, Messenger, WhatsApp, Instagram, inbox"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "SEK 1,995-3,495 per month",
+    "is_estimate": false,
+    "sources": [
+      "https://www.tellyou.ai/sv/pricing"
+    ],
+    "requirements": "website address to train the agent"
+  },
+  "contact": {
+    "method": "sign-up or book a demo",
+    "url": "https://www.tellyou.ai/app/start",
+    "note": "7-day free trial for Core and Pro; demo booking on the site"
+  },
+  "sources": [
+    {
+      "url": "https://www.tellyou.ai/sv/pricing",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://www.tellyou.ai",
+      "note": "vendor home with client logos and testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Tapajos",
+        "url": "https://www.tapajos.se"
+      },
+      {
+        "name": "Karoon",
+        "url": "https://www.karoon.se"
+      },
+      {
+        "name": "The Massage Company",
+        "url": "https://www.themassageco.se"
+      },
+      {
+        "name": "Plivit",
+        "url": "https://www.plivit.se"
+      }
+    ],
+    "track_record": "Named testimonials from Tapajos (property), Karoon (food brand) and The Massage Company on the vendor home page; client websites confirmed by fetch. No third-party reviews or funding coverage found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Cheap way for a small Nordic business to try per-resolution AI support, mainly because the fixed fee is small.",
+    "best_when": "you want Swedish-language support automation with a low monthly floor and cost that follows resolutions.",
+    "watch_out": "the vendor judges resolution and counts silence as resolved; check a sample of resolved tickets.",
+    "compare_to": "Intercom Fin is about USD 0.99 per resolution without a platform fee but needs a helpdesk; Tellyou bundles one."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "enter website address → test agent → connect channels → pay per resolved ticket",
+    "notes": "pricing is clear and public; audience is broad; no case numbers; site looks young",
+    "checked": "2026-12-04"
+  },
+  "serves": [
+    "SE",
+    "EU"
+  ]
+}

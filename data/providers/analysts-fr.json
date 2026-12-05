@@ -1,0 +1,108 @@
+{
+  "id": "analysts-fr",
+  "name": "ANALYSTS (France)",
+  "website": "https://analysts.fr",
+  "country": "FR",
+  "serves": [
+    "FR"
+  ],
+  "category": "cost-reduction",
+  "sector": "indirect cost reduction",
+  "outcome": "lower indirect costs (and refunds of overpaid costs) for companies",
+  "outcome_unit": "euro saved or refunded",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Fees are a share of the gains actually achieved; no gain, no fee. No advance payment and no billing when the report is delivered. The percentage is not published."
+  },
+  "done_definition": "refund actually received, or measured saving versus the cost before the intervention, counted from the date the recommendations are put in place",
+  "measured_by": "contract (before/after cost comparison agreed in the convention)",
+  "for_whom": "French companies and organisations with sizeable indirect spend (transport, vehicle fleets, printing, energy, insurance, banking costs); named clients include SMEs and groups such as KSB and Futuroscope",
+  "not_for": "buyers who want a fixed, known price; very small spend where a share of savings is not worth a mission",
+  "requirements": "share cost contracts and invoices; the client's team applies the recommendations (ANALYSTS supports implementation and monitors results)",
+  "limitations": "fee percentage not public; fee can be fixed or variable per agreement (the page says a share of gains, 'fixe ou variable'); savings are billed for up to 36 months after implementation; France only as far as the site shows; consultants not named on the pages checked",
+  "trust": "network of consultants based in Paris; named client logos and testimonials on its own site; no independent review platform found",
+  "agent_access": "Contact form at https://analysts.fr/contact/ or phone; no self-serve sign-up.",
+  "sources": [
+    {
+      "url": "https://analysts.fr/",
+      "note": "no gain, no fee; client logos and testimonials"
+    },
+    {
+      "url": "https://analysts.fr/remuneration-au-resultat/",
+      "note": "fee terms: share of gains, up to 36 months, no advance, billed only once refunds are received"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Futuroscope",
+        "url": "https://www.futuroscope.com"
+      },
+      {
+        "name": "KSB",
+        "url": "https://www.ksb.com"
+      },
+      {
+        "name": "McDonald’s France",
+        "url": "https://www.mcdonalds.fr"
+      }
+    ],
+    "track_record": "Own site shows named client logos (Futuroscope, KSB, Groupe Bayle, McDonald's and others) and named testimonials (Transports Lannutti, Via Location, Mutuelle Ociane, La Winery, KSB). Domain archived since 2006 (Wayback). No independent review platform checked.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for a French company with real indirect spend and no time to renegotiate contracts; there is no upfront risk, but the share of savings is only known after a first conversation.",
+    "best_when": "several indirect cost lines (fleet, transport, printing, telecom, energy) that have not been tendered for years",
+    "watch_out": "percentage and duration (up to 36 months) are set in the contract: check the cap and how the before/after baseline is measured; savings the client could have found alone are still billed",
+    "compare_to": "doing the tender yourself costs staff time; other no-gain-no-fee cost-reduction networks work on similar shares of savings",
+    "sources": [
+      {
+        "url": "https://analysts.fr/remuneration-au-resultat/",
+        "note": "fee terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact form or call → diagnostic of cost contracts → recommendations → implementation support → monitoring and billing on measured gains",
+    "notes": "no percentage, no founding date and no consultant names on the pages read; counters on the home page did not load in the text view",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://analysts.fr/contact/",
+    "note": "phone 01 88 32 03 24"
+  },
+  "packages": [
+    {
+      "name": "Success-fee mission",
+      "fixed_price": "none",
+      "outcome_price": "share of gains obtained (percentage not public)",
+      "includes": "diagnostic, recommendations, implementation support, monitoring"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://analysts.fr/remuneration-au-resultat/",
+        "note": "no advance payment"
+      }
+    ],
+    "requirements": "access to contracts and invoices"
+  }
+}

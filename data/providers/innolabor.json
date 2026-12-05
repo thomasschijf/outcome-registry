@@ -1,0 +1,125 @@
+{
+  "id": "innolabor",
+  "name": "innolabor (IL Innovationslabor)",
+  "website": "https://innolabor.de",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "category": "tax-and-grants",
+  "sector": "R&D and investment grants",
+  "outcome": "approved public grant for a company project",
+  "outcome_unit": "approved grant (share of the grant amount)",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Fee only on approval, an agreed percentage of the grant amount; no advance, no standard consulting flat fee. The percentage is not published.",
+    "estimate": {
+      "text": "Likely about 10-20% of the approved grant, in line with German success-fee grant consultants (15% for ZIM at Förder-Kompass; 12.5% at Fördermittel Sachsen).",
+      "sources": [
+        {
+          "url": "https://foerder-kompass.de/wp-content/uploads/2026/08/Preisliste_Foerdermittelberatung_Foerder-Kompass_Sep_2026.pdf",
+          "note": "15% of approved ZIM grant"
+        },
+        {
+          "url": "https://www.seedwise.de/blog/was-kostet-foerdermittelberatung-honorarmodelle-2026",
+          "note": "success fee is the common model"
+        }
+      ]
+    }
+  },
+  "done_definition": "funding authority approves the application (Bewilligung)",
+  "measured_by": "funding authority decision",
+  "for_whom": "German SMEs and startups with R&D or investment projects (MedTech, energy and cleantech, mobility, software, materials) looking for ZIM, Horizon, state or GRW grants",
+  "not_for": "buyers who want a published percentage upfront; projects with no realistic funding programme",
+  "requirements": "a project that fits a funding programme; free 30-minute eligibility call first; consortium partners for some programmes",
+  "limitations": "percentage not public; unclear whether the fee is based on approved or paid-out amount; optional follow-up work (payout requests, final reports) is offered separately; focus on Germany and EU programmes",
+  "trust": "founded 2008 in Berlin; claims 1,000+ projects and EUR 200M+ raised (self-reported)",
+  "agent_access": "Contact form or booking of the free initial call at https://innolabor.de/kontakt",
+  "sources": [
+    {
+      "url": "https://innolabor.de/",
+      "note": "success-only fee, client logos"
+    },
+    {
+      "url": "https://innolabor.de/foerdermittelmanagement",
+      "note": "fee on approval, no flat fees"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2008,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "BRYTER",
+        "url": "https://www.bryter.com"
+      },
+      {
+        "name": "alcemy",
+        "url": "https://alcemy.tech"
+      },
+      {
+        "name": "DATAKOM",
+        "url": "https://www.datakom.de"
+      },
+      {
+        "name": "3S Antriebe",
+        "url": "https://www.3s-antriebe.de"
+      }
+    ],
+    "track_record": "Homepage shows about 20 client logos and one highlighted case (RR Technologies, over EUR 2M approved, GRW 2023); the four listed clients were confirmed as real company sites.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for German companies with a fundable R&D or investment project: no cost unless approved.",
+    "best_when": "you have a project over roughly EUR 100k and no in-house grant expertise",
+    "watch_out": "ask the percentage, whether it applies to approved or paid amounts, and the cost of follow-up reporting",
+    "compare_to": "Hourly grant consultants charge even when the application is rejected.",
+    "sources": [
+      {
+        "url": "https://innolabor.de/",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free 30-minute call → eligibility check → mandate → application drafted and submitted → decision → optional payout requests and reports",
+    "notes": "percentage and fee basis not published",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://innolabor.de/kontakt",
+    "note": "free first 30-minute call"
+  },
+  "packages": [
+    {
+      "name": "Fördermittelmanagement",
+      "fixed_price": "0",
+      "outcome_price": "agreed percentage of the approved grant",
+      "includes": "programme search, application, consortium building, authority communication"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://innolabor.de/foerdermittelmanagement",
+        "note": "no invoice before approval"
+      }
+    ],
+    "requirements": "project description and company data for the eligibility check"
+  }
+}

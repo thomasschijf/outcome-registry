@@ -1,0 +1,108 @@
+{
+  "id": "costpartner-no",
+  "name": "Cost Partner Norge",
+  "website": "https://www.costpartner.no",
+  "country": "NO",
+  "serves": [
+    "NO"
+  ],
+  "category": "cost-reduction",
+  "sector": "business cost reduction",
+  "outcome": "verified cost savings on business suppliers",
+  "outcome_unit": "documented saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "50% of the actual first-year saving, reviewed every six months; first half invoiced after the results report; no fee without savings"
+  },
+  "done_definition": "saving documented in the results report and confirmed in follow-up checks",
+  "measured_by": "vendor with client follow-up",
+  "for_whom": "Norwegian companies with significant recurring supplier spend (facility services, mobile, insurance, energy and similar)",
+  "not_for": "companies with little supplier spend; those wanting a cheaper split than 50%",
+  "requirements": "supplier contracts and invoices; steps 1-4 of their 8-step process are free of obligation",
+  "limitations": "50% of first-year savings is a high share; fee only for first year but revised every 6 months; no public volume minimums found; client case evidence is thin (one short case)",
+  "trust": "Named clients on own site: DNB, Nokas, Vitusapotek and others",
+  "sources": [
+    {
+      "url": "https://www.costpartner.no/no/no/kostnadsbesparelser/",
+      "note": "no cure no pay, 50% of first-year savings, client names"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Ekornes",
+        "url": "https://www.ekornes.com"
+      },
+      {
+        "name": "XXL",
+        "url": "https://www.xxl.no"
+      },
+      {
+        "name": "Mesta",
+        "url": "https://www.mesta.no"
+      },
+      {
+        "name": "Vitusapotek",
+        "url": "https://www.vitusapotek.no"
+      }
+    ],
+    "track_record": "Client list on own site; example Kid Interiør cut facility services costs 40%.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for mid-size Norwegian firms that lack time to renegotiate suppliers; 50% share is steep.",
+    "best_when": "large unrenegotiated supplier contracts",
+    "watch_out": "50% of savings in year one; check savings baseline wording",
+    "compare_to": "Doing procurement in-house or a flat-fee consultant.",
+    "sources": [
+      {
+        "url": "https://www.costpartner.no/no/no/kostnadsbesparelser/",
+        "note": "terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free mapping steps 1-4 → implementation → results report → half fee → follow-up",
+    "notes": "8-step process described; no reviews",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.costpartner.no",
+    "note": "free initial contact"
+  },
+  "packages": [
+    {
+      "name": "Success fee",
+      "fixed_price": "0",
+      "outcome_price": "50% of first-year actual saving",
+      "includes": "mapping, negotiation, follow-up"
+    }
+  ],
+  "agent_access": "Web form sign-up; no API found.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.costpartner.no/no/no/kostnadsbesparelser/",
+        "note": "no cure no pay, 50% of first-year savings, client names"
+      }
+    ],
+    "requirements": "supplier contracts and invoices; steps 1-4 of their 8-step process are free of obligation"
+  }
+}

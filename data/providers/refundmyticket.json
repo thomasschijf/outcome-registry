@@ -1,0 +1,105 @@
+{
+  "category": "claims-and-disputes",
+  "outcome": "EU261 flight compensation recovered from the airline",
+  "outcome_unit": "compensation received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "measured_by": "payment received from the airline",
+  "done_definition": "airline pays the compensation",
+  "not_for": "passengers whose delay was caused by extraordinary circumstances (weather, strikes); people who would rather claim directly from the airline for free and keep the full amount",
+  "requirements": "online claim form with booking and flight details; authorisation to act on the claim",
+  "agent_access": "Online claim form (about 3 minutes) in EN, DE, ES, FR, IT, PT.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.refundmyticket.net/en",
+        "note": "no upfront cost, nothing owed on failure"
+      }
+    ],
+    "requirements": "flight details and booking confirmation"
+  },
+  "id": "refundmyticket",
+  "name": "RefundMyTicket",
+  "website": "https://www.refundmyticket.net",
+  "country": "FR",
+  "serves": [
+    "EU",
+    "GB",
+    "CH",
+    "CZ"
+  ],
+  "sector": "flight delay and cancellation compensation (EU261)",
+  "price": {
+    "public": true,
+    "text": "35% of the compensation obtained, plus 15% more only if legal action is needed; nothing if the claim is not recovered. Note: some third-party sites quote an older 18% rate; the vendor's own pages show 35%."
+  },
+  "for_whom": "Passengers with EU261 claims on flights from EU airports or on EU airlines, any country; site in six languages. Switzerland and Czechia are not named on the site (unknown, enrich).",
+  "limitations": "35% standard, 50% total in court; legal entity Claim Assistance SAS, country not stated on the page (France inferred from Station F and BPI France references); cases can take weeks to over a year; only EU261-type claims",
+  "trust": "Trustpilot 4.5 from about 3,372 reviews; named backers Station F, BPI France, Aviva (per vendor page)",
+  "sources": [
+    {
+      "url": "https://www.refundmyticket.net/en",
+      "note": "35%, +15% court, no fee on failure, Claim Assistance SAS"
+    },
+    {
+      "url": "https://au.trustpilot.com/review/refundmyticket.net",
+      "note": "Trustpilot 4.5, 3,372 reviews (search snippet)"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 3372,
+        "url": "https://au.trustpilot.com/review/refundmyticket.net"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "About 3,372 Trustpilot reviews at 4.5, 68% five-star (search snippet); some critical reviews about long procedures.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Well-reviewed claim service at a high standard fee of 35%.",
+    "best_when": "you want no effort and no cost risk, and the claim is clearly EU261",
+    "watch_out": "35% is higher than Flight-Club (20%) or No Problem Flights (25% plus VAT); up to 50% in court",
+    "compare_to": "Refundio 35%/50%; Flightright 20-30% plus VAT",
+    "sources": [
+      {
+        "url": "https://www.refundmyticket.net/en",
+        "note": "fee"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "none",
+      "outcome_price": "35% (50% with legal action) of compensation",
+      "includes": "claim handling, partner lawyers and court costs"
+    }
+  ],
+  "contact": {
+    "method": "online claim form",
+    "url": "https://www.refundmyticket.net/en",
+    "note": "form on site"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "3-minute online form → initial opinion → paperwork and legal steps → payout minus fee",
+    "notes": "clear pricing; country and entity details thin; third-party sites quote a stale 18% rate",
+    "checked": "2026-12-04"
+  }
+}

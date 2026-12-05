@@ -1,0 +1,107 @@
+{
+  "id": "nietbezorgd",
+  "name": "NietBezorgd",
+  "website": "https://nietbezorgd.nl",
+  "country": "NL",
+  "category": "claims-and-disputes",
+  "sector": "consumer refund from non-delivering webshops",
+  "outcome": "money back, delivery or an agreed settlement from a webshop that did not deliver or refuse a refund",
+  "outcome_unit": "resolved webshop case",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "20% of the amount or goods recovered; nothing upfront and nothing if the case is not resolved. Court cases are run at the company's own expense."
+  },
+  "done_definition": "the webshop delivers, refunds or agrees a settlement after NietBezorgd's intervention",
+  "measured_by": "vendor",
+  "for_whom": "Consumers who paid a webshop that did not deliver, or refuses a refund or return; no minimum amount stated; Dutch webshops in practice",
+  "not_for": "business buyers (terms are written for consumers); people who want to handle the shop themselves after the first formal notice (the 20% still applies once intervention began)",
+  "requirements": "online intake form with proof of purchase and payment",
+  "limitations": "20% also applies to a settlement worth more than the purchase price; if the client withdraws midway, process costs and the authorised representative's fee are owed on top; a legal partner decides whether and when legal steps are taken; success is not guaranteed and the vendor may refuse a case without reasons; fee payable within one month via payment link; process costs, statutory interest and forfeited penalties go to NietBezorgd on top of the 20%; the fee is also owed if the client settles with the shop after NietBezorgd has started; escalation runs via a partner bailiff (Yards Deurwaardersdiensten), which decides whether to sue (https://nietbezorgd.nl/voorwaarden/)",
+  "trust": "Daadwerkelijke Handhaving B.V. (Amstelveen, KvK 97954802); Trustpilot 4.5 from 773 reviews; Thuiswinkel Business Partner; some critical reviews on slow replies and collection threats",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://nietbezorgd.nl/",
+      "note": "80/20 split, no cost upfront, media and partner logos"
+    },
+    {
+      "url": "https://nietbezorgd.nl/voorwaarden/",
+      "note": "20% fee, withdrawal costs, legal partner, liability"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/nietbezorgd.nl",
+      "note": "4.5 from 773 reviews (search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2022,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 773,
+        "url": "https://www.trustpilot.com/review/nietbezorgd.nl"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "100+ lawsuits claimed on own site; 133 Trustpilot reviews in the last 12 months; earliest customer case seen from August 2022",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth trying for a consumer who paid a Dutch webshop that went silent: no upfront cost and a large, mostly positive review base.",
+    "best_when": "the webshop does not deliver or refund and you have proof of payment",
+    "watch_out": "20% is also due on settlements above the purchase price, and withdrawing midway adds process costs; some reviewers report slow replies",
+    "compare_to": "A bank chargeback or the Dutch Thuiswinkel dispute route costs nothing but is not always available; a lawyer or bailiff charges per action.",
+    "sources": [
+      {
+        "url": "https://nietbezorgd.nl/voorwaarden/",
+        "note": "terms"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/nietbezorgd.nl",
+        "note": "reviews"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "fill in the 2-minute intake form with proof → NietBezorgd contacts the shop → legal partner and bailiff if needed → pay 20% of what is recovered",
+    "notes": "site in Dutch; no review totals on the site itself",
+    "checked": "2026-12-05"
+  },
+  "serves": [
+    "NL"
+  ],
+  "contact": {
+    "method": "online intake form",
+    "url": "https://nietbezorgd.nl/",
+    "note": "form with proof uploads; no phone number shown"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "none",
+      "outcome_price": "20% of recovered amount or goods",
+      "includes": "formal notice, legal partner and bailiff steps"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://nietbezorgd.nl/"
+    ],
+    "requirements": "proof of purchase and payment"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "id": "leadgrowth",
+  "name": "LeadGrowth",
+  "website": "https://weareleadgrowth.com",
+  "country": "ES",
+  "category": "sales-and-leads",
+  "serves": [
+    "ES",
+    "AR",
+    "MX",
+    "CL",
+    "CO",
+    "PE"
+  ],
+  "sector": "B2B appointment setting",
+  "outcome": "qualified sales meetings with prospects that meet the client's criteria, booked by outbound prospecting over LinkedIn, email and phone",
+  "outcome_unit": "qualified meeting held",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": false,
+    "text": "Turbo Sales plan: you pay only for meetings that took place and meet your criteria; billing starts only when prospecting starts. The price per meeting is not published.",
+    "estimate": {
+      "text": "Spanish market range of roughly EUR 15-300 per appointment set (market guide, not LeadGrowth rate); LeadGrowth quotes on request",
+      "sources": [
+        "https://tmsystem.es/blog/outsourcing-comercial/precio-concertacion-visitas-comerciales/"
+      ]
+    }
+  },
+  "done_definition": "a meeting with a prospect that meets the client's agreed criteria has taken place (the site says 'reuniones concretadas' and 'reuniones calificadas'; the exact definition is not published)",
+  "measured_by": "unknown, enrich",
+  "for_whom": "B2B software, IT and services companies in Spain and Latin America (Argentina, Mexico, Chile, Peru, Colombia) that want outbound meetings without hiring SDRs; the case studies show 27 to 161 meetings over 4 to 10 months.",
+  "not_for": "buyers who want to own the prospect database (with Turbo Sales you only get contacts that led to a qualified meeting; the dedicated Growth Squad team has a monthly fee and is not pay-per-result); buyers who need a published price per meeting.",
+  "requirements": "a free 2-3 week kick-off to define the target profile and messaging; a discovery call before start",
+  "limitations": "the price per meeting and the exact definition of a qualified meeting are not published; the site recommends at least three months for solid results; the Growth Squad plan on the same site is a monthly fee and does not count here; no public reviews found.",
+  "trust": "Barcelona-based; case studies with named clients and meeting counts on its own site (self-reported).",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://weareleadgrowth.com/servicios/",
+      "note": "Turbo Sales FAQ: pay only for meetings held; Growth Squad has a monthly fee; 3-month recommendation; free kick-off"
+    },
+    {
+      "url": "https://weareleadgrowth.com/casos-de-exito/",
+      "note": "named client cases with meeting counts"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Vates (XCP-ng and Xen Orchestra, 40 meetings in 10 months)",
+        "url": "https://vates.tech"
+      },
+      {
+        "name": "Descartes Drivin (logistics software, 30 meetings in 4 months)",
+        "url": "https://driv.in"
+      },
+      {
+        "name": "English Services (corporate language training, 27 meetings in 5 months)",
+        "url": "https://www.englishservices.com.ar"
+      },
+      {
+        "name": "Ache1 (software studio, 34 meetings in 3 months)",
+        "url": "https://www.ache1.com"
+      }
+    ],
+    "track_record": "named client cases on the vendor's own site; client websites confirmed by fetch on 2026-12-04; no independent reviews found (Clutch profile has none)",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote for a Spanish or Latin American B2B company that wants meetings without fixed cost, once the price per meeting and the meaning of 'qualified' are in writing.",
+    "best_when": "you sell to businesses in Spain or Latin America and have a closer ready for meetings.",
+    "watch_out": "no public price; vendor-reported results; check what happens with no-shows and out-of-target meetings.",
+    "compare_to": "the Growth Squad plan on the same site (monthly fee) or hiring SDRs",
+    "sources": [
+      {
+        "url": "https://weareleadgrowth.com/servicios/",
+        "note": "plan comparison"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "discovery call → free 2-3 week kick-off → prospecting starts, billing begins → pay per qualified meeting held",
+    "notes": "no prices published; definition of a meeting is vague; the case studies do not state the plan used",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://cal.com/leadgrowth/discovery-call",
+    "note": "free discovery call; contact form at https://weareleadgrowth.com/contactanos/"
+  },
+  "packages": [
+    {
+      "name": "Turbo Sales",
+      "fixed_price": "0",
+      "outcome_price": "price per qualified meeting held, not published",
+      "includes": "outbound prospecting, meetings with contacts that meet your criteria; source: https://weareleadgrowth.com/servicios/"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "0 (free kick-off)",
+    "recurring_fixed_cost": "0 for Turbo Sales",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://weareleadgrowth.com/servicios/",
+        "note": "billing starts only when prospecting starts"
+      }
+    ],
+    "requirements": "target profile and criteria for a qualified meeting"
+  }
+}

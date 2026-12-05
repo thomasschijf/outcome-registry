@@ -1,0 +1,104 @@
+{
+  "id": "doaprime",
+  "name": "DoaPrime",
+  "website": "https://doaprime.com",
+  "country": "IL",
+  "category": "cost-reduction",
+  "sector": "business expense audit and supplier cost reduction",
+  "outcome": "lower recurring business costs and recovered overcharges",
+  "outcome_unit": "verified saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Slogan on the vendor site: 'didn't save, didn't pay' (pay only if savings are achieved); no percentage or rate is published"
+  },
+  "done_definition": "savings achieved on a cost line or money recovered from an overcharge, reported in the savings report",
+  "measured_by": "vendor",
+  "for_whom": "Israeli companies and institutions with many supplier contracts (telecom, energy, shipping, insurance, bank fees, municipal tax, leasing); client logos include hospitals, banks and logistics firms",
+  "not_for": "tiny businesses with few supplier lines; companies outside Israel (Hebrew-language service)",
+  "requirements": "give access to invoices and supplier contracts for the audit",
+  "limitations": "fee share and contract terms not published; savings are verified by the vendor's own report; Hebrew-only site; unknown, enrich: caps, minimums, contract length",
+  "trust": "site says founded 2005; client logos shown for Shaare Zedek, Max, Bioness, KLM, DHL and others; no independent rating found",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://doaprime.com",
+      "note": "vendor homepage: slogan, services, process, client logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2005,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Shaare Zedek Medical Center",
+        "url": "https://www.szmc.org.il"
+      },
+      {
+        "name": "Max",
+        "url": "https://www.max.co.il"
+      },
+      {
+        "name": "Bioness",
+        "url": "https://bionessmedical.com"
+      }
+    ],
+    "track_record": "Client logos on the vendor's own homepage (identified from image file names, sites confirmed by fetch); no independent reviews found (web search 2026-12-05); client names inferred from logo image file names (no alt text); only the Bioness logo was confirmed visually",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Plausible for Israeli mid-size and large organisations with many supplier lines and no in-house procurement team; no cost unless savings arrive.",
+    "best_when": "many recurring supplier invoices (telecom, shipping, insurance, bank fees) that nobody has audited in years",
+    "watch_out": "fee share is not published and the vendor measures the saving itself: agree the baseline, share and term in writing first",
+    "compare_to": "doing an audit in-house or hiring an hourly procurement consultant",
+    "sources": [
+      {
+        "url": "https://doaprime.com",
+        "note": "services and slogan"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "analyse spending → audit invoices and contracts → optimise terms and recover retroactively → savings reports → final management summary",
+    "notes": "five-step process and long service list, but no fee share, no numbers on savings, no case studies, no written testimonials",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "phone or email",
+    "url": "https://doaprime.com",
+    "note": "03-6444089, info@doaprime.com, Tel Aviv"
+  },
+  "packages": [
+    {
+      "name": "Cost reduction audit",
+      "fixed_price": "none listed",
+      "outcome_price": "share of savings, not published",
+      "includes": "spend analysis, invoice and contract audit, renegotiation, retroactive recovery, savings reports"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://doaprime.com",
+        "note": "no fixed fee mentioned; pay only if savings"
+      }
+    ],
+    "requirements": "invoices and supplier contracts"
+  },
+  "serves": [
+    "IL"
+  ]
+}

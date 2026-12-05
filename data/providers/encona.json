@@ -1,0 +1,121 @@
+{
+  "id": "encona",
+  "name": "Encona",
+  "website": "https://encona.pl",
+  "country": "PL",
+  "category": "tax-and-grants",
+  "sector": "R&D tax relief (ulga B+R), IP Box and other innovation reliefs",
+  "outcome": "tax benefit obtained from Polish innovation reliefs (B+R, IP Box, prototype, robotization)",
+  "outcome_unit": "tax benefit received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Success fee only: nothing for analysis, documentation, calculations or filings; fee due once the client actually has the benefit (for refunds of earlier years, when the money is on the account). No percentage published.",
+    "estimate": {
+      "text": "Polish B+R relief advisers commonly take a percentage of the tax saved; one adviser illustrates 20% (PLN 40,000 on a PLN 200,000 refund). Estimate for the market, not Encona own rate",
+      "sources": [
+        {
+          "url": "http://tossatax.pl/ulgi-podatkowe/ulgi-podatkowe-najczestsze-obiekcje-przedsiebiorcow/",
+          "note": "20% example of success fee on B+R relief"
+        },
+        {
+          "url": "https://abgi-poland.com/ulgi/ulga-badawczo-rozwojowa-br/",
+          "note": "fee computed on tax saving"
+        }
+      ]
+    }
+  },
+  "done_definition": "tax benefit actually obtained by the client (reduced tax or refund received)",
+  "measured_by": "client's tax result / money received",
+  "for_whom": "Polish companies (CIT/PIT) with engineering, software or product development spending that may qualify for B+R relief, IP Box or related innovation reliefs, including refunds for earlier years",
+  "not_for": "companies outside Poland; companies without eligible development work",
+  "requirements": "project and payroll/cost data for the analysed years; access to tax filings",
+  "limitations": "no fee percentage published; scope is Polish tax reliefs only; Encona says it supports inspections and its responsibility runs until the tax liability expires (up to five years); sector and size limits unknown, enrich",
+  "trust": "Encona Sp. z o.o., Warsaw; CEO Karol Kula; says it has worked on B+R relief for about 10 years (self-reported); ten named client testimonials and a logo wall on its site",
+  "agent_access": "Contact by email biuro@encona.pl or phone 22 479 59 66",
+  "sources": [
+    {
+      "url": "https://encona.pl/",
+      "note": "success-fee-only wording, testimonials, logos"
+    },
+    {
+      "url": "https://encona.pl/jak-wybrac-firme-do-rozliczenia-ulgi-br-10-rzeczy-ktore-warto-sprawdzic-przed-rozpoczeciem-wspolpracy/",
+      "note": "fee timing, no upfront fees, inspection support"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Riverdi",
+        "url": "https://riverdi.com"
+      },
+      {
+        "name": "Fanum",
+        "url": "https://www.fanum.pl"
+      },
+      {
+        "name": "Carbon Studio",
+        "url": "https://carbonstudio.pl"
+      }
+    ],
+    "track_record": "Named testimonials (Riverdi, Fanum, Carbon Studio and seven more) and a logo wall on own site; three client websites confirmed by fetch; no independent ratings found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Credible success-fee-only specialist for Polish B+R relief; proof is named clients only.",
+    "best_when": "a Polish company does development work and wants to claim B+R or IP Box with no upfront cost",
+    "watch_out": "ask for the percentage, how it is computed (tax saved or deduction) and who bears risk if the tax office challenges the relief",
+    "compare_to": "mixed fixed-plus-success-fee tax advisers",
+    "sources": [
+      {
+        "url": "https://encona.pl/",
+        "note": "terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact → potential analysis → project mapping and documentation → filing → fee after benefit",
+    "notes": "percentage not published; counters on site did not load",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "email or phone",
+    "url": "https://encona.pl/",
+    "note": "biuro@encona.pl, 22 479 59 66"
+  },
+  "packages": [
+    {
+      "name": "Success fee",
+      "fixed_price": "PLN 0",
+      "outcome_price": "unknown, enrich (share of tax benefit)",
+      "includes": "analysis, documentation, calculations, filings, correspondence, inspection support"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://encona.pl/",
+        "note": "no upfront fees"
+      }
+    ],
+    "requirements": "project, cost and payroll data"
+  },
+  "serves": [
+    "PL"
+  ]
+}

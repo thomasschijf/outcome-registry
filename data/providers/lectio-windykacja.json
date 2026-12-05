@@ -1,0 +1,121 @@
+{
+  "id": "lectio-windykacja",
+  "name": "Lectio Windykacja",
+  "website": "https://lectiowindykacja.pl",
+  "country": "PL",
+  "serves": [
+    "PL"
+  ],
+  "category": "debt-collection",
+  "sector": "B2B debt collection",
+  "outcome": "overdue business receivable collected from the debtor",
+  "outcome_unit": "amount collected",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No win, no fee: commission only on money actually recovered, no upfront fees; the rate is set per case and not published",
+    "estimate": {
+      "text": "about 10-30% of the amount collected, higher for older debts (market range for Polish B2B collection, not the vendor's tariff)",
+      "sources": [
+        {
+          "url": "https://kancelariadkk.pl/wynagrodzenie-za-rezultat-jak-bezpiecznie-stosowac-success-fee",
+          "note": "success fee practice in Polish debt collection"
+        },
+        {
+          "url": "https://lectiowindykacja.pl/windykacja-susz/",
+          "note": "vendor page: no win no fee, no upfront fees"
+        }
+      ]
+    }
+  },
+  "done_definition": "money received from the debtor; commission is charged on the recovered amount only",
+  "measured_by": "payment received by the creditor",
+  "for_whom": "Polish companies and sole traders with overdue B2B invoices against debtors in Poland; free 45-minute consultation and free valuation first",
+  "not_for": "buyers who want a published tariff; consumer debts; debtors outside Poland (not stated on the site)",
+  "requirements": "invoices and proof of delivery or contract; details of the debtor",
+  "limitations": "commission rate not published, quoted per case; court and bailiff costs not specified on the pages checked, ask before signing; minimum case size unknown, enrich; services also include detective work and debt purchase, which are priced separately",
+  "trust": "registered company in Wrocław (KRS 0000752840); 14 signed reference letters from clients per its own site, three shown with company names; no independent star rating found",
+  "agent_access": "none; contact form, email and phone",
+  "sources": [
+    {
+      "url": "https://lectiowindykacja.pl/windykacja-susz/",
+      "note": "no win no fee, no upfront fees, testimonials"
+    },
+    {
+      "url": "https://lectiowindykacja.pl/kontakt/",
+      "note": "contact, company data"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "ELECTRO-POINT (Radosław Ochej)",
+        "url": "http://electropoint.pl"
+      },
+      {
+        "name": "Rosiński Logistics",
+        "url": "https://rl-kruszywa.pl"
+      },
+      {
+        "name": "WOJAR (Zakład Robót Instalacyjnych)",
+        "url": "https://zriwojar.pl"
+      }
+    ],
+    "track_record": "Signed reference letters on its own site: ELECTRO-POINT recovered over PLN 130,000; Rosiński Logistics recovered more than double the original loss; WOJAR recovered 5 of 6 cases (https://lectiowindykacja.pl/windykacja-susz/). Self-reported only.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible choice for a Polish SME with unpaid B2B invoices and no collections staff, but the rate is unknown until quoted.",
+    "best_when": "invoices are overdue but the debtor is still solvent and reachable; you want zero upfront cost.",
+    "watch_out": "rate and court-cost handling are not public; success claims are self-reported; no independent rating found.",
+    "compare_to": "Hiring a collector or using a law firm hourly costs fixed fees whatever the result; other Polish no-win-no-fee agencies quote a similar 10-30% range.",
+    "sources": [
+      {
+        "url": "https://lectiowindykacja.pl/windykacja-susz/",
+        "note": "vendor terms and testimonials"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free consultation by phone or video → free valuation of the claim → amicable collection → court route if needed",
+    "notes": "commission not published; no minimum or country scope stated; testimonials are images/letters",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://lectiowindykacja.pl/kontakt/",
+    "note": "email biuro@lectiowindykacja.pl; free consultation"
+  },
+  "packages": [
+    {
+      "name": "No win, no fee collection",
+      "fixed_price": "0 zł upfront",
+      "outcome_price": "commission on recovered amount, set per case",
+      "includes": "amicable collection, court collection, business intelligence on the debtor"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated (0 zł upfront fees)",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://lectiowindykacja.pl/windykacja-susz/",
+        "note": "0 zł upfront fees"
+      }
+    ],
+    "requirements": "invoices, contract or proof of delivery"
+  }
+}

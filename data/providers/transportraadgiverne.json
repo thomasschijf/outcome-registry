@@ -1,0 +1,117 @@
+{
+  "id": "transportraadgiverne",
+  "name": "TransportRådgiverne",
+  "website": "https://transportraadgiverne.dk",
+  "country": "DK",
+  "serves": [
+    "DK",
+    "SE"
+  ],
+  "category": "cost-reduction",
+  "sector": "transport and logistics cost optimisation",
+  "outcome": "Lower transport costs through carrier tenders and renegotiated freight agreements",
+  "outcome_unit": "documented lasting transport cost reduction",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Client pays for consulting only if an optimisation with a lasting cost reduction is achieved; no percentage or formula published; other services are hourly",
+    "estimate": {
+      "text": "unknown, enrich",
+      "sources": [
+        "https://transportraadgiverne.dk/en/prices"
+      ]
+    }
+  },
+  "done_definition": "optimisation with sustained cost reduction in the signed carrier agreements",
+  "measured_by": "unknown, enrich",
+  "for_whom": "Danish and Swedish companies with sizeable transport and logistics budgets (road, sea, air) that want carrier tenders and contract renegotiation; examples are manufacturers and wholesalers with multi-country flows",
+  "not_for": "very small shippers with little freight volume; buyers who want a fixed published price",
+  "requirements": "transport and freight data for the analysis; willingness to run a tender",
+  "limitations": "fee percentage and fee period not published and depend on the transport budget; savings baseline not described; other services billed hourly; Denmark and Sweden offices only",
+  "trust": "Founded 2012; offices in Hørsholm, Vejle and Stockholm; Gazelle award badges 2024 and 2025 shown on the site",
+  "agent_access": "Contact form and email; no API or self-serve sign-up.",
+  "packages": [
+    {
+      "name": "Success fee (no cure, no pay)",
+      "fixed_price": "none stated",
+      "outcome_price": "fee only if a lasting saving is achieved; rate not published",
+      "includes": "market overview, tender, negotiation, follow-up over the contract period"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      "https://transportraadgiverne.dk/en/prices"
+    ],
+    "requirements": "freight data and contracts"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://transportraadgiverne.dk/en",
+    "note": "unknown, enrich"
+  },
+  "sources": [
+    {
+      "url": "https://transportraadgiverne.dk/en/prices",
+      "note": "no cure no pay wording, hourly for other services"
+    },
+    {
+      "url": "https://transportraadgiverne.dk/en/about-us/how-do-we-do-it",
+      "note": "approach and guarantee over contract period"
+    },
+    {
+      "url": "https://transportraadgiverne.dk/cases/hardi-international",
+      "note": "case with HARDI"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2012,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Nomeco",
+        "url": "https://www.nomeco.dk"
+      },
+      {
+        "name": "HARDI International",
+        "url": "https://hardi.com"
+      },
+      {
+        "name": "Sika Danmark",
+        "url": "https://dnk.sika.com"
+      }
+    ],
+    "track_record": "Cases and testimonials from named companies on the vendor site (Asetek, Elis Danmark, Nomeco, HARDI, Sika Danmark and others); claims 30-40 projects a year. Client sites confirmed by fetch.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Low-risk way to tender transport contracts if the fee share is agreed in writing first.",
+    "best_when": "annual freight spend is large and carrier contracts have not been retendered for years",
+    "watch_out": "ask for the fee percentage, its duration and how the saving baseline is set",
+    "compare_to": "running the tender in-house or hourly logistics consultants",
+    "sources": [
+      {
+        "url": "https://transportraadgiverne.dk/en/prices",
+        "note": "success fee principle"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact → data review → market tender → negotiation → follow-up over contract period",
+    "notes": "established, sales-led; fee share and baseline not published",
+    "checked": "2026-12-04",
+    "sales_led": true
+  }
+}

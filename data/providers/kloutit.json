@@ -1,0 +1,123 @@
+{
+  "id": "kloutit",
+  "name": "Kloutit",
+  "website": "https://www.kloutit.com",
+  "country": "ES",
+  "category": "revenue-recovery",
+  "sector": "payments",
+  "outcome": "chargeback disputes fought and won",
+  "outcome_unit": "recovered chargeback",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "20% of every recovered chargeback (self-managed) or 30% (outsourced, specialists run the whole process); custom for high volume; no monthly fee, no setup cost, nothing for lost cases, cancel any time"
+  },
+  "done_definition": "chargeback won and funds returned",
+  "measured_by": "payment processor outcome",
+  "for_whom": "unknown, enrich",
+  "not_for": "unknown, enrich",
+  "requirements": "connect a PSP or acquirer so evidence can be pulled",
+  "limitations": "unknown, enrich",
+  "trust": "founded 2024 in Spain; about 200 active clients in nine countries per CincoDías via Xataka (not independently checked)",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://www.kloutit.com/pricing",
+      "note": "vendor pricing page: 20% / 30%, no fixed fees"
+    },
+    {
+      "url": "https://www.xataka.com/robotica-e-ia/contracargos-hemorragia-silenciosa-e-commerce-startup-catalana-esta-ganando-dinero-tapandola",
+      "note": "article naming clients and client count"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2024,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Cabify",
+        "url": "https://cabify.com"
+      },
+      {
+        "name": "TaxDown",
+        "url": "https://taxdown.es"
+      },
+      {
+        "name": "Playtomic",
+        "url": "https://playtomic.com"
+      },
+      {
+        "name": "Wallapop",
+        "url": "https://wallapop.com"
+      },
+      {
+        "name": "Factorial",
+        "url": "https://factorial.com"
+      }
+    ],
+    "track_record": "Xataka names Wallapop, Cabify, Playtomic, Factorial and TaxDown as clients and reports almost 200 active clients; Playtomic is also named on the vendor homepage.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for Spanish and European merchants or platforms with recurring chargebacks that want a pay-on-recovery service.",
+    "best_when": "steady chargeback volume and no in-house dispute team",
+    "watch_out": "30% for the outsourced mode is a large cut on big disputes; a young company",
+    "compare_to": "Chargeflow charges 25% per recovered chargeback",
+    "sources": [
+      {
+        "url": "https://www.kloutit.com/pricing",
+        "note": "fees"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "connect PSP or acquirer → AI gathers evidence and builds the defence → disputes filed → 20% or 30% of recovered amounts billed",
+    "notes": "pricing is clear; audience and onboarding timeline are thin; young company",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.kloutit.com",
+    "note": "sign-up or demo from homepage"
+  },
+  "packages": [
+    {
+      "name": "Self-managed",
+      "fixed_price": "$0",
+      "outcome_price": "20% of each recovered chargeback",
+      "includes": "Kloutit technology, your team keeps control"
+    },
+    {
+      "name": "Outsourced",
+      "fixed_price": "$0",
+      "outcome_price": "30% of each recovered chargeback",
+      "includes": "specialists run the process end to end"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.kloutit.com/pricing",
+        "note": "no monthly fee, no setup cost"
+      }
+    ],
+    "requirements": "PSP or acquirer connection"
+  },
+  "serves": [
+    "ES",
+    "EU"
+  ]
+}

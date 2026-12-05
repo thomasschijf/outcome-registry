@@ -1,0 +1,95 @@
+{
+  "id": "reduza-ja",
+  "name": "Reduza Já",
+  "website": "https://reduzaja.com.br",
+  "country": "BR",
+  "serves": [
+    "BR"
+  ],
+  "category": "cost-reduction",
+  "sector": "telecom and IT contract and invoice audit",
+  "outcome": "Lower telecom and IT bills and refunds of wrong charges, through a free audit and carrier renegotiation",
+  "outcome_unit": "documented saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "no upfront cost; fee is an agreed share of the savings (site example: 30% of the monthly saving); nothing owed without savings"
+  },
+  "done_definition": "a saving is implemented and shown in a before-and-after comparison report",
+  "measured_by": "vendor, from before-and-after savings report",
+  "for_whom": "Brazilian companies with several carrier or IT contracts and monthly telecom invoices large enough for a saving of thousands of reais a month (the site's example is R$ 14,000 a month)",
+  "not_for": "very small companies with one or two lines; buyers who want to keep all savings",
+  "requirements": "telecom and IT contracts, invoices and billing history; authority to negotiate with carriers",
+  "limitations": "fee percentage is not public (the site's example uses 30% of monthly savings); contract length and how long the share runs are not stated; Brazil only; savings figures on the site are labelled estimates",
+  "trust": "founded 2015 per the vendor site; named client testimonials with logos",
+  "agent_access": "Partly: free audit form (name, phone, email, CNPJ) or WhatsApp; the audit needs contracts and invoices from a human.",
+  "packages": [
+    {
+      "name": "Telecom/IT cost audit",
+      "fixed_price": "none",
+      "outcome_price": "agreed share of savings (example on site: 30% of monthly saving)",
+      "includes": "free audit, renegotiation with carriers, monthly monitoring and reports"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://reduzaja.com.br/"
+    ],
+    "requirements": "telecom and IT contracts, invoices and billing history; authority to negotiate with carriers"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://reduzaja.com.br/",
+    "note": "form for free audit (name, phone, email, CNPJ) or WhatsApp https://wa.me/5543991755353; give monthly telecom spend and carriers"
+  },
+  "sources": [
+    {
+      "url": "https://reduzaja.com.br/",
+      "note": "vendor home: no upfront cost, pay only from savings, 30% example, testimonials and logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "2015",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Tecmedic",
+        "url": "https://www.tecmedic.com.br"
+      },
+      {
+        "name": "LogBrasil",
+        "url": "https://www.logbrasil.com.br"
+      },
+      {
+        "name": "Brandt Meio Ambiente",
+        "url": "https://www.brandt.com.br"
+      }
+    ],
+    "track_record": "Named testimonials from Tecmedic, LogBrasil and Brandt (logos on the vendor home page; each client site confirmed by fetch); other logos shown without cases; no third-party reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Brazilian mid-size companies with sizeable telecom bills and no time to audit; ask for the exact percentage and its duration first.",
+    "best_when": "you have many lines or carrier contracts and nobody reviews invoices",
+    "watch_out": "share rate and duration are not public; savings figures on the site are estimates and partly inconsistent",
+    "compare_to": "doing a one-off in-house contract review, or other success-fee telecom auditors in Brazil"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free audit form → contract and billing review → renegotiation with carriers → monthly monitoring and report",
+    "notes": "fee model clear, percentage only as an example; testimonial figures inconsistent between versions",
+    "checked": "2026-12-04"
+  }
+}

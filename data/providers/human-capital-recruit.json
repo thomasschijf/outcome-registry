@@ -1,0 +1,112 @@
+{
+  "id": "human-capital-recruit",
+  "name": "Human Capital Recruit",
+  "website": "https://humancapitalrecruit.com",
+  "country": "RO",
+  "category": "recruiting",
+  "serves": [
+    "RO"
+  ],
+  "sector": "recruitment (iGaming, IT, customer support)",
+  "outcome": "a confirmed hire for an open role",
+  "outcome_unit": "confirmed hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Success fee, usually 18-21% of the annual gross salary of the hire, payable only once a hire is confirmed; custom pricing for larger or recurring projects"
+  },
+  "done_definition": "a candidate is hired (hire confirmed)",
+  "measured_by": "employer hire confirmation",
+  "for_whom": "Romanian companies in iGaming and gambling, IT and customer support hiring individual roles; also recruits workers from Asia for Romanian employers; per-role hiring rather than large RPO programmes",
+  "not_for": "unknown, enrich",
+  "requirements": "a defined role and salary range; employer must be in Romania",
+  "limitations": "percentage given only as 'usually' 18-21%, exact rate set per project; replacement guarantee terms not found on the services page; separate pricing page not reachable; focus on three sectors; outcome measured by employer confirmation",
+  "trust": "claims 75% of roles filled in 30 days and 95% first-year retention (self-reported); '100+ reviews' badge without named platform",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://humancapitalrecruit.com/en/our-services/",
+      "note": "services page: success-fee basis 18-21%, payable once hire confirmed"
+    },
+    {
+      "url": "https://humancapitalrecruit.com/",
+      "note": "homepage: client testimonials and logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "NetBet",
+        "url": "https://www.netbet.ro/"
+      },
+      {
+        "name": "R.E.I. Development Services",
+        "url": "https://www.rei-d-services.com/"
+      },
+      {
+        "name": "Hypenosis",
+        "url": "https://hypenosis.ro/"
+      }
+    ],
+    "track_record": "named testimonials from NetBet (CEO), R.E.I. Development Services, Hypenosis, IMO and others on the vendor homepage; client sites fetched 2026-12-04; no independent rating platform found",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for a Romanian iGaming, IT or support employer that wants to pay only on a hire; 18-21% is in the usual 15-25% Romanian range.",
+    "best_when": "you hire a few specialist roles and have no internal recruiter",
+    "watch_out": "check the replacement guarantee and what counts as a confirmed hire in the contract; proof rests on own-site testimonials",
+    "compare_to": "other Romanian agencies on success fee at 15-25% of annual salary",
+    "sources": [
+      {
+        "url": "https://humancapitalrecruit.com/en/our-services/",
+        "note": "fee range"
+      },
+      {
+        "url": "https://www.news365.ro/taxe-si-comisioane-la-agentiile-de-recrutare-ce-platesti-de-fapt/",
+        "note": "market range 12-25%"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "request a quote → role briefing → sourcing and shortlist → interviews → hire confirmed, fee due",
+    "notes": "fee range on services page but separate pricing page returned 404; no guarantee terms; no founding year",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://humancapitalrecruit.com/en/",
+    "note": "request through the site"
+  },
+  "packages": [
+    {
+      "name": "Success-fee recruitment",
+      "fixed_price": "0",
+      "outcome_price": "18-21% of annual gross salary",
+      "includes": "sourcing, screening and shortlist; source: https://humancapitalrecruit.com/en/our-services/"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "0",
+    "recurring_fixed_cost": "0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://humancapitalrecruit.com/en/our-services/",
+        "note": "no upfront or retainer fee mentioned"
+      }
+    ],
+    "requirements": "defined role and salary range"
+  }
+}

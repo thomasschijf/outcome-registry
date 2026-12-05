@@ -1,0 +1,115 @@
+{
+  "id": "getida",
+  "name": "GETIDA",
+  "website": "https://getida.com",
+  "country": "US",
+  "serves": [
+    "US",
+    "GB",
+    "DE",
+    "CA"
+  ],
+  "category": "revenue-recovery",
+  "sector": "Amazon FBA reimbursements",
+  "outcome": "Money Amazon owes the seller (lost or damaged FBA stock, inbound shipment shortages, fee overcharges, lost removals) found by continuous audit and claimed by GETIDA's case team",
+  "outcome_unit": "recovered dollar",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Performance-based commission starting at 20% of recovered FBA reimbursements, no setup or monthly fee; nothing is charged on the first USD 400 recovered (promo). Higher tiers are not shown on the page."
+  },
+  "done_definition": "Amazon pays the reimbursement into the seller account",
+  "measured_by": "Amazon payout",
+  "for_whom": "Amazon FBA sellers (1P Seller Central accounts) with steady FBA volume who want claims filed and chased by someone else; US marketplace first, the site does not list other marketplaces",
+  "not_for": "Very small sellers whose recoveries would be a few hundred dollars (promo covers the first USD 400, then the fee applies); Vendor Central 1P accounts",
+  "requirements": "Authorise GETIDA as a Selling Partner on Seller Central (assumed from the Seller Central app listing; the page does not spell it out)",
+  "limitations": "Commission above the 20% starting rate is not published; supported marketplaces and countries are not listed; Amazon's 60-day claim window and cost-based reimbursement shrink claims; claimed 90% success rate is self-reported",
+  "trust": "Authorised Amazon Selling Partner and Seller Central app store listing (vendor statement); five named brand logos on the homepage",
+  "agent_access": "Sign-up at new.getida.com/signup, but the seller must authorise Seller Central access; no public API or email found.",
+  "sources": [
+    {
+      "url": "https://getida.com/",
+      "note": "home: how it works, logos, claims"
+    },
+    {
+      "url": "https://getida.com/pricing",
+      "note": "performance-based pricing starting at 20%, no monthly fee, first USD 400 free"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Bulletproof",
+        "url": "https://www.bulletproof.com"
+      },
+      {
+        "name": "Claire's",
+        "url": "https://www.claires.com"
+      },
+      {
+        "name": "Leatherman",
+        "url": "https://www.leatherman.com"
+      },
+      {
+        "name": "Nutrafol",
+        "url": "https://www.nutrafol.com"
+      }
+    ],
+    "track_record": "Five brand logos on the homepage (names from the logo files; four client sites confirmed to resolve); no independent review score found (the site links to Rave Capture reviews).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "A recognised FBA reimbursement service with a clear commission-only start rate; worth comparing against capped 15% providers.",
+    "best_when": "you have recurring FBA losses and no time to file claims",
+    "watch_out": "top commission tier unpublished; logos are not case studies",
+    "compare_to": "Refunzo charges 15% capped at USD 5,000 per account; filing claims yourself is free.",
+    "sources": [
+      {
+        "url": "https://getida.com/pricing",
+        "note": "rate"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "sign up → authorise Seller Central → continuous audit → case team files claims → reimbursements paid, commission on recovered",
+    "notes": "starting rate only; testimonials by first name; no founding date on the page",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://new.getida.com/signup",
+    "note": "contact page https://getida.com/contact-us/"
+  },
+  "packages": [
+    {
+      "name": "Performance-based",
+      "fixed_price": "USD 0",
+      "outcome_price": "from 20% of recovered reimbursements; first USD 400 free (promo)",
+      "includes": "continuous audit, claim filing and follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "USD 0",
+    "recurring_fixed_cost": "USD 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://getida.com/pricing",
+        "note": "free to join, no monthly fee"
+      }
+    ],
+    "requirements": "Authorise GETIDA as a Selling Partner on Seller Central (assumed from the Seller Central app listing; the page does not spell it out)"
+  },
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  }
+}

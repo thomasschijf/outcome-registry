@@ -1,0 +1,105 @@
+{
+  "id": "ucak-rotar",
+  "name": "Uçak-Rötar.tr (Yource)",
+  "website": "https://www.ucak-rotar.tr",
+  "country": "NL",
+  "serves": [
+    "TR",
+    "EU",
+    "GB"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "air passenger rights (EU261)",
+  "outcome": "flight delay or cancellation compensation recovered from the airline",
+  "outcome_unit": "recovered compensation",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "35% of the recovered amount in most cases, plus a further 15% when legal proceedings are needed; due only after the airline has paid"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "payment received from the airline",
+  "for_whom": "consumers in Turkey (Turkish-language site; sister sites in many countries) with flights delayed 3+ hours or cancelled on EU airlines or departing from the EU, EUR 250-600 per passenger",
+  "not_for": "flights outside EU261 scope (non-EU airline arriving in the EU), delays caused by extraordinary circumstances, people wanting to keep more than about two thirds of the payout",
+  "requirements": "flight details and booking proof submitted online",
+  "limitations": "fee is high compared with some competitors (35%, plus 15% for legal proceedings); EU261 and similar rules only, so flights with a non-EU airline arriving in the EU are out; operator Yource B.V. is in the Netherlands, no Turkish entity seen; Trustpilot reviewers complain of slow contact and the high cut",
+  "trust": "Part of the Yource network (Flight Delayed, since 2010); Trustpilot 4.4 from 36,932 reviews; 98% win rate and 1M passengers are self-reported",
+  "agent_access": "Yes: public online claim form at https://www.ucak-rotar.tr/claim; an agent supplies flight number, date, booking reference and passenger details.",
+  "sources": [
+    {
+      "url": "https://www.ucak-rotar.tr/ucus-gecikmesi",
+      "note": "35% fee, +15% for legal proceedings, no win no fee, owner Yource B.V."
+    },
+    {
+      "url": "https://www.trustpilot.com/review/flight-delayed.com",
+      "note": "Trustpilot profile under Yource, 4.4 from 36,932 reviews (via search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2010,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.4,
+        "count": 36932,
+        "url": "https://www.trustpilot.com/review/flight-delayed.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported: 1 million passengers helped, legal teams in 9 countries (https://www.ucak-rotar.tr/ucus-gecikmesi).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Works for Belgian and Dutch passengers who want zero risk and no effort; you give up about a third of the payout.",
+    "best_when": "a clear EU261 case for a Turkish-speaking passenger who wants zero risk and no effort",
+    "watch_out": "35% is above what some rivals charge; legal escalation adds 15%; compare the fee before submitting",
+    "compare_to": "EUclaim charges 31% plus a EUR 33 file fee per person; claiming directly from the airline is free but takes your time",
+    "sources": [
+      {
+        "url": "https://www.vlucht-vertraagd.be/vlucht-vertraagd",
+        "note": "terms"
+      },
+      {
+        "url": "https://www.euclaim.nl/",
+        "note": "comparison"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No cure, no pay claim",
+      "fixed_price": "none",
+      "outcome_price": "35% of recovered amount (+15% if legal proceedings are needed)",
+      "includes": "claim handling against the airline, legal teams in the airline's country, price list at /fiyat-listesi"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.ucak-rotar.tr/ucus-gecikmesi"
+    ],
+    "requirements": "online claim form with flight details"
+  },
+  "contact": {
+    "method": "online claim form",
+    "url": "https://www.ucak-rotar.tr/claim",
+    "note": "contact page at /iletisim; no phone or email seen"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "enter flight details → eligibility check → claim handled against the airline → payout minus fee after the airline pays",
+    "notes": "established vendor; Turkish site is a sister of the Dutch and Belgian ones; stats self-reported",
+    "checked": "2026-12-04"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "id": "my-refund-finder",
+  "name": "My Refund Finder",
+  "website": "https://www.myrefundfinder.com.au",
+  "country": "AU",
+  "serves": [
+    "AU",
+    "NZ"
+  ],
+  "category": "revenue-recovery",
+  "sector": "Unclaimed money recovery",
+  "outcome": "Unclaimed money held by Australian and New Zealand authorities found for the person or company and claimed on their behalf",
+  "outcome_unit": "recovered dollar",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "20% plus GST of money actually recovered; no upfront costs and no fee if nothing is recovered."
+  },
+  "done_definition": "The holding organisation approves the claim and pays the funds to the client",
+  "measured_by": "Payout from the holding organisation",
+  "for_whom": "Australian and New Zealand individuals and companies that may have forgotten bank balances, shares, super or other unclaimed funds",
+  "not_for": "People who prefer to search and claim for free themselves through the government unclaimed money registers",
+  "requirements": "Sign a Letter of Authority; identity and entitlement documents uploaded through the client portal",
+  "limitations": "20% plus GST is taken from what is recovered although claiming yourself is free; claims can take months because of government red tape; the firm often contacts people unprompted, which some reviewers first took for a scam; founding year and ABN not shown on the page",
+  "trust": "Verified ProductReview.com.au profile (13 reviews, all positive); some reviewers say the firm called them first and checked out as legitimate",
+  "agent_access": "Free search via the Find My Money form on the site; the Letter of Authority and identity documents must come from the person. No API found.",
+  "sources": [
+    {
+      "url": "https://www.myrefundfinder.com.au/how-it-works",
+      "note": "20% plus GST, no upfront cost, steps"
+    },
+    {
+      "url": "https://www.productreview.com.au/listings/my-refund-finder",
+      "note": "ProductReview 5.0 from 13 reviews, verified listing"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "ProductReview.com.au",
+        "rating": 5,
+        "count": 13,
+        "url": "https://www.productreview.com.au/listings/my-refund-finder"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "13 reviews, all positive, several naming the same staff member; no scam accusations found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Fine if you want someone else to handle claim paperwork; you can search the same registers free yourself.",
+    "best_when": "you want unclaimed funds found and lodged for you without upfront cost",
+    "watch_out": "20% plus GST is a lot for money you could claim free; unsolicited contact; slow government processing",
+    "compare_to": "Searching and claiming through the official government unclaimed money registers is free.",
+    "sources": [
+      {
+        "url": "https://www.myrefundfinder.com.au/how-it-works",
+        "note": "fee"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free Find My Money search → Letter of Authority → upload ID and entitlement documents → firm lodges claim → paid to you minus 20% plus GST",
+    "notes": "fee clear on how-it-works page; no founding year or case studies",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.myrefundfinder.com.au",
+    "note": "Find My Money form; phone 0436 347 401"
+  },
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "AUD 0",
+      "outcome_price": "20% plus GST of recovered money",
+      "includes": "search, claim lodging and follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "AUD 0",
+    "recurring_fixed_cost": "AUD 0",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.myrefundfinder.com.au/how-it-works",
+        "note": "no upfront costs"
+      }
+    ],
+    "requirements": "Sign a Letter of Authority; identity and entitlement documents uploaded through the client portal"
+  },
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  }
+}

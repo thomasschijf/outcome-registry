@@ -1,0 +1,104 @@
+{
+  "category": "claims-and-disputes",
+  "sector": "consumer claims / travel",
+  "outcome": "flight delay or cancellation compensation under EU261",
+  "outcome_unit": "paid compensation claim",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "done_definition": "airline has paid the compensation",
+  "measured_by": "airline payment received",
+  "for_whom": "passengers in Norway with a flight delayed 3+ hours, cancelled or denied boarding on an EU261-covered flight in the last 3 years",
+  "not_for": "flights outside EU261 scope, delays caused by extraordinary circumstances such as severe weather, claims older than the limitation period",
+  "requirements": "booking reference and flight details; consent to represent you against the airline",
+  "id": "flyforsinkelser-no",
+  "name": "Flyforsinkelser.no",
+  "website": "https://flyforsinkelser.no",
+  "country": "NO",
+  "serves": [
+    "NO",
+    "EU"
+  ],
+  "price": {
+    "public": true,
+    "text": "35% including VAT of the compensation recovered; no cost if no compensation; court cases included"
+  },
+  "limitations": "35% incl. VAT fee; EU261 limits apply; fee also due if the airline pays you directly; processing 6-12 months on average; reviewers report disputes over 30% of expenses and slow handling",
+  "trust": "Trustpilot 4.5 (about 2,300 reviews); active since 2012 (self-reported)",
+  "sources": [
+    {
+      "url": "https://flyforsinkelser.no/ofte-stilte-sporsmal",
+      "note": "35% incl. VAT, no cure no pay, court included"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/flyforsinkelser.no",
+      "note": "rating and count"
+    }
+  ],
+  "proof": {
+    "in_business_since": 2012,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 2295,
+        "url": "https://www.trustpilot.com/review/flyforsinkelser.no",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Self-reported 977,000 passengers helped since 2012 (https://flyforsinkelser.no).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth it for hands-off EU261 claims including court at one flat 35%.",
+    "best_when": "you want no risk and may need court to get paid",
+    "watch_out": "35% incl. VAT is the highest of the Norwegian agencies; owner entity not named on the homepage",
+    "compare_to": "Flyhjelp.no takes 30% (45% if court); self-filing is free.",
+    "sources": [
+      {
+        "url": "https://flyforsinkelser.no/ofte-stilte-sporsmal",
+        "note": "fees"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "enter flight → eligibility check → sign claim → handled by their lawyers → pay fee on win",
+    "notes": "price only in FAQ not homepage",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://flyforsinkelser.no",
+    "note": "online claim form"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "0",
+      "outcome_price": "35% incl. VAT of compensation",
+      "includes": "claim, airline contact, court cases"
+    }
+  ],
+  "agent_access": "Web form sign-up; no API found.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://flyforsinkelser.no/ofte-stilte-sporsmal",
+        "note": "35% incl. VAT, no cure no pay, court included"
+      }
+    ],
+    "requirements": "booking reference and flight details; consent to represent you against the airline"
+  }
+}

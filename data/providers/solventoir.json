@@ -1,0 +1,125 @@
+{
+  "id": "solventoir",
+  "name": "Solventoir",
+  "website": "https://solventoir.pl",
+  "country": "PL",
+  "category": "debt-collection",
+  "sector": "B2B debt collection (amicable, e-court, bailiff)",
+  "outcome": "recovered overdue B2B invoices owed by Polish debtors",
+  "outcome_unit": "recovered amount",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Commission only when the money reaches the client's account at the amicable stage; no upfront fees; no percentage published",
+    "estimate": {
+      "text": "Polish B2B success fees typically 10-30% of the amount recovered, higher for older debts (estimate, not Solventoir's own rate)",
+      "sources": [
+        {
+          "url": "https://www.ewindik.pl/news/firmy-windykacyjne",
+          "note": "market range of success fees in Polish debt collection"
+        }
+      ]
+    }
+  },
+  "done_definition": "debt paid by the debtor and received by the creditor",
+  "measured_by": "payments received on the creditor's account",
+  "for_whom": "Polish companies with overdue B2B invoices of at least PLN 5,000 gross against Polish debtors, not yet in court",
+  "not_for": "consumer debts, claims below PLN 5,000, foreign debtors, cases already before a court",
+  "requirements": "invoice or contract documents; claim must be B2B, against a Polish debtor, and not yet in court",
+  "limitations": "minimum claim PLN 5,000 gross; Polish B2B debtors only; the no-result-no-fee promise is stated for the amicable stage, the commission at court stage is not published; court fees, legal representation and bailiff costs are advanced by the creditor at own risk and recovered from the debtor only if collectable; no rate card",
+  "trust": "Solventoir Sp. z o.o., Wroclaw; claims 21 years of experience, 8,000 cases and PLN 320m handled (self-reported); signed client letters published on its testimonials page",
+  "agent_access": "Free valuation via contact form or phone +48 71 360 47 55",
+  "sources": [
+    {
+      "url": "https://solventoir.pl/",
+      "note": "success fee wording, scope, minimum, client logos"
+    },
+    {
+      "url": "https://solventoir.pl/czy-koszty-windykacji-mozna-przeniesc-na-dluznika/",
+      "note": "court costs advanced by the creditor"
+    },
+    {
+      "url": "https://solventoir.pl/opinie-klientow/",
+      "note": "named client testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich (site claims 21 years)",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Conrego",
+        "url": "https://conrego.com/pl"
+      },
+      {
+        "name": "Elltrans",
+        "url": "https://elltrans.pl"
+      },
+      {
+        "name": "BBA Pumps PL",
+        "url": "https://www.bbapumps.pl"
+      },
+      {
+        "name": "Ekopark S.A.",
+        "url": "https://www.eko-park.org"
+      }
+    ],
+    "track_record": "Client logos and signed testimonials from named companies on own site; clients' websites confirmed by fetch or search; no independent ratings found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible success-fee collector for mid-size Polish B2B claims; proof is named clients only.",
+    "best_when": "a Polish B2B invoice of PLN 5,000+ is overdue and you want no upfront fee",
+    "watch_out": "ask for the commission at court stage and who advances court and bailiff costs",
+    "compare_to": "other Polish collectors such as Empira (similar model, rates unpublished)",
+    "sources": [
+      {
+        "url": "https://solventoir.pl/",
+        "note": "terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 0,
+    "audience": 2,
+    "value": 1,
+    "steps": "send invoice for free valuation and debtor check → amicable collection → e-court/court → bailiff",
+    "notes": "no percentages published; court-stage fees unclear",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://solventoir.pl/kontakt/",
+    "note": "phone +48 71 360 47 55"
+  },
+  "packages": [
+    {
+      "name": "Amicable collection",
+      "fixed_price": "PLN 0",
+      "outcome_price": "unknown, enrich (commission on recovered amount)",
+      "includes": "debtor check, amicable collection"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://solventoir.pl/",
+        "note": "no upfront fees"
+      }
+    ],
+    "requirements": "invoices and contract documents"
+  },
+  "serves": [
+    "PL"
+  ]
+}

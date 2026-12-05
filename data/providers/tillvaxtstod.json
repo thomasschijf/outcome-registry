@@ -1,0 +1,128 @@
+{
+  "id": "tillvaxtstod",
+  "name": "Tillväxtstöd",
+  "website": "https://www.tillvaxtstod.se",
+  "country": "SE",
+  "category": "tax-and-grants",
+  "sector": "government grants and business support for Swedish companies",
+  "outcome": "an approved and paid public grant (regional, EU or national) for the client company",
+  "outcome_unit": "approved grant",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Free analysis; the client pays SEK 0 if no grant is approved and a fee only if funding is actually received. The fee percentage is not published."
+  },
+  "done_definition": "the authority approves the grant and it is paid to the company",
+  "measured_by": "authority decision (grant approved and paid)",
+  "for_whom": "Swedish SMEs (shops, service firms, design studios, transport and similar) that may qualify for regional, EU, Horizon Europe or ESF+ grants and want someone else to write and submit the application",
+  "not_for": "companies outside Sweden; firms that want to write the application themselves",
+  "requirements": "a free analysis request; company data for the application",
+  "limitations": "fee percentage and contract terms only disclosed on contact; reviewers mention a short invoice payment term; most grants cannot cover costs incurred before approval",
+  "trust": "Trustpilot 28 reviews, TrustScore about 4.5 (search snippet); named client logos on the site",
+  "agent_access": "web form for a free grant analysis; reply in 1-5 working days",
+  "sources": [
+    {
+      "url": "https://www.tillvaxtstod.se/",
+      "note": "FAQ: pay 0 kr if no grant is approved, fee only if funded"
+    },
+    {
+      "url": "https://www.tillvaxtstod.se/en",
+      "note": "how it works, client logos, company name and org number"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/tillvaxtstod.se",
+      "note": "28 reviews, about 4.5 (via search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "2008 (company registered 2008-01-07 per allabolag.se; service branding newer)",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 28,
+        "url": "https://www.trustpilot.com/review/tillvaxtstod.se",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Hemköp",
+        "url": "https://www.hemkop.se"
+      },
+      {
+        "name": "ICA",
+        "url": "https://www.ica.se"
+      },
+      {
+        "name": "Preem",
+        "url": "https://www.preem.se"
+      },
+      {
+        "name": "Circle K",
+        "url": "https://www.circlek.se"
+      },
+      {
+        "name": "Coop",
+        "url": "https://www.coop.se"
+      }
+    ],
+    "track_record": "Site claims 500-1000+ companies helped and a 94% success rate (self-reported); client logos shown without case texts; allabolag.se showed no 2025 turnover.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Low-risk way to have a grant application written, but the fee is unknown until you ask.",
+    "best_when": "you are a Swedish SME that does not know which grants fit and wants zero upfront cost.",
+    "watch_out": "fee percentage not public and reviewers find it high; logos may be for franchise or local outlets, not group-wide work; check the invoice terms.",
+    "compare_to": "Writing the application yourself is free but takes time; hourly grant consultants charge whatever the result, here nothing is due without approval.",
+    "sources": [
+      {
+        "url": "https://www.tillvaxtstod.se/",
+        "note": "pricing wording"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free analysis (reply in a few days) → they write and submit the application → authority decides (2-5 weeks) → grant paid, then fee",
+    "notes": "clear process, but no fee percentage; logo wall without case details",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.tillvaxtstod.se/kontakt",
+    "note": "free analysis via form"
+  },
+  "packages": [
+    {
+      "name": "Success-based grant application",
+      "fixed_price": "none",
+      "outcome_price": "unknown, enrich (fee on approved grant)",
+      "includes": "analysis, application writing and submission"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.tillvaxtstod.se/",
+        "note": "0 kr if no grant approved"
+      }
+    ],
+    "requirements": "company data for the application"
+  },
+  "serves": [
+    "SE"
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "sector": "B2B appointment setting",
+  "outcome": "qualified sales appointment with a decision maker",
+  "outcome_unit": "held qualified appointment",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "measured_by": "vendor and buyer (appointment takes place)",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "category": "sales-and-leads",
+  "id": "salvvy",
+  "name": "Salvvy",
+  "website": "https://salvvy.de",
+  "country": "DE",
+  "serves": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "price": {
+    "public": true,
+    "text": "lead generation from 300 EUR per appointment, commission basis, no fixed costs, no subscription; cancelled appointments are not billed"
+  },
+  "done_definition": "a qualified appointment (target profile agreed at kickoff) is delivered; cancelled appointments are not billed",
+  "for_whom": "B2B companies (IT, engineering, services) in the DACH region that want decision-maker meetings without building an outbound team; appointment volume agreed in the first call",
+  "not_for": "buyers who want pure coaching or in-house sales hires; consumer sales",
+  "requirements": "kickoff call, target profile and outreach playbook agreed; outbound starts around day 5",
+  "limitations": "exact per-appointment rate only 'ab 300 EUR' and set in the first call; no minimum volume stated; Sales-as-a-Service (from 69 EUR per hour) and coaching (from 5,000 EUR) are separate hourly or fixed offers, not per result; founding year not found",
+  "trust": "Leipzig GmbH (HRB 41893, Amtsgericht Leipzig); 50+ clients claimed on own site; Google 5.0 shown on own site (count not given)",
+  "agent_access": "no API; book a call or contact form on the site",
+  "sources": [
+    {
+      "url": "https://salvvy.de/preise/",
+      "note": "from 300 EUR per appointment, no subscription, no fixed costs"
+    },
+    {
+      "url": "https://salvvy.de/leistungen/b2b-kaltakquise/",
+      "note": "commission basis, logos and testimonials"
+    },
+    {
+      "url": "https://salvvy.de/impressum/",
+      "note": "company register"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Inlocon AG",
+        "url": "https://www.inlocon.de"
+      },
+      {
+        "name": "Löwenstark Online Marketing",
+        "url": "https://www.loewenstark.com"
+      },
+      {
+        "name": "CENIT AG",
+        "url": "https://www.cenit.com"
+      }
+    ],
+    "track_record": "21 client logos and 3 named testimonials (Pfaff Spezialfahrzeuge, e-dox AG, Inlocon AG) on the vendor site; client sites for Inlocon, Löwenstark and CENIT (logo on vendor site) fetched and confirmed 2026-12-05",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible for DACH B2B firms that want to pay only for delivered meetings.",
+    "best_when": "you have a clear target profile and want meetings fast without a fixed retainer",
+    "watch_out": "rate is 'from' 300 EUR and set per project; what counts as qualified is agreed in the first call, so get it in writing",
+    "compare_to": "an in-house SDR costs a fixed salary regardless of meetings; per-meeting agencies in DACH typically quote 150-600 EUR per held meeting",
+    "sources": [
+      {
+        "url": "https://www.krauss-gmbh.com/blog/preismodelle-terminvereinbarung",
+        "note": "market price range per appointment"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "kickoff and target profile → outreach playbook → outbound starts around day 5 → qualified appointments delivered and billed",
+    "notes": "price only as 'ab 300 EUR'; no case figures",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://salvvy.de",
+    "note": "final model set in the initial call"
+  },
+  "packages": [
+    {
+      "name": "B2B lead generation",
+      "fixed_price": "0",
+      "outcome_price": "from 300 EUR per qualified appointment",
+      "includes": "outreach, qualification, appointment booking"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated ('keine Fixkosten')",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://salvvy.de/preise/",
+        "note": "no subscription, no fixed costs"
+      }
+    ],
+    "requirements": "target profile and playbook"
+  }
+}

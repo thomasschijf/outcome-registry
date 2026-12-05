@@ -1,0 +1,101 @@
+{
+  "id": "scaling-labs",
+  "name": "Scaling Labs",
+  "website": "https://scaling-labs.co/pl/uslugi/generowanie-leadow-b2b",
+  "country": "PL",
+  "serves": [
+    "PL",
+    "CZ",
+    "EU"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B outbound lead and meeting generation (cold email, LinkedIn, calls)",
+  "outcome": "Confirmed B2B sales leads or held meetings with decision-makers, delivered by an outbound team",
+  "outcome_unit": "confirmed lead or held meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Pure-performance model: 400-1,300 PLN net per confirmed lead or 800-2,000 PLN net per held meeting, no subscription and no fixed cost; a subscription model (from 6,000 PLN a month) exists as a separate option and does not count here"
+  },
+  "done_definition": "Lead: a decision-maker at a company matching the buyer's profile who wants to discuss the offer, counted once the buyer's sales team confirms it. Meeting: counted only when it took place.",
+  "measured_by": "buyer confirms leads; meetings counted when held",
+  "for_whom": "B2B companies in Poland and neighbouring markets (e.g. Czechia) with a defined ICP, whose sales team can handle at least 10 leads a month; software, staffing, telecom, services",
+  "not_for": "buyers who want the contact database to stay with them in the pure-performance model, or who cannot absorb 10+ leads a month",
+  "requirements": "ICP and market analysis; sales team ready to take at least 10 leads a month; the company database stays with the agency in this model",
+  "limitations": "only the pure-performance option counts; the monthly bill can be up to 3x higher in a strong month; exact rates set after market analysis; minimum contract length not stated; the 10-leads-a-month readiness is a condition",
+  "trust": "4.8/5 rating and 35+ companies served claimed on the vendor site; named case studies and testimonials",
+  "agent_access": "quote request form on the vendor site",
+  "packages": [
+    {
+      "name": "Pure performance",
+      "fixed_price": "none",
+      "outcome_price": "400-1,300 PLN per confirmed lead or 800-2,000 PLN per held meeting (net)",
+      "includes": "email, LinkedIn and phone outreach, lead or meeting delivery"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none in the pure-performance model",
+    "is_estimate": false,
+    "sources": [
+      "https://scaling-labs.co/pl/cennik"
+    ],
+    "requirements": "market analysis and quote, sales team that takes at least 10 leads a month"
+  },
+  "contact": {
+    "method": "quote request",
+    "url": "https://scaling-labs.co/pl/uslugi/generowanie-leadow-b2b",
+    "note": "price set after market analysis"
+  },
+  "sources": [
+    {
+      "url": "https://scaling-labs.co/pl/cennik",
+      "note": "pricing page: per-lead and per-meeting prices, definitions, no subscription"
+    },
+    {
+      "url": "https://scaling-labs.co/pl/uslugi/generowanie-leadow-b2b",
+      "note": "service page: case studies, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Medidesk",
+        "url": "https://medidesk.com"
+      },
+      {
+        "name": "Cellnex",
+        "url": "https://www.cellnex.com"
+      },
+      {
+        "name": "Velar Group",
+        "url": "https://www.velar.group"
+      }
+    ],
+    "track_record": "Named case studies and testimonials on the vendor site (Medidesk CEO, Cellnex Poland, Velar Group); client sites confirmed by fetch 2026-12-04.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Clear pay-per-meeting option in Poland with public prices and no fixed fee.",
+    "best_when": "a meeting is worth far more than 800-2,000 PLN and you can take 10+ leads a month.",
+    "watch_out": "bill can reach 3x the budget in a good month; agree the lead definition in the contract.",
+    "compare_to": "the subscription model from 6,000 PLN a month and Polish retainer agencies at 5,000-15,000 PLN a month"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "market analysis and quote → contract with lead definition → outreach → confirmed leads or held meetings billed",
+    "notes": "pricing in ranges; results shown as named cases",
+    "checked": "2026-12-04"
+  }
+}

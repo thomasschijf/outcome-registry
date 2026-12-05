@@ -1,0 +1,112 @@
+{
+  "id": "strat-consultores",
+  "name": "Strat Consultores",
+  "website": "https://stratconsultores.com",
+  "country": "ES",
+  "category": "tax-and-grants",
+  "sector": "hiring subsidies",
+  "outcome": "hiring subsidy granted for a new hire",
+  "outcome_unit": "granted subsidy",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "A percentage of the subsidy granted (percentage not published); no upfront cost, nothing if the subsidy is not granted. Grants cited: EUR 5,500 to 30,000 per hire"
+  },
+  "done_definition": "hiring subsidy granted to the client",
+  "measured_by": "public funding body decision",
+  "for_whom": "Spanish SMEs hiring staff (including over-40/50/55/60, disability and training contracts) in regions where Strat operates (offices in Valencia, Alicante, Castellon, Barcelona, Madrid; regional pages for most autonomous communities)",
+  "not_for": "companies outside Spain; employers who do not plan hires",
+  "requirements": "a planned or recent hire that qualifies for a regional or national hiring subsidy; company and contract documents",
+  "limitations": "exact fee percentage not published (ask in the free session); eligibility depends on region and hire type; grants depend on public budgets",
+  "trust": "named client testimonials on vendor site; no independent review rating found",
+  "agent_access": "book a free session via the site or use the contact form",
+  "sources": [
+    {
+      "url": "https://stratconsultores.com/subvenciones",
+      "note": "success-only fee on granted subsidy, testimonials"
+    },
+    {
+      "url": "https://stratconsultores.com/contacto",
+      "note": "legal entity, offices, booking"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Sanikey",
+        "url": "https://sanikey.com"
+      },
+      {
+        "name": "Velarte",
+        "url": "https://velarte.com"
+      },
+      {
+        "name": "Orca Business Software",
+        "url": "https://www.orca.es"
+      },
+      {
+        "name": "Rocabert & Grau Abogados",
+        "url": "https://www.rocabertygrau.com"
+      }
+    ],
+    "track_record": "Eight named company testimonials on the vendor site (e.g. a EUR 28,700 grant for one hire at Uktena); client sites confirmed by fetch for four of them.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free session if you hire in Spain: no cost unless the subsidy is granted.",
+    "best_when": "you are hiring someone in a qualifying category and nobody in-house tracks regional subsidies",
+    "watch_out": "fee percentage is not public, so get it in writing before signing; check payment timing and any lock-in",
+    "compare_to": "Doing the filing yourself costs staff time; other Spanish gestorias offer the same success-based model",
+    "sources": [
+      {
+        "url": "https://stratconsultores.com/subvenciones",
+        "note": "vendor page"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "free online session → eligibility check → filing by Strat → fee after subsidy is granted",
+    "notes": "percentage not published",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://stratconsultores.com/contacto",
+    "note": "free online session or contact form"
+  },
+  "packages": [
+    {
+      "name": "Hiring subsidy filing",
+      "fixed_price": "EUR 0",
+      "outcome_price": "percentage of the subsidy granted (not published)",
+      "includes": "eligibility check, application, follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://stratconsultores.com/subvenciones",
+        "note": "no upfront cost"
+      }
+    ],
+    "requirements": "qualifying hire"
+  },
+  "serves": [
+    "ES"
+  ]
+}

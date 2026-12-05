@@ -1,0 +1,97 @@
+{
+  "id": "fairplane-at",
+  "name": "FairPlane Austria",
+  "website": "https://www.fairplane.at/",
+  "country": "AT",
+  "category": "claims-and-disputes",
+  "serves": [
+    "AT",
+    "EU"
+  ],
+  "sector": "consumer claims / travel",
+  "outcome": "flight delay or cancellation compensation (EU261) enforced against the airline, with contract lawyers going to court when needed",
+  "outcome_unit": "compensation paid out",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Success fee of up to 35% deducted from the compensation (up to EUR 600 per passenger); no success, no costs"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "airline payment",
+  "for_whom": "Air passengers flying from or to Austria and the EU with a delay of 3+ hours, cancellation or denied boarding that the airline has not paid; claims up to 3 years back",
+  "not_for": "passengers who prefer to claim free of charge themselves or via the apf conciliation body; claims outside EU261 scope",
+  "requirements": "flight and booking details, assignment of the claim to FairPlane and its contract lawyers",
+  "limitations": "fee is up to 35% of the compensation (exact rate per case not on the homepage); claims can take over a year when the airline fights; customers deal with FairPlane and a separate law firm; free alternative exists (airline directly, apf)",
+  "trust": "Vienna-based since 2011; vendor reports 400,000 passengers helped and EUR 17.4M recovered; Trustpilot 4.7 from 85 reviews",
+  "agent_access": "Online claim check on the website; an agent can fill in flight details for the passenger.",
+  "sources": [
+    {
+      "url": "https://www.fairplane.at/",
+      "note": "vendor homepage: fee up to 35%, no success no costs"
+    },
+    {
+      "url": "https://at.trustpilot.com/review/www.fairplane.at",
+      "note": "Trustpilot 4.7, 85 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "enter flight details → assign the claim → FairPlane and partner lawyers claim or sue → payout minus fee",
+    "notes": "fee stated as 'up to 35%'; exact rate and lawyer costs not spelled out on the homepage",
+    "checked": "2026-12-04"
+  },
+  "proof": {
+    "in_business_since": 2011,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 85,
+        "url": "https://at.trustpilot.com/review/www.fairplane.at"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "vendor reports 99% success rate and EUR 17.4M recovered for Austrian customers",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Austrian passengers whose airline refuses to pay; expensive if the airline would pay on a direct claim.",
+    "best_when": "the airline ignores or rejects your claim and court is likely",
+    "watch_out": "up to 35% of the payout; long cases; claim directly or via apf first",
+    "compare_to": "Flightright (30% plus VAT); a direct airline claim or apf is free"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.fairplane.at/",
+    "note": "free online claim check; no upfront payment"
+  },
+  "packages": [
+    {
+      "name": "Flight claim",
+      "fixed_price": "none",
+      "outcome_price": "up to 35% of the compensation",
+      "includes": "airline correspondence and court action by contract lawyers"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.fairplane.at/",
+        "note": "vendor homepage"
+      }
+    ],
+    "requirements": "flight details and assignment of the claim"
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "lentoapu",
+  "name": "Lentoapu",
+  "website": "https://lentoapu.fi",
+  "country": "DK",
+  "serves": [
+    "FI",
+    "EU"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "consumer claims / travel",
+  "outcome": "compensation for delayed or cancelled flights under EU261",
+  "outcome_unit": "compensation paid by the airline",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No win, no fee: at most 30% of the compensation when the claim is approved; at most a further 15% of the compensation when the case goes to court; nothing when the claim is lost"
+  },
+  "done_definition": "airline has paid the compensation (or ticket refund)",
+  "measured_by": "airline payout received",
+  "for_whom": "Finnish-speaking air passengers with a delayed, cancelled or overbooked flight to or from the EU under EU261, up to EUR 600 per person",
+  "not_for": "passengers whose claim falls outside EU261 (extraordinary circumstances, delay under 3 hours); people who would get paid by simply writing to the airline themselves",
+  "requirements": "flight details and a signed assignment or authorisation of the claim",
+  "limitations": "fee up to 30% out of court and up to 45% in total in court; claims run on EU261 only; claim age limits are on the terms page, not checked; some reviewers report waits of several months",
+  "trust": "Lentoapu ApS, Copenhagen (VAT DK 36917490), same operator as Flyghjälp; Trustpilot 4.7 from 626 reviews",
+  "agent_access": "Self-serve online form at https://lentoapu.fi; email service@lentoapu.fi",
+  "sources": [
+    {
+      "url": "https://lentoapu.fi/",
+      "note": "vendor homepage: fee terms, company data"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/lentoapu.fi",
+      "note": "Trustpilot profile"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2015,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 626,
+        "url": "https://www.trustpilot.com/review/lentoapu.fi",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "vendor cites 11 years as authorised collection operator and 410,000 passengers helped (self-reported); press coverage from Helsingin Sanomat listed on site",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Good fit for Finnish passengers whose airline refuses; costly when the airline would pay on a direct claim.",
+    "best_when": "the airline has ignored or refused your claim and court may be needed.",
+    "watch_out": "up to 30% out of court, up to 45% in court; some claims take months.",
+    "compare_to": "AirHelp (35%) and Lentokantelu (25%, no public proof); a direct claim to the airline is free."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://lentoapu.fi/",
+    "note": "enter flight online; email service@lentoapu.fi"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "enter departure and destination → legal case handlers take over and update you → if paid, fee of 30% (45% in court) is deducted",
+    "notes": "fee terms clear on the homepage; no AI claimed; founding year inferred from 11 years of experience",
+    "checked": "2026-12-04"
+  }
+}

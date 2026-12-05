@@ -1,0 +1,110 @@
+{
+  "id": "startmatch",
+  "name": "StartMatch",
+  "website": "https://www.startmatch.ai",
+  "country": "AT",
+  "category": "tax-and-grants",
+  "sector": "grants and R&D premium",
+  "outcome": "approved Austrian R&D premium (Forschungsprämie) or innovation grant",
+  "outcome_unit": "credited premium or awarded grant",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Forschungsprämie: 10% of the credited amount on success, no fixed fee. Innovation grants: 10% of the grant on success plus a small fixed fee of EUR 2,499."
+  },
+  "done_definition": "premium credited by the tax office, or grant awarded",
+  "measured_by": "tax office or funding agency (FFG, aws, regional agencies)",
+  "for_whom": "Austrian companies, startups and SMEs with R&D personnel costs (14% premium, up to 4 years retroactive) or planning innovation projects for FFG, aws, Wirtschaftsagentur Wien, SFG or KWF grants",
+  "not_for": "companies without R&D activity in Austria; buyers who want grants outside Austria",
+  "requirements": "project and R&D cost data; FFG expert opinion is needed for in-house research",
+  "limitations": "for grants a fixed fee of EUR 2,499 is due on top of the 10%, so only the Forschungsprämie option has no fixed fee; approval rate of 95% is self-reported and refers to the premium; the tax office and FFG decide",
+  "trust": "150+ projects and EUR 20M+ grants secured (self-reported); named clients on site",
+  "agent_access": "Book a free 15-minute call via the site",
+  "sources": [
+    {
+      "url": "https://www.startmatch.ai/de-at",
+      "note": "fees, clients, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Nuki",
+        "url": "https://nuki.io"
+      },
+      {
+        "name": "SunnyBag",
+        "url": "https://www.sunnybag.com"
+      },
+      {
+        "name": "SitePlan",
+        "url": "https://www.siteplan.at"
+      }
+    ],
+    "track_record": "Named testimonials from Nuki, Poptop, AnyLift and SitePlan on the vendor site; no third-party reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Good fit for Austrian R&D-active firms that never claimed the 14% premium: no fixed fee, 10% only when the tax office pays.",
+    "best_when": "you have eligible R&D payroll, possibly for past years",
+    "watch_out": "grants carry a EUR 2,499 fixed fee; premium needs an FFG opinion first",
+    "compare_to": "doing the filing yourself or via a tax adviser billing hourly",
+    "sources": [
+      {
+        "url": "https://www.startmatch.ai/de-at",
+        "note": "fee model"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "free 15-min call → eligibility analysis → application (FFG opinion, tax office) → payout",
+    "notes": "clear fees; no case studies; AI is a support tool for human experts",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.startmatch.ai/de-at",
+    "note": "free non-binding 15-minute analysis"
+  },
+  "packages": [
+    {
+      "name": "Forschungsprämie",
+      "fixed_price": "EUR 0",
+      "outcome_price": "10% of the credited premium",
+      "includes": "cost eligibility, FFG opinion, tax office filing, queries"
+    },
+    {
+      "name": "Innovation grants",
+      "fixed_price": "EUR 2,499",
+      "outcome_price": "10% of the grant",
+      "includes": "strategy, application, cost plan, submission, settlement support"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "EUR 2,499 for grants only; none for the premium",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.startmatch.ai/de-at",
+        "note": "fees"
+      }
+    ],
+    "requirements": "R&D cost and project data"
+  },
+  "serves": [
+    "AT"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "sector": "B2B appointment setting",
+  "outcome": "qualified sales appointment with a decision maker",
+  "outcome_unit": "held qualified appointment",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "measured_by": "vendor and buyer (appointment takes place)",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "category": "sales-and-leads",
+  "id": "dwk-kaltakquise",
+  "name": "DWK GmbH (kaltakquise.at)",
+  "website": "https://kaltakquise.at",
+  "country": "AT",
+  "serves": [
+    "AT"
+  ],
+  "price": {
+    "public": false,
+    "text": "fixed price per held appointment ('Termine zum Fixpreis', 'Sie zahlen nur für stattgefundene Termine'); amount agreed per project",
+    "estimate": {
+      "text": "about 150-600 EUR per held appointment in the DACH market; DWK says total cost is roughly a quarter to half of a field sales employee",
+      "sources": [
+        "https://www.krauss-gmbh.com/blog/preismodelle-terminvereinbarung",
+        "https://kaltakquise.at/"
+      ]
+    }
+  },
+  "done_definition": "the appointment has taken place; no-shows are rebooked or replaced; a quality check confirms the call guide and agreed requirements",
+  "for_whom": "Austrian B2B companies (IT, staffing, advertising, solar, industry) that want phone-booked meetings with decision makers in Austria",
+  "not_for": "buyers outside Austria; consumer sales; buyers wanting a public price list",
+  "requirements": "agree target group, call guide and appointment criteria per project",
+  "limitations": "price per appointment not public; billing depends on the project design (AGB PDF not readable, terms unverified); no reviews or case figures; Austria only",
+  "trust": "Aistersheim (Upper Austria) firm with about 100 client logos on own site; no independent reviews found",
+  "agent_access": "phone +43 7734 35600 or contact form",
+  "sources": [
+    {
+      "url": "https://kaltakquise.at/",
+      "note": "pay only for held appointments, fixed price per appointment, FAQ billing"
+    },
+    {
+      "url": "https://kaltakquise.at/agb/",
+      "note": "terms (PDF)"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Uptime Engineering",
+        "url": "https://www.uptime-engineering.com"
+      },
+      {
+        "name": "DEKRA Arbeit Austria",
+        "url": "https://www.dekra-arbeit.at"
+      },
+      {
+        "name": "Atikon",
+        "url": "https://www.atikon.com"
+      }
+    ],
+    "track_record": "about 100 client logos on the vendor homepage; Uptime Engineering, DEKRA Arbeit Austria and Atikon sites fetched and confirmed 2026-12-04; no case studies",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote for Austrian B2B firms that want to pay per held meeting.",
+    "best_when": "you need Austrian decision-maker meetings and have no outbound team",
+    "watch_out": "price and terms not public; ask for the AGB and the exact definition of a held appointment before signing",
+    "compare_to": "a field sales employee costs a fixed salary; DWK claims a quarter to half of that",
+    "sources": [
+      {
+        "url": "https://kaltakquise.at/",
+        "note": "cost comparison claim"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "briefing → call guide → calls → quality check → held appointment billed",
+    "notes": "no prices, no cases; logos only",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form or phone",
+    "url": "https://kaltakquise.at/kontakt/",
+    "note": "+43 7734 35600"
+  },
+  "packages": [
+    {
+      "name": "Appointment setting",
+      "fixed_price": "none stated",
+      "outcome_price": "fixed price per held appointment (amount agreed per project)",
+      "includes": "telephone outreach, qualification, rebooking of no-shows"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://kaltakquise.at/",
+        "note": "no base fee mentioned in FAQ"
+      }
+    ],
+    "requirements": "target group and call guide"
+  }
+}

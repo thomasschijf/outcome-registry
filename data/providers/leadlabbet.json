@@ -1,0 +1,114 @@
+{
+  "id": "leadlabbet",
+  "name": "Leadlabbet",
+  "website": "https://leadlabbet.se",
+  "country": "SE",
+  "serves": [
+    "SE"
+  ],
+  "category": "sales-and-leads",
+  "outcome_unit": "qualified meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "sector": "B2B meeting booking for contractors, property and energy firms",
+  "outcome": "Booked sales meetings with decision-makers that the buyer approves as good",
+  "price": {
+    "public": false,
+    "text": "Price per meeting not published; you pay only for meetings you approve",
+    "estimate": {
+      "text": "Swedish meeting-booking agencies quote roughly SEK 2,000-5,000 per booked meeting",
+      "sources": [
+        "https://stalar.ai/sv/guider/leadsgenerering/",
+        "https://externmotesbokning.se/vad-kostar-motesbokning/"
+      ]
+    }
+  },
+  "done_definition": "A meeting that meets four agreed criteria (real need, budget, right target group, right decision-maker) and that the buyer approves",
+  "measured_by": "buyer approves each meeting; the vendor invoices only approved meetings",
+  "for_whom": "Swedish B2B sellers of contracting, roofing, facade, property-services and energy solutions that want 10-50 qualified meetings in a quarter; quote needed",
+  "not_for": "buyers who want a fixed price list online; sellers outside Sweden",
+  "requirements": "Agreed ICP and the four qualification criteria; a salesperson to take the meetings",
+  "limitations": "price per meeting is not public (quote only); Swedish market only; terms for rejecting meetings, minimum volume and contract length not stated on the site; vendor-run calling and outreach, not AI-native",
+  "trust": "Leadlabbet AB (org. no. 559497-6325); Google rating 4.5 shown on the site; several named client testimonials with company logos",
+  "agent_access": "No API; contact via the site form",
+  "packages": [
+    {
+      "name": "Pilot (1-3 months)",
+      "fixed_price": "none stated",
+      "outcome_price": "per approved meeting; SEK 0 if no meeting is approved (10-20 meetings aimed for)",
+      "includes": "calling and outreach, qualification, meeting booking"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      "https://leadlabbet.se/"
+    ],
+    "requirements": "ICP and qualification criteria agreed before start"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://leadlabbet.se/",
+    "note": "ask for a quote and the pilot terms"
+  },
+  "sources": [
+    {
+      "url": "https://leadlabbet.se/",
+      "note": "vendor homepage: pay only for approved meetings, four criteria, pilot, testimonials, Google 4.5"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "LaddaTillsammans",
+        "url": "https://laddatillsammans.se"
+      },
+      {
+        "name": "Enwell",
+        "url": "https://enwell.se"
+      },
+      {
+        "name": "Gosol",
+        "url": "https://gosol.se"
+      },
+      {
+        "name": "Modexa",
+        "url": "https://modexa.se"
+      },
+      {
+        "name": "Kovenda",
+        "url": "https://kovenda.se"
+      },
+      {
+        "name": "FolCon",
+        "url": "https://folcon.se"
+      }
+    ],
+    "track_record": "Named testimonials (e.g. Delagott Förvaltning: 1.4 MSEK annual contract from 31 meetings) and a LaddaTillsammans case (10.2 MSEK pipeline in 3 months) on the vendor site; client sites fetched 2026-12-04. Google 4.5 stated on the vendor site only.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Low-risk way for Swedish trade and property firms to buy meetings: nothing is paid unless the buyer approves.",
+    "best_when": "a closed deal is worth far more than a meeting fee and your team can follow up fast",
+    "watch_out": "the buyer approves meetings, but price and rejection terms are only known after a quote",
+    "compared_with_alternative": "cheaper in risk than a calling retainer; price unknown until quoted"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 2,
+    "value": 2,
+    "steps": "quote and ICP call → agree four criteria → pilot of 10-20 meetings → approve meetings → pay per approved meeting",
+    "notes": "price not public; approval rules are on the buyer's side",
+    "checked": "2026-12-04"
+  }
+}

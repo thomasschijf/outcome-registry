@@ -1,0 +1,116 @@
+{
+  "id": "brewster-consulting",
+  "name": "Brewster Consulting Group",
+  "website": "https://www.brewsterconsulting.io",
+  "country": "US",
+  "category": "cost-reduction",
+  "sector": "workforce, technology and vendor cost reduction",
+  "outcome": "agreed annual cost savings on workforce, technology and vendor spend",
+  "outcome_unit": "annualized savings the client agrees to execute",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "A percent of the annualized savings the client agrees to execute; no upfront fee, no retainer; recommendations the client declines are not billed. The percentage is not published."
+  },
+  "done_definition": "savings recommendation reviewed and accepted by the client; fee is based on the annualized savings of the accepted items",
+  "measured_by": "client approves each recommendation before it is invoiced",
+  "for_whom": "US companies with roughly 100 to 1,000 employees in manufacturing, healthcare, professional services, financial services, wholesale, SaaS or logistics, with a spend base large enough to hold six-figure savings",
+  "not_for": "very small businesses with little vendor or workforce spend; buyers who want a fixed fee or fractional-executive work (the firm sells those separately, outside the per-result offer)",
+  "requirements": "access to vendor contracts, technology and workforce cost data for a roughly 12 to 16 week engagement",
+  "limitations": "fee percentage not public; the firm also sells fractional COO, CDO and AI advisor roles on other terms that are not per-result; savings are claimed per project with unnamed clients; US-focused",
+  "trust": "claims USD 30M+ saved across projects; clients listed by logo; no third-party reviews found",
+  "agent_access": "Book an intro call via the Calendly link on the site; no self-serve ordering.",
+  "sources": [
+    {
+      "url": "https://www.brewsterconsulting.io/cost-reduction-consulting",
+      "note": "vendor page: fee as percent of annualized savings, no upfront fees or retainer"
+    },
+    {
+      "url": "https://www.brewsterconsulting.io/ask-the-experts-the-what-why-and-where-behind-brewster-consulting-group",
+      "note": "location and target client size"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Tulsa International Airport",
+        "url": "https://flytulsa.com"
+      },
+      {
+        "name": "Cortland",
+        "url": "https://cortlandcompany.com"
+      },
+      {
+        "name": "Grand Bank",
+        "url": "https://www.grandbank.com"
+      },
+      {
+        "name": "VMG Partners",
+        "url": "https://www.vmgpartners.com"
+      },
+      {
+        "name": "Tegria",
+        "url": "https://www.tegria.com"
+      }
+    ],
+    "track_record": "Self-reported USD 30M+ total savings; examples USD 1.4M (financial services), USD 500K (healthcare services), USD 250K (oil and gas) with unnamed clients. Client logos with links on the homepage; client sites fetched 2026-12-05.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for a 100-1,000 employee US company that never audited vendor, technology and headcount cost: no upfront cost, and you approve each item before paying.",
+    "best_when": "you suspect savings in several cost areas at once and lack the staff to run the review.",
+    "watch_out": "the percentage is not published, so ask for it and for the savings measurement period in writing; savings are a recommendation list you still have to execute.",
+    "compare_to": "Hourly cost consultants charge for the review whatever it finds; specialist vendors cover one spend category only.",
+    "sources": [
+      {
+        "url": "https://www.brewsterconsulting.io/cost-reduction-consulting",
+        "note": "pricing and approval terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "book an intro call → review of workforce, technology and vendor spend (about 12-16 weeks) → client reviews each recommendation → fee on the savings of accepted items",
+    "notes": "percentage not public; small consultancy site, founding year not stated",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.brewsterconsulting.io",
+    "note": "Calendly 'Talk to an Expert' button on the homepage"
+  },
+  "packages": [
+    {
+      "name": "Cost reduction",
+      "fixed_price": "$0",
+      "outcome_price": "percent of annualized savings executed (not published)",
+      "includes": "review of workforce, technology, vendor and benefits spend; recommendations; no fee for declined items"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.brewsterconsulting.io/cost-reduction-consulting",
+        "note": "no upfront fees, no retainer"
+      }
+    ],
+    "requirements": "share vendor contracts and cost data"
+  },
+  "serves": [
+    "US"
+  ]
+}

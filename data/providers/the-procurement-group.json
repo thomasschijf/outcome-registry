@@ -1,0 +1,120 @@
+{
+  "id": "the-procurement-group",
+  "name": "The Procurement Group",
+  "website": "https://procurementgroup.co.uk",
+  "country": "GB",
+  "category": "cost-reduction",
+  "sector": "procurement and overhead cost reduction",
+  "outcome": "verified reduction in the client's overhead and supplier costs",
+  "outcome_unit": "verified saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No savings, no fee: the client pays a minority share of verified first-year savings, agreed in writing beforehand. The percentage is not published."
+  },
+  "done_definition": "saving verified against the client's previous cost",
+  "measured_by": "joint (savings verified with the client)",
+  "for_whom": "UK businesses, charities and professional firms (law firms, accountants, retailers, care charities, investor-backed companies) with enough overhead spend (stationery, telecoms, utilities, facilities) to make a saving worth a share; exact minimum spend unknown, enrich",
+  "not_for": "businesses with very little non-payroll spend; buyers who want a fixed-price audit rather than a share of savings",
+  "requirements": "access to supplier contracts and invoices for the categories reviewed",
+  "limitations": "fee percentage not public; fee is a share of first-year savings, so cost of the share depends on how savings are measured; UK focus; testimonials on the site are mostly from 2013, with few recent cases",
+  "trust": "UK procurement consultancy; named clients include Timpson, Norwood, BCLP and Richer Sounds on its own site",
+  "agent_access": "Contact form or call only; no self-serve sign-up found.",
+  "sources": [
+    {
+      "url": "https://procurementgroup.co.uk/our-proposition/",
+      "note": "no savings, no fee, fee is a minority share of first-year savings"
+    },
+    {
+      "url": "https://procurementgroup.co.uk/",
+      "note": "fees tied to savings, terms in writing beforehand, typical saving 15-30%"
+    },
+    {
+      "url": "https://procurementgroup.co.uk/who-we-work-with/case-studies/",
+      "note": "named clients Timpson, Norwood, BCLP"
+    },
+    {
+      "url": "https://procurementgroup.co.uk/testimonials/",
+      "note": "named clients Richer Sounds, Mazda Motors UK"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Timpson",
+        "url": "https://www.timpson.co.uk"
+      },
+      {
+        "name": "Norwood",
+        "url": "https://norwood.org.uk"
+      },
+      {
+        "name": "BCLP (formerly Berwin Leighton Paisner)",
+        "url": "https://www.bclplaw.com"
+      },
+      {
+        "name": "Richer Sounds",
+        "url": "https://www.richersounds.com"
+      }
+    ],
+    "track_record": "Self-reported average saving over 25% within about four weeks; named client testimonials and case studies on its own site (https://procurementgroup.co.uk/testimonials/). No independent review platform checked.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Plausible for a UK business with sizeable overhead contracts that nobody has renegotiated; no upfront cost, but the share is unknown until you ask.",
+    "best_when": "you have many small supplier contracts (telecoms, stationery, utilities, facilities) and no time to renegotiate them",
+    "watch_out": "ask for the percentage, how the baseline is set, and for how many years the share is paid before signing; most testimonials are old",
+    "compare_to": "negotiating the contracts yourself costs staff time but keeps all the saving; other no-savings-no-fee consultancies take comparable shares.",
+    "sources": [
+      {
+        "url": "https://procurementgroup.co.uk/our-proposition/",
+        "note": "fee model"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "intro call → review of contracts and spend → savings proposal with terms in writing → renegotiation → fee on verified savings",
+    "notes": "model is clear but percentage and minimum spend are not published; sector pages (law, accountancy, charities, retailers) make the audience specific; testimonials are mostly dated 2013",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://procurementgroup.co.uk/",
+    "note": "request a review via the site"
+  },
+  "packages": [
+    {
+      "name": "Success-based review",
+      "fixed_price": "none stated",
+      "outcome_price": "minority share of verified first-year savings",
+      "includes": "contract review, supplier negotiation, savings verification"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://procurementgroup.co.uk/our-proposition/",
+        "note": "pay nothing unless verified results"
+      }
+    ],
+    "requirements": "contracts and invoices for categories in scope"
+  },
+  "serves": [
+    "GB"
+  ]
+}

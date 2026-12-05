@@ -1,0 +1,98 @@
+{
+  "id": "flygforsening",
+  "name": "Flygförsening.se",
+  "website": "https://flygforsening.se",
+  "country": "SE",
+  "serves": [
+    "SE",
+    "EU"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "consumer claims / travel",
+  "outcome": "compensation for delayed or cancelled flights under EU261",
+  "outcome_unit": "compensation paid by the airline",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No win, no fee: 35% of the recovered compensation, VAT included; fee covers court costs; nothing upfront and nothing if the claim fails"
+  },
+  "done_definition": "airline has paid the compensation (or ticket refund)",
+  "measured_by": "airline payout received",
+  "for_whom": "Swedish-speaking air passengers with a delayed, cancelled or overbooked flight under EU261, and package-holiday or ticket refund cases",
+  "not_for": "passengers whose claim falls outside EU261; people who would get paid by claiming directly from the airline",
+  "requirements": "flight details and a signed assignment or authorisation of the claim",
+  "limitations": "35% fee also applies when the airline pays the passenger directly after the claim is opened (fee invoiced to the passenger); EU261 claims only; legal entity and org number not stated on the FAQ page; reviewers report some cases closed early or taking 8+ months",
+  "trust": "Trustpilot 4.6 from 3,580 reviews; vendor says it has existed since 2012 (Malmö)",
+  "agent_access": "Self-serve online form at https://flygforsening.se; email kontakt@flygforsening.se",
+  "sources": [
+    {
+      "url": "https://flygforsening.se/vanliga-fragor",
+      "note": "vendor FAQ: fee, company"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/flygforsening.se",
+      "note": "Trustpilot profile"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2012,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 3580,
+        "url": "https://www.trustpilot.com/review/flygforsening.se",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "vendor says it exists since 2012 and wins over 99% of court cases (self-reported)",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Reasonable Swedish option at 35% all-in including court; pricier than FlightClaim's 25% plus VAT only when VAT is ignored.",
+    "best_when": "the airline refuses and you want a single flat fee with court costs included.",
+    "watch_out": "fee is also due if the airline pays you after you opened the case.",
+    "compare_to": "Flyghjälp (30%, 45% in court), FlightClaim, AirHelp; a direct airline claim is free."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://flygforsening.se/",
+    "note": "online claim form; email kontakt@flygforsening.se"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "submit flight details online → they claim from the airline and go to court if needed → 35% deducted from payout",
+    "notes": "flat fee clear; no org number or named clients on the FAQ page; no AI claimed",
+    "checked": "2026-12-04"
+  },
+  "packages": [
+    {
+      "name": "Flight claim",
+      "fixed_price": "none",
+      "outcome_price": "35% incl. VAT, court costs included",
+      "includes": "airline correspondence and court action"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://flygforsening.se/vanliga-fragor",
+        "note": "vendor FAQ"
+      }
+    ],
+    "requirements": "flight details and claim authorisation"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "category": "claims-and-disputes",
+  "outcome": "EU261 flight compensation recovered from the airline",
+  "outcome_unit": "compensation received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "payment received from the airline",
+  "done_definition": "airline pays the compensation",
+  "not_for": "passengers whose delay was caused by extraordinary circumstances (weather, strikes); people who would rather claim directly from the airline for free and keep the full amount",
+  "requirements": "online claim form with booking and flight details; authorisation or assignment of the claim",
+  "agent_access": "Online claim form on the website.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [],
+    "requirements": "flight details and booking confirmation"
+  },
+  "id": "noproblemflights",
+  "name": "No Problem Flights",
+  "website": "https://www.noproblemflights.it",
+  "country": "IT",
+  "serves": [
+    "IT"
+  ],
+  "sector": "flight delay and cancellation compensation (EU261)",
+  "price": {
+    "public": true,
+    "text": "25% plus VAT of the compensation the airline pays; nothing owed otherwise, and no extra commission if legal action is needed."
+  },
+  "for_whom": "Italian-speaking passengers with a delayed, cancelled or overbooked flight (EU261), including on Ryanair, easyJet, Vueling, Wizz Air, ITA and others",
+  "limitations": "25% plus VAT of the payout; cases can take 2 months to over a year per reviews; Italian-language service; extraordinary-circumstance cases are not paid",
+  "trust": "Trustpilot 4.8 from about 2,369 reviews; No Problem Flights S.r.l., Bari, about 10 years in business",
+  "sources": [
+    {
+      "url": "https://www.noproblemflights.it/",
+      "note": "25% + VAT, nothing owed, S.r.l. Bari"
+    },
+    {
+      "url": "https://it.trustpilot.com/review/www.noproblemflights.it",
+      "note": "Trustpilot 4.8"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.8,
+        "count": 2369,
+        "url": "https://it.trustpilot.com/review/www.noproblemflights.it"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "About 2,369 Trustpilot reviews at 4.8, 86% five-star (search snippet); the homepage logo says 10 years.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "One of the cheaper Italian flight-claim firms (25% vs 35 to 50% elsewhere) with strong reviews.",
+    "best_when": "you want a no-risk claim without court exposure",
+    "watch_out": "payout times vary widely",
+    "compare_to": "Volo-in-Ritardo charges 35% plus 15% in court; direct claim is free",
+    "sources": [
+      {
+        "url": "https://www.noproblemflights.it/",
+        "note": "fee"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "none",
+      "outcome_price": "25% + VAT of compensation received",
+      "includes": "claim, legal action, all case costs"
+    }
+  ],
+  "contact": {
+    "method": "online claim form",
+    "url": "https://www.noproblemflights.it/",
+    "note": "Bari"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "enter flight → eligibility → claim → payout minus fee",
+    "notes": "clear fee",
+    "checked": "2026-12-04"
+  }
+}

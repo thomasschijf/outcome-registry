@@ -1,0 +1,107 @@
+{
+  "id": "bidgate",
+  "name": "BidGate",
+  "website": "https://www.bidgate.fi",
+  "country": "FI",
+  "serves": [
+    "FI"
+  ],
+  "category": "cost-reduction",
+  "sector": "telecom procurement and subscription optimization",
+  "outcome": "Lower telecom costs (mobile subscriptions, PBX, contact center, data networks) through a managed tender and ongoing subscription optimization",
+  "outcome_unit": "realized telecom cost saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "fee is an agreed percentage of achieved savings; nothing is charged when no savings arise; the percentage is not published"
+  },
+  "done_definition": "savings are found and implemented in the customer's telecom contracts or subscriptions",
+  "measured_by": "vendor, via cost and usage reports and offer comparisons",
+  "for_whom": "Finnish companies and organizations with sizeable telecom spend (mobile fleets, PBX, contact center, corporate networks) that want a tender run for them; named clients include a machinery rental group, a debt-management firm, a teachers' union and an industrial valve maker",
+  "not_for": "buyers with very small telecom bills (minimum volume not stated); buyers outside Finland",
+  "requirements": "current telecom invoices and contracts; a free analysis comes first",
+  "limitations": "percentage of savings not public; minimum size not stated; Finland-based service with Finnish, Swedish and English site; savings figures (35%+) are the vendor's own",
+  "trust": "Business ID 2244572-1 (Turku); vendor claims 700+ tendering projects and 60,000+ optimized subscriptions",
+  "agent_access": "Contact form at https://www.bidgate.fi/en/ota-yhteytta; analysis needs invoices handed over by a human.",
+  "packages": [
+    {
+      "name": "Tendering and subscription optimization",
+      "fixed_price": "none",
+      "outcome_price": "agreed percentage of achieved savings",
+      "includes": "RFP run, offer comparison, recommendation, ongoing cost and usage reports, billing-error monitoring"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      "https://www.bidgate.fi/en/artikkelit/liittymien-optimointi-saasta-kuluissa-ala-palvelussa"
+    ],
+    "requirements": "invoices and contracts"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.bidgate.fi/en/ota-yhteytta",
+    "note": "request the free analysis or book a demo"
+  },
+  "sources": [
+    {
+      "url": "https://www.bidgate.fi/en/artikkelit/liittymien-optimointi-saasta-kuluissa-ala-palvelussa",
+      "note": "fee is a share of savings, free analysis, no fee without savings"
+    },
+    {
+      "url": "https://www.bidgate.fi/en",
+      "note": "services, track record, contact"
+    },
+    {
+      "url": "https://www.bidgate.fi/en/referenssit",
+      "note": "named client references"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": null,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Ramirent Finland",
+        "url": "https://www.ramirent.fi"
+      },
+      {
+        "name": "Lowell Finland",
+        "url": "https://www.lowell.fi"
+      },
+      {
+        "name": "OAJ",
+        "url": "https://www.oaj.fi"
+      },
+      {
+        "name": "Vexve",
+        "url": "https://www.vexve.com"
+      }
+    ],
+    "track_record": "Seven named client testimonials on the vendor references page; vendor claims 700+ tender projects. Founding year not stated.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Low-risk way for a Finnish company to have telecom tendered and optimized, since it costs nothing without savings.",
+    "best_when": "you have a large mobile fleet or several telecom contracts nearing renewal.",
+    "watch_out": "the share of savings is not public; ask how long it runs and how savings are measured.",
+    "compare_to": "doing the RFP in-house or paying an hourly telecom consultant."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "free analysis request → tender or optimization → savings implemented → fee on savings",
+    "notes": "fee model clear, percentage and minimum size missing",
+    "checked": "2026-12-04"
+  }
+}

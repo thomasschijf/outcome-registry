@@ -1,0 +1,118 @@
+{
+  "id": "von-falkenrath",
+  "name": "Von Falkenrath & Company",
+  "website": "https://vonfalkenrath.de",
+  "country": "DE",
+  "serves": [
+    "DE"
+  ],
+  "category": "consulting-and-advisory",
+  "sector": "operating cost reduction (logistics, IT and cloud, energy, insurance contracts)",
+  "outcome": "lower recurring operating costs through renegotiated supplier contracts",
+  "outcome_unit": "euro of verified saving on invoices",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "100% success-based: no upfront payment, no setup fee, no minimum fee or term. The firm takes a share of the savings that show up on invoices, billed for at most twelve months. The pricing page gives 40 to 50% in one place and 50% in another (PE/VC portfolios 25 to 30%); optional year-two price protection is a separate fixed fee (EUR 25,000 to 50,000 per the intro, EUR 30,000 per the pricing section); insolvency mandates are a fixed monthly fee instead."
+  },
+  "done_definition": "saving proven on the client's invoices by comparing old and new terms",
+  "measured_by": "vendor (monthly before-and-after invoice check)",
+  "for_whom": "German SMEs (Mittelstand), mostly e-commerce and D2C brands, wholesalers and logistics-heavy firms, with recurring supplier costs for parcel shipping, software and cloud, energy and insurance; also PE and VC portfolio companies",
+  "not_for": "companies with little recurring supplier spend; buyers who want an independently measured baseline; companies in insolvency, which pay a fixed monthly fee",
+  "requirements": "access to supplier contracts and invoices for the cost areas to be reviewed",
+  "limitations": "fee share stated inconsistently on the site (40 to 50% vs 50%); savings measured by the vendor itself; fee runs up to twelve months and has no stated cap; optional year-two price protection and insolvency mandates carry fixed fees; German market only; no independent reviews found",
+  "trust": "young firm; press feature on starting-up.de; client logos on the homepage; ratings from independent platforms not found",
+  "agent_access": "contact form or booking via the website; no self-serve sign-up or API found",
+  "sources": [
+    {
+      "url": "https://vonfalkenrath.de/",
+      "note": "100% success-based, no upfront or minimum fee, client logos, case results"
+    },
+    {
+      "url": "https://vonfalkenrath.de/preise",
+      "note": "share of savings, twelve-month billing cap, fixed fees for year-two protection and insolvency mandates"
+    },
+    {
+      "url": "https://www.starting-up.de/praxis/alle-artikel/neues-start-up-spart-unternehmen-bis-zu-500000-euro-pro-jahr-auf-erfolgsbasis.html",
+      "note": "press coverage, KÖMPF24 named as client"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "KÖMPF24",
+        "url": "https://www.koempf24.de"
+      },
+      {
+        "name": "Westfalia",
+        "url": "https://www.westfalia.de"
+      },
+      {
+        "name": "Droege Group",
+        "url": "https://www.droege-group.com"
+      }
+    ],
+    "track_record": "Homepage logos (the page does not say what was done for each) and anonymised cases of EUR 105,000 to 320,000 saved; KÖMPF24 named as client in the starting-up.de article; no independent ratings found.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for a German SME with large parcel, software or energy contracts and no time to renegotiate them.",
+    "best_when": "annual supplier spend is high enough that a 40 to 50% share of first-year savings still leaves a clear gain",
+    "watch_out": "the vendor measures the saving itself, the share is high and stated inconsistently, so get the fee base and baseline in writing",
+    "compare_to": "negotiating in-house or with a day-rate consultant, which costs staff time or fees regardless of the saving",
+    "sources": [
+      {
+        "url": "https://vonfalkenrath.de/preise",
+        "note": "fee share and twelve-month limit"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "intake call → contract and invoice review → renegotiation with suppliers → monthly invoice check and fee on proven savings",
+    "notes": "pricing page contradicts itself on the share and on year-two price protection; logos shown without client statements",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://vonfalkenrath.de/",
+    "note": "request an analysis via the website"
+  },
+  "packages": [
+    {
+      "name": "Success-based cost reduction",
+      "fixed_price": "$0",
+      "outcome_price": "share of proven savings (40 to 50%) for up to twelve months",
+      "includes": "contract review, supplier renegotiation, monthly invoice check"
+    },
+    {
+      "name": "Year-two price protection (optional)",
+      "fixed_price": "EUR 25,000 to 50,000 (intro) or EUR 30,000 (pricing section)",
+      "outcome_price": "none",
+      "includes": "continued protection of renegotiated terms"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none for the standard model",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://vonfalkenrath.de/preise",
+        "note": "no setup fee, no minimum"
+      }
+    ],
+    "requirements": "supplier contracts and invoices"
+  }
+}

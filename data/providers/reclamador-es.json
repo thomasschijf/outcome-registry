@@ -1,0 +1,100 @@
+{
+  "id": "reclamador-es",
+  "name": "Reclamador.es",
+  "website": "https://www.reclamador.es/",
+  "country": "ES",
+  "category": "claims-and-disputes",
+  "serves": [
+    "ES"
+  ],
+  "sector": "consumer claims / travel and banking",
+  "outcome": "flight, bank and consumer claims enforced by an in-house legal team, in court if needed",
+  "outcome_unit": "compensation or refund received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "Flight delay claims: 25% plus VAT of the compensation received out of court; 15% plus VAT extra when a lawsuit is needed; if the claim is lost you pay nothing"
+  },
+  "done_definition": "the airline or bank pays the claim",
+  "measured_by": "payment received",
+  "for_whom": "Consumers in Spain with flight delays, cancellations or lost baggage and other bank or consumer claims the counterparty has not paid",
+  "not_for": "claimants who can get paid by claiming directly for free; businesses",
+  "requirements": "signed representation authorisation, ID or passport, ticket or booking confirmation or boarding pass",
+  "limitations": "VAT on top of the percentage; extra 15% plus VAT when suing; reviewers report slow court cases and high total share on some claims; fees differ per claim type; breach of the general conditions can make the client owe fees",
+  "trust": "online since about 2012; 60+ staff; Trustpilot 4.0 from 6,446 reviews",
+  "agent_access": "Online claim form per claim type; an agent can pre-fill flight details for the person.",
+  "sources": [
+    {
+      "url": "https://www.reclamador.es/aerolineas/retraso-vuelo/",
+      "note": "flight claim fees: 25% + IVA, 15% + IVA court, nothing if lost"
+    },
+    {
+      "url": "https://es.trustpilot.com/review/reclamador.es",
+      "note": "Trustpilot 4.0, 6,446 reviews"
+    },
+    {
+      "url": "https://www.reclamador.es/",
+      "note": "homepage"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "fill in the claim form → sign authorisation → Reclamador negotiates or sues → payout minus fee",
+    "notes": "fees only on each service page, not the homepage; worked example on the page does not add up",
+    "checked": "2026-12-04"
+  },
+  "proof": {
+    "in_business_since": 2012,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4,
+        "count": 6446,
+        "url": "https://es.trustpilot.com/review/reclamador.es"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "vendor reports 300,000+ users and 98% of cases won (own figures)",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Established Spanish claims firm; fair for stubborn airline claims, check total fee when a lawsuit is needed.",
+    "best_when": "airline refuses to pay and you want no upfront cost",
+    "watch_out": "25% plus VAT, up to 15% plus VAT more in court; mixed reviews on fees and speed",
+    "compare_to": "Reclamavuelo (20% plus VAT); a free direct claim to the airline"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.reclamador.es/aerolineas/retraso-vuelo/",
+    "note": "online claim form; no upfront payment"
+  },
+  "packages": [
+    {
+      "name": "Flight delay claim",
+      "fixed_price": "none",
+      "outcome_price": "25% plus VAT; plus 15% plus VAT if a lawsuit is needed",
+      "includes": "legal handling by in-house lawyers; costs borne by Reclamador if lost"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.reclamador.es/aerolineas/retraso-vuelo/",
+        "note": "vendor page"
+      }
+    ],
+    "requirements": "ID, booking proof, signed authorisation"
+  }
+}

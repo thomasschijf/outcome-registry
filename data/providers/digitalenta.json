@@ -1,0 +1,112 @@
+{
+  "id": "digitalenta",
+  "name": "Digitalenta",
+  "website": "https://digitalenta.se",
+  "country": "SE",
+  "serves": [
+    "SE"
+  ],
+  "category": "recruiting",
+  "sector": "marketing and martech recruitment",
+  "outcome": "a hired marketing or martech professional found by the agency (Headhunting package)",
+  "outcome_unit": "placed hire",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Headhunting: SEK 95,000 excl. VAT, paid only when the role is filled with a candidate from Digitalenta; non-exclusive. Other packages (Komplett from SEK 125,000, Executive search from 145,000) have an upfront part and are not counted."
+  },
+  "done_definition": "role filled with a candidate presented by Digitalenta",
+  "measured_by": "client (hire signed)",
+  "for_whom": "Swedish scale-ups and larger companies hiring marketing, e-commerce or martech roles, from specialist to director level; one search at a flat SEK 95,000",
+  "not_for": "non-marketing roles; buyers who want an exclusive search with a guarantee (those packages carry SEK 25,000 at start); very junior hires (separate junior package from SEK 85,000)",
+  "requirements": "a requirement profile agreed with Digitalenta; role in marketing or martech",
+  "limitations": "only the Headhunting package is pure success; Komplett and Executive search charge SEK 25,000 at start and are exclusive for three months; Headhunting has no replacement guarantee and is non-exclusive; price is per hire, not a percentage of salary; Sweden-focused",
+  "trust": "founded 2020; 500+ placements and 200+ clients (self-reported); named clients on own site",
+  "agent_access": "Contact form or email at https://digitalenta.se/kontakt; no self-serve ordering.",
+  "sources": [
+    {
+      "url": "https://digitalenta.se/rekrytera",
+      "note": "vendor page: packages, prices, FAQ"
+    },
+    {
+      "url": "https://digitalenta.se/kontakt",
+      "note": "contact"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2020,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Storytel",
+        "url": "https://www.storytel.com"
+      },
+      {
+        "name": "Nordnet",
+        "url": "https://www.nordnet.se"
+      },
+      {
+        "name": "Aarke",
+        "url": "https://www.aarke.com"
+      }
+    ],
+    "track_record": "Named customers in the FAQ of https://digitalenta.se/rekrytera: Samsung, IKEA, H&M, Tele2, Storytel, Nordnet, Bonava, Apollo, Daniel Wellington, Nordiska Galleriet, Aarke, Söderberg & Partners; testimonial from Söderberg & Partners. Client URLs confirmed by fetch: Storytel, Nordnet, Aarke. Self-reported 4.9 average, no platform named (not counted).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for a one-off marketing or martech hire when you want to pay only on a hire at a known flat price.",
+    "best_when": "a hard-to-fill marketing role where you would otherwise pay 20-25% of salary to an agency.",
+    "watch_out": "no guarantee on the Headhunting package and it is non-exclusive; the flat SEK 95,000 can exceed a percentage fee for junior salaries; review score is self-reported.",
+    "compare_to": "Swedish agencies commonly charge 15-25% of first-year salary as success fee (talentsearch.se, tb-group.se).",
+    "sources": [
+      {
+        "url": "https://talentsearch.se/ordlista/success-fee/",
+        "note": "typical success fee level"
+      },
+      {
+        "url": "https://digitalenta.se/rekrytera",
+        "note": "packages"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "requirement profile → search → assessment → placement and guarantee",
+    "notes": "clear packages and prices; rating platform not named",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form, email or phone",
+    "url": "https://digitalenta.se/kontakt",
+    "note": "Simon Milton, simon@digitalenta.se"
+  },
+  "packages": [
+    {
+      "name": "Headhunting",
+      "fixed_price": "none",
+      "outcome_price": "SEK 95,000 excl. VAT on placement",
+      "includes": "non-exclusive search, no guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none for Headhunting",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://digitalenta.se/rekrytera",
+        "note": "Headhunting card"
+      }
+    ],
+    "requirements": "requirement profile"
+  }
+}

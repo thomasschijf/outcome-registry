@@ -1,0 +1,110 @@
+{
+  "category": "claims-and-disputes",
+  "outcome": "EU261 flight compensation recovered from the airline",
+  "outcome_unit": "compensation received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "payment received from the airline",
+  "done_definition": "airline pays the compensation",
+  "not_for": "passengers whose delay was caused by extraordinary circumstances (weather, strikes); people who would rather claim directly from the airline for free and keep the full amount",
+  "requirements": "online claim form with booking and flight details; authorisation or assignment of the claim",
+  "agent_access": "Online claim form on the website.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [],
+    "requirements": "flight details and booking confirmation"
+  },
+  "id": "refundio",
+  "name": "Refundio",
+  "website": "https://www.refundio.eu",
+  "country": "CZ",
+  "serves": [
+    "IT",
+    "CZ",
+    "SK",
+    "RO",
+    "HU",
+    "PL",
+    "ES",
+    "AT"
+  ],
+  "sector": "flight delay and cancellation compensation (EU261)",
+  "price": {
+    "public": true,
+    "text": "35% of the compensation obtained, 50% if the airline contests it in court; nothing if the claim is not recovered. Optional buy-out: Refundio pays in advance and keeps the risk."
+  },
+  "for_whom": "Passengers in Italy and seven other EU countries (Czechia, Slovakia, Romania, Hungary, Poland, Spain, Austria) with EU261 claims",
+  "limitations": "35% standard and 50% in court; buy-out amount is lower than the full compensation (unknown, enrich); Italian support Mon-Fri 9-18; legal entity not stated on the page (Verdikto Group s.r.o. per search snippet)",
+  "trust": "Trustpilot 4.8 from about 1,041 reviews; operating since 2019",
+  "sources": [
+    {
+      "url": "https://www.refundio.eu/",
+      "note": "35%/50%, buy-out, since 2019"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/refundio.eu",
+      "note": "Trustpilot 4.8"
+    }
+  ],
+  "proof": {
+    "in_business_since": "2019",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.8,
+        "count": 1041,
+        "url": "https://www.trustpilot.com/review/refundio.eu"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "About 1,041 Trustpilot reviews, 92% five-star (search snippet); also cites court rulings from Hungary and Slovakia.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Strong reviews and an unusual buy-out option, at a standard 35% fee.",
+    "best_when": "you want money fast, or the airline contests the claim",
+    "watch_out": "50% in court cases",
+    "compare_to": "No Problem Flights charges 25% plus VAT",
+    "sources": [
+      {
+        "url": "https://www.refundio.eu/",
+        "note": "fee"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "none",
+      "outcome_price": "35% (50% in court) of compensation",
+      "includes": "claim handling and court"
+    },
+    {
+      "name": "Claim buy-out",
+      "fixed_price": "none",
+      "outcome_price": "unknown, enrich",
+      "includes": "paid in 1-7 business days even if the airline never pays"
+    }
+  ],
+  "contact": {
+    "method": "online claim form",
+    "url": "https://www.refundio.it/",
+    "note": "air@refundio.eu"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "15-minute online claim → offer or claim → payout",
+    "notes": "clear",
+    "checked": "2026-12-04"
+  }
+}

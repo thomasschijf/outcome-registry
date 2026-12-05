@@ -1,0 +1,122 @@
+{
+  "id": "prored-partners",
+  "name": "Prored Partners",
+  "website": "https://www.prored-p.com",
+  "country": "JP",
+  "category": "cost-reduction",
+  "sector": "corporate cost management",
+  "outcome": "reduced operating costs (and, in newer lines, higher sales or better processes)",
+  "outcome_unit": "measured cost saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Fully success-based: no fixed fee, payment only when a measured result is achieved; the fee rate is not published",
+    "estimate": {
+      "text": "unknown, enrich: rate not published; own site only says fully success-based",
+      "sources": [
+        {
+          "url": "https://www.prored-p.com/news/release_190621/",
+          "note": "no fixed fee, fully success-based"
+        }
+      ]
+    }
+  },
+  "done_definition": "cost reduction (or sales/process gain) achieved and measured by the firm's outcome-measurement method",
+  "measured_by": "vendor and client jointly (measurement method not public)",
+  "for_whom": "Japanese companies from SMEs to large listed groups, funds and PE portfolio companies, in hotels, retail, food service, manufacturing, healthcare and others; cost lines across 50+ categories",
+  "not_for": "buyers wanting a published rate card; non-Japanese operations (site and case studies are Japanese only)",
+  "requirements": "client shares cost data and supplier contracts; implementation support is included",
+  "limitations": "fee rate and measurement method not on the public site; site and cases in Japanese; saving claims (10-40%) are self-reported; 3-year maintenance period mentioned for results",
+  "trust": "listed on the Tokyo Stock Exchange Prime market (code 7034); 70+ named clients on its own case page",
+  "agent_access": "contact form on the vendor site; no self-serve",
+  "sources": [
+    {
+      "url": "https://www.prored-p.com/news/release_190621/",
+      "note": "2019 press release: no fixed fee, all consulting fully success-based"
+    },
+    {
+      "url": "https://www.prored-p.com/business/low_cost_management/feature/",
+      "note": "fully success-based cost reduction, typical 10-40% savings, 50+ cost categories"
+    },
+    {
+      "url": "https://www.prored-p.com/client/",
+      "note": "named client list"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Komeda",
+        "url": "https://www.komeda.co.jp/"
+      },
+      {
+        "name": "JERA",
+        "url": "https://www.jera.co.jp/"
+      },
+      {
+        "name": "Key Coffee",
+        "url": "https://www.keycoffee.co.jp/"
+      }
+    ],
+    "track_record": "TSE Prime listed (7034); client list on https://www.prored-p.com/client/ includes JT, Benesse, Japan Post, NTT Data (not URL-checked).",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for Japanese firms wanting cost cuts without upfront risk; the unpublished fee rate means you must negotiate it.",
+    "best_when": "large recurring supplier spend across many cost lines and no in-house procurement capacity",
+    "watch_out": "rate and measurement method are not public; ask how savings are counted and for how long fees run",
+    "compare_to": "hourly cost-reduction consultants or doing procurement in-house",
+    "sources": [
+      {
+        "url": "https://www.prored-p.com/news/release_190621/",
+        "note": "fully success-based model"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "contact -> cost analysis -> supplier negotiation and implementation -> fee on measured result",
+    "notes": "established listed firm; fee rate and measurement not public",
+    "sales_led": true,
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.prored-p.com/",
+    "note": "Japanese-language inquiry form"
+  },
+  "packages": [
+    {
+      "name": "Low-cost management",
+      "fixed_price": "none",
+      "outcome_price": "share of measured savings (rate not public)",
+      "includes": "analysis, supplier negotiation, implementation support"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated (no fixed fee per 2019 press release)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.prored-p.com/news/release_190621/",
+        "note": "no fixed fee"
+      }
+    ],
+    "requirements": "share cost data"
+  },
+  "serves": [
+    "JP"
+  ]
+}

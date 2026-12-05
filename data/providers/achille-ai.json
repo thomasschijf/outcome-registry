@@ -1,0 +1,123 @@
+{
+  "id": "achille-ai",
+  "name": "Achille",
+  "website": "https://www.achille.ai",
+  "category": "customer-support",
+  "country": "FR",
+  "serves": [
+    "FR",
+    "EU"
+  ],
+  "ai_delivery": "ai_native",
+  "sector": "AI agent resolving e-commerce customer support tickets (French and other languages)",
+  "outcome": "Customer support ticket resolved end to end by the AI",
+  "outcome_unit": "ticket resolved by AI",
+  "pricing_model": "fixed_price_per_result",
+  "done_definition": "ticket resolved end to end by the AI with no human taking over; tickets a human takes over are not billed",
+  "measured_by": "vendor (ticket status in Achille's helpdesk)",
+  "price": {
+    "public": true,
+    "text": "Automation charge per AI-resolved ticket: EUR 0.70 (1-500 a month), 0.65 (501-1,000), 0.60 (1,001-2,000), 0.50 (2,001-3,000), 0.40 (3,001+). Added on top of the helpdesk plan (free up to 50 tickets; EUR 48 a month for 300 tickets; EUR 300 for 2,000; EUR 700 for 5,000). No seat fees, monthly, no commitment."
+  },
+  "for_whom": "E-commerce brands, mostly French-speaking, with roughly 300-5,000 support tickets a month who accept Achille's own helpdesk or connect theirs",
+  "not_for": "companies above 5,000 tickets a month without a custom quote; buyers who want a pure resolution price without a helpdesk plan",
+  "limitations": "helpdesk plan fee is charged for every ticket regardless of resolution, so the per-resolution price is added to a platform fee; the definition of 'resolved' is only 'end to end by the AI' with no customer-confirmation rule; legal entity and founding year not stated on the site; no public ratings",
+  "requirements": "connect shop and email or helpdesk tools (about 5 minutes with an expert); 30-day trial on real tickets",
+  "trust": "named e-commerce clients and testimonials on the site; Paris-based",
+  "agent_access": "Free sign-up at support.achille.ai; demo by booked call.",
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "EUR 0 to 700 a month helpdesk plan depending on ticket volume",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.achille.ai/pricing",
+        "note": "plans and per-ticket automation tiers"
+      }
+    ],
+    "requirements": "connect tools, 30-day trial"
+  },
+  "sources": [
+    {
+      "url": "https://www.achille.ai/pricing",
+      "note": "per-ticket tiers and plans"
+    },
+    {
+      "url": "https://www.achille.ai/post/prix-ia-service-client-ecommerce",
+      "note": "only AI-resolved tickets billed; human takeover not billed"
+    },
+    {
+      "url": "https://www.achille.ai",
+      "note": "clients, testimonials"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Merci Handy",
+        "url": "https://www.mercihandy.com"
+      },
+      {
+        "name": "The Frankie Shop",
+        "url": "https://www.thefrankieshop.com"
+      },
+      {
+        "name": "Le Gramme",
+        "url": "https://www.legramme.com"
+      },
+      {
+        "name": "Figaret",
+        "url": "https://www.figaret.com"
+      }
+    ],
+    "track_record": "Logos and named testimonials (Merci Handy, Algo, Nubiance, Odaje) on the vendor site; four client sites confirmed by fetch.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Cheap per-resolution price for French e-commerce support, but you also pay the helpdesk plan.",
+    "best_when": "you run a Shopify-style shop in French with a few hundred to a few thousand tickets a month",
+    "watch_out": "check how 'resolved' is decided and whether AI-resolved tickets also count against the plan's ticket bundle",
+    "compare_to": "Fin at USD 0.99 per resolution on top of seats; Achille is lower per resolution but adds its own helpdesk plan",
+    "sources": [
+      {
+        "url": "https://www.achille.ai/pricing",
+        "note": "pricing"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Starter + Automate",
+      "fixed_price": "EUR 0 (up to 50 tickets)",
+      "outcome_price": "EUR 0.70 per AI-resolved ticket",
+      "includes": "helpdesk, AI automation"
+    },
+    {
+      "name": "Pro + Automate",
+      "fixed_price": "EUR 300 a month for 2,000 tickets",
+      "outcome_price": "EUR 0.40-0.70 per AI-resolved ticket by volume",
+      "includes": "helpdesk, AI automation, unlimited agents"
+    }
+  ],
+  "contact": {
+    "method": "free sign-up or 15-minute call",
+    "url": "https://support.achille.ai/signup",
+    "note": "Paris"
+  },
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "book 15-minute call → connect tools in about 5 minutes → 30 days on real tickets → production",
+    "notes": "pricing detailed; resolved definition thin",
+    "checked": "2026-12-04"
+  }
+}

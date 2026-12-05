@@ -1,0 +1,112 @@
+{
+  "id": "artea-audit",
+  "name": "Artea Audit",
+  "website": "https://artea-audit.com",
+  "country": "FR",
+  "serves": [
+    "FR"
+  ],
+  "category": "cost-reduction",
+  "sector": "employer social contributions",
+  "outcome": "recovery of overpaid employer social contributions",
+  "outcome_unit": "euro of contributions recovered",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "45% of the total savings recovered, calculated on the refund obtained over the look-back period; no advance fees, nothing owed if nothing is recovered"
+  },
+  "done_definition": "overpaid contributions refunded or savings obtained",
+  "measured_by": "refund obtained from the social security body, compared with the audited contributions",
+  "for_whom": "French employers (the testimonials come mostly from landscaping, gardening, restaurant and transport businesses, including agricultural employers on MSA) with payroll software the auditor can access remotely",
+  "not_for": "businesses outside France; employers that already have clean, audited contributions",
+  "requirements": "remote access to the payroll software and contribution statements",
+  "limitations": "45% of recovered amounts is a high share; look-back period is stated as 36 (months presumably) on the FAQ; no minimum, cap or payment timing published; France only",
+  "trust": "250+ companies claimed (self-reported); logos of named clients on the home page",
+  "agent_access": "Book a call at https://rdv.artea-audit.com or use the contact form; no API.",
+  "sources": [
+    {
+      "url": "https://artea-audit.com/faq/combien-me-coute-laudit/",
+      "note": "45% of recovered savings, no advance fees"
+    },
+    {
+      "url": "https://artea-audit.com/",
+      "note": "home page: client logos, no-risk statement, case amounts"
+    },
+    {
+      "url": "https://artea-audit.com/a-propos/",
+      "note": "contact details, remote audit"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Coopjardinage",
+        "url": "https://www.coopjardinage.fr"
+      },
+      {
+        "name": "CNATP",
+        "url": "https://www.cnatp.org"
+      },
+      {
+        "name": "Devorsine",
+        "url": "https://www.devorsine.com"
+      }
+    ],
+    "track_record": "Client logos on the vendor home page (checked 2026-12-05; client sites fetched and live); anonymous cases of 24,420, 96,390 and 57,000 euro recovered are self-reported.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a free check for French employers that never audited their social contributions: no upfront cost, but 45% of whatever is recovered goes to the auditor.",
+    "best_when": "a payroll of several employees in sectors with complex contribution rules (agriculture, transport, hospitality) and no past audit.",
+    "watch_out": "high commission, look-back period and payment terms not fully published; testimonials are unattributed.",
+    "compare_to": "A payroll accountant or in-house review costs hours; other contribution auditors also work on a share of savings, often at lower shares (unknown, enrich).",
+    "sources": [
+      {
+        "url": "https://artea-audit.com/faq/combien-me-coute-laudit/",
+        "note": "fee terms"
+      }
+    ]
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://rdv.artea-audit.com",
+    "note": "contact form https://artea-audit.com/contact/ or contact@artea-audit.com"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "book a call → grant remote access to payroll → Artea analyses contributions → recovery claimed → 45% of recovered amount billed",
+    "notes": "no timeline, anonymous testimonials, no ratings; small firm in Nantes",
+    "checked": "2026-12-05"
+  },
+  "packages": [
+    {
+      "name": "Contribution audit",
+      "fixed_price": "0",
+      "outcome_price": "45% of savings recovered",
+      "includes": "remote audit of employer social contributions and recovery"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://artea-audit.com/faq/combien-me-coute-laudit/",
+        "note": "no advance fees"
+      }
+    ],
+    "requirements": "remote access to payroll software"
+  }
+}

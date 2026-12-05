@@ -1,0 +1,117 @@
+{
+  "id": "cut-grow",
+  "name": "Cut & Grow",
+  "website": "https://www.cut-grow.com",
+  "country": "ES",
+  "category": "cost-reduction",
+  "sector": "overheads, utilities and general services",
+  "outcome": "measured reduction of selected company expense lines",
+  "outcome_unit": "euro saved against baseline",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Success-based: the site says it only charges when the client gains and the risk is zero; no rate published",
+    "estimate": {
+      "text": "Savings shared 50/50 for a limited period, per an ACOTEX document describing Cut & Grow",
+      "sources": [
+        {
+          "url": "https://www.acotex.org/content-web-acotex/media/2018/10/CUTGROW.pdf",
+          "note": "ACOTEX note on the 50/50 split"
+        }
+      ]
+    }
+  },
+  "done_definition": "saving measured against a baseline set in the situation report",
+  "measured_by": "vendor and client against the agreed baseline",
+  "for_whom": "Spanish companies (logistics, retail, cold chain, hotels, textiles) with spend on utilities, social security, insurance, IBI, cleaning, security or transport",
+  "not_for": "very small companies with little overhead spend",
+  "requirements": "signed contract and invoices and contract documents for the chosen expense lines",
+  "limitations": "rate and period not published on the site (estimate from third party); baseline set by the vendor; looks only at chosen expense lines; country inferred from content",
+  "trust": "170+ companies over 14 years (self-reported); named logos and testimonials",
+  "agent_access": "contact form on site",
+  "sources": [
+    {
+      "url": "https://www.cut-grow.com/servicios/",
+      "note": "method, clients, success basis"
+    },
+    {
+      "url": "https://www.cut-grow.com/",
+      "note": "testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "THB Hotels",
+        "url": "https://thb.com"
+      },
+      {
+        "name": "Saeco",
+        "url": "https://saeco.com"
+      },
+      {
+        "name": "Ballenoil",
+        "url": "https://www.ballenoil.es"
+      }
+    ],
+    "track_record": "Logo wall of 26 named clients and four named testimonials (Frigoríficos de Navarra, CBL Logística, Persianas Hernando) on the vendor site; no third-party reviews.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Zero-risk way to test overhead savings if the 50/50 share is acceptable.",
+    "best_when": "mid-size Spanish firm with unreviewed overhead contracts",
+    "watch_out": "fee share not on the site; ask for the baseline method and period in writing",
+    "compare_to": "doing the supplier renegotiation in-house",
+    "sources": [
+      {
+        "url": "https://www.cut-grow.com/servicios/",
+        "note": "six-step method"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "pick expense lines → contract → situation report and baseline → benefits report → implementation → follow-up",
+    "notes": "counters show 0 without JS; no rate on site",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.cut-grow.com/",
+    "note": "unknown, enrich"
+  },
+  "packages": [
+    {
+      "name": "Success-based cost reduction",
+      "fixed_price": "none stated",
+      "outcome_price": "share of measured savings (estimate 50/50 for a limited period)",
+      "includes": "report, implementation support, follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.cut-grow.com/servicios/",
+        "note": "success basis"
+      }
+    ],
+    "requirements": "documents for chosen expense lines"
+  },
+  "serves": [
+    "ES"
+  ]
+}

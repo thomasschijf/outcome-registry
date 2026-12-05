@@ -1,0 +1,134 @@
+{
+  "id": "appointmentsetter-ca",
+  "name": "AppointmentSetter",
+  "website": "https://appointmentsetter.ca",
+  "country": "CA",
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting",
+  "outcome": "confirmed, qualified B2B sales appointments with the right decision maker",
+  "outcome_unit": "confirmed appointment",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Pay per lead: an appointment is only billed if the prospect confirms the date and time directly with the client; no hourly rates; rate only on quote",
+    "estimate": {
+      "text": "Not published; quote only. Market range for pay-per-appointment B2B is roughly $150-$600 per qualified meeting (vendor-independent guides), so expect that order of magnitude.",
+      "sources": [
+        {
+          "url": "https://appointmentsetter.ca/",
+          "note": "no prices; pay per lead, quote only"
+        },
+        {
+          "url": "https://www.demandnexus.io/appointment-setting-costs/",
+          "note": "market range per qualified meeting"
+        },
+        {
+          "url": "https://vib.tech/resources/marketing-blogs/dp-b2b-appointment-setting-pay-per-appointment/",
+          "note": "market range, pay-per-appointment"
+        }
+      ]
+    }
+  },
+  "done_definition": "prospect confirms the appointment time and date directly with the client, is the correct decision maker and meets the agreed criteria",
+  "measured_by": "client (prospect confirms directly with the client)",
+  "for_whom": "Small and mid-sized companies in Canada and the US selling B2B, with examples in group health insurance, financial advisory, IT and software, telecom, office staffing and commercial cleaning; volume and minimums only on quote",
+  "not_for": "buyers who want a published price list, self-serve sign-up or AI-driven outreach",
+  "requirements": "agree the qualification criteria and target list; request a quote by form or phone",
+  "limitations": "Rates, minimum volume and contract terms are not public (quote only); channels and tools are not described; site footer is dated 2022 and the offer is human-delivered, so it scales with staff; the 10-business-day trial is the only stated commitment term",
+  "trust": "operating since about 2008 (site copyright 2008, 'over 14 years'); Toronto based; logos of Bell, RBC, Sun Life and Co-operators on its clients page",
+  "agent_access": "unknown, enrich",
+  "sources": [
+    {
+      "url": "https://appointmentsetter.ca/",
+      "note": "pay per lead, guarantee, 10-day trial"
+    },
+    {
+      "url": "https://appointmentsetter.ca/clients/",
+      "note": "client logos, testimonials"
+    },
+    {
+      "url": "https://appointmentsetter.ca/about/",
+      "note": "experience, markets"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2008,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Bell",
+        "url": "https://www.bell.ca"
+      },
+      {
+        "name": "RBC",
+        "url": "https://www.rbcroyalbank.com"
+      },
+      {
+        "name": "Sun Life",
+        "url": "https://www.sunlife.ca"
+      },
+      {
+        "name": "Co-operators",
+        "url": "https://www.cooperators.ca"
+      }
+    ],
+    "track_record": "Four named corporate logos and three named-person testimonials (no companies) on the clients page; no independent ratings found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible fit for a Canadian SME that wants meetings without paying hourly callers, but the price is unknown until quoted.",
+    "best_when": "you sell to Canadian or US businesses with clear decision-maker criteria and want to pay only for confirmed meetings",
+    "watch_out": "Get the rate, definition of qualified and replacement rules in writing; logos do not prove the work was for those firms' own accounts.",
+    "compare_to": "Hourly telemarketing firms or an in-house SDR cost the same whether or not meetings result.",
+    "sources": [
+      {
+        "url": "https://appointmentsetter.ca/",
+        "note": "pay per lead"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "request a quote → agree criteria and script → 10-business-day trial → appointments delivered, billed when confirmed",
+    "notes": "no prices, no FAQ, thin proof; website looks dated (2022 footer)",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://appointmentsetter.ca/request-a-quote/",
+    "note": "info@appointmentsetter.ca, 416.855.9209"
+  },
+  "packages": [
+    {
+      "name": "Pay per lead",
+      "fixed_price": "none stated",
+      "outcome_price": "quote only",
+      "includes": "qualified appointments confirmed by the prospect; optional scripts, database, account manager"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "unknown, enrich",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://appointmentsetter.ca/",
+        "note": "no hourly rates, 10-day trial, no long-term commitment upfront"
+      }
+    ],
+    "requirements": "agreed qualification criteria"
+  },
+  "serves": [
+    "CA",
+    "US"
+  ]
+}

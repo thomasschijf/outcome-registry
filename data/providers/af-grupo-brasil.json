@@ -1,0 +1,100 @@
+{
+  "id": "af-grupo-brasil",
+  "name": "AF Grupo Brasil",
+  "website": "https://afgrupobrasil.com.br",
+  "country": "BR",
+  "serves": [
+    "BR"
+  ],
+  "category": "cost-reduction",
+  "sector": "cost reduction consulting (energy, gas, IT, import, IPTU, logistics)",
+  "outcome": "Lower operating costs in agreed categories such as energy, natural gas, IT, import costs, property tax and logistics",
+  "outcome_unit": "documented saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "fees only when agreed results are reached; no fixed fee mentioned; the rate itself is not published"
+  },
+  "done_definition": "the agreed cost reduction is achieved",
+  "measured_by": "unknown, enrich",
+  "for_whom": "Brazilian mid-size and large companies with sizeable spend in energy, gas, IT categories, import costs, property tax (IPTU) or logistics",
+  "not_for": "small companies; buyers wanting hourly advice",
+  "requirements": "contracts and cost data for the chosen categories",
+  "limitations": "fee rate, duration and who measures savings are not published; Brazil focus; scope varies per category so fit must be confirmed in a call",
+  "trust": "32 named client logos on the vendor's clients page",
+  "agent_access": "No: contact by WhatsApp, email or contact page; scoping is manual.",
+  "packages": [
+    {
+      "name": "Cost reduction project",
+      "fixed_price": "none",
+      "outcome_price": "fees only when agreed results are reached; rate not public",
+      "includes": "unknown, enrich"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://afgrupobrasil.com.br/consultoria/reducao-de-custo"
+    ],
+    "requirements": "contracts and cost data for the chosen categories"
+  },
+  "contact": {
+    "method": "WhatsApp / contact page",
+    "url": "https://afgrupobrasil.com.br/site/contato",
+    "note": "WhatsApp +55 11 98125-2058; state categories and annual spend"
+  },
+  "sources": [
+    {
+      "url": "https://afgrupobrasil.com.br/consultoria/reducao-de-custo",
+      "note": "success-only fees ('honorarios somente no sucesso'), cost categories"
+    },
+    {
+      "url": "https://afgrupobrasil.com.br/clientes",
+      "note": "client logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Decathlon Brasil",
+        "url": "https://www.decathlon.com.br"
+      },
+      {
+        "name": "Pernambucanas",
+        "url": "https://www.pernambucanas.com.br"
+      },
+      {
+        "name": "Clariant",
+        "url": "https://www.clariant.com"
+      }
+    ],
+    "track_record": "32 client logos on the vendor's clients page; three confirmed by fetching their own sites (others returned 403); no third-party reviews found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible for large Brazilian firms with cost categories to attack, but terms are only discoverable through sales.",
+    "best_when": "you have large energy, gas or tax-cost lines and want no upfront fee",
+    "watch_out": "percentage, duration and measurement of savings are unknown until you ask",
+    "compare_to": "AF-style success-fee consultancies versus fixed-fee procurement consultants"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 0,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact via WhatsApp or form → scoping call → agreed categories and fee terms",
+    "notes": "pricing details absent; sales-led; many client logos",
+    "checked": "2026-12-04",
+    "sales_led": true
+  }
+}

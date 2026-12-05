@@ -1,0 +1,115 @@
+{
+  "category": "recruiting",
+  "outcome": "A candidate found and hired by the client",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "measured_by": "signed employment contract with the presented candidate",
+  "country": "DK",
+  "serves": [
+    "DK"
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "jemac",
+  "name": "JEMAC",
+  "website": "https://jemac.dk",
+  "ai_delivery": "human",
+  "sector": "recruitment of salespeople and specialists, Odense, Denmark",
+  "done_definition": "a candidate found through JEMAC is hired by the client",
+  "price": {
+    "public": false,
+    "text": "fee only on hire, set per assignment in a quote",
+    "estimate": {
+      "text": "Fee is a percentage of the candidate's annual salary, typically 15-25% in the Danish market; JEMAC gives a quote per assignment.",
+      "sources": [
+        "https://jemac.dk/rekrutteringsbureau/",
+        "https://vicos.dk/hvad-koster-rekruttering/"
+      ]
+    }
+  },
+  "for_whom": "small and mid-sized Danish companies hiring salespeople, consultants and specialists, also with a Swedish role",
+  "not_for": "buyers who need a public price list",
+  "limitations": "fee and separate expenses only in a quote; no public rating; one-person firm since 2011, so capacity is limited",
+  "requirements": "a role profile; quote accepted before work starts",
+  "trust": "owner self-employed since 2011; named testimonials on site",
+  "agent_access": "Contact form, email and phone.",
+  "implementation": {
+    "setup_cost": "unknown, enrich",
+    "recurring_fixed_cost": "none",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://jemac.dk/rekrutteringsbureau/",
+        "note": "no cure no pay; expenses in quote"
+      }
+    ],
+    "requirements": "quote"
+  },
+  "sources": [
+    {
+      "url": "https://jemac.dk/rekrutteringsbureau/",
+      "note": "no cure no pay"
+    },
+    {
+      "url": "https://jemac.dk/",
+      "note": "testimonials, logos"
+    }
+  ],
+  "proof": {
+    "in_business_since": "2011",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "CB Group",
+        "url": "https://www.cbgroup.dk"
+      },
+      {
+        "name": "Insatech",
+        "url": "http://insatech.com/"
+      },
+      {
+        "name": "Krifa",
+        "url": "https://www.krifa.dk"
+      }
+    ],
+    "track_record": "Named customer references on the vendor site (CB Group, Insatech, CBRE) and a logo of Krifa; CB Group, Insatech and Krifa sites confirmed by fetch.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Small Danish recruiter with payment only on hire; price not public.",
+    "best_when": "you hire a salesperson or specialist in Denmark and accept a quote-based fee",
+    "watch_out": "ask for the percentage and any separate expenses in writing",
+    "compare_to": "larger agencies publish similar percentages",
+    "sources": [
+      {
+        "url": "https://jemac.dk/rekrutteringsbureau/",
+        "note": "model"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "none",
+      "outcome_price": "percentage of annual salary, per quote",
+      "includes": "search, screening with behavioural (PPA) analysis at no extra charge"
+    }
+  ],
+  "contact": {
+    "method": "contact form",
+    "url": "https://jemac.dk/kontakt/",
+    "note": "Odense; jemac@jemac.dk"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "unknown, enrich",
+    "notes": "no fee numbers on site",
+    "checked": "2026-12-04"
+  }
+}

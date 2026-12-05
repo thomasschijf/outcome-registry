@@ -1,0 +1,124 @@
+{
+  "id": "axia-talents",
+  "name": "Axia Talents",
+  "website": "https://www.axiatalents.com",
+  "country": "ES",
+  "serves": [
+    "ES"
+  ],
+  "category": "recruiting",
+  "sector": "IT and tech recruitment",
+  "outcome": "a placed IT hire",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Percentage of the hire's gross annual salary, only if you hire: Standard 12% (no exclusivity), Priority 10% (2 weeks exclusivity), Priority Plus 8% (4 weeks exclusivity); excl. VAT; 6-month replacement guarantee; nothing if no hire"
+  },
+  "done_definition": "candidate presented by Axia is hired by the client",
+  "measured_by": "client (signed hire)",
+  "for_whom": "Spanish tech companies, startups and software teams hiring developers, data and other IT profiles, from single roles upward",
+  "not_for": "non-IT roles; buyers who want a retainer-style executive search",
+  "requirements": "a defined IT role and salary range; exclusivity for the lower 10% and 8% rates",
+  "limitations": "IT roles only; lower rates need exclusivity for 2 to 4 weeks; fee is on top of VAT; replacement guarantee is 6 months; recruiting is done by people (no AI delivery claim)",
+  "trust": "self-reported: 10+ years in IT selection, 50,000+ technical contacts, shortlist in under 7 days",
+  "agent_access": "no API; contact form on the website",
+  "sources": [
+    {
+      "url": "https://www.axiatalents.com",
+      "note": "100% on success, pay only if you hire, 8 to 12% of gross annual salary, 6-month guarantee"
+    },
+    {
+      "url": "https://www.axiatalents.com/post/mejores-empresas-reclutamiento-it-espana",
+      "note": "three plans 12/10/8% with exclusivity, example on 55,000 EUR salary"
+    },
+    {
+      "url": "https://axiatalents.com/opiniones-clientes",
+      "note": "23 named client testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Cleverpy",
+        "url": "https://cleverpy.com"
+      },
+      {
+        "name": "Fibratel",
+        "url": "https://www.fibratel.com"
+      },
+      {
+        "name": "Technica Engineering",
+        "url": "https://www.technica-engineering.de"
+      }
+    ],
+    "track_record": "23 named company testimonials on axiatalents.com/opiniones-clientes (e.g. Cleverpy, Fibratel, Technica Engineering, Mettler-Toledo); self-reported 10+ years in IT recruitment",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth it for Spanish tech companies that want an IT hire with no upfront cost and a fee well below the 16 to 25% sector norm.",
+    "best_when": "you hire IT profiles in Spain regularly and can grant a few weeks of exclusivity for the 8 or 10% rate.",
+    "watch_out": "exclusivity is needed for the cheapest rates; testimonials are on the vendor's own site; no independent review platform found.",
+    "compare_to": "Typical Spanish contingency agencies charge 15 to 25% of gross annual salary; Axia states 8 to 12%.",
+    "sources": [
+      {
+        "url": "https://www.axiatalents.com/post/mejores-empresas-reclutamiento-it-espana",
+        "note": "plans and example"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 1,
+    "steps": "contact form → define role → shortlist in under 7 days → interviews → hire → fee due",
+    "notes": "pricing and plans public; no founding year or independent reviews on the site",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.axiatalents.com",
+    "note": "request a search via the website form"
+  },
+  "packages": [
+    {
+      "name": "Standard",
+      "fixed_price": "0",
+      "outcome_price": "12% of gross annual salary",
+      "includes": "no exclusivity, 6-month guarantee"
+    },
+    {
+      "name": "Priority",
+      "fixed_price": "0",
+      "outcome_price": "10% of gross annual salary",
+      "includes": "2 weeks exclusivity, 6-month guarantee"
+    },
+    {
+      "name": "Priority Plus",
+      "fixed_price": "0",
+      "outcome_price": "8% of gross annual salary",
+      "includes": "4 weeks exclusivity, 6-month guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.axiatalents.com",
+        "note": "no upfront fees"
+      }
+    ],
+    "requirements": "defined role and salary range"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "hjaelp-til-salg",
+  "name": "Hjælp til Salg",
+  "website": "https://hjaelptilsalg.dk/",
+  "country": "DK",
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting",
+  "outcome": "qualified B2B sales meetings booked in the client's calendar",
+  "outcome_unit": "held meeting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Pay only for meetings that are actually held; no fixed monthly costs; price per meeting is given only in a quote",
+    "estimate": {
+      "text": "market range for Danish B2B meeting booking is about DKK 1,750-3,000 per meeting; this vendor does not publish its rate",
+      "sources": [
+        {
+          "url": "https://www.partnerdialog.dk/telemarketing-priser-danmark/",
+          "note": "market range per meeting"
+        }
+      ]
+    }
+  },
+  "done_definition": "a meeting with a relevant decision-maker meeting criteria agreed beforehand, actually held",
+  "measured_by": "vendor (calls and notes logged in Adversus; client can see which meetings are booked and why they count)",
+  "for_whom": "Danish B2B companies (IT, services, consulting) that want new customer meetings booked by phone with decision-makers; small and mid-size sellers without their own booking team",
+  "not_for": "B2C sellers; buyers who want a published price list or AI-run outreach",
+  "requirements": "agree target group, message and qualification criteria in a scoping talk; access to the client's calendar for booking",
+  "limitations": "price per meeting, minimum volume, contract length and no-show handling are not published (quote only); Danish-language outreach in Denmark; the vendor decides with the client's criteria what counts as a qualified meeting; no independent reviews found",
+  "trust": "in business since 2017 per the vendor; Odense, Denmark; 12 client logos and 3 named testimonials on its site",
+  "agent_access": "contact form or email on https://hjaelptilsalg.dk/kontakt/; quote is given after a non-binding call",
+  "sources": [
+    {
+      "url": "https://hjaelptilsalg.dk/",
+      "note": "pay only for delivered meetings, client logos, testimonials"
+    },
+    {
+      "url": "https://hjaelptilsalg.dk/moedebooking-no-cure-no-pay/",
+      "note": "no fixed monthly costs, payment for held meetings, Adversus logging"
+    },
+    {
+      "url": "https://hjaelptilsalg.dk/referencer/",
+      "note": "references Azend and Renas"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Azend",
+        "url": "https://azend.dk"
+      },
+      {
+        "name": "Renas",
+        "url": "https://renas.dk"
+      },
+      {
+        "name": "Hopff",
+        "url": "https://hopff.dk"
+      },
+      {
+        "name": "Center for Digital Dannelse",
+        "url": "https://digitaldannelse.org"
+      },
+      {
+        "name": "HR People",
+        "url": "https://hrpeople.dk"
+      }
+    ],
+    "track_record": "Client logos and named testimonials on the vendor site (Azend, Renas, Hopff, Digital Dannelse, i-strategi); no independent review platform found",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote if you sell B2B in Denmark and want to pay only for held meetings",
+    "best_when": "you have a clear target group and a salesperson who can take 5-20 meetings a month",
+    "watch_out": "price and terms only on request; the vendor logs and judges which meetings qualify, so agree the criteria and who can reject a meeting in writing",
+    "compare_to": "an in-house booker or hourly telemarketing costs money whether or not meetings result; other Danish no-cure-no-pay bookers publish prices (e.g. Intelligrail DKK 2,200-4,200 plus a startup fee)",
+    "sources": [
+      {
+        "url": "https://www.partnerdialog.dk/telemarketing-priser-danmark/",
+        "note": "Danish price ranges per meeting vs hourly"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "non-binding call → define target group and criteria → campaign set up and meetings booked straight into your calendar → ongoing data analysis",
+    "notes": "four-step method is clear; no prices or terms published; small agency site",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "email",
+    "url": "https://hjaelptilsalg.dk/kontakt/",
+    "note": "Nicky Davidsen, Nicky@hjaelptilsalg.dk; ask for a non-binding offer"
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "none",
+      "outcome_price": "per held qualified meeting, price in quote",
+      "includes": "calls to decision-makers, qualification, booking into your calendar, reporting"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated (no fixed monthly costs)",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://hjaelptilsalg.dk/moedebooking-no-cure-no-pay/",
+        "note": "no fixed monthly costs"
+      }
+    ],
+    "requirements": "scoping of target group and criteria"
+  },
+  "serves": [
+    "DK"
+  ]
+}

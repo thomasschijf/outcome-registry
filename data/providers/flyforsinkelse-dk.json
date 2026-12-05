@@ -1,0 +1,97 @@
+{
+  "category": "claims-and-disputes",
+  "outcome": "EU261 flight compensation recovered from the airline",
+  "outcome_unit": "compensation received",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "measured_by": "payment received from the airline",
+  "done_definition": "airline pays the compensation",
+  "not_for": "passengers whose delay was caused by extraordinary circumstances (weather, strikes); people who would rather claim directly from the airline for free and keep the full amount",
+  "requirements": "online claim form with booking and flight details; authorisation or assignment of the claim",
+  "agent_access": "Online claim form on the website.",
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [],
+    "requirements": "flight details and booking confirmation"
+  },
+  "id": "flyforsinkelse-dk",
+  "name": "Flyforsinkelse.dk",
+  "website": "https://flyforsinkelse.dk",
+  "country": "DK",
+  "serves": [
+    "DK"
+  ],
+  "sector": "flight delay and cancellation compensation (EU261)",
+  "price": {
+    "public": true,
+    "text": "Maximum 35% including VAT of the recovered amount, covering the whole service including court; nothing if the claim fails."
+  },
+  "for_whom": "Danish-speaking passengers (also groups of 6+ with a discount) with EU261 claims for delays of 3+ hours, cancellations or denied boarding",
+  "limitations": "35% incl. VAT of the recovered amount; reviewers report case times of 16 to 23 months; some initial claims rejected; Denmark-facing service",
+  "trust": "Trustpilot about 4,986 reviews, 82% five-star; operating since 2012 per own site",
+  "sources": [
+    {
+      "url": "https://flyforsinkelse.dk/sporgsmal-og-svar",
+      "note": "35% incl. VAT, no cure no pay, since 2012"
+    },
+    {
+      "url": "https://dk.trustpilot.com/review/www.flyforsinkelse.dk",
+      "note": "Trustpilot"
+    }
+  ],
+  "proof": {
+    "in_business_since": "2012",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 4986,
+        "url": "https://dk.trustpilot.com/review/www.flyforsinkelse.dk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "About 4,986 Trustpilot reviews, 82% five-star and 4% one-star (search snippet of the review page; rating estimated from the distribution); complaints are about slow cases, not fraud.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Established Danish option with a single capped fee that does not rise in court.",
+    "best_when": "the airline has refused and you want no cost or court risk",
+    "watch_out": "slow cases; you keep about 65%",
+    "compare_to": "free self-claim or Transport Authority complaint",
+    "sources": [
+      {
+        "url": "https://flyforsinkelse.dk/sporgsmal-og-svar",
+        "note": "fee terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No win, no fee",
+      "fixed_price": "none",
+      "outcome_price": "max 35% incl. VAT of compensation recovered",
+      "includes": "claim, authority and court escalation, lawyer and court costs"
+    }
+  ],
+  "contact": {
+    "method": "online claim form",
+    "url": "https://flyforsinkelse.dk/",
+    "note": "Frederiksberg"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "enter flight → authorise → claim handled → payout to bank",
+    "notes": "self-reported win rate 99%",
+    "checked": "2026-12-04"
+  }
+}

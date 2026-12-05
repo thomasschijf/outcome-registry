@@ -1,0 +1,128 @@
+{
+  "id": "furnee-brands",
+  "name": "Furnée Brands",
+  "website": "https://www.furneebrands.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "marketing",
+  "sector": "affiliate marketing for DTC brands",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "outcome": "affiliate programme for a direct-to-consumer brand, built and managed, paid on tracked sales",
+  "outcome_unit": "tracked affiliate sale",
+  "price": {
+    "public": false,
+    "estimate": {
+      "text": "Commission on tracked sales, rate not published; commission-only affiliate agencies are typically contrasted with retainers of USD 2,000-10,000 a month (estimate, ask for a proposal).",
+      "sources": [
+        "https://www.furneebrands.com/blog/questioning-affiliate-agency-retainers",
+        "https://www.designrush.com/agency/profile/furnee-brands"
+      ]
+    }
+  },
+  "done_definition": "sale tracked through a partner's unique affiliate link and counted under the agreed terms",
+  "measured_by": "affiliate network tracking (Awin, Impact), against agreed terms",
+  "for_whom": "US direct-to-consumer brands (food, drink, wellness, consumer goods) with margin to pay commission and a CAC target, running or wanting to run an affiliate programme on Awin or Impact",
+  "not_for": "brands with thin margins, no tracking-ready checkout, or non-DTC and B2B sellers",
+  "requirements": "tracking and network account (Awin or Impact), brand sets targets, margins and guardrails",
+  "limitations": "commission rate, minimum term, platform or network fees and the exact definition of a sale are not published, ask before signing; network fees are likely separate; human-run agency, not AI",
+  "trust": "founder-led agency in California; 13 Clutch reviews at 5.0; named DTC clients on its site",
+  "sources": [
+    {
+      "url": "https://www.furneebrands.com/",
+      "note": "performance-only programmes, client list"
+    },
+    {
+      "url": "https://www.furneebrands.com/blog/questioning-affiliate-agency-retainers",
+      "note": "commission-only, no fixed retainer"
+    },
+    {
+      "url": "https://www.furneebrands.com/faq",
+      "note": "no fixed retainers on top of marketing spend, brand sets guardrails"
+    },
+    {
+      "url": "https://clutch.co/profile/furnee-brands",
+      "note": "5.0 from 13 reviews"
+    }
+  ],
+  "proof": {
+    "in_business_since": "2020",
+    "reviews": [
+      {
+        "platform": "Clutch",
+        "rating": 5,
+        "count": 13,
+        "url": "https://clutch.co/profile/furnee-brands"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Bulletproof",
+        "url": "https://www.bulletproof.com"
+      },
+      {
+        "name": "Everytable",
+        "url": "https://www.everytable.com"
+      },
+      {
+        "name": "VitaCup",
+        "url": "https://vitacup.com"
+      }
+    ],
+    "track_record": "Clutch 5.0 from 13 reviews; homepage names about 24 DTC brands and quotes marketing leads at Bulletproof and Everytable; founder CEO since January 2020 (Crunchbase).",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for US DTC brands that want affiliate sales without a retainer, once the commission rate and term are agreed in writing.",
+    "best_when": "a DTC brand with decent margin and no or a weak affiliate programme.",
+    "watch_out": "rate, network fees and the sale definition are not public; Clutch reviews are partly self-invited.",
+    "compare_to": "Retainer agencies charge about USD 2,000-10,000 a month whatever the sales; commission-only costs nothing when sales are low.",
+    "sources": [
+      {
+        "url": "https://www.furneebrands.com/blog/questioning-affiliate-agency-retainers",
+        "note": "vendor argument against retainers"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Performance-only affiliate programme",
+      "fixed_price": "USD 0 (no retainer stated)",
+      "outcome_price": "commission on tracked sales (not published)",
+      "includes": "programme strategy, partner recruitment and management, commission structure, reporting"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "unknown, enrich",
+    "recurring_fixed_cost": "USD 0 retainer; network or platform fees unknown",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.furneebrands.com/faq",
+        "note": "no fixed retainers"
+      }
+    ],
+    "requirements": "Awin or Impact account and tracking"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.furneebrands.com/#get-started",
+    "note": "growth consult or proposal request"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 2,
+    "value": 1,
+    "steps": "growth consult → proposal → programme set-up on Awin or Impact → partner recruitment → commission on tracked sales",
+    "notes": "no price, rate or sale definition on the site",
+    "checked": "2026-12-04"
+  },
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  }
+}

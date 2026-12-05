@@ -1,0 +1,108 @@
+{
+  "category": "recruiting",
+  "outcome": "A candidate found and hired by the client",
+  "outcome_unit": "hire",
+  "pricing_model": "success_fee",
+  "measured_by": "signed employment contract with the presented candidate",
+  "country": "DK",
+  "serves": [
+    "DK"
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "profilpartners",
+  "name": "Profilpartners",
+  "website": "https://www.profilpartners.dk",
+  "ai_delivery": "human",
+  "sector": "permanent recruitment and headhunting, Danish industry and mid-level roles",
+  "done_definition": "client signs an employment contract with a candidate Profilpartners headhunted and presented",
+  "price": {
+    "public": true,
+    "text": "Fee is 13-17% of the first-year gross salary incl. pension, excl. other benefits; the rate depends on how hard the search is. Nothing is owed if no suitable candidate is presented. Payment terms net 30 days."
+  },
+  "for_whom": "Danish companies, mainly industry, trade and engineering, hiring mid-level specialists and managers anywhere in Denmark; no volume minimum stated",
+  "not_for": "companies hiring outside Denmark; buyers who want a fixed fee per search",
+  "limitations": "Denmark only; fee percentage varies by difficulty; a 3-6 month guarantee applies but its terms sit on a separate page (not read); a third-party summary mentions a start-up fee on one page, but the terms page lists none: confirm in the written agreement",
+  "requirements": "a recruitment agreement signed before work starts; a clear role profile",
+  "trust": "recruiting since 1996; client list of 30+ named Danish companies on its site",
+  "agent_access": "Contact form and phone on the website.",
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.profilpartners.dk/for-virksomheder/forretningsbetingelser/",
+        "note": "terms: fee 13-17%, no fee without hire"
+      }
+    ],
+    "requirements": "signed recruitment agreement"
+  },
+  "sources": [
+    {
+      "url": "https://www.profilpartners.dk/for-virksomheder/forretningsbetingelser/",
+      "note": "fee 13-17%, payment on contract"
+    },
+    {
+      "url": "https://www.profilpartners.dk/for-virksomheder",
+      "note": "no-cure-no-pay, process, since 1996, client names"
+    }
+  ],
+  "proof": {
+    "in_business_since": "1996",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Scan Global Logistics",
+        "url": "https://www.scangl.com"
+      },
+      {
+        "name": "Arm-Tec Steelsupport",
+        "url": "https://www.arm-tec.dk"
+      },
+      {
+        "name": "Wilo Nordic",
+        "url": "https://wilo.com/dk/da/"
+      }
+    ],
+    "track_record": "Named client list on the vendor site (WashTec, Wilo Nordic, Scan Global Logistics, Munters, Phoenix Contact and others); three client sites confirmed by fetch.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Established Danish headhunter with a clear percentage and payment only on a signed hire.",
+    "best_when": "you hire specialists or managers in Denmark and want no cost without a result",
+    "watch_out": "percentage depends on difficulty; confirm in the agreement that no start-up fee applies",
+    "compare_to": "classic phased-fee agencies charge at start, shortlist and hire",
+    "sources": [
+      {
+        "url": "https://www.profilpartners.dk/for-virksomheder/forretningsbetingelser/",
+        "note": "terms"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "No cure no pay",
+      "fixed_price": "none",
+      "outcome_price": "13-17% of first-year gross salary incl. pension",
+      "includes": "search, interviews, assessment, shortlist, 3-6 month guarantee"
+    }
+  ],
+  "contact": {
+    "method": "contact form or phone",
+    "url": "https://www.profilpartners.dk/kontakt",
+    "note": "Birkerød; +45 43 43 40 60"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "agree role and success criteria → search by headhunting or ads → interviews and tests → shortlist → follow-up",
+    "notes": "fee range public on terms page; no case numbers",
+    "checked": "2026-12-04"
+  }
+}

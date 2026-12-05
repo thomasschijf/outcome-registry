@@ -1,0 +1,105 @@
+{
+  "id": "taxdown-mx",
+  "name": "TaxDown México",
+  "website": "https://taxdown.com.mx",
+  "country": "MX",
+  "serves": [
+    "MX"
+  ],
+  "category": "tax-and-grants",
+  "sector": "personal income tax refunds (SAT annual return)",
+  "outcome": "SAT tax refund recovered for the person's annual return",
+  "outcome_unit": "refund deposited by SAT",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "FLEX plan: 25% of the money recovered, minimum MXN 100 and maximum MXN 999, paid only when SAT deposits the refund; PRO (MXN 549/year) and FULL (MXN 1,199/year) are fixed-price plans and do not count"
+  },
+  "done_definition": "SAT deposits the refund",
+  "measured_by": "refund deposit from SAT",
+  "for_whom": "salaried individuals in Mexico with a balance in their favour on the annual return (current year plus up to 3 earlier years via automatic filing)",
+  "not_for": "companies (personas morales); people who want a personal advisor review (not in FLEX); tax regularisation, which costs extra",
+  "requirements": "personal tax data and SAT credentials or documents so TaxDown can file the return",
+  "limitations": "only the FLEX plan is per-result, PRO and FULL are annual fixed fees; earlier-year filings and tax regularisation cost extra; FLEX has chat support only (reply within 48 h) and no personal advisor review; what happens when there is no refund is not stated; the Mexican site shows a placeholder-style review date",
+  "trust": "Trustpilot 4.3 from 9,936 reviews (Spanish TaxDown site, same company); Google Play 4.7 with 12,000+ reviews claimed by the Mexican site",
+  "agent_access": "Person signs up at https://taxdown.com.mx; no public API found.",
+  "sources": [
+    {
+      "url": "https://taxdown.com.mx/precios",
+      "note": "FLEX 25% of recovered money, min MXN 100, max MXN 999, pay when SAT deposits"
+    },
+    {
+      "url": "https://es.trustpilot.com/review/taxdown.es",
+      "note": "Trustpilot 4.3, 9,936 reviews"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.3,
+        "count": 9936,
+        "url": "https://es.trustpilot.com/review/taxdown.es"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Claims 500,000+ users in Mexico on its own site (https://taxdown.com.mx/); the Trustpilot profile is the Spanish site of the same company.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Cheap, low-risk way for a salaried Mexican taxpayer to claim a SAT refund; the fee is capped at MXN 999.",
+    "best_when": "you expect a refund and do not want to deal with SAT yourself",
+    "watch_out": "25% of a small refund is at least MXN 100; automatic filing may fail and then needs a manual claim; the strongest reviews are from the Spanish site",
+    "compare_to": "filing the return yourself at SAT is free; an accountant charges a fixed fee whatever the result",
+    "sources": [
+      {
+        "url": "https://taxdown.com.mx/precios",
+        "note": "plans and fees"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "FLEX",
+      "fixed_price": "none",
+      "outcome_price": "25% of refund, min MXN 100, max MXN 999",
+      "includes": "filing, basic advice, tax check-up refreshed every 3 months, up to 3 automatic returns"
+    },
+    {
+      "name": "PRO",
+      "fixed_price": "MXN 549/year",
+      "outcome_price": "none",
+      "includes": "not per-result, shown for context"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none on FLEX",
+    "is_estimate": false,
+    "sources": [
+      "https://taxdown.com.mx/precios"
+    ],
+    "requirements": "personal tax data and SAT access"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://taxdown.com.mx",
+    "note": "online sign-up, chat support"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "sign up → connect tax data → TaxDown files the return → SAT deposits → fee deducted",
+    "notes": "hero text also says you pay when buying an advice plan, which blurs the per-result message; placeholder-looking testimonial dates",
+    "checked": "2026-12-04"
+  }
+}

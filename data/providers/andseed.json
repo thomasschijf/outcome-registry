@@ -1,0 +1,112 @@
+{
+  "id": "andseed",
+  "name": "Andseed",
+  "website": "https://andseed.com",
+  "country": "ES",
+  "serves": [
+    "ES"
+  ],
+  "category": "deals-and-financing",
+  "sector": "public funding (ENISA participative loans)",
+  "outcome": "ENISA participative loan application prepared, filed and followed up until approval",
+  "outcome_unit": "approved ENISA loan",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No fee unless the ENISA loan is granted ('100% a success fee'); the percentage is not published (other Spanish ENISA consultancies quote about 3-5% of the loan, e.g. Premoney 4%)"
+  },
+  "done_definition": "ENISA loan approved (exact fee trigger, approval or disbursement, is not stated publicly: ask)",
+  "measured_by": "ENISA (public lender) decision",
+  "for_whom": "Spanish startups and SMEs seeking ENISA participative loans of EUR 25,000 to 1,500,000 without collateral; the ENISA page cites average resolution of 45-60 days",
+  "not_for": "companies outside Spain; companies that want non-ENISA bank debt or equity; buyers who need a published fee before talking",
+  "requirements": "a Spanish company eligible for ENISA lines, business plan and financials for the application; free feasibility analysis first",
+  "limitations": "fee percentage and fee trigger not public; the same firm also sells an external CFO service for startups and SMEs that is billed separately (not covered by the success-fee claim); approval not guaranteed (firm reports about 90% historical approval on filed ENISA applications, self-reported); ENISA charges its own 0.5% opening fee and interest to the borrower; based in Murcia, serves Spanish companies",
+  "trust": "about 10 years in business, 250+ companies served (self-reported); Google rating shown on own site 5/5 with 100+ reviews (own-site widget, not counted); press on Velca's EUR 600,000 ENISA loan",
+  "agent_access": "Contact form or call booking at https://andseed.com/contacto/; no self-serve ordering or API.",
+  "sources": [
+    {
+      "url": "https://andseed.com/solicitud-enisa/",
+      "note": "vendor ENISA page: '100% a success fee', client logos and testimonials"
+    },
+    {
+      "url": "https://andseed.com/",
+      "note": "vendor home: 'Trabajamos 100% a éxito', free first consultation, 90% ENISA approval claim"
+    },
+    {
+      "url": "https://www.webcapitalriesgo.com/velca-capta-e600-000-de-enisa-asesora-andseed/",
+      "note": "press: Velca raises EUR 600,000 from ENISA, advised by Andseed"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Velca",
+        "url": "https://velca.com"
+      },
+      {
+        "name": "Scrapad",
+        "url": "https://scrapad.com"
+      },
+      {
+        "name": "Mitte",
+        "url": "https://mitte.io"
+      }
+    ],
+    "track_record": "Named client logos and CEO testimonials on the vendor ENISA page (Velca, Scrapad, Mitte, Legit Health, Holafly and others); Velca's EUR 600,000 ENISA loan covered by Webcapitalriesgo, Diario Abierto and Murcia Plaza.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for Spanish startups and SMEs that qualify for ENISA and want no upfront consultancy fee; ask for the percentage and trigger in writing first.",
+    "best_when": "you need a EUR 100k-1.5M participative loan and have no in-house finance lead to prepare the application.",
+    "watch_out": "the percentage and whether it is due on approval or disbursement are not public; external CFO retainers are a separate paid product.",
+    "compare_to": "Filing the ENISA application yourself costs only management time but approval rates reported by the firm are about three times the market average of roughly 30%; other ENISA consultancies mostly also charge a success fee.",
+    "sources": [
+      {
+        "url": "https://andseed.com/solicitud-enisa/",
+        "note": "vendor ENISA page"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://andseed.com/contacto/",
+    "note": "free first consultation, or email info@andseed.com"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 2,
+    "value": 2,
+    "steps": "free first consultation → ENISA feasibility analysis → application prepared and filed → follow-up until resolution",
+    "notes": "success-fee claim is clear but no percentage or trigger is published",
+    "checked": "2026-12-05"
+  },
+  "packages": [
+    {
+      "name": "ENISA application",
+      "fixed_price": "0",
+      "outcome_price": "success fee, percentage not public",
+      "includes": "feasibility analysis, application, follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none for the ENISA service",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://andseed.com/solicitud-enisa/",
+        "note": "'100% a success fee'"
+      }
+    ],
+    "requirements": "Spanish eligible company"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "id": "byteleaders",
+  "name": "Byteleaders",
+  "website": "https://byteleaders.nl",
+  "country": "NL",
+  "serves": [
+    "NL",
+    "BE",
+    "DE",
+    "EU"
+  ],
+  "category": "customer-support",
+  "sector": "outsourced e-commerce customer service (email and chat)",
+  "outcome": "A customer support ticket handled to resolution by Byteleaders' own agents inside the shop's helpdesk",
+  "outcome_unit": "resolved ticket",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "From EUR 2.18 per resolved ticket, minimum 200 tickets a month, invoiced monthly. Other options on the same page (EUR 26 per hour, per conversation, dedicated team) do not count; only the per-resolved-ticket option is listed."
+  },
+  "done_definition": "Ticket resolved by a Byteleaders agent; the page does not define 'resolved' further.",
+  "measured_by": "vendor (monthly reports and live dashboard with FCR, CSAT, handling time)",
+  "for_whom": "Webshops on Shopify, Magento, WooCommerce, Lightspeed or CCV Shop, working in Zendesk, with at least 200 email or chat tickets a month and customers in NL, BE, DE, FR or ES",
+  "not_for": "shops with under 200 tickets a month; buyers who want phone support or a published definition of 'resolved'; teams that want AI-only automation",
+  "requirements": "Zendesk (Byteleaders sets it up if missing); shop platform access for order status and returns; 2-4 weeks onboarding with product and tone-of-voice training",
+  "limitations": "minimum 200 tickets a month; 'resolved ticket' not defined on the page; contract length not stated; the hourly and per-conversation options are priced differently and do not count; AI use is not described, delivery is by NL and BE agents",
+  "trust": "Amsterdam-based; Chamber of Commerce no. 81457804; claims 100+ brands; KEEN has been a client since 2024",
+  "agent_access": "No: contact form, phone or email only.",
+  "packages": [
+    {
+      "name": "Per resolved ticket",
+      "fixed_price": "none stated",
+      "outcome_price": "from EUR 2.18 per resolved ticket, min 200 a month",
+      "includes": "first-line email and chat support in the buyer's Zendesk, returns handling, dashboard and monthly report"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      "https://byteleaders.nl/en/customer-service-outsourcing/ecommerce-customer-service-outsourcing"
+    ],
+    "requirements": "Zendesk account, shop platform access"
+  },
+  "contact": {
+    "method": "contact form or email",
+    "url": "https://byteleaders.nl/en/contact",
+    "note": "partner@byteleaders.nl or +31 20 261 8650; give shop platform, monthly ticket volume and languages"
+  },
+  "sources": [
+    {
+      "url": "https://byteleaders.nl/en/customer-service-outsourcing/ecommerce-customer-service-outsourcing",
+      "note": "vendor pricing and process page"
+    },
+    {
+      "url": "https://byteleaders.nl/en/customer-stories/keen-footwear",
+      "note": "KEEN case"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "KEEN Footwear",
+        "url": "https://www.keenfootwear.com"
+      },
+      {
+        "name": "MakeYour",
+        "url": "https://www.makeyour.com"
+      },
+      {
+        "name": "iUsed",
+        "url": "https://www.iused.nl"
+      },
+      {
+        "name": "Dstrezzed",
+        "url": "https://www.dstrezzed.com"
+      }
+    ],
+    "track_record": "Case pages for KEEN, MakeYour, iUsed Stores, Dstrezzed and Richmond Interiors on the vendor site; KEEN case says Byteleaders handles its European support since 2024; client sites confirmed by fetch 2026-12-05.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a quote for Dutch and German-speaking webshops with steady ticket volume who want to pay per handled ticket rather than per hour.",
+    "best_when": "200+ tickets a month on Zendesk and a Benelux or DACH customer base",
+    "watch_out": "the vendor decides what counts as resolved; ask how reopened tickets are billed",
+    "compare_to": "AI tools like Fin or CoSupport are cheaper per resolution but leave the harder tickets with your team; Byteleaders handles them with people"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "intake and integration → team and tone-of-voice training → go-live with KPI monitoring (2-4 weeks)",
+    "notes": "price per ticket is public but 'resolved' is undefined; AI use not described",
+    "checked": "2026-12-05"
+  }
+}

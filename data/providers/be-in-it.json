@@ -1,0 +1,117 @@
+{
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "id": "be-in-it",
+  "name": "Be in IT",
+  "website": "https://beinit.pl",
+  "country": "PL",
+  "category": "recruiting",
+  "sector": "IT recruitment",
+  "outcome": "IT hire",
+  "outcome_unit": "placed hire",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "10 000 zł net + VAT per hired candidate for a standard IT recruitment; no upfront fee, no subscription; invoiced only after the candidate is hired.",
+    "estimate": null
+  },
+  "done_definition": "presented candidate successfully hired; 3-month recruitment guarantee",
+  "measured_by": "employer",
+  "for_whom": "Polish tech companies and software houses hiring permanent IT staff one role at a time; multi-role or ongoing cooperation is priced individually",
+  "not_for": "non-IT roles; buyers wanting body leasing or career consulting at a per-result price (priced individually)",
+  "requirements": "vacancy brief and a job analysis session",
+  "limitations": "Flat fee applies to standard IT recruitment only; multi-role, ongoing and body-leasing work priced individually; guarantee terms (replacement search) are set in the contract, not on the site; exact invoice trigger (offer acceptance or start date) not stated on the pricing page; Poland-focused",
+  "trust": "Operating in Poland; 18 named client testimonials on the homepage",
+  "agent_access": "Yes: contact form and pricing page at beinit.pl/cennik; an agent supplies the vacancy brief",
+  "sources": [
+    {
+      "url": "https://beinit.pl/cennik/",
+      "note": "pricing page: 10 000 zł net per hire, 0 zł upfront, no subscription"
+    },
+    {
+      "url": "https://beinit.pl/success-fee-w-rekrutacji-co-oznacza-i-kiedy-sie-oplaca/",
+      "note": "success fee explainer"
+    },
+    {
+      "url": "https://beinit.pl/",
+      "note": "homepage with client testimonials"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Future Mind",
+        "url": "https://futuremind.com"
+      },
+      {
+        "name": "TVN Warner Bros. Discovery",
+        "url": "https://www.tvn.pl"
+      },
+      {
+        "name": "Rayobyte",
+        "url": "https://rayobyte.com"
+      },
+      {
+        "name": "havenocode",
+        "url": "https://havenocode.io"
+      }
+    ],
+    "track_record": "Homepage shows testimonials from 18 named companies (Fresenius Digital Technology, TVN Warner Bros. Discovery, Future Mind, Rayobyte, havenocode.io and others); four client sites confirmed by fetch; no third-party review rating found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Clear flat price per IT hire with no upfront cost.",
+    "best_when": "a single standard IT role where you want cost certainty independent of salary",
+    "watch_out": "confirm invoice trigger and guarantee terms in the contract; flat fee can be more than a percentage fee for junior roles",
+    "compare_to": "percentage-fee recruiters (typically 15-25% of annual salary)",
+    "sources": [
+      {
+        "url": "https://beinit.pl/cennik/",
+        "note": "pricing page"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "job analysis and candidate profile → direct search and screening → interviews and recommendations → hire → invoice",
+    "notes": "price and 0 zł upfront public; guarantee details only in the contract",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://beinit.pl/cennik/",
+    "note": "pricing page lists the request route"
+  },
+  "packages": [
+    {
+      "name": "Standard IT recruitment",
+      "fixed_price": "none",
+      "outcome_price": "10 000 zł net + VAT per hire",
+      "includes": "job analysis, direct search, screening, interviews, recommendations, coordination, 3-month guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://beinit.pl/cennik/",
+        "note": "0 zł upfront, no subscription"
+      }
+    ],
+    "requirements": "vacancy brief"
+  },
+  "serves": [
+    "PL"
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "id": "premoney",
+  "name": "Premoney",
+  "website": "https://www.premoney.es",
+  "country": "ES",
+  "serves": [
+    "ES"
+  ],
+  "category": "deals-and-financing",
+  "sector": "public funding (ENISA, CDTI, NEOTEC)",
+  "outcome": "ENISA, CDTI or NEOTEC funding application prepared, filed and followed up until granted",
+  "outcome_unit": "granted public funding",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Fee only if funding is granted: ENISA 4% of the amount granted, CDTI 4.5%, NEOTEC 8% (plus VAT); no entry fee, no minimum, free initial diagnosis; if denied the fee is 0 EUR"
+  },
+  "done_definition": "ENISA, CDTI or NEOTEC funding granted (the pricing page says the fee is charged only if the funding or subsidy is granted)",
+  "measured_by": "public lender decision (ENISA, CDTI, NEOTEC)",
+  "for_whom": "Spanish startups and SMEs applying for ENISA participative loans, CDTI aid or NEOTEC grants; examples on its site range from EUR 90,000 to 300,000 ENISA loans",
+  "not_for": "companies outside Spain; buyers that want bank debt or equity; companies that only want R&D tax deductions or Social Security bonus services, which are not success-only (deductions 10-15% is stated not to be a success service, bonuses EUR 45 per employee per month)",
+  "requirements": "Spanish eligible company; business plan and financials for the application",
+  "limitations": "only the ENISA, CDTI and NEOTEC services are success-only; the same firm sells an external CFO at EUR 750-2,000 per month, a EUR 1,000 startup certificate, and R&D deductions and Social Security bonuses on other terms; approval rate 89% on ENISA is self-reported; lender fees (ENISA 0.5% opening fee) come on top; based in Barcelona; only ENISA (4%), CDTI (4.5%) and NEOTEC (8%) applications are success-only; other Premoney services (startup certificate, Social Security bonuses, external CFO, R&D tax deduction) are fixed or monthly fees and are not covered by this listing (https://www.premoney.es/precios)",
+  "trust": "410+ files, 89% ENISA approval and EUR 93M+ financing obtained (self-reported); named case studies",
+  "agent_access": "Contact form for a free diagnosis, email alberto@premoney.es; no self-serve ordering or API.",
+  "sources": [
+    {
+      "url": "https://www.premoney.es/precios",
+      "note": "vendor pricing: ENISA 4%, CDTI 4.5%, NEOTEC 8%, fee only if granted"
+    },
+    {
+      "url": "https://www.premoney.es/consultora-enisa",
+      "note": "vendor ENISA page: 410+ files, logos, case studies"
+    },
+    {
+      "url": "https://www.premoney.es/casos-de-exito",
+      "note": "8 case studies"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Omniloy",
+        "url": "https://www.omniloy.com"
+      },
+      {
+        "name": "Coubber",
+        "url": "https://coubber.com"
+      },
+      {
+        "name": "Profesiolan",
+        "url": "https://profesiolan.com"
+      }
+    ],
+    "track_record": "Eight case studies on the vendor site (Omniloy EUR 210,000 ENISA, Eaship EUR 300,000, Coubber, Profesiolan and others) and a logo strip of 17 startups; no third-party review score found.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a call for Spanish startups and SMEs eligible for ENISA, CDTI or NEOTEC that want a published percentage and no fee if denied.",
+    "best_when": "you need EUR 90k-1.5M of ENISA funding or a CDTI or NEOTEC grant and have no in-house finance lead.",
+    "watch_out": "only the three funding services are success-only; CFO, certificate and deduction services bill otherwise; approval and volume figures are self-reported.",
+    "compare_to": "Applying yourself costs only management time; other ENISA consultancies such as Andseed also work on success but do not publish a percentage.",
+    "sources": [
+      {
+        "url": "https://www.premoney.es/precios",
+        "note": "vendor pricing"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.premoney.es/consultora-enisa",
+    "note": "free diagnostic form; email alberto@premoney.es"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "free diagnosis → application prepared and filed → follow-up with the lender → fee only if granted",
+    "notes": "clear published percentages; no founding year, no external review score",
+    "checked": "2026-12-05"
+  },
+  "packages": [
+    {
+      "name": "ENISA",
+      "fixed_price": "0",
+      "outcome_price": "4% of amount granted",
+      "includes": "diagnosis, application, follow-up"
+    },
+    {
+      "name": "CDTI",
+      "fixed_price": "0",
+      "outcome_price": "4.5% of aid granted",
+      "includes": "PID and LIC projects"
+    },
+    {
+      "name": "NEOTEC",
+      "fixed_price": "0",
+      "outcome_price": "8% of subsidy granted",
+      "includes": "application and follow-up"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none for the success-only services",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.premoney.es/precios",
+        "note": "no entry fee, no minimum"
+      }
+    ],
+    "requirements": "Spanish eligible company"
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "flyghjalp",
+  "name": "Flyghjälp",
+  "website": "https://flyghjalp.se",
+  "country": "DK",
+  "serves": [
+    "SE",
+    "EU",
+    "NO"
+  ],
+  "category": "claims-and-disputes",
+  "sector": "consumer claims / travel",
+  "outcome": "compensation for delayed or cancelled flights under EU261",
+  "outcome_unit": "compensation paid by the airline",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No win, no fee: 30% of the compensation when settled out of court (VAT included), 45% in total when the case goes to court; nothing when the claim is lost; no upfront cost"
+  },
+  "done_definition": "airline has paid the compensation (or ticket refund)",
+  "measured_by": "airline payout received",
+  "for_whom": "Swedish-speaking air passengers with a delayed (3+ hours), cancelled or overbooked flight to or from the EU, up to about SEK 6,600 per person",
+  "not_for": "passengers whose claim falls outside EU261 (extraordinary circumstances, delay under 3 hours); people who would get paid by simply writing to the airline themselves",
+  "requirements": "flight details and a signed assignment or authorisation of the claim",
+  "limitations": "fee is 30% out of court and rises to 45% (30% plus 15% lawyer costs) in court; claims run on EU261 only; case times can be long according to reviewers; claim age limits are in the terms page, not checked; the same company (Flyghjälp ApS, CVR 36917490) runs flyhjelp.no for Norwegian passengers on the same terms",
+  "trust": "Flyghjälp ApS, Copenhagen (CVR 36917490); Trustpilot 4.8 from 3,966 reviews",
+  "agent_access": "Self-serve online form at https://flyghjalp.se; email service@flyghjalp.se",
+  "sources": [
+    {
+      "url": "https://flyghjalp.se/foretag/prislista",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://flyghjalp.se/",
+      "note": "vendor homepage: steps, company data"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/flyghjalp.se",
+      "note": "Trustpilot profile"
+    },
+    {
+      "url": "https://flyhjelp.no",
+      "note": "fee, no win no fee, owner Flyhjelp ApS"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/flyhjelp.no",
+      "note": "rating and count"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2017,
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.8,
+        "count": 3966,
+        "url": "https://www.trustpilot.com/review/flyghjalp.se",
+        "checked": "2026-12-04"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot profile claimed since January 2017; vendor says it wins 95% of its cases (self-reported)",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Good fit for Swedish passengers whose airline refuses; costly when the airline would pay on a direct claim.",
+    "best_when": "the airline has ignored or refused your claim and court may be needed.",
+    "watch_out": "30% out of court, 45% in court; some reviewers report long waits.",
+    "compare_to": "AirHelp and Flightright (similar fees); a direct claim to the airline is free."
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://flyghjalp.se/",
+    "note": "enter airports online, about 3 minutes; email service@flyghjalp.se"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "enter departure and destination → legal case handlers take over and update you → if paid, fee of 30% (45% in court) is deducted",
+    "notes": "clear pricing page; the homepage says at most 30% plus 15% in court while the price list says 30% and 45%; no AI claimed",
+    "checked": "2026-12-04"
+  },
+  "packages": [
+    {
+      "name": "Flight claim",
+      "fixed_price": "none",
+      "outcome_price": "30% out of court; 45% in total in court",
+      "includes": "airline correspondence and court action at no upfront cost"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://flyghjalp.se/foretag/prislista",
+        "note": "vendor pricing page"
+      }
+    ],
+    "requirements": "flight details and claim assignment"
+  }
+}

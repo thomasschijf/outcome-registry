@@ -1,0 +1,108 @@
+{
+  "id": "crs-italia",
+  "name": "CRS Italia",
+  "website": "https://crsitalia.net",
+  "country": "IT",
+  "category": "cost-reduction",
+  "sector": "indirect cost procurement",
+  "outcome": "lower indirect costs (cleaning, waste, shipping, canteen, telecom, fuel and similar spend) renegotiated with suppliers",
+  "outcome_unit": "euro saved against the previous cost",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Success fee of 50% of the savings actually realised in the first 12 months; no result means no fee and no expense reimbursement; a free cost check-up is offered"
+  },
+  "done_definition": "saving realised, measured as the difference between costs before and after the intervention",
+  "measured_by": "vendor, reported to the client every 3 months (clients say the calculation criteria are clear)",
+  "for_whom": "Italian mid-size and large companies with sizeable indirect spend (facility services, waste, logistics, canteen, energy, telecom, fuel); testimonials come from industrial firms, an airport operator, a media company and a state-owned investment manager",
+  "not_for": "very small businesses with little indirect spend, where 50% of a small saving is not worth a consultant's time",
+  "requirements": "share supplier contracts and invoices for the categories in scope; the company itself signs the new supplier terms",
+  "limitations": "fee is 50% of savings for the first 12 months (savings after that are the client's); savings are calculated by the vendor; Italy-focused; self-reported averages (19% saving) are not independently verified; website shows unfinished placeholder text so details are best confirmed on a call; unknown, enrich: contract length and exact exclusions",
+  "trust": "named company testimonials on the vendor site; self-reported 3,000+ companies served",
+  "agent_access": "Contact form or email info@crsitalia.net; no self-serve sign-up.",
+  "sources": [
+    {
+      "url": "https://crsitalia.net/",
+      "note": "vendor home: success fee 50% in first 12 months, no result no fee, no expense reimbursement"
+    },
+    {
+      "url": "https://crsitalia.net/dicono-di-noi/",
+      "note": "named company testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "PIUSI",
+        "url": "https://www.piusi.com"
+      },
+      {
+        "name": "Caviro",
+        "url": "https://www.caviro.com"
+      },
+      {
+        "name": "INVIMIT SGR",
+        "url": "https://www.invimit.it"
+      }
+    ],
+    "track_record": "Testimonials from named executives at PIUSI (about 15% cut in cleaning, 6% on canteen), Caviro, Angelini, Universal Music Italia, SACBO and INVIMIT on https://crsitalia.net/dicono-di-noi/; client sites confirmed reachable 2026-12-04.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Worth a free check-up for Italian firms with large, never-renegotiated indirect spend, since there is no cost without savings; the 50% share is high, so compare it with doing the renegotiation in-house.",
+    "best_when": "annual indirect spend of several hundred thousand euro or more across many supplier categories and no procurement team with time to benchmark them.",
+    "watch_out": "half of first-year savings goes to the vendor; the vendor measures savings; the site shows placeholder text and inconsistent statistics.",
+    "compare_to": "Doing it in-house costs staff time but keeps 100% of the saving; other Italian success-fee firms (Best2B, Mida, MyCosts) publish no percentage.",
+    "sources": [
+      {
+        "url": "https://crsitalia.net/",
+        "note": "50% fee and no-result-no-fee terms"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "free cost check-up → analysis of suppliers and contracts → renegotiation or new suppliers → savings reported every 3 months → 50% success fee on first-12-month savings",
+    "notes": "pricing is clear but the site has placeholder blocks and inconsistent stats, and no step-by-step process on the pages read",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://crsitalia.net/contatti",
+    "note": "email info@crsitalia.net, phone 02 46712570"
+  },
+  "packages": [
+    {
+      "name": "Success fee",
+      "fixed_price": "0",
+      "outcome_price": "50% of realised savings in the first 12 months",
+      "includes": "analysis, supplier renegotiation, quarterly savings reporting, legal department support under the same fee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://crsitalia.net/",
+        "note": "no result, no fee, no expense reimbursement"
+      }
+    ],
+    "requirements": "supplier contracts and invoices"
+  },
+  "serves": [
+    "IT"
+  ]
+}

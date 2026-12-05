@@ -1,0 +1,104 @@
+{
+  "id": "soluciones-de-ahorro",
+  "name": "Soluciones de Ahorro",
+  "website": "https://solucionesdeahorro.com/",
+  "country": "ES",
+  "serves": [
+    "ES"
+  ],
+  "category": "cost-reduction",
+  "sector": "telecom, energy and supplier costs",
+  "outcome": "verified savings on non-strategic company costs (telecom, energy, courier, insurance, stationery)",
+  "outcome_unit": "euro saved per month",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "50% of the money saved each month for one year (CEO quote in the press note on the vendor site); no upfront fee stated"
+  },
+  "done_definition": "monthly saving versus the client's previous supplier terms",
+  "measured_by": "vendor",
+  "for_whom": "Spanish companies, mainly family-owned firms and mid-size businesses with enough telecom, energy, courier or insurance spend to review (the firm cites clients such as Atlas Copco and Atlantic Copper)",
+  "not_for": "very small spenders where 50% of a small saving is not worth a review; buyers wanting non-Spanish coverage",
+  "requirements": "hand over supplier invoices for the chosen cost lines; about four weeks for the savings proposal",
+  "limitations": "fee is half of the savings for 12 months (high share); the vendor measures the saving; site and press note are undated and the footer shows 2019, so check the firm is still active; named clients appear only in the vendor's own press note; Spain only; the cost of the roughly 4-week diagnosis phase is not stated (https://solucionesdeahorro.com/)",
+  "trust": "operating since 1997 per its own site; claims 30 consultants",
+  "agent_access": "contact by phone or email only (info@solucionesdeahorro.com)",
+  "sources": [
+    {
+      "url": "https://solucionesdeahorro.com/",
+      "note": "vendor homepage and press note: 50% of savings for one year, named clients, since 1997"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1997,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Atlas Copco",
+        "url": "https://www.atlascopco.com"
+      },
+      {
+        "name": "Atlantic Copper",
+        "url": "https://atlantic-copper.es"
+      },
+      {
+        "name": "Microsoft España",
+        "url": "https://www.microsoft.com/es-es"
+      }
+    ],
+    "track_record": "Press note on the vendor site names the clients (client sites fetched 2026-12-05); no independent reviews found.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Plausible for a Spanish mid-size firm with large indirect spend and no procurement staff, but the 50% share is steep and the saving is measured by the vendor.",
+    "best_when": "you pay many supplier bills (telecom, energy, courier, insurance) and nobody reviews them",
+    "watch_out": "vendor decides the saving; 50% for a year; undated site, confirm the firm is active and ask for the baseline method in writing",
+    "compare_to": "Other Spanish cost-reduction firms quote about 33% of savings for a year (Zerovoz); negotiating yourself costs staff time.",
+    "sources": [
+      {
+        "url": "https://solucionesdeahorro.com/",
+        "note": "fee and process"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "invoice review → savings proposal in about four weeks → implement → 50% of monthly savings for a year",
+    "notes": "old-looking site, fee only in a press note, no client testimonials beyond the CEO quote; site looks stale: copyright 2019, undated press piece, client counts differ (more than thirty vs more than 100)",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "email or phone",
+    "url": "https://solucionesdeahorro.com/",
+    "note": "info@solucionesdeahorro.com"
+  },
+  "packages": [
+    {
+      "name": "Success fee",
+      "fixed_price": "none stated",
+      "outcome_price": "50% of monthly savings for 12 months",
+      "includes": "invoice review, proposal, supplier renegotiation"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://solucionesdeahorro.com/",
+        "note": "no upfront fee mentioned"
+      }
+    ],
+    "requirements": "supplier invoices"
+  }
+}

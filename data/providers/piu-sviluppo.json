@@ -1,0 +1,121 @@
+{
+  "id": "piu-sviluppo",
+  "name": "Più Sviluppo",
+  "website": "https://www.piusviluppo.it",
+  "country": "IT",
+  "category": "tax-and-grants",
+  "sector": "Italian tax credits and grants (Transizione 5.0, Industry 4.0, subsidised finance)",
+  "outcome": "tax credit or grant secured for an investment",
+  "outcome_unit": "completed funding project",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "Fee charged only when the project is completed and the benefit obtained; no percentage published",
+    "estimate": {
+      "text": "Italian grant consultants typically charge 3-8% of the benefit obtained, up to 15% for complex multi-phase schemes",
+      "sources": [
+        {
+          "url": "https://www.piusviluppo.it/transizione-5-0-credito-dimposta/",
+          "note": "vendor: payment only when the project is completed, feasibility check free"
+        },
+        {
+          "url": "https://www.incentivimpresa.it/consulenza-bandi-prezzi-modelli-pricing-studio/",
+          "note": "market range of success fees"
+        }
+      ]
+    }
+  },
+  "done_definition": "project completed and the tax credit or grant obtained",
+  "measured_by": "tax authority or grant body outcome",
+  "for_whom": "Italian manufacturing and service SMEs investing in machinery, software or energy efficiency that qualify for tax credits (Transizione 5.0, Industry 4.0) or grants; Turin-based with industrial clients",
+  "not_for": "businesses outside Italy; investments that do not qualify for any scheme",
+  "requirements": "planned or made qualifying investment; access to the company's investment and technical documents; the vendor supplies a monitoring system (MID) free of charge on loan",
+  "limitations": "fee percentage not public (ask for a quote); Transizione 5.0 funds were exhausted in November 2025, so current schemes differ; unknown, enrich: contract length and caps",
+  "trust": "named industrial clients on its own site; no independent review platform found",
+  "agent_access": "Contact form or email; no self-serve sign-up.",
+  "sources": [
+    {
+      "url": "https://www.piusviluppo.it/transizione-5-0-credito-dimposta/",
+      "note": "success fee approach"
+    },
+    {
+      "url": "https://www.piusviluppo.it/contatti/",
+      "note": "company details"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-04",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Euroscavi",
+        "url": "https://www.euroscavi.it"
+      },
+      {
+        "name": "Argo-Hytos",
+        "url": "https://www.argo-hytos.com"
+      },
+      {
+        "name": "Mancuso Gelati",
+        "url": "https://www.mancusogelati.it"
+      }
+    ],
+    "track_record": "Client logo wall of about 50 Italian industrial companies and video testimonials from Arte, Euroscavi and Insit on the homepage (https://www.piusviluppo.it/). No independent rating found.",
+    "checked": "2026-12-04"
+  },
+  "worth_it": {
+    "verdict": "Plausible for Italian SMEs with a qualifying investment who want no upfront cost; fee level is unknown until quoted.",
+    "best_when": "you plan machinery, software or energy investments and have no in-house grant expertise.",
+    "watch_out": "percentage not public; scheme budgets can run out before you apply.",
+    "compare_to": "Italian grant consultants usually charge 3-8% of the benefit, often with a fixed activation fee; pure success-only is less common.",
+    "sources": [
+      {
+        "url": "https://www.incentivimpresa.it/consulenza-bandi-prezzi-modelli-pricing-studio/",
+        "note": "pricing models of grant consultants"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 0,
+    "audience": 1,
+    "value": 1,
+    "steps": "free feasibility check → project and application → investment completed → fee on success",
+    "notes": "fee percentage and terms missing; homepage is mostly logos and videos",
+    "checked": "2026-12-04"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.piusviluppo.it/contatti/",
+    "note": "email company@piusviluppo.it, phone +39 011 036 04 21"
+  },
+  "packages": [
+    {
+      "name": "Success fee",
+      "fixed_price": "€0 (free feasibility check)",
+      "outcome_price": "unknown, enrich",
+      "includes": "feasibility, application, project follow-up, monitoring system on loan"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.piusviluppo.it/transizione-5-0-credito-dimposta/",
+        "note": "payment only on success, free feasibility"
+      }
+    ],
+    "requirements": "qualifying investment in Italy"
+  },
+  "serves": [
+    "IT"
+  ]
+}
