@@ -129,7 +129,6 @@
     "requirements": "ICP, target accounts, event list, CRM"
   },
   "pays_for": [
-    "risk",
-    "data"
+    "risk"
   ]
 }

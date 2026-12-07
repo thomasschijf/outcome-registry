@@ -148,7 +148,6 @@
     "checked": "2026-12-03"
   },
   "pays_for": [
-    "risk",
-    "trust"
+    "risk"
   ]
 }

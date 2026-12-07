@@ -121,7 +121,6 @@
     "checked": "2026-12-04"
   },
   "pays_for": [
-    "risk",
-    "data"
+    "risk"
   ]
 }

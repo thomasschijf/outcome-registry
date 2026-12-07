@@ -119,7 +119,6 @@
     "US"
   ],
   "pays_for": [
-    "risk",
-    "data"
+    "risk"
   ]
 }

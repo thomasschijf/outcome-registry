@@ -130,7 +130,6 @@
     "compare_to": "Gorgias AI Agent (per resolution inside Gorgias) or Fin ($0.99 per resolution, no bundle)."
   },
   "pays_for": [
-    "risk",
-    "data"
+    "risk"
   ]
 }

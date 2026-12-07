@@ -118,7 +118,6 @@
   ],
   "pays_for": [
     "risk",
-    "trust",
-    "data"
+    "trust"
   ]
 }
