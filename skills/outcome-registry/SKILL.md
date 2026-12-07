@@ -44,7 +44,7 @@ Run `fit_check` with their numbers: price per result, monthly volume, current co
 
 ## 5. Report
 
-At most five providers, best fit first. For each: name, what you pay and when (say "estimate" for `price.estimate` and name its sources), whether it is proven, why it fits this business, the limitations and requirements that apply, who measures done, the fit check result, and how to inquire (`contact`). Then one line per dropped provider with the reason.
+At most five providers, best fit first. For each: name, what you pay for beyond the work (`pays_for`: risk = no result, no fee; trust = someone other than the vendor confirms the result; data = the vendor learns across many clients), what you pay and when (say "estimate" for `price.estimate` and name its sources), whether it is proven, why it fits this business, the limitations and requirements that apply, who measures done, the fit check result, and how to inquire (`contact`). Then one line per dropped provider with the reason.
 
 ## 6. Offer to do the next step yourself
 
