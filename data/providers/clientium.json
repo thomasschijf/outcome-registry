@@ -103,5 +103,9 @@
       }
     ],
     "requirements": "salesperson to take meetings; approval of target criteria"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

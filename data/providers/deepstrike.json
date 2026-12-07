@@ -154,5 +154,8 @@
       }
     ],
     "requirements": "scoping call and signed contract"
-  }
+  },
+  "pays_for": [
+    "risk"
+  ]
 }

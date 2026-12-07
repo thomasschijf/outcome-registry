@@ -119,5 +119,8 @@
     "steps": "free statement analysis → negotiate with current processor → monthly monitoring",
     "notes": "no percentage or term on site; strong testimonials",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk"
+  ]
 }

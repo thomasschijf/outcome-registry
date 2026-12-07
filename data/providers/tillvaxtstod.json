@@ -124,5 +124,9 @@
   },
   "serves": [
     "SE"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

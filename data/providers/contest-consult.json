@@ -105,5 +105,9 @@
     "steps": "kick-off meeting with project plan → cost analysis → savings potential → approved solutions → results report → joint implementation",
     "notes": "fee and steps are clear; no case figures, no size threshold, no review platform; dated look",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

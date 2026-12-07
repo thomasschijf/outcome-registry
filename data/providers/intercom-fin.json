@@ -126,5 +126,9 @@
     "method": "self-serve sign-up (14-day free trial, no card) or sales demo",
     "url": "https://fin.ai/pricing",
     "note": "agent needs a helpdesk (Intercom, Zendesk, Salesforce, Freshdesk) and help-center content; no setup or integration fees"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }

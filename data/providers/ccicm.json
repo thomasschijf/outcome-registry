@@ -105,5 +105,9 @@
     "steps": "contact → submit debt → amicable recovery → legal action if you approve → commission on payment",
     "notes": "rate and legal costs not published; no named clients on the pages read",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

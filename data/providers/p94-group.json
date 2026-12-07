@@ -105,5 +105,9 @@
     "steps": "intro call → ICP analysis and call list → agree criteria → start calling → pay per held meeting",
     "notes": "no prices published",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

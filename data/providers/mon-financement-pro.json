@@ -98,5 +98,9 @@
     "steps": "contact → written mandate → file and lender outreach → funds released → commission",
     "notes": "commission percentage missing",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

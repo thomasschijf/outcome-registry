@@ -110,5 +110,9 @@
       }
     ],
     "requirements": "vacancy brief and intake call"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

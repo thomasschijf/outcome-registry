@@ -84,5 +84,9 @@
     "steps": "free 20-min analysis → application prep → submit to certification body → tax office claim → payout",
     "notes": "Rate hidden; proof is only self-published testimonials.",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

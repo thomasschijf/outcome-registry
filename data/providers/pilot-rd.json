@@ -113,5 +113,9 @@
       }
     ],
     "requirements": "payroll and expense data for the study; a payroll provider to apply the credit; confirm with Pilot whether bookkeeping is needed"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

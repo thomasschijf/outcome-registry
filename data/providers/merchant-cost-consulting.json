@@ -102,5 +102,9 @@
     "steps": "free review of 3 months of statements → renegotiate with current processor → monthly monitoring",
     "notes": "percentage and term hidden; clear 3-step flow and guarantee",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

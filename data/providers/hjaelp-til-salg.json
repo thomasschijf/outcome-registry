@@ -125,5 +125,9 @@
   },
   "serves": [
     "DK"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

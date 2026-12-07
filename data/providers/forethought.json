@@ -128,5 +128,9 @@
       "outcome_price": "quote only",
       "includes": "Professional plus Solve API, gap detection, Analytics API, 20 brands"
     }
+  ],
+  "pays_for": [
+    "risk",
+    "data"
   ]
 }

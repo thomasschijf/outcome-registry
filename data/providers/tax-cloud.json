@@ -108,5 +108,9 @@
   },
   "serves": [
     "IE"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

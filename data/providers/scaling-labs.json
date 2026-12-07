@@ -97,5 +97,9 @@
     "steps": "market analysis and quote → contract with lead definition → outreach → confirmed leads or held meetings billed",
     "notes": "pricing in ranges; results shown as named cases",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

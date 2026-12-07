@@ -93,5 +93,9 @@
       }
     ],
     "requirements": "flight details and authorisation"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -115,5 +115,9 @@
     "steps": "demo → rate and resolution definition locked in writing → connect helpdesk and knowledge → go live, billed per resolution",
     "notes": "clear unit price and resolution rule; add-on pricing opaque",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }

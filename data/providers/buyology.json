@@ -115,5 +115,8 @@
     "BE",
     "NL",
     "FR"
+  ],
+  "pays_for": [
+    "risk"
   ]
 }

@@ -104,5 +104,9 @@
       }
     ],
     "requirements": "access to contracts and invoices"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -102,5 +102,9 @@
     "best_when": "deal value is well above JPY 500M so the JPY 25M minimum is in proportion.",
     "watch_out": "JPY 25M minimum fee; buyer fees apply separately.",
     "compare_to": "many Japanese brokers charge retainers and interim fees (10-20% of success fee) and use total-asset fee bases."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

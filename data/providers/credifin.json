@@ -118,5 +118,9 @@
     "method": "sign-up (self-serve portal) or API",
     "url": "https://credifin.nl/",
     "note": "create account, upload unpaid invoice; free API for accounting packages"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

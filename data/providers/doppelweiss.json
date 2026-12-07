@@ -113,5 +113,9 @@
       }
     ],
     "requirements": "tested sales strategy"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

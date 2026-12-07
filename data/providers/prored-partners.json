@@ -118,5 +118,9 @@
   },
   "serves": [
     "JP"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

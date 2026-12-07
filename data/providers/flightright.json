@@ -97,5 +97,9 @@
       }
     ],
     "requirements": "flight details and assignment of the claim"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

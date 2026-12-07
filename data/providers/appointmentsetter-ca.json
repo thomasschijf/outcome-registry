@@ -130,5 +130,9 @@
   "serves": [
     "CA",
     "US"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

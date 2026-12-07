@@ -109,5 +109,9 @@
       }
     ],
     "requirements": "contracts, invoices, confidentiality agreement"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

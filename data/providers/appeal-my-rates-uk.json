@@ -107,5 +107,9 @@
     "steps": "free consultation → written fee proposal if there is a case → survey and appeal across stages → outcome",
     "notes": "fee structure only described as options; no percentages; case studies anonymous; copyright 2021 footer",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

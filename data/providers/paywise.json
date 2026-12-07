@@ -108,5 +108,9 @@
   },
   "serves": [
     "DE"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

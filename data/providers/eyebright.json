@@ -101,5 +101,9 @@
     "steps": "sign Letter of Authority → eyebright requests billing data from suppliers → forensic audit → report of errors → refunds managed → you receive funds minus share",
     "notes": "percentage not published; no named clients or founding year on the page; the case example is anonymous",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

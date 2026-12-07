@@ -130,5 +130,10 @@
     "steps": "sign up (about 5 minutes) → submit onboarding info → one-click processor connection → alerts start in about 2 hours → recovery submissions run automatically",
     "notes": "no named customers, country or founding year on the site; headline claims (99% reduction, 70-75% win rate) are not backed by cases",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

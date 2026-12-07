@@ -107,5 +107,9 @@
   "serves": [
     "FR",
     "CH"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

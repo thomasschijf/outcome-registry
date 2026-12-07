@@ -114,5 +114,9 @@
       }
     ],
     "requirements": "5 keywords minimum, 1 year"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

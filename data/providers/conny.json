@@ -96,5 +96,9 @@
       }
     ],
     "requirements": "rental details and mandate"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

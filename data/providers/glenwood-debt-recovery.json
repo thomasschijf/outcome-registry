@@ -104,5 +104,9 @@
     "steps": "submit debt via Instruct form → demand letters and negotiation → legal action if needed → commission on money recovered",
     "notes": "rate not shown; costs allocation unclear",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

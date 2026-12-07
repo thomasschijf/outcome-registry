@@ -111,5 +111,9 @@
     "steps": "enter flight → eligibility → authorise → SkyRefund claims → fee deducted",
     "notes": "fee on a separate policy page; legal entity not shown",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

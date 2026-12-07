@@ -128,5 +128,9 @@
       }
     ],
     "requirements": "role brief"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -93,5 +93,9 @@
     "steps": "enter flight → authorise → claim handled → payout to bank",
     "notes": "self-reported win rate 99%",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

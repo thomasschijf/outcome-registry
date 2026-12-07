@@ -134,5 +134,9 @@
       }
     ],
     "requirements": "booking details, boarding pass, signed assignment/power of attorney"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -104,5 +104,9 @@
     "steps": "agree role and success criteria → search by headhunting or ads → interviews and tests → shortlist → follow-up",
     "notes": "fee range public on terms page; no case numbers",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

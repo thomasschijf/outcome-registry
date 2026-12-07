@@ -113,5 +113,9 @@
     "steps": "free Challenge review → inventory and audit of invoices → claims to carriers → invoiced once savings appear on invoices",
     "notes": "percentage not published; claims are self-reported; site looks dated but vendor is established",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

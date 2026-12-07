@@ -101,5 +101,9 @@
     "steps": "free 15-minute call → surveyor assesses property → check/challenge/appeal filed → refund received → percentage billed",
     "notes": "no fee percentage; no named clients; savings listed by town only; looks small",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

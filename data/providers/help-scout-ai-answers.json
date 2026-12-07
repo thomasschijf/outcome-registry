@@ -100,5 +100,10 @@
     "best_when": "you are on Help Scout with a good Docs site and many repetitive email or chat questions.",
     "watch_out": "resolution is judged by customer silence and vendor rules; set a spending cap; seats are still paid per user.",
     "compare_to": "Intercom Fin ($0.99 per resolution) and HubSpot Customer Agent ($0.50) are similar but tied to their own helpdesks."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

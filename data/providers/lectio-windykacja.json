@@ -117,5 +117,9 @@
       }
     ],
     "requirements": "invoices, contract or proof of delivery"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

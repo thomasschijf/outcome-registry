@@ -119,5 +119,9 @@
     "steps": "book 15-minute call → connect tools in about 5 minutes → 30 days on real tickets → production",
     "notes": "pricing detailed; resolved definition thin",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }

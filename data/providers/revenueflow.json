@@ -143,5 +143,10 @@
     "steps": "strategy call → agree ICP and meeting definition in writing → sign and pay refundable deposit → provide suppression list and access → launch in about 7 days → review each meeting within 2 days",
     "notes": "very precise billing rules but no per-meeting price on the site; audience is whatever ICP you bring; no volume promises or results on the pay-per-meeting page",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

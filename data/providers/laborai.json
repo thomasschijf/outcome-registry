@@ -110,5 +110,10 @@
     "best_when": "you suspect missed deductions in the last four years.",
     "watch_out": "ask for the commission rate in writing; some customers report slow service.",
     "compare_to": "a gestor charging a fixed fee per return, or checking the returns yourself."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

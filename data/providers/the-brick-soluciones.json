@@ -114,5 +114,9 @@
       }
     ],
     "requirements": "brief of the vacancy"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

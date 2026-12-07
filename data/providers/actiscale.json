@@ -106,5 +106,9 @@
     "steps": "book call → 60-minute onboarding → ICP and lead list → domains and mailboxes warmed (days 0-4) → email and LinkedIn launch from day 7 → replies qualified → meeting in calendar with briefing",
     "notes": "per-meeting price not on site; no explicit service regions; tooling is named but AI use is not described",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -105,5 +105,9 @@
       }
     ],
     "requirements": "job spec"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

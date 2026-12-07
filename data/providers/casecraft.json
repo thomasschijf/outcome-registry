@@ -100,5 +100,9 @@
       }
     ],
     "requirements": "evidence of the claim"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }

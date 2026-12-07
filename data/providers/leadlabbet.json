@@ -110,5 +110,9 @@
     "steps": "quote and ICP call → agree four criteria → pilot of 10-20 meetings → approve meetings → pay per approved meeting",
     "notes": "price not public; approval rules are on the buyer's side",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

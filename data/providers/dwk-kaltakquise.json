@@ -111,5 +111,9 @@
       }
     ],
     "requirements": "target group and call guide"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

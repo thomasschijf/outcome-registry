@@ -132,5 +132,9 @@
     "steps": "book a demo → connect helpdesk and knowledge sources (implementation included) → go live, billed against the prepaid resolution allowance",
     "notes": "pricing page is detailed (resolution definition, carry-over, discounts); stray numbers on plan cards and inconsistent G2 claims across pages (4.8, 4.9, 5.0)",
     "checked": "2026-12-02"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }

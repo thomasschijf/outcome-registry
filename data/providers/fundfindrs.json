@@ -125,5 +125,9 @@
   },
   "serves": [
     "AU"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

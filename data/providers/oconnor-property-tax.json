@@ -93,5 +93,9 @@
     "steps": "enroll online and sign agent appointment → O'Connor files protest and attends hearings → invoice for 50% of first-year saving",
     "notes": "fee and exclusions stated clearly; billing timing not explained on the home page",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

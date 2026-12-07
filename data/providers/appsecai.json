@@ -120,5 +120,10 @@
   },
   "serves": [
     "GLOBAL"
+  ],
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
   ]
 }

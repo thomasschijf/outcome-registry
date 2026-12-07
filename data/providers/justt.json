@@ -121,5 +121,10 @@
     "steps": "book demo → recovery projection → contract → processor integrations → Justt fights disputes, paid on wins",
     "notes": "pay-on-win stated clearly but no rate, fee schedule or onboarding steps on the site",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

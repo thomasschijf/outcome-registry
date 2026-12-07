@@ -12,7 +12,9 @@ const ALIAS = { A: 'success_fee', B: 'fixed_price_per_result' };
 const toModel = (m) => ALIAS[m] ?? m;
 const REQUIRED = ['id', 'name', 'website', 'country', 'category', 'sector', 'outcome', 'pricing_model', 'ai_delivery', 'price', 'for_whom', 'not_for', 'sources', 'verified'];
 
-const KNOWN = [...REQUIRED, 'outcome_unit', 'done_definition', 'measured_by', 'requirements', 'limitations', 'trust', 'agent_access', 'serves', 'proof', 'worth_it', 'packages', 'implementation', 'contact', 'clarity'];
+const KNOWN = [...REQUIRED, 'outcome_unit', 'done_definition', 'measured_by', 'requirements', 'limitations', 'trust', 'agent_access', 'serves', 'proof', 'worth_it', 'packages', 'implementation', 'contact', 'clarity', 'pays_for'];
+// pays_for: what the buyer pays for beyond the work itself. risk = vendor carries the cost of failure (all providers); trust = the result is confirmed outside the vendor (third party, payment, client); data = vendor learns across many clients.
+export const PAYS_FOR = ['risk', 'trust', 'data'];
 
 const [cmd, ...rest] = process.argv.slice(2);
 const opt = (name, def) => { const i = rest.indexOf(`--${name}`); return i >= 0 ? rest[i + 1] : def; };
@@ -51,6 +53,7 @@ export function validate(list) {
     if (p.category && !CATEGORIES.includes(p.category)) errors.push(`${at}: category must be one of data/categories.json`);
     if (p.implementation?.is_estimate && !p.implementation.sources?.length) errors.push(`${at}: implementation estimate without sources`);
     if (p.ai_delivery && !AI_DELIVERY.includes(p.ai_delivery)) errors.push(`${at}: ai_delivery must be one of ${AI_DELIVERY.join(', ')}`);
+    if (p.pays_for && !(Array.isArray(p.pays_for) && p.pays_for.every((x) => PAYS_FOR.includes(x)))) errors.push(`${at}: pays_for must be a list of ${PAYS_FOR.join(', ')}`);
     if (p.contact && !/^https?:\/\//.test(p.contact.url ?? '')) errors.push(`${at}: contact needs a url`);
     if (p.proof?.reviews?.some((r) => !/^https?:\/\//.test(r.url ?? ''))) errors.push(`${at}: every review needs a url`);
     if (p.proof?.clients_or_partners?.some((c) => !/^https?:\/\//.test(c.url ?? ''))) errors.push(`${at}: every client or partner needs a url as evidence`);

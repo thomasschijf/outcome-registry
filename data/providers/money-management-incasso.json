@@ -98,5 +98,9 @@
     "steps": "submit claim → action within 24 hours → collection",
     "notes": "prices for court and pre-collection not shown; founding year absent",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

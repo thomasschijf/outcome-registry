@@ -108,5 +108,9 @@
       }
     ],
     "requirements": "requirement profile"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -114,5 +114,9 @@
     "steps": "contact → application written → approval → payout → fee",
     "notes": "no price or percentage on the site; strong approval claims without source",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -98,5 +98,9 @@
     "steps": "call or submit form → agent contacts you → sign engagement form and send documents → file assessed → collection, commission on recovered money",
     "notes": "five-step process is spelled out; commission rate and minimums missing",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

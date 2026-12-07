@@ -108,5 +108,9 @@
       }
     ],
     "requirements": "remote access to payroll software"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

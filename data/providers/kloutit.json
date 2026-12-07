@@ -119,5 +119,10 @@
   "serves": [
     "ES",
     "EU"
+  ],
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
   ]
 }

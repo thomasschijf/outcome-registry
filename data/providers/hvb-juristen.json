@@ -126,5 +126,9 @@
     "steps": "free trial or subscription → submit claim → amicable collection → commission only on success",
     "notes": "client list has no links; foreign countries not enumerated",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

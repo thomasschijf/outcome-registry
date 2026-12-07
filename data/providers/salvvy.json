@@ -110,5 +110,9 @@
       }
     ],
     "requirements": "target profile and playbook"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

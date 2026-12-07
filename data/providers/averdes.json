@@ -115,5 +115,9 @@
     "steps": "consultation → data export → algorithm analysis → reconcile supplier accounts and reclaim → final report",
     "notes": "percentage not public",
     "checked": "2026-12-05"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

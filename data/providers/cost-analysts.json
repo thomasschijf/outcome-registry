@@ -103,5 +103,9 @@
     "steps": "contact → submit invoices for review → findings within about 30 days → savings implemented, fee shared monthly",
     "notes": "fee model stated clearly; client testimonials named but few hard numbers",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

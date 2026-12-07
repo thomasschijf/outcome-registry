@@ -112,5 +112,9 @@
     "steps": "book call → agree placements and fee → fund escrow → publication releases fee",
     "notes": "no pricing page; refund policy not linked; no client websites; looks marketing-heavy",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

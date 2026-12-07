@@ -103,5 +103,8 @@
       "https://nietbezorgd.nl/"
     ],
     "requirements": "proof of purchase and payment"
-  }
+  },
+  "pays_for": [
+    "risk"
+  ]
 }

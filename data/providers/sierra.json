@@ -142,5 +142,9 @@
       "outcome_price": "per contractually defined outcome, estimated USD 1.00-2.50 per resolution",
       "includes": "AI agent across chat, voice, email, SMS, WhatsApp; integrations; implementation"
     }
+  ],
+  "pays_for": [
+    "risk",
+    "data"
   ]
 }

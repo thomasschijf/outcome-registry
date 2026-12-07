@@ -111,5 +111,9 @@
       }
     ],
     "requirements": "documents proving the claim"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

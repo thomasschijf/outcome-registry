@@ -120,5 +120,9 @@
       }
     ],
     "requirements": "defined role and salary range"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

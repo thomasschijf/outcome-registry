@@ -95,5 +95,9 @@
     "steps": "contact form → send 36-48 months of invoices → audit → refunds and corrections",
     "notes": "no fee percentage, inconsistent duration and error-rate claims, no process steps on home page",
     "checked": "2026-12-05"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

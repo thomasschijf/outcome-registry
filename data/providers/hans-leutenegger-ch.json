@@ -105,5 +105,9 @@
     "steps": "brief the role → candidates presented → contract signed → invoice",
     "notes": "fee scale is in the terms page, not on a pricing page; no client cases",
     "checked": "2026-12-06"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

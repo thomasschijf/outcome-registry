@@ -112,5 +112,9 @@
       }
     ],
     "requirements": "claim documents; court fee fronted when litigating"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

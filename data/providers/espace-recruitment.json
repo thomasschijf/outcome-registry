@@ -105,5 +105,9 @@
     "steps": "book consultation → brief role → candidates advertised and screened → interview → hire → fee invoiced",
     "notes": "fee percentage and guarantee for the contingency tier are missing; two tiers with different terms",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

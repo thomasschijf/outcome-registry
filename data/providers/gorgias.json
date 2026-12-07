@@ -100,5 +100,9 @@
       "outcome_price": "$0.90 per automated interaction (annual) or $1.00 (monthly)",
       "includes": "AI Agent, Flows, Order Management, Article Recommendations"
     }
+  ],
+  "pays_for": [
+    "risk",
+    "data"
   ]
 }

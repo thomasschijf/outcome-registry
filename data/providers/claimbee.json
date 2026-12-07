@@ -111,5 +111,9 @@
     "steps": "scan boarding pass or enter flight → claim sent to airline → court if refused → payout minus 29%",
     "notes": "fee and no-win-no-fee are clear; entity, founding year and served countries are not stated on the site",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

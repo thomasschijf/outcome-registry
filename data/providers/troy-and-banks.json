@@ -121,5 +121,9 @@
     "steps": "request free savings assessment → provide bills or authorization → audit and refund claims → fee from refunds and savings",
     "notes": "site states contingency but no rate, terms or process detail",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

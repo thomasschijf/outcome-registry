@@ -105,5 +105,9 @@
       "https://airadvisor.com/en/pricelist"
     ],
     "requirements": "booking and flight details, signed authorisation, possibly posted originals"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

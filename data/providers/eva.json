@@ -106,5 +106,10 @@
       }
     ],
     "requirements": "marketplace account access"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

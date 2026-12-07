@@ -128,5 +128,9 @@
     "steps": "contact → intake → candidates presented → pay on placement",
     "notes": "own percentage not stated; small agency site",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

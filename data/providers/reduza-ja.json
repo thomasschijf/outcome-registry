@@ -91,5 +91,8 @@
     "steps": "free audit form → contract and billing review → renegotiation with carriers → monthly monitoring and report",
     "notes": "fee model clear, percentage only as an example; testimonial figures inconsistent between versions",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk"
+  ]
 }

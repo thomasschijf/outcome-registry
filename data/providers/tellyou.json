@@ -106,5 +106,9 @@
   "serves": [
     "SE",
     "EU"
+  ],
+  "pays_for": [
+    "risk",
+    "data"
   ]
 }

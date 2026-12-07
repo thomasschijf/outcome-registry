@@ -110,5 +110,10 @@
     "steps": "free audit → intro meeting → management committee approval → campaigns and AI qualification → booked appointments → commission on signed deals",
     "notes": "rates and results not published; founding year not stated",
     "checked": "2026-12-05"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

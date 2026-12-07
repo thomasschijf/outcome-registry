@@ -117,5 +117,9 @@
     "steps": "baseline all-in cost per sale → build conversion site, call tracking and CRM integration → fund and launch campaigns → optimize on verified sales → scale at the agreed cost per sale",
     "notes": "eligibility is very clear; the cost per sale, contract terms and the exact definition of a sale are missing",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

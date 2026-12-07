@@ -120,5 +120,9 @@
     "steps": "kick-off call → 1-2 weeks network and tracking setup → partner recruitment → review after 3-4 weeks → commission on approved sales",
     "notes": "commission rate missing; small operator",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

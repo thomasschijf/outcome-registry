@@ -93,5 +93,9 @@
     "steps": "enter flight → eligibility → claim → payout minus fee",
     "notes": "clear fee",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

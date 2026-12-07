@@ -106,5 +106,9 @@
     "steps": "submit claim online → reminder and formal demand → out-of-court collection → advice on next steps if nothing is collected",
     "notes": "percentages only in PDFs; founding year not stated; the 92% success claim is unexplained",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

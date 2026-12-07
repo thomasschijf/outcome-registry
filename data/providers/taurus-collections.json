@@ -100,5 +100,9 @@
     "steps": "free credit check → submit debt → collection → commission on payment",
     "notes": "rate not shown; no named clients, only sectors",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

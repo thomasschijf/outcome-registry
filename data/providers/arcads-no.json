@@ -127,5 +127,9 @@
       }
     ],
     "requirements": "ad accounts and tracking"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

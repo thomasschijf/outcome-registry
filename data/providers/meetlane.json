@@ -93,5 +93,10 @@
     "steps": "free simulation from your URL → register and describe ICP → review test prospects → mailbox warm-up and team check → agent sends and follows up → interested leads delivered or booked into calendar",
     "notes": "headline says paid per meeting but billing is per interested reply; commitment wording conflicts between pricing copy and FAQ; countries served not stated",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

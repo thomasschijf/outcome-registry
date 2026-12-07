@@ -103,5 +103,8 @@
     "steps": "free analysis request → tender or optimization → savings implemented → fee on savings",
     "notes": "fee model clear, percentage and minimum size missing",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk"
+  ]
 }

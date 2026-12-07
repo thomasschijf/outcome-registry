@@ -118,5 +118,9 @@
   },
   "serves": [
     "FI"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

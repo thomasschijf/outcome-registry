@@ -120,5 +120,9 @@
       }
     ],
     "requirements": "Spanish eligible company"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

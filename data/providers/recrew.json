@@ -99,5 +99,9 @@
   "serves": [
     "IN",
     "US"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

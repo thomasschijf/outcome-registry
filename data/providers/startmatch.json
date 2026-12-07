@@ -106,5 +106,9 @@
   },
   "serves": [
     "AT"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

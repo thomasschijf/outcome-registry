@@ -109,5 +109,9 @@
       }
     ],
     "requirements": "vacancy brief"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

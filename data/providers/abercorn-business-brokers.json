@@ -105,5 +105,9 @@
     "steps": "contact and sale agreement/onboarding → listing and buyer enquiries → negotiation → completion and commission",
     "notes": "percentage not shown",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

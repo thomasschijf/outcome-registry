@@ -113,5 +113,9 @@
       "https://beterbesparen.nl/algemene-voorwaarden/"
     ],
     "requirements": "authorisation form, bills and meter data"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

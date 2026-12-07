@@ -115,5 +115,9 @@
     "steps": "submit claim online → assessment → amicable collection → payout of 100% principal",
     "notes": "fee percentage missing; client logos have no names",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

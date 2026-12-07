@@ -112,5 +112,9 @@
     "steps": "free eligibility check → short interview and application drafting → BSFZ certification (2-3 months) → claim at tax office → payout against corporate tax (5-7 months)",
     "notes": "six-step process spelled out; fee percentage missing; no entity details",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

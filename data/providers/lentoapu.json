@@ -74,5 +74,9 @@
     "steps": "enter departure and destination → legal case handlers take over and update you → if paid, fee of 30% (45% in court) is deducted",
     "notes": "fee terms clear on the homepage; no AI claimed; founding year inferred from 11 years of experience",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

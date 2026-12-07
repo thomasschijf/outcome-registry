@@ -118,5 +118,9 @@
       }
     ],
     "requirements": "carrier billing account access"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

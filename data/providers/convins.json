@@ -121,5 +121,9 @@
     "steps": "contact form or callback request → intake on value proposition and ideal customer profile, agree quality criteria → industry-matched caller assigned → own list or Convins-built list → appointments in dashboard with meeting summaries → invoice after first qualifying meeting",
     "notes": "billable appointment is well defined but no price per appointment, minimums, setup fee or contract terms on site; sectors named but no company size or volume range; proof is mostly client logos and one case with a conversion rate",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -146,5 +146,9 @@
     "notes": "prices are 'starting at' with an unexplained asterisk; HQ and countries served not stated on the pricing page; customer stories mostly lack numbers",
     "sales_led": true,
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

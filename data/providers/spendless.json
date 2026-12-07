@@ -129,5 +129,9 @@
       "https://spendless.be/audits/"
     ],
     "requirements": "ledger and contract data, sign-off per proposal"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

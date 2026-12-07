@@ -113,5 +113,9 @@
       "https://forbrugerkrav.dk/llms.txt"
     ],
     "requirements": "invoices, contract or booking documents"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

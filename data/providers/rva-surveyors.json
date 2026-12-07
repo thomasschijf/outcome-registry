@@ -105,5 +105,9 @@
     "steps": "free assessment → appoint RVA as agent on the Valuation Office gateway → surveyor inspects and gathers comparables → check or challenge lodged → reduction invoiced as percentage of saving",
     "notes": "fee percentage and term missing from site; no named clients on the pages read; strong third-party review volume",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

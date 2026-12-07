@@ -106,5 +106,9 @@
         "note": "success rates self-filed vs bureau"
       }
     ]
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

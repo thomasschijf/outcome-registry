@@ -106,5 +106,9 @@
   },
   "serves": [
     "US"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

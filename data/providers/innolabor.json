@@ -121,5 +121,9 @@
       }
     ],
     "requirements": "project description and company data for the eligibility check"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

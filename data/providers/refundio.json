@@ -106,5 +106,9 @@
     "steps": "15-minute online claim → offer or claim → payout",
     "notes": "clear",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

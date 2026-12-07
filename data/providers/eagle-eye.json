@@ -115,5 +115,9 @@
     "ES",
     "PL",
     "EU"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

@@ -97,5 +97,9 @@
     "GB",
     "ES",
     "FR"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

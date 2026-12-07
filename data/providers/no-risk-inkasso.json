@@ -108,5 +108,9 @@
     "steps": "submit invoice → out-of-court reminders → offer for court if worthwhile → payment",
     "notes": "clear fee examples; no named clients; cancellation terms not stated",
     "checked": "2026-12-06"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

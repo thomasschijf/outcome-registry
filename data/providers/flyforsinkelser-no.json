@@ -100,5 +100,9 @@
       }
     ],
     "requirements": "booking reference and flight details; consent to represent you against the airline"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

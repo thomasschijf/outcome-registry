@@ -118,5 +118,9 @@
   "serves": [
     "US",
     "GLOBAL"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

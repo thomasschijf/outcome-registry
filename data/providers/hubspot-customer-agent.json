@@ -121,5 +121,9 @@
     "best_when": "your CRM and support already run on HubSpot and most questions are answered in your knowledge base.",
     "watch_out": "qualified leads count as resolutions; voice is per minute; seats and onboarding fees come on top.",
     "compare_to": "Intercom Fin $0.99 and Help Scout Envoy $0.75 per resolution on their own platforms."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }

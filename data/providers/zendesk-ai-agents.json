@@ -115,5 +115,9 @@
     "best_when": "your team already runs on Zendesk and wants native AI without another vendor.",
     "watch_out": "uncapped overage billing at $2.00 and the 72-hour assumed-resolution rule.",
     "compare_to": "Intercom Fin ($0.99 per resolution) or add-ons like Pluno (EUR 0.90 plus platform fee) on top of Zendesk."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }

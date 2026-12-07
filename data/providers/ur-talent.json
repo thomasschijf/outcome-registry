@@ -110,5 +110,9 @@
   "serves": [
     "IL",
     "US"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

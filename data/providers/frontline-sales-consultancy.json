@@ -101,5 +101,9 @@
     "steps": "free consultation → criteria agreed in writing → launch within 10 working days → calls, email and LinkedIn → meeting booked and reminded → invoice after the meeting takes place",
     "notes": "no published price; two pricing models on different pages; stat counters on the site did not load",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -113,5 +113,8 @@
     "notes": "established, sales-led; fee share and baseline not published",
     "checked": "2026-12-04",
     "sales_led": true
-  }
+  },
+  "pays_for": [
+    "risk"
+  ]
 }

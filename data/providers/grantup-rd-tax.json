@@ -95,5 +95,9 @@
         "note": "market fee ranges"
       }
     ]
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

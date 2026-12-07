@@ -49,6 +49,7 @@ The provider delivers the finished result itself, with people, AI or both, and c
 - `serves`: ISO country codes (or `EU`) where the provider delivers, next to `country` (where it is based)
 - `category`: one of `data/categories.json`; `sector` is the finer label
 - `proof`: `in_business_since`, `reviews` [{platform, rating, count, url}], `clients_or_partners` [{name, url}], `track_record`. **Proven** = 5+ reviews averaging 4.0+ on one independent platform, or 3+ named clients or partners. Search ranks proven providers first; `--proven` shows only those.
+- `pays_for`: what you pay for beyond the work itself: `risk` (the vendor carries the cost of failure; true for every entry), `trust` (the result is confirmed outside the vendor: a third party, the payment itself or you), `data` (the vendor learns across many clients, so each case makes the next one cheaper)
 - `worth_it`: researched verdict, best when, watch out, compared with the alternative
 - `packages`: per plan `name`, `fixed_price`, `outcome_price`, `includes`
 - `implementation`: `setup_cost`, `recurring_fixed_cost`, `is_estimate`, `sources`, `requirements`. An estimate always names its sources.

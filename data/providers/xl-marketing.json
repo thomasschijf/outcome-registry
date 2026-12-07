@@ -122,5 +122,9 @@
     "steps": "free consultation → criteria and target list agreed → UK outbound calling → meetings booked into calendar with notes → confirmation and reminder call",
     "notes": "no prices or onboarding timeline on the site; FAQ answers not visible; site says no long-term contracts; FAQ answers on cost not visible in fetch",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

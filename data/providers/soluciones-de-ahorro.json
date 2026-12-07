@@ -100,5 +100,8 @@
       }
     ],
     "requirements": "supplier invoices"
-  }
+  },
+  "pays_for": [
+    "risk"
+  ]
 }

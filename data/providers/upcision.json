@@ -135,5 +135,9 @@
     "steps": "book 15-minute consultation → approve qualification criteria → outbound email and phone screening → appointments delivered to CRM, 10-day return window",
     "notes": "own prices not shown; setup fee, minimums and contract terms not on the site; results are self-reported case studies",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

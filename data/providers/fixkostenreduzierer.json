@@ -112,5 +112,9 @@
     "steps": "book analysis call (about 2 hours) → contracts reviewed by software and team → tariffs optimised and fees reclaimed → ongoing deadline monitoring",
     "notes": "fee percentage not published; clients named with figures but without own links except Tintura",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

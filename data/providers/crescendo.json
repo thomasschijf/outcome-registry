@@ -146,5 +146,9 @@
       "outcome_price": "about USD 2.25 per resolution (third-party)",
       "includes": "AI plus Crescendo human agents"
     }
+  ],
+  "pays_for": [
+    "risk",
+    "data"
   ]
 }

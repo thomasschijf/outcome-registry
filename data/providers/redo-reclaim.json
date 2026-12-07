@@ -127,5 +127,10 @@
       }
     ],
     "requirements": "Shopify store; disputes via Stripe, PayPal or Shopify Payments"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

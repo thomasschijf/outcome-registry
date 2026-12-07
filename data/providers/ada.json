@@ -130,5 +130,9 @@
       "outcome_price": "about $1.00-3.50 per automated resolution (estimate)",
       "includes": "AI agent across messaging, email and voice; voice and SMS charged separately"
     }
+  ],
+  "pays_for": [
+    "risk",
+    "data"
   ]
 }

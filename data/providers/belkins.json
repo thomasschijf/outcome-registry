@@ -114,5 +114,9 @@
     "steps": "fit call → agreement and setup fee → onboarding → launch in ~14 days → appointments booked → monthly reporting",
     "notes": "price is a 'from' figure; exact rate only after quote",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

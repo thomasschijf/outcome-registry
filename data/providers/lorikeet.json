@@ -136,5 +136,10 @@
     "best_when": "you need an agent that takes actions (KYC, transaction status) with compliance certifications.",
     "watch_out": "platform fee is a real minimum; ask who decides what counts as resolved.",
     "compare_to": "Intercom Fin $0.99 per resolution without a platform fee but less depth for regulated workflows."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

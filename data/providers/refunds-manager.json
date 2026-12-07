@@ -124,5 +124,9 @@
     "steps": "free audit with one login → Refunds Manager files and follows claims → fee charged on recovered funds",
     "notes": "success fee stated but no percentage on the site",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

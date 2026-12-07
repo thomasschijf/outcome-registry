@@ -112,5 +112,9 @@
   },
   "serves": [
     "FR"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

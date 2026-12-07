@@ -154,5 +154,9 @@
     "steps": "book 30-min strategy call → sign package → ICP onboarding → first meetings in 20-30 days, invoiced per milestone",
     "notes": "no target industries, company sizes or countries; outreach sent in your name from lookalike domains; inconsistent in-house cost figures; contract and exit terms not on pricing page",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

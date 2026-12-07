@@ -97,5 +97,9 @@
     "steps": "enter flight → sign assignment → company collects → payout minus fee",
     "notes": "fee only in the terms page, not on the homepage",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

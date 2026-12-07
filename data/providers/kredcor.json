@@ -124,5 +124,9 @@
     "MZ",
     "ZM",
     "NA"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

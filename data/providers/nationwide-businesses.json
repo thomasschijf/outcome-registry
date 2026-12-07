@@ -95,5 +95,9 @@
     "steps": "book free valuation → business advertised to registered buyers → viewings and offers → commission on completion",
     "notes": "no rate, no sector or size range",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

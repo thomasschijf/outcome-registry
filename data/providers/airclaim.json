@@ -104,5 +104,9 @@
     "steps": "enter flight details → eligibility check → claim handled against the airline → payout minus fee",
     "notes": "clear fee with worked example; no timeline for payout seen on the page; self-reported totals",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

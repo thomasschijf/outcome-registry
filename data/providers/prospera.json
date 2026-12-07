@@ -117,5 +117,9 @@
       }
     ],
     "requirements": "criteria workshop with the client"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

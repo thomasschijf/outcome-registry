@@ -100,5 +100,9 @@
       }
     ],
     "requirements": "agreed criteria and target group"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

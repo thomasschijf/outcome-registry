@@ -94,5 +94,9 @@
     "best_when": "you already use Zeni and have meaningful US engineering payroll.",
     "watch_out": "you may need a paid bookkeeping or tax plan; 20% is uncapped.",
     "compare_to": "specialists such as Neo.Tax or Pilot's R&D service, often 15-20% or flat fees."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

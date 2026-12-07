@@ -114,5 +114,9 @@
     "steps": "intake call → fixed fee agreed → search and selection → pay when the hire starts",
     "notes": "no price amount, no ratings, no founding year on the site",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

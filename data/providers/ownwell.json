@@ -108,5 +108,9 @@
       }
     ],
     "requirements": "property address and a signed authorisation for Ownwell to represent you"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

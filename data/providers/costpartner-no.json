@@ -104,5 +104,9 @@
       }
     ],
     "requirements": "supplier contracts and invoices; steps 1-4 of their 8-step process are free of obligation"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

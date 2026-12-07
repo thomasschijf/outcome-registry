@@ -93,5 +93,9 @@
     "best_when": "you have a doubtful fine and do not want to write the objection yourself.",
     "watch_out": "you pass on the full cost award, which can exceed the fine; cases can take up to a year with little contact.",
     "compare_to": "filing the objection yourself via CJIB or the municipality (free) or competitors such as Boete.nl."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -93,5 +93,9 @@
     "steps": "strategy call → suitability check → choose model → campaign setup → meetings booked",
     "notes": "pricing inconsistent across pages ($300 vs $250 vs none monthly); inflated review claims on own blog; meeting definition found on pricing page",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -114,5 +114,9 @@
       }
     ],
     "requirements": "trackable store sales, volume capacity"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

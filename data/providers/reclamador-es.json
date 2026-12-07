@@ -96,5 +96,9 @@
       }
     ],
     "requirements": "ID, booking proof, signed authorisation"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

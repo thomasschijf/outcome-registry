@@ -137,5 +137,9 @@
       }
     ],
     "requirements": "job brief and intake call"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -114,5 +114,9 @@
     "steps": "free audit form → authorise Amazon or carrier account → RefundPros audits and files claims → credit arrives → 25% commission invoiced",
     "notes": "no named clients, no founding year; savings claims (5-20%) have no stated basis; audit cadence described as both weekly and real-time",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

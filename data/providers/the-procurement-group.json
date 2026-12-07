@@ -116,5 +116,9 @@
   },
   "serves": [
     "GB"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

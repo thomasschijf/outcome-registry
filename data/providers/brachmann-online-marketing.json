@@ -115,5 +115,9 @@
       }
     ],
     "requirements": "client-owned Google Ads account and conversion tracking"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

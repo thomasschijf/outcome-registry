@@ -123,5 +123,9 @@
     "steps": "scoping → targeted sourcing → phone qualification → shortlist in about 7 days → offer accepted → invoice",
     "notes": "clear fee page with named clients; guarantee length and exact rate not given",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

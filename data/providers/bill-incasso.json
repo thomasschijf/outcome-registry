@@ -119,5 +119,9 @@
     "steps": "submit invoice online (optionally a free final reminder) → collection starts → debtor pays principal plus costs → payout of 100% principal",
     "notes": "fee scale and partial payment example are public; audience is any Dutch or Belgian creditor; cancellation costs not quantified",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

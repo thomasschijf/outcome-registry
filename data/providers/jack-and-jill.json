@@ -108,5 +108,10 @@
     "method": "self-serve sign-up",
     "url": "https://app.jackandjill.ai/sign-in",
     "note": "email hello@jackandjill.ai; employer signs up and briefs Jill (the employer-side AI agent) on the role"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

@@ -101,5 +101,9 @@
     "steps": "sign up → connect tax data → TaxDown files the return → SAT deposits → fee deducted",
     "notes": "hero text also says you pay when buying an advice plan, which blurs the per-result message; placeholder-looking testimonial dates",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

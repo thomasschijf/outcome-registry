@@ -125,5 +125,9 @@
   },
   "serves": [
     "BE"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

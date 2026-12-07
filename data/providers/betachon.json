@@ -109,5 +109,10 @@
     "steps": "create free account → sync UPS, FedEx or DHL accounts (or send 10 invoices as CSV) → automated audit and claims → credits appear on carrier account and monthly invoice",
     "notes": "no customer companies named; rely on Capterra for proof; no European carrier coverage",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

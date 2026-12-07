@@ -129,5 +129,10 @@
     "steps": "approve Redbrain on your affiliate programme → feed connected → campaigns live within a week → pay commission on approved sales",
     "notes": "model and eligibility are clear; commission rate is not published",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust",
+    "data"
+  ]
 }

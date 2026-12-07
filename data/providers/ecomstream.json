@@ -118,5 +118,9 @@
   },
   "serves": [
     "EU"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

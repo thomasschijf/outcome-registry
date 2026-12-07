@@ -115,5 +115,9 @@
     "steps": "brief role → shortlist in about 3 weeks → interviews → hire joins → invoice",
     "notes": "pricing is clear and public; client logos without URLs",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

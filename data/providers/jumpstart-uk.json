@@ -112,5 +112,9 @@
     "steps": "sign up with work email → describe the role or browse profiles (AI ranking) → request interviews directly → hire → fee invoiced on start",
     "notes": "reviews are only on its own site (239 founder reviews), no independent platform rating; proof rests on named clients",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

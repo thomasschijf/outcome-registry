@@ -94,5 +94,9 @@
     "steps": "free consult → valuation and marketing materials → buyer vetting and negotiation → diligence → closing and fee at wire",
     "notes": "percentages missing",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

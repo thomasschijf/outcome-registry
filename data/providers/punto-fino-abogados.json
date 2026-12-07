@@ -110,5 +110,9 @@
   },
   "serves": [
     "MX"
+  ],
+  "pays_for": [
+    "risk",
+    "trust"
   ]
 }

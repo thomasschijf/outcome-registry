@@ -99,5 +99,9 @@
   "verified": {
     "date": "2026-12-04",
     "level": "vendor_page"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

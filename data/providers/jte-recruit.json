@@ -111,5 +111,9 @@
     "method": "contact form",
     "url": "https://jte.com.sg/employers/",
     "note": "phone +65 6715 7450"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

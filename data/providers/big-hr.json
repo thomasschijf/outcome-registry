@@ -112,5 +112,9 @@
     "steps": "contact → intake → direct approach of candidates → pay at start and after probation",
     "notes": "fee model is explicit; no case studies or ratings",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

@@ -101,5 +101,9 @@
     "steps": "3-minute online form → initial opinion → paperwork and legal steps → payout minus fee",
     "notes": "clear pricing; country and entity details thin; third-party sites quote a stale 18% rate",
     "checked": "2026-12-04"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

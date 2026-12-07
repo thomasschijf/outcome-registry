@@ -100,5 +100,9 @@
     "steps": "analysis of waste flows → proposals the client may veto → implementation → agreed share of realised savings for a fixed term",
     "notes": "percentage and term missing; strong reference list",
     "checked": "2026-12-03"
-  }
+  },
+  "pays_for": [
+    "risk",
+    "trust"
+  ]
 }

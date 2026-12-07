@@ -128,5 +128,9 @@
     "best_when": "you have 1,000+ tickets a month of order-status, returns and shipping questions.",
     "watch_out": "bundle is prepaid, unused resolutions are lost, and usage pauses when it runs out.",
     "compare_to": "Gorgias AI Agent (per resolution inside Gorgias) or Fin ($0.99 per resolution, no bundle)."
-  }
+  },
+  "pays_for": [
+    "risk",
+    "data"
+  ]
 }
