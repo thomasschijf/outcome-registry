@@ -1,0 +1,116 @@
+{
+  "id": "the-auditor",
+  "name": "The Auditor",
+  "website": "https://www.theauditor.com",
+  "country": "GB",
+  "category": "cost-reduction",
+  "sector": "supplier cost audit",
+  "outcome": "lower supplier costs and recovered overcharges found by an independent audit",
+  "outcome_unit": "saving or recovery achieved",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "No savings, no fee: a pre-agreed percentage of the savings achieved, charged for one year only, nothing requested until the audit is successfully completed; may be paid in quarterly instalments. The percentage itself is not published."
+  },
+  "done_definition": "savings or recoveries achieved after supplier quotes and renegotiation",
+  "measured_by": "joint (savings against the client's previous spend)",
+  "for_whom": "UK organisations with sizeable supplier spend (telecoms, print, waste, water, business rates, merchant fees); client examples range from law firms to utilities and retailers",
+  "not_for": "very small businesses with little supplier spend; buyers who want a published percentage before the first call",
+  "requirements": "supply supplier invoices and contracts electronically; video meetings; unknown, enrich: minimum spend",
+  "limitations": "percentage not published, set per client; fee runs for one year of savings; sales by phone only (no web form found); 'throughout Britain', no other countries stated; no ratings on independent platforms",
+  "trust": "trading since 1993 (own site); named corporate clients on own site",
+  "agent_access": "Phone only (0141 404 6338 or 020 7993 4204); email hidden behind JavaScript.",
+  "sources": [
+    {
+      "url": "https://www.theauditor.com/",
+      "note": "no savings no fee, one-year fee, client testimonials"
+    },
+    {
+      "url": "https://www.theauditor.com/fees",
+      "note": "fees page"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1993,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Vodafone",
+        "url": "https://www.vodafone.co.uk"
+      },
+      {
+        "name": "Mothercare",
+        "url": "https://www.mothercare.com"
+      },
+      {
+        "name": "Scottish Water",
+        "url": "https://www.scottishwater.co.uk"
+      },
+      {
+        "name": "Mott MacDonald",
+        "url": "https://www.mottmac.com"
+      }
+    ],
+    "track_record": "Own site reports savings of 24-37% of reviewed spend (e.g. Standard Bank 30%, Scottish Water about 39% on consumables, Mott MacDonald spend halved from 500k to 250k a year); self-reported.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Plausible for UK organisations with large, unreviewed supplier spend: no upfront cost and a fee limited to one year of savings.",
+    "best_when": "you have never benchmarked telecoms, print, waste or rates costs and have no staff time to run quotes.",
+    "watch_out": "the percentage is not public, so ask for it and for the baseline used before signing; a UK court case shows contingency deals fail when 'success' is not defined in the contract.",
+    "compare_to": "Doing the supplier tenders in-house costs staff time; other cost-reduction consultants also take a share of savings.",
+    "sources": [
+      {
+        "url": "https://www.theauditor.com/",
+        "note": "model and results"
+      },
+      {
+        "url": "https://www.machins.co.uk/news/consultants-failure-to-define-success-means-no-fee-payable/",
+        "note": "need to define success in contingency fee contracts"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "phone contact → remote audit of supplier spend → quotes from current and alternative suppliers → savings report → fee as percentage of savings for one year",
+    "notes": "established but dated site; percentage and contact form missing; phone-only inquiry",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "phone",
+    "url": "https://www.theauditor.com/",
+    "note": "0141 404 6338 (Glasgow) or 020 7993 4204 (London)"
+  },
+  "packages": [
+    {
+      "name": "Audit",
+      "fixed_price": "$0",
+      "outcome_price": "pre-agreed percentage of savings for one year",
+      "includes": "remote spend audit, supplier quotes, report on savings and recoveries"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.theauditor.com/fees",
+        "note": "no payment until audit successfully completed"
+      }
+    ],
+    "requirements": "supplier invoices and contracts"
+  },
+  "serves": [
+    "GB"
+  ]
+}

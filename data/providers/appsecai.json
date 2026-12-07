@@ -1,0 +1,124 @@
+{
+  "id": "appsecai",
+  "name": "AppSecAI",
+  "website": "https://www.appsecai.io",
+  "country": "US",
+  "category": "engineering-and-it",
+  "sector": "application security remediation",
+  "outcome": "validated code fix for a confirmed vulnerability, delivered as a pull or merge request",
+  "outcome_unit": "accepted and merged vulnerability fix",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "USD 250 per accepted fix (Standard, up to 50 fixes), USD 200 (Growth, up to 250), USD 150 (Scale, up to 1,000); nothing for rejected fixes; triage included; no setup or per-developer fees; enterprise bundles of 10, 100 or 1,000 fixes or custom"
+  },
+  "done_definition": "fix proposed by the AI as a pull or merge request that the buyer's team accepts and merges",
+  "measured_by": "buyer (merge decision)",
+  "for_whom": "engineering teams with findings from SAST scanners (Checkmarx, Fortify, Veracode, SonarQube, Snyk, Semgrep, CodeQL or SARIF output) and a backlog of confirmed vulnerabilities, from roughly 50 to 1,000+ fixes; teams that review and merge pull requests in Git",
+  "not_for": "teams without an existing scanner or Git workflow; buyers who need a human pentest or compliance audit; very small backlogs where a developer fixes issues in minutes",
+  "requirements": "read-only connection of scanner output and the Git repository; the buyer's own CI checks and branch protection decide the merge",
+  "limitations": "buyer's team must review and merge each fix, so 'accepted' is the buyer's call and the page gives no review window or rule for reverted merges; per-fix tier prices sit within fix-count bands (2,500 to 12,500 USD for Standard, up to 150,000 USD for Scale), so a prepaid commitment may apply (unknown, enrich); accuracy claims (97% triage, 93% fix) are self-reported on the OWASP Benchmark; no public funding information; pricing page shows a dollar range per band (2,500-12,500, 10,000-50,000, 37,500-150,000 USD) that implies floors of 10, 50 and 250 fixes, unclear against the pay-nothing claim",
+  "trust": "US company (Los Altos, CA) founded by Contrast Security veterans; per-fix pricing announced 2026-03-24; 12 customer logos on its site, mostly small firms",
+  "agent_access": "Free trial with no card; runs from a console, API or Git; no sales call needed for the three public tiers.",
+  "sources": [
+    {
+      "url": "https://www.appsecai.io/pricing",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://natlawreview.com/press-releases/appsecai-ties-revenue-results-launch-pay-validated-fix-pricing-rsac-2026",
+      "note": "press release on pay per validated fix"
+    },
+    {
+      "url": "https://www.appsecai.io",
+      "note": "homepage with how it works and customer logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Blockchain Council",
+        "url": "https://www.blockchain-council.org"
+      },
+      {
+        "name": "IndustrialMind.ai",
+        "url": "https://www.industrialmind.ai"
+      },
+      {
+        "name": "Galah Cyber",
+        "url": "https://www.galahcyber.com.au"
+      }
+    ],
+    "track_record": "Customer logos on the homepage (clients identified from logo file names and confirmed as real companies by fetching their sites; no case studies read). Press release names no customers.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a trial for teams with a large scanner backlog: paying only for merged fixes at 150 to 250 USD is far below the manual cost the vendor cites (5,000 to 20,000 USD, self-reported).",
+    "best_when": "hundreds of confirmed SAST findings, existing CI that catches bad fixes, and a team that can review pull requests quickly.",
+    "watch_out": "you decide what is accepted, so check how merges are counted and whether tier bands imply a prepaid commitment; proof is logos only and the company is young.",
+    "compare_to": "Developer-seat tools such as Snyk or Copilot Autofix charge per seat; manual remediation by contractors is hourly.",
+    "sources": [
+      {
+        "url": "https://www.appsecai.io/pricing",
+        "note": "per accepted fix prices"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "connect scanners and Git (read-only) → AI triages findings and proposes fixes as pull requests → your team reviews and merges → billed per accepted fix",
+    "notes": "no case studies or ratings on the pricing page; contract definition of an accepted fix is not given",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://www.appsecai.io/pricing",
+    "note": "free trial; book a call with the CEO at https://calendly.com/brucefram/30min"
+  },
+  "packages": [
+    {
+      "name": "Standard",
+      "fixed_price": "none listed",
+      "outcome_price": "USD 250 per accepted fix, up to 50 fixes",
+      "includes": "triage and validated fixes"
+    },
+    {
+      "name": "Growth",
+      "fixed_price": "none listed",
+      "outcome_price": "USD 200 per accepted fix, up to 250 fixes",
+      "includes": "triage and validated fixes"
+    },
+    {
+      "name": "Scale",
+      "fixed_price": "none listed",
+      "outcome_price": "USD 150 per accepted fix, up to 1,000 fixes",
+      "includes": "triage and validated fixes"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.appsecai.io/pricing",
+        "note": "no setup, integration or hidden fees"
+      }
+    ],
+    "requirements": "scanner output and read-only Git access"
+  },
+  "serves": [
+    "GLOBAL"
+  ]
+}

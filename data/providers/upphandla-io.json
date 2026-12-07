@@ -1,0 +1,120 @@
+{
+  "id": "upphandla-io",
+  "name": "Upphandla.io",
+  "website": "https://upphandla.io",
+  "country": "SE",
+  "category": "cost-reduction",
+  "sector": "procurement of indirect costs",
+  "outcome": "lower supplier costs on indirect purchases, negotiated and switched for the client",
+  "outcome_unit": "documented yearly saving",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "15% of the verified saving in year 1 (old terms versus new terms); no start-up fee, no fixed cost, no commitment; analysis is free"
+  },
+  "done_definition": "new supplier terms are signed by the client and the saving over the old terms is documented",
+  "measured_by": "vendor, by comparing old and new terms; the client approves every change and Upphandla gets no power of attorney",
+  "for_whom": "Swedish companies with several suppliers of indirect goods and services (cafe and hotel chains, property brokers, construction retailers) and supplier spend in the hundreds of thousands of SEK or more a year",
+  "not_for": "companies with little or no supplier spend; buyers who want a fee that continues after year 1 to be excluded: only year-1 savings are billed",
+  "requirements": "share current supplier contracts and invoices for the analysis; approve each supplier change yourself",
+  "limitations": "unknown, enrich: how one-off versus recurring savings are treated and how multi-year contracts are handled; invoice analysis tool is labelled Beta; Swedish market only on the evidence found",
+  "trust": "part of Techgruppen (Stockholm); five published cases claim an average 24% reduction (self-published)",
+  "agent_access": "Booking and free analysis request via https://upphandla.io/kontakt; no public API.",
+  "sources": [
+    {
+      "url": "https://upphandla.io/",
+      "note": "vendor home page: 15% of year-1 saving, no start-up fee, no saving no cost, client logos"
+    },
+    {
+      "url": "https://upphandla.io/kundcase/waynes-coffee-aldar-qaso",
+      "note": "case: Waynes Coffee saved 439,300 SEK a year (23%); fee only on confirmed savings"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "ICA",
+        "url": "https://www.ica.se"
+      },
+      {
+        "name": "Bjurfors",
+        "url": "https://www.bjurfors.se"
+      },
+      {
+        "name": "Best Western",
+        "url": "https://www.bestwestern.se"
+      },
+      {
+        "name": "XL Bygg",
+        "url": "https://www.xlbygg.se"
+      },
+      {
+        "name": "Meetric",
+        "url": "https://meetric.com"
+      },
+      {
+        "name": "Waynes Coffee",
+        "url": "https://waynescoffee.com"
+      }
+    ],
+    "track_record": "Six client logos on the vendor home page and a named case with Waynes Coffee (1.91M to 1.47M SEK a year in supplier cost). Client logos not matched to logo files in the HTML; read from the rendered page. No third-party reviews found.",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Worth a free analysis for Swedish companies with many small suppliers: no fee unless a saving is documented, and 15% is paid once, on year 1.",
+    "best_when": "spend on indirect purchases is spread over many suppliers and nobody has renegotiated in years.",
+    "watch_out": "savings figures are self-published and measured by the vendor against the old baseline; ask how baseline and volume changes are handled before signing.",
+    "compare_to": "A procurement consultant on an hourly rate or retainer is paid whatever the result; here the client pays 15% of year-1 savings only.",
+    "sources": [
+      {
+        "url": "https://upphandla.io/",
+        "note": "pricing and claims"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 2,
+    "steps": "free analysis request → first statement within 48 hours → negotiate and switch suppliers, client approves each → 15% of year-1 saving",
+    "notes": "invoice analysis marked Beta and dashboard looks like a demo mockup; org number and founding year not on the page",
+    "checked": "2026-12-06"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://upphandla.io/kontakt",
+    "note": "free analysis; email hej@upphandla.se"
+  },
+  "packages": [
+    {
+      "name": "Success fee",
+      "fixed_price": "0",
+      "outcome_price": "15% of verified year-1 saving",
+      "includes": "analysis, negotiation and supplier switch support"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none listed",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://upphandla.io/",
+        "note": "no start-up fees, no fixed costs, no commitment"
+      }
+    ],
+    "requirements": "supplier contracts and invoices"
+  },
+  "serves": [
+    "SE"
+  ]
+}

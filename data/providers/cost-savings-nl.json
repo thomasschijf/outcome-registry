@@ -1,0 +1,126 @@
+{
+  "id": "cost-savings-nl",
+  "name": "Cost Savings B.V.",
+  "website": "https://costsavings.nl",
+  "country": "NL",
+  "category": "cost-reduction",
+  "sector": "accounts payable recovery audit",
+  "outcome": "Money recovered from suppliers: duplicate payments, unclaimed credit notes and billing errors found in a multi-year accounts payable analysis",
+  "outcome_unit": "euro recovered",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": false,
+    "text": "Recovery audit: EUR 0 upfront, only a success fee on the amount recovered; the percentage is not published. Other offers (hybrid from EUR 500 per month plus 10% on findings; all-in platform from EUR 2,995 per month) are not per-result only and do not count. Sources: https://costsavings.nl/en/prijzen/ and https://costsavings.nl/en/kennisbank/no-cure-no-pay-audit/.",
+    "estimate": {
+      "text": "Percentage not published; the same firm charges 10% on findings in its hybrid offer, so the recovery audit fee is likely higher (estimate, not confirmed)",
+      "sources": [
+        {
+          "url": "https://costsavings.nl/en/prijzen/",
+          "note": "recovery audit success fee unspecified; hybrid 10% on findings"
+        }
+      ]
+    }
+  },
+  "done_definition": "Supplier claim approved by the client and the money received or offset",
+  "measured_by": "unknown, enrich",
+  "for_whom": "Dutch and international organisations with a large supplier base and a high volume of supplier invoices (hundreds of suppliers, 100,000+ postings), such as logistics, aviation, energy, healthcare and hospitality groups; client time needed is at most about one hour every two weeks.",
+  "not_for": "Small companies with few suppliers; buyers who want ongoing monitoring at a fixed fee (that is the separate hybrid or platform offer).",
+  "requirements": "Multi-year accounts payable and supplier ledger data plus supplier statements; client approves each claim before it is sent.",
+  "limitations": "Success-fee percentage not public (ask for a quote); what exactly counts as recovered (cash or credit notes) is not defined on the site; the recovery audit is described as a one-off first clean-up; hybrid and platform offers carry monthly fees; no independent reviews found; cases on the site are anonymised.",
+  "trust": "Chamber of Commerce no. 93299192; named client logos on own site; team claims 100+ audits.",
+  "agent_access": "Request an audit via the contact form on the site; no self-serve ordering or API found.",
+  "sources": [
+    {
+      "url": "https://costsavings.nl/en/",
+      "note": "four offers, client logos, testimonials"
+    },
+    {
+      "url": "https://costsavings.nl/en/prijzen/",
+      "note": "pricing comparison"
+    },
+    {
+      "url": "https://costsavings.nl/en/cases/",
+      "note": "anonymised recoveries of over EUR 200,000 and over EUR 30,000"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Damen",
+        "url": "https://www.damen.com"
+      },
+      {
+        "name": "Holland Casino",
+        "url": "https://www.hollandcasino.nl"
+      },
+      {
+        "name": "Eni",
+        "url": "https://www.eni.com"
+      },
+      {
+        "name": "Brunel",
+        "url": "https://www.brunel.net"
+      }
+    ],
+    "track_record": "Client logos on costsavings.nl home page (logo files named damen, holland-casino, Eni, Brunel; fetched 2026-12-06), a named testimonial from Van Moer Logistics, 100+ audits claimed. No independent reviews found.",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Worth a free first look for organisations with large supplier ledgers: there is no upfront cost, but the fee percentage is unknown until quoted.",
+    "best_when": "You have never run a recovery audit and pay hundreds of suppliers each year.",
+    "watch_out": "Ask for the percentage, whether it falls on large claims, and whether credit notes count as recovered; the hybrid offer starts at a monthly fee.",
+    "compare_to": "Doing a supplier statement reconciliation in-house, or other recovery audit firms that also work on a percentage.",
+    "sources": [
+      {
+        "url": "https://costsavings.nl/en/kennisbank/no-cure-no-pay-audit/",
+        "note": "advice to ask how the percentage is built up"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "request an audit → data and supplier statements analysed → claims approved by client and sent to suppliers → recovery and closing report",
+    "notes": "four offers are clear, but the success-fee percentage and the definition of a result are missing",
+    "checked": "2026-12-06"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://costsavings.nl/en/",
+    "note": "Request an audit; info@costsavings.nl"
+  },
+  "packages": [
+    {
+      "name": "Recovery audit",
+      "fixed_price": "EUR 0",
+      "outcome_price": "success fee on the amount recovered (percentage not published)",
+      "includes": "multi-year AP data analysis, supplier statements, claim handling, closing report"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none for the recovery audit",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://costsavings.nl/en/prijzen/",
+        "note": "fixed costs listed as none"
+      }
+    ],
+    "requirements": "export of AP ledger and supplier data"
+  },
+  "serves": [
+    "NL",
+    "EU"
+  ]
+}

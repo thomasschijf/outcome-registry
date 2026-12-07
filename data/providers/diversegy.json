@@ -1,0 +1,99 @@
+{
+  "id": "diversegy",
+  "name": "Diversegy",
+  "website": "https://diversegy.com",
+  "country": "US",
+  "serves": [
+    "US"
+  ],
+  "category": "cost-reduction",
+  "sector": "utility bill audits and refund recovery for commercial customers",
+  "outcome": "Refunds of past utility overcharges and lower future utility costs found by auditing 36-48 months of invoices",
+  "outcome_unit": "recovered or saved amount",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "100% contingency: no upfront cost and no savings, no fee; fee is a percentage of the amount recovered, percentage not published"
+  },
+  "done_definition": "an overcharge is refunded or a billing error is corrected and the saving is documented",
+  "measured_by": "vendor, from audited invoices",
+  "for_whom": "US commercial and multi-site businesses with sizeable electricity, gas or water spend, e.g. restaurant chains, healthcare and education sites",
+  "not_for": "businesses outside the US; very small utility bills",
+  "requirements": "36-48 months of utility invoices and authorization to contact the utilities",
+  "limitations": "fee percentage not public; sales tax work is also contingency-based but terms unknown; US only; audit duration stated inconsistently (6-8 weeks vs 4-12 weeks); owned by energy retailer Genie Energy, so energy supply sales may be offered alongside",
+  "trust": "wholly-owned subsidiary of Genie Energy (NYSE: GNE); office in Newark NJ",
+  "agent_access": "Contact form at https://diversegy.com/contact/ or phone (201) 374-9641; invoices must be handed over by a human.",
+  "packages": [
+    {
+      "name": "Historical utility bill audit",
+      "fixed_price": "none",
+      "outcome_price": "percentage of amount recovered (not published)",
+      "includes": "review of 36-48 months of invoices, refund claims, rate and billing corrections"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://diversegy.com/what-we-do/audits/"
+    ],
+    "requirements": "utility invoices and authorization"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://diversegy.com/contact/",
+    "note": "choose Become A Customer; state sites, utilities and annual spend"
+  },
+  "sources": [
+    {
+      "url": "https://diversegy.com/what-we-do/audits/",
+      "note": "audit page: 100% contingency, no savings no fee, FAQ"
+    },
+    {
+      "url": "https://diversegy.com",
+      "note": "home page: client logos, Genie Energy ownership, address"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": null,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Montclair State University",
+        "url": "https://www.montclair.edu"
+      },
+      {
+        "name": "Chuck E. Cheese",
+        "url": "https://www.chuckecheese.com"
+      },
+      {
+        "name": "Dairy Queen",
+        "url": "https://www.dairyqueen.com"
+      }
+    ],
+    "track_record": "Six client logos on the home page (also Cooper University Health Care, Taco Bell, Sportime) and a Dairy Queen franchisor testimonial; names read from logo file names and alt text, so review first; no independent reviews found on the vendor site.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Low-risk audit for multi-site US businesses, but ask for the fee percentage in writing first.",
+    "best_when": "you have several sites and have never audited utility bills.",
+    "watch_out": "fee percentage unpublished; the parent sells energy, so check for upsell.",
+    "compare_to": "Cost Analysts (50/50 share, many categories)."
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact form → send 36-48 months of invoices → audit → refunds and corrections",
+    "notes": "no fee percentage, inconsistent duration and error-rate claims, no process steps on home page",
+    "checked": "2026-12-05"
+  }
+}

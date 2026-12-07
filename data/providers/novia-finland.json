@@ -1,0 +1,113 @@
+{
+  "serves": [
+    "FI"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "id": "novia-finland",
+  "name": "Novia Finland",
+  "website": "https://www.noviafinland.fi",
+  "country": "FI",
+  "outcome": "B2B sales meetings where the client's salesperson presents to an agreed decision-maker",
+  "outcome_unit": "held meeting",
+  "price": {
+    "public": false,
+    "text": "Pay only for meetings that took place; price per meeting depends on target group and is not published; a start fee covers preparation such as training and materials.",
+    "estimate": {
+      "text": "typical Finnish range EUR 75-500 per held meeting (market comparison, not Novia's own price)",
+      "sources": [
+        {
+          "url": "https://liidi.net/blogi/buukkauspalvelu-milloin-kannattaa",
+          "note": "market price range"
+        }
+      ]
+    }
+  },
+  "done_definition": "the client's salesperson presented the solution to the agreed decision-maker",
+  "measured_by": "client salesperson; agreed target profile",
+  "for_whom": "Finnish B2B companies with salespeople who want booked meetings with decision-makers; long-term partnership recommended, small pilots possible",
+  "not_for": "buyers who want a public price list or no start fee",
+  "requirements": "target group and monthly meeting target agreed; salesperson attends",
+  "limitations": "price per meeting and start fee amount not public; Finland only; people-led, no AI described; no third-party reviews found",
+  "trust": "six client logos with linked websites on own site",
+  "agent_access": "info@noviafinland.fi, phone 08 552 8800, booking calendar",
+  "sources": [
+    {
+      "url": "https://www.noviafinland.fi/palvelut/buukkauspalvelu-b2b-yrityksille-ulkoistettu-buukkaus-novia-finland-oy/",
+      "note": "pay only for held meetings, start fee"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Hankintaratas",
+        "url": "https://hankintaratas.fi"
+      },
+      {
+        "name": "Mestis",
+        "url": "https://mestis.fi"
+      },
+      {
+        "name": "Jukurit",
+        "url": "https://jukurit.fi"
+      }
+    ],
+    "track_record": "client logos linked to own sites on noviafinland.fi; company story labelled 1986-2026",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Established Oulu firm; fits if you accept a start fee and a quote-based price per meeting.",
+    "best_when": "you want long-term outsourced booking in Finland and pay only for held meetings.",
+    "watch_out": "price and start fee not public; some listed clients are sports clubs and organisations rather than typical B2B buyers.",
+    "compare_to": "Liidi (public EUR 250 per meeting) or an in-house SDR.",
+    "sources": [
+      {
+        "url": "https://www.noviafinland.fi/",
+        "note": "service page"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "book call → agree target group and monthly target → start-fee preparation → pay per held meeting",
+    "notes": "no price; no reviews",
+    "checked": "2026-12-06"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.noviafinland.fi/",
+    "note": "info@noviafinland.fi or cal.com booking"
+  },
+  "packages": [
+    {
+      "name": "Standard",
+      "fixed_price": "start fee, amount not public",
+      "outcome_price": "quote-based price per held meeting",
+      "includes": "training, materials, calling, booking"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "start fee, amount unknown, enrich",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://www.noviafinland.fi/palvelut/buukkauspalvelu-b2b-yrityksille-ulkoistettu-buukkaus-novia-finland-oy/",
+        "note": "start fee mentioned"
+      }
+    ],
+    "requirements": "target group agreed"
+  }
+}

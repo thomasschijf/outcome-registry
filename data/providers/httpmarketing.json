@@ -1,0 +1,118 @@
+{
+  "id": "httpmarketing",
+  "name": "HTTP Marketing",
+  "website": "https://www.httpmarketing.nl",
+  "country": "NL",
+  "serves": [
+    "NL"
+  ],
+  "category": "marketing",
+  "sector": "seo",
+  "outcome": "Google.nl top-20 rankings for agreed keywords",
+  "outcome_unit": "keyword ranking in Google.nl top 20, per month",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Monthly fee per keyword only while it ranks in Google.nl top 20: local keywords EUR 5 to 40, national keywords EUR 10 to 50, by position and keyword weight; nothing when not ranking"
+  },
+  "done_definition": "agreed keyword ranks in Google.nl top 20 (position band sets the fee); billing starts on the date the ranking is reached",
+  "measured_by": "vendor (Google.nl ranking)",
+  "for_whom": "Dutch small businesses with an existing website that needs authority, structure and room for changes; at least 5 keywords, regional or national",
+  "not_for": "sites without enough authority or structure until fixed; owners who will not follow content advice; buyers wanting a guarantee of top positions",
+  "requirements": "site owner must cooperate and follow advice on content changes; site must meet technical prerequisites",
+  "limitations": "minimum 5 keywords; minimum commitment 1 year; extra backlinks charged on top; no guarantee of top rankings; ranking measured by the vendor; one-person agency",
+  "trust": "based in Warmenhuizen NL; Medemblik page says active since 2003; portfolio of 24 named client sites",
+  "agent_access": "contact form, email or phone only",
+  "sources": [
+    {
+      "url": "https://www.httpmarketing.nl/seo/no-cure-no-pay/",
+      "note": "fee tables and terms"
+    },
+    {
+      "url": "https://www.httpmarketing.nl/portfolio/",
+      "note": "client portfolio"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2003,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Hippe Taarten",
+        "url": "https://www.hippetaarten.nl"
+      },
+      {
+        "name": "Steigerdeals",
+        "url": "https://www.steigerdeals.nl"
+      },
+      {
+        "name": "De Bankenfabriek",
+        "url": "https://www.de-bankenfabriek.nl"
+      },
+      {
+        "name": "Magic Print",
+        "url": "https://www.magicprint.nl"
+      }
+    ],
+    "track_record": "portfolio lists 24 client sites; own-site ratings 9.2 from 181 reviews are self-published and not counted",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Cheap risk-free way for a Dutch SME to buy rankings for a handful of keywords, if the site is already decent.",
+    "best_when": "you want 5 to 20 local or niche keywords in the top 20 and accept a one-year term",
+    "watch_out": "vendor measures rankings; top-20 pays little (EUR 0 to 15 per month for light keywords); fees recur monthly while ranking; extra backlinks cost more",
+    "compare_to": "Typical Dutch SEO retainers cost EUR 250 to 2,500 per month regardless of results (https://www.studiolee.nl/blog/seo-uitbesteden-kosten-tariefmodellen-mkb).",
+    "sources": [
+      {
+        "url": "https://www.httpmarketing.nl/seo/no-cure-no-pay/",
+        "note": "fee tables"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact by phone or email, site check for prerequisites, choose 5+ keywords, rankings invoiced monthly",
+    "notes": "full price tables public; one-person agency; no process description",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "phone",
+    "url": "https://www.httpmarketing.nl/seo/no-cure-no-pay/",
+    "note": "0226-395936 or info@httpmarketing.nl"
+  },
+  "packages": [
+    {
+      "name": "Local keywords",
+      "fixed_price": "none",
+      "outcome_price": "EUR 5-40 per keyword per month by position and weight",
+      "includes": "link building and SEO for agreed keywords"
+    },
+    {
+      "name": "National keywords",
+      "fixed_price": "none",
+      "outcome_price": "EUR 10-50 per keyword per month by position and weight",
+      "includes": "same"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.httpmarketing.nl/seo/no-cure-no-pay/",
+        "note": "no fixed fees listed"
+      }
+    ],
+    "requirements": "5 keywords minimum, 1 year"
+  }
+}

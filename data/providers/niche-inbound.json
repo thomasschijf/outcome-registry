@@ -1,0 +1,112 @@
+{
+  "id": "niche-inbound",
+  "name": "Niche Inbound",
+  "website": "https://nilinkbuilding.com",
+  "country": "GB",
+  "category": "marketing",
+  "sector": "digital PR and link building",
+  "outcome": "digital PR backlinks and brand mentions on publications",
+  "outcome_unit": "live link or placement",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "GBP 450 per live link, GBP 100 per brand mention, billed monthly only for links that go live; no management fees. Optional retainer GBP 2,600 per month for 3 months (not counted)"
+  },
+  "done_definition": "link or editorial placement live on a publication meeting the stated authority threshold",
+  "measured_by": "link live on publisher site (checkable by buyer)",
+  "for_whom": "SEO teams and ecommerce or iGaming brands, UK and international, wanting link building paid per live link",
+  "not_for": "buyers who need a guaranteed number of links per month; very small sites without anything to pitch",
+  "requirements": "a website to promote and approval of a monthly budget ceiling",
+  "limitations": "placements are not guaranteed; a retainer package exists next to the pay-per-link option and only the pay-per-link option counts; no minimum stated for pay-per-link",
+  "trust": "named client testimonials (Surfshark, LeoVegas, Drinkstuff, Express Pharmacy) on its site",
+  "agent_access": "Contact form or email only; no public API.",
+  "sources": [
+    {
+      "url": "https://nilinkbuilding.com/digital-pr/",
+      "note": "vendor pricing and clients"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Surfshark",
+        "url": "https://surfshark.com"
+      },
+      {
+        "name": "Cliphair",
+        "url": "https://www.cliphair.co.uk"
+      },
+      {
+        "name": "Simply Plastics",
+        "url": "https://www.simplyplastics.com"
+      }
+    ],
+    "track_record": "Named testimonials from Surfshark, LeoVegas, Drinkstuff and Express Pharmacy staff; client logos Simply Plastics, Cliphair, SeatPlan (vendor site).",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Reasonable pay-per-link option for brands that want digital PR without a retainer.",
+    "best_when": "you want to scale link spend up or down month by month",
+    "watch_out": "no guaranteed volume; check domain-rating thresholds before approving links",
+    "compare_to": "retainer agencies bill monthly whether or not coverage lands",
+    "sources": [
+      {
+        "url": "https://nilinkbuilding.com/digital-pr/",
+        "note": "vendor pricing and clients"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "set monthly budget → outreach → pay for live links",
+    "notes": "no full case studies; no review scores shown",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://nilinkbuilding.com",
+    "note": "request a quote or start via the site"
+  },
+  "packages": [
+    {
+      "name": "Pay per link",
+      "fixed_price": "none",
+      "outcome_price": "GBP 450 per link; GBP 100 per brand mention; GBP 225 per indexed syndication",
+      "includes": "outreach and placement"
+    },
+    {
+      "name": "Retainer",
+      "fixed_price": "GBP 2,600 per month for 3 months",
+      "outcome_price": "n/a",
+      "includes": "10 backlinks plus 2 publication placements (not a per-result option)"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none for the pay-per-link option",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://nilinkbuilding.com/digital-pr/",
+        "note": "vendor pricing and clients"
+      }
+    ],
+    "requirements": "website to promote"
+  },
+  "serves": [
+    "GB",
+    "US",
+    "EU"
+  ]
+}

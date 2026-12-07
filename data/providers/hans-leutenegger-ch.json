@@ -1,0 +1,109 @@
+{
+  "id": "hans-leutenegger-ch",
+  "name": "Hans Leutenegger AG",
+  "website": "https://www.hansleutenegger.ch",
+  "country": "CH",
+  "serves": [
+    "CH"
+  ],
+  "category": "recruiting",
+  "sector": "permanent placement for technical and industrial staff",
+  "outcome": "a candidate placed in a permanent job",
+  "outcome_unit": "placement",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Fee only when a placed candidate signs an employment contract: 12% of gross annual salary up to CHF 58,500, rising in steps to 22% up to CHF 200,000, plus 8.1% VAT; above CHF 200,000 by individual quote"
+  },
+  "done_definition": "the candidate presented by the agency signs a permanent employment relationship with the client (also owed if a presented candidate starts within 6 months)",
+  "measured_by": "signed employment contract",
+  "for_whom": "Swiss employers hiring permanent technical, industrial and trades staff; salary scale covers up to CHF 200,000",
+  "not_for": "employers who want a retained search with a fee regardless of outcome, or non-Swiss hiring",
+  "requirements": "job brief from the employer; fee due within 30 days of invoice once the contract is concluded",
+  "limitations": "fee also due if a candidate it presented joins within 6 months; extras such as personality analyses and tests are billed separately; probation-period refund of 50%/25%/10% by month only when the agency is at fault; per-office Google ratings are mixed (4.1 Baden vs 4.8 Bern, few reviews)",
+  "trust": "Swiss placement agency with several branch offices; named industrial clients on its reference page",
+  "agent_access": "Contact form or branch phone via the website.",
+  "sources": [
+    {
+      "url": "https://www.hansleutenegger.ch/unternehmen/agb-personalvermittlung",
+      "note": "success-only principle, fee scale, refund and 6-month rule"
+    },
+    {
+      "url": "https://www.hansleutenegger.ch/unternehmen/referenzen",
+      "note": "client logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Novartis",
+        "url": "https://www.novartis.com"
+      },
+      {
+        "name": "Pilatus Aircraft",
+        "url": "https://www.pilatus-aircraft.com"
+      },
+      {
+        "name": "Implenia",
+        "url": "https://implenia.com"
+      },
+      {
+        "name": "Engie",
+        "url": "https://www.engie.com"
+      }
+    ],
+    "track_record": "Reference page shows about 30 client logos; names were read from logo file names, so review first. Google ratings via aggregators: 4.8 (26, Bern), 4.1 (13, Baden).",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Clear, success-only terms with a published sliding fee scale; cheaper than the 25-30% typical for executive search.",
+    "best_when": "filling mid-salary technical roles in Switzerland without paying unless someone is hired",
+    "watch_out": "6-month clause and weak refund terms; mixed branch reviews",
+    "compare_to": "Executive search at 25-30% of salary, often with a retained part",
+    "sources": [
+      {
+        "url": "https://www.hansleutenegger.ch/unternehmen/agb-personalvermittlung",
+        "note": "fee scale"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Permanent placement",
+      "fixed_price": "none",
+      "outcome_price": "12-22% of gross annual salary + VAT",
+      "includes": "candidate search, selection, reference checks"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://www.hansleutenegger.ch/unternehmen/agb-personalvermittlung"
+    ],
+    "requirements": "job brief"
+  },
+  "contact": {
+    "method": "contact form or phone",
+    "url": "https://www.hansleutenegger.ch",
+    "note": "branch offices in Switzerland"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "brief the role → candidates presented → contract signed → invoice",
+    "notes": "fee scale is in the terms page, not on a pricing page; no client cases",
+    "checked": "2026-12-06"
+  }
+}

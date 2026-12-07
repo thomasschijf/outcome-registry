@@ -1,0 +1,121 @@
+{
+  "id": "gradient-labs",
+  "name": "Gradient Labs",
+  "website": "https://gradient-labs.ai",
+  "country": "GB",
+  "category": "customer-support",
+  "sector": "AI customer operations for banks and fintechs",
+  "outcome": "AI agent resolves customer support queries (also disputes and collections agents)",
+  "outcome_unit": "successful query resolution",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "text": "Outcomes-based: pay only for successful query resolutions the AI agent delivers, no platform fees; rate tailored to volume and not published",
+    "estimate": {
+      "text": "About $0.50-$1 per resolved ticket, typical for outcome-based AI support; Gradient Labs publishes no rate",
+      "sources": [
+        {
+          "url": "https://www.ai-agent-brief.com/industry/customer-service/pricing/",
+          "note": "third-party range for per-resolution AI support pricing"
+        },
+        {
+          "url": "https://gradient-labs.ai/pricing",
+          "note": "outcomes-based, no platform fees"
+        }
+      ]
+    }
+  },
+  "done_definition": "A query the AI agent resolved successfully; the pricing page gives no further criteria",
+  "measured_by": "unknown, enrich",
+  "for_whom": "Banks, fintechs and insurers with a helpdesk (Intercom, Zendesk, Freshdesk start with no engineering) and enough query volume to negotiate a tailored rate; UK, EU and US",
+  "not_for": "Small teams wanting a public self-serve price list",
+  "requirements": "Helpdesk access (Intercom, Zendesk or Freshdesk) and knowledge content; day-1 start with no technical integration typically resolves 20-50% of easiest queries",
+  "limitations": "No public per-resolution rate, minimum or contract length; the site does not define what counts as a resolution; focused on regulated financial services",
+  "trust": "Founded by the ex-Monzo AI team; $26M Series A (Redpoint, Octopus Ventures, CommerzVentures)",
+  "agent_access": "unknown, enrich",
+  "packages": [
+    {
+      "name": "Outcomes-based",
+      "fixed_price": "none stated (no platform fees)",
+      "outcome_price": "tailored per resolution",
+      "includes": "AI support agent; disputes, lending and KYB agents are separate products"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "unknown, enrich",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://gradient-labs.ai/pricing",
+        "note": "no platform fees"
+      }
+    ],
+    "requirements": "helpdesk connection"
+  },
+  "contact": {
+    "method": "book a demo",
+    "url": "https://gradient-labs.ai/demo",
+    "note": "request a demo; also an ROI calculator at /roi"
+  },
+  "sources": [
+    {
+      "url": "https://gradient-labs.ai/pricing",
+      "note": "vendor pricing page"
+    },
+    {
+      "url": "https://gradient-labs.ai/",
+      "note": "customer case studies"
+    },
+    {
+      "url": "https://gradient-labs.ai/blog/weve-raised-26m-to-bring-autonomous-customer-operations-to-financial-services",
+      "note": "funding"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 2023,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Wise",
+        "url": "https://wise.com"
+      },
+      {
+        "name": "Zego",
+        "url": "https://www.zego.com"
+      },
+      {
+        "name": "Yonder",
+        "url": "https://www.yonder.com"
+      }
+    ],
+    "track_record": "Customer case studies on its own site (Wise, Yonder, Zego, Plum, Pockit, SteadyPay); $26M Series A reported by Finextra and others, revenue up 900% in a year",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a demo for UK and EU financial-services support teams; pay-only-on-resolution with no platform fee, but the rate is opaque.",
+    "best_when": "you run a regulated fintech or bank helpdesk with thousands of queries a month.",
+    "watch_out": "Ask how a resolution is defined and who measures it; rate and minimums are not public.",
+    "compare_to": "Fin ($0.99 per resolution) publishes its rate; Gradient Labs is specialised for financial services."
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 2,
+    "value": 2,
+    "steps": "request demo → connect Intercom/Zendesk/Freshdesk → go live on easiest queries",
+    "notes": "pricing page states the model but no rates or resolution definition",
+    "checked": "2026-12-05"
+  },
+  "serves": [
+    "GB",
+    "EU",
+    "US"
+  ]
+}

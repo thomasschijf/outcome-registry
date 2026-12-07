@@ -1,0 +1,113 @@
+{
+  "id": "era-group-pt",
+  "name": "ERA Group (Portugal)",
+  "website": "https://www.eragroup.com/portugal",
+  "country": "PT",
+  "serves": [
+    "PT"
+  ],
+  "category": "cost-reduction",
+  "sector": "procurement and overhead cost reduction",
+  "outcome": "lower supplier and overhead costs",
+  "outcome_unit": "saving implemented",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Fee is based on the savings achieved; 'No savings; no fee'. Percentage not published (set per project); a fixed-fee or staged option is mentioned for other regions."
+  },
+  "done_definition": "saving agreed and implemented with the supplier, tracked in reports",
+  "measured_by": "vendor with client sign-off on savings (reports over a monitoring period)",
+  "for_whom": "Portuguese companies with meaningful overhead and supplier spend (energy, insurance, freight, security, telecoms); no size threshold stated, clients listed range from mid-size manufacturers to ManpowerGroup Portugal",
+  "not_for": "very small firms with little supplier spend; buyers who want a fixed fee",
+  "requirements": "share contracts, invoices and supplier data; sign a confidentiality agreement; client acts promptly on supplier changes",
+  "limitations": "percentage of savings not public and set per project; ERA may claim reimbursement if the client ends the project early; monitoring period of 24-36 months on which the fee runs; franchise network so quality depends on the local consultant; fixed-fee or hybrid terms exist as an option, only the savings-based fee counts here",
+  "trust": "cost consultancy founded in the UK in 1992, in Portugal since 2007; ERA claims 30+ years and 50+ countries (self-reported)",
+  "agent_access": "Contact form on the site; consultants listed at /consultants",
+  "sources": [
+    {
+      "url": "https://www.eragroup.com/portugal",
+      "note": "named clients, contact"
+    },
+    {
+      "url": "https://www.eragroup.com/insights/what-makes-era-group-different",
+      "note": "'No savings; no fee'"
+    },
+    {
+      "url": "https://www.forbespt.com/era-group-conseguimos-poupar-ao-tecido-empresarial-portugues-25-milhoes-de-euros-desde-2019/",
+      "note": "Portugal: fees only on results"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": 1992,
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "ManpowerGroup",
+        "url": "https://www.manpowergroup.com"
+      },
+      {
+        "name": "Esaote",
+        "url": "https://www.esaote.com"
+      },
+      {
+        "name": "Carglass",
+        "url": "https://www.carglass.com"
+      }
+    ],
+    "track_record": "Named case studies on the vendor site (ManpowerGroup Portugal 20% savings, Esaote EUR 660,000 a year); Forbes Portugal and Dinheiro Vivo report EUR 25M+ saved for Portuguese companies since 2019 (self-reported).",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for mid-size Portuguese firms with large supplier spend and no procurement team: no savings, no fee.",
+    "best_when": "spend on energy, freight, insurance or security above roughly EUR 100k a year with contracts not renegotiated recently",
+    "watch_out": "fee percentage is only revealed in the proposal; fee may run for 24-36 months of savings; early exit may cost reimbursement",
+    "compare_to": "In-house procurement review costs staff time without guaranteed savings; other consultancies charge hourly.",
+    "sources": [
+      {
+        "url": "https://www.eragroup.com/insights/what-makes-era-group-different",
+        "note": "No savings; no fee"
+      }
+    ]
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.eragroup.com/contact",
+    "note": "or find a Portugal consultant at /consultants"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "contact consultant → confidentiality agreement → spend review against benchmarks → supplier negotiation → implementation and savings monitoring",
+    "notes": "fee percentage not public; established franchise network, not prototype-stage",
+    "checked": "2026-12-06",
+    "sales_led": true
+  },
+  "packages": [
+    {
+      "name": "Savings-based engagement",
+      "fixed_price": "none",
+      "outcome_price": "share of achieved savings (percentage set per project)",
+      "includes": "analysis, negotiation, implementation, monitoring"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.eragroup.com/insights/what-makes-era-group-different",
+        "note": "No savings; no fee"
+      }
+    ],
+    "requirements": "contracts, invoices, confidentiality agreement"
+  }
+}

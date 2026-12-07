@@ -1,0 +1,97 @@
+{
+  "id": "reclamacionporvuelo",
+  "name": "Reclamación por vuelo",
+  "website": "https://reclamacionporvuelo.com/",
+  "country": "ES",
+  "category": "claims-and-disputes",
+  "serves": [
+    "ES",
+    "EU"
+  ],
+  "sector": "consumer claims / travel",
+  "outcome": "flight delay, cancellation or denied-boarding compensation (EU261 and Montreal Convention) claimed from the airline",
+  "outcome_unit": "compensation paid out",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "25% + IVA of the amount recovered; nothing to pay if no compensation is obtained"
+  },
+  "done_definition": "airline pays the compensation",
+  "measured_by": "airline payment",
+  "for_whom": "Spanish-speaking air passengers (Spain and Latin America) with a delayed, cancelled or overbooked flight who do not want to claim from the airline themselves",
+  "not_for": "passengers who prefer a free direct claim to the airline or AESA; claims outside EU261 or Montreal Convention scope",
+  "requirements": "flight and booking details; authorisation for the company to claim on your behalf",
+  "limitations": "25% + IVA of the payout; court cost terms not stated on the homepage (unknown, enrich); some Trustpilot reviewers complain about unclear fees and commission; a free direct claim exists; one reviewer reports an extra EUR 35 per person when a lawsuit is filed (unconfirmed on vendor site)",
+  "trust": "Operated by Eventmedia Soluciones SL; Trustpilot 4.6 from 800+ reviews; Spanish media logos on site",
+  "agent_access": "Online claim check on the website; an agent can fill in flight details for the passenger.",
+  "sources": [
+    {
+      "url": "https://reclamacionporvuelo.com/",
+      "note": "homepage: 25% + IVA, nothing to pay without compensation"
+    },
+    {
+      "url": "https://es.trustpilot.com/review/reclamacionporvuelo.com",
+      "note": "Trustpilot 4.6, about 2,977 reviews (search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "enter flight details → authorise → company claims from airline → payout minus 25% + IVA",
+    "notes": "court-cost terms and FAQ not found on the site",
+    "checked": "2026-12-06"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 2977,
+        "url": "https://es.trustpilot.com/review/reclamacionporvuelo.com"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot 4.6 with about 2,977 reviews on the Spanish page (4.5 / 2,865 on the English page), seen in search results",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for Spanish-speaking passengers who want hands-off handling; 25% is mid-range.",
+    "best_when": "you want the claim done for you and the airline has already refused",
+    "watch_out": "25% + IVA is deducted; read the contract on court costs",
+    "compare_to": "a direct airline claim or AESA is free; Flightright and ClaimFlights charge similar percentages"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://reclamacionporvuelo.com/",
+    "note": "online claim form; no upfront payment"
+  },
+  "packages": [
+    {
+      "name": "Flight claim",
+      "fixed_price": "none",
+      "outcome_price": "25% + IVA of the compensation",
+      "includes": "claim handling with the airline"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://reclamacionporvuelo.com/",
+        "note": "homepage"
+      }
+    ],
+    "requirements": "flight details and authorisation"
+  }
+}

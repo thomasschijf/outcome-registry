@@ -1,0 +1,105 @@
+{
+  "id": "tatton-grants",
+  "name": "Tatton (grant funding, success-only option)",
+  "website": "https://ukgrantfunding.co.uk",
+  "country": "GB",
+  "category": "tax-and-grants",
+  "sector": "UK innovation and R&D grants",
+  "outcome": "Grant application written and submitted; fee due only when the grant is awarded",
+  "outcome_unit": "grant awarded",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "Success-only option: GBP 0 upfront plus 10-15% of the awarded grant; resubmissions get lower rates. Other options (from GBP 3,495 plus 4-8%, or a GBP 1,495 monthly retainer) carry fixed fees and do not count. Source: https://ukgrantfunding.co.uk/services-pricing/"
+  },
+  "done_definition": "Grant awarded by the funder",
+  "measured_by": "funder decision",
+  "for_whom": "UK companies and consortia with total project costs of GBP 200k or more (grant of about GBP 150k or more) that can fund their own share, typically Innovate UK, DRIVE35 and Biomedical Catalyst type schemes",
+  "not_for": "Projects under GBP 200k, R&D tax credits, charity grants and equity fundraising; buyers who want a lower fee (the success-only fee is higher than the other options)",
+  "requirements": "Project must pass the free fundability assessment; buyer funds its own share of project costs",
+  "limitations": "Only the success-only option counts here; the other options have upfront or monthly fees; minimum project size GBP 200k; no fee cap stated, about GBP 60-90k on a GBP 600k grant; grants over GBP 1m get a personal quote; post-award compliance is a separate GBP 1,495 a month service; final terms in a written quote",
+  "trust": "Google 5.0 shown on own site via Trustindex (not counted); named funded clients on own site",
+  "agent_access": "Contact form and free fundability assessment; humans write the bids",
+  "sources": [
+    {
+      "url": "https://ukgrantfunding.co.uk/services-pricing/",
+      "note": "fee models, fetched 2026-12-05"
+    },
+    {
+      "url": "https://ukgrantfunding.co.uk/",
+      "note": "home page: clients, success-only wording"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 2,
+    "value": 2,
+    "steps": "free fundability assessment → written quote → bid written and submitted → fee on award",
+    "notes": "fees public with calculator; claims 75-95% success rates (self-reported)",
+    "checked": "2026-12-05"
+  },
+  "serves": [
+    "GB"
+  ],
+  "contact": {
+    "method": "contact form",
+    "url": "https://ukgrantfunding.co.uk/",
+    "note": "free fundability assessment first"
+  },
+  "packages": [
+    {
+      "name": "Success-only support",
+      "fixed_price": "GBP 0",
+      "outcome_price": "10-15% of awarded grant",
+      "includes": "up to three deep-dive reviews, resubmission at lower rates"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none for the success-only option",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      "https://ukgrantfunding.co.uk/services-pricing/"
+    ],
+    "requirements": "project costs GBP 200k+, own funding share"
+  },
+  "proof": {
+    "in_business_since": "2013 (self-reported)",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Notpla",
+        "url": "https://notpla.com"
+      },
+      {
+        "name": "Better Dairy",
+        "url": "https://www.betterdairy.com"
+      },
+      {
+        "name": "WRAP",
+        "url": "https://www.wrap.ngo"
+      }
+    ],
+    "track_record": "Client logos and funded case studies (Altilium GBP 18.5m DRIVE35, Robotics Adoption Hub GBP 3.8m, Crucible GBP 1.8m) on own site; GBP 125m+ won since 2013 self-reported. Client sites notpla.com, betterdairy.com, wrap.ngo confirmed by fetch.",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Real no-win-no-fee option for large UK grant bids, but 10-15% is steep next to the 4-8% hybrid.",
+    "best_when": "you want no cash outlay on a GBP 200k+ project and accept a higher fee for zero risk.",
+    "watch_out": "fee on full award; no cap; check if the funder allows grant money to pay it.",
+    "compare_to": "hybrid option from GBP 3,495 plus 4-8%; other UK grant consultants at 5-15%.",
+    "sources": [
+      {
+        "url": "https://ukgrantfunding.co.uk/services-pricing/",
+        "note": "fee ranges"
+      }
+    ]
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "id": "bulldog-digital-media",
+  "name": "Bulldog Digital Media",
+  "website": "https://bulldogdigitalmedia.com",
+  "country": "GB",
+  "category": "marketing",
+  "sector": "digital PR and link building",
+  "outcome": "press coverage with backlinks on high-authority publications",
+  "outcome_unit": "live link or placement",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "price": {
+    "public": true,
+    "text": "GBP 500 per placement on DR 50+ publications, billed monthly in arrears for live placements only within a budget you set; unlinked brand mentions GBP 300 (free if the monthly link target is hit); no upfront or hidden fees"
+  },
+  "done_definition": "link or editorial placement live on a publication meeting the stated authority threshold",
+  "measured_by": "link live on publisher site (checkable by buyer)",
+  "for_whom": "ecommerce and SEO-led brands, mostly UK, that want digital PR links without a retainer; typical clients are online retailers with an existing site",
+  "not_for": "buyers who need guaranteed placements or one specific publication; brands without newsworthy data or products",
+  "requirements": "a website to promote and approval of a monthly budget ceiling",
+  "limitations": "placements are not guaranteed; nofollow links are charged at the same rate as dofollow; extra placements beyond budget need approval; links removed within 6 months get a refund or credit",
+  "trust": "named UK ecommerce clients on its site; Clutch 5-star claim without count",
+  "agent_access": "Contact form or email only; no public API.",
+  "sources": [
+    {
+      "url": "https://bulldogdigitalmedia.com/digital-pr-agency/",
+      "note": "vendor pricing and clients"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "iHeat",
+        "url": "https://iheat.co.uk"
+      },
+      {
+        "name": "Casdon",
+        "url": "https://www.casdon.com"
+      },
+      {
+        "name": "Translayte",
+        "url": "https://translayte.com"
+      },
+      {
+        "name": "Vitabiotics",
+        "url": "https://www.vitabiotics.com"
+      }
+    ],
+    "track_record": "Client logos and two named testimonials (iHeat MD, Cliphair acquisition manager) on the vendor site; claims 97% average traffic growth in 6 months (self-reported).",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth testing for UK ecommerce brands that want to pay per placed link instead of a digital PR retainer.",
+    "best_when": "you have data or products journalists can use and want to cap spend by monthly budget",
+    "watch_out": "GBP 500 per link is high if links turn out low quality; placement is not guaranteed so months can be empty",
+    "compare_to": "UK digital PR retainers typically cost thousands per month regardless of coverage",
+    "sources": [
+      {
+        "url": "https://bulldogdigitalmedia.com/digital-pr-agency/",
+        "note": "vendor pricing and clients"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "agree monthly budget → outreach and content by the agency → pay for live placements monthly",
+    "notes": "no detailed case studies on the page; review count not shown",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://bulldogdigitalmedia.com",
+    "note": "request a quote or start via the site"
+  },
+  "packages": [
+    {
+      "name": "Pay per placement",
+      "fixed_price": "none",
+      "outcome_price": "GBP 500 per DR 50+ placement; GBP 300 per unlinked brand mention",
+      "includes": "outreach and content creation, no extra fees"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none for the pay-per-link option",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://bulldogdigitalmedia.com/digital-pr-agency/",
+        "note": "vendor pricing and clients"
+      }
+    ],
+    "requirements": "website to promote"
+  },
+  "serves": [
+    "GB",
+    "US",
+    "EU"
+  ]
+}

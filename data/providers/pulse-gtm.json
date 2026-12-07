@@ -1,0 +1,126 @@
+{
+  "id": "pulse-gtm",
+  "name": "Pulse GTM",
+  "website": "https://www.pulsegtm.com.au",
+  "country": "AU",
+  "serves": [
+    "AU"
+  ],
+  "category": "recruiting",
+  "sector": "tech sales and GTM recruitment",
+  "outcome": "permanent hire placed",
+  "outcome_unit": "placed hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No placement, no fee: the agency charges only when a candidate it presents is hired",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published; Australian permanent placement fees typically run 10-25% of first-year package",
+      "sources": [
+        {
+          "url": "https://www.pulsegtm.com.au/work-with-a-recruiter/",
+          "note": "no placement, no fee model"
+        },
+        {
+          "url": "https://jamesbowesman.com.au/resources/recruitment-fee-calculator",
+          "note": "market range for Australian permanent placement fees"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.pulsegtm.com.au/work-with-a-recruiter/",
+        "note": "no placement, no fee model"
+      }
+    ]
+  },
+  "done_definition": "candidate accepts and starts the role",
+  "measured_by": "hire confirmed by employer",
+  "for_whom": "Australian tech and SaaS companies hiring AEs, SDRs, customer success and sales leaders",
+  "not_for": "employers hiring outside Australia or wanting temp supply billed by the hour",
+  "requirements": "role brief and salary band",
+  "limitations": "Australia only; fee percentage not public; job board ads are a separate paid product and not per result",
+  "trust": "named client logos on the vendor's own site",
+  "agent_access": "Contact or job brief form on the vendor site; fee percentage confirmed on request.",
+  "sources": [
+    {
+      "url": "https://www.pulsegtm.com.au/work-with-a-recruiter/",
+      "note": "fee model and client logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "2004",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Netscout",
+        "url": "https://www.netscout.com"
+      },
+      {
+        "name": "ConnectWise",
+        "url": "https://www.connectwise.com"
+      },
+      {
+        "name": "Education Perfect",
+        "url": "https://www.educationperfect.com"
+      },
+      {
+        "name": "Macquarie Technology",
+        "url": "https://macquarietechnologygroup.com"
+      }
+    ],
+    "track_record": "operating since 2004 per its site; logos of named clients; claims 93% engagement-to-fill and 13.5 days brief to offer",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for AU tech sales hiring on success only.",
+    "watch_out": "fee percentage not public; check the replacement guarantee and fee base (base salary or total package) in the terms",
+    "compare_to": "traditional agencies charge a percentage of first-year package on a contingency basis",
+    "sources": [
+      {
+        "url": "https://www.pulsegtm.com.au/work-with-a-recruiter/",
+        "note": "fee model"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "brief the role → shortlist → interview → fee on hire",
+    "notes": "percentage and terms not published",
+    "checked": "2026-12-06"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.pulsegtm.com.au",
+    "note": "Work with a recruiter page"
+  },
+  "packages": [
+    {
+      "name": "Permanent placement",
+      "fixed_price": "$0",
+      "outcome_price": "percentage of salary, unknown, enrich",
+      "includes": "search, shortlist"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.pulsegtm.com.au/work-with-a-recruiter/",
+        "note": "no placement, no fee"
+      }
+    ],
+    "requirements": "role brief"
+  }
+}

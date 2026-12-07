@@ -1,0 +1,126 @@
+{
+  "id": "ignite-recruitment",
+  "name": "Ignite Recruitment",
+  "website": "https://www.igniteco.com",
+  "country": "AU",
+  "serves": [
+    "AU"
+  ],
+  "category": "recruiting",
+  "sector": "IT, engineering and business support recruitment",
+  "outcome": "permanent hire placed",
+  "outcome_unit": "placed hire",
+  "pricing_model": "success_fee",
+  "ai_delivery": "human",
+  "price": {
+    "public": false,
+    "text": "No placement, no fee: the agency charges only when a candidate it presents is hired",
+    "estimate": {
+      "text": "unknown, enrich: percentage not published; Australian permanent placement fees typically run 10-25% of first-year package",
+      "sources": [
+        {
+          "url": "https://www.igniteco.com/business-support-recruitment-agency/",
+          "note": "no placement, no fee model"
+        },
+        {
+          "url": "https://jamesbowesman.com.au/resources/recruitment-fee-calculator",
+          "note": "market range for Australian permanent placement fees"
+        }
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.igniteco.com/business-support-recruitment-agency/",
+        "note": "no placement, no fee model"
+      }
+    ]
+  },
+  "done_definition": "candidate accepts and starts the role",
+  "measured_by": "hire confirmed by employer",
+  "for_whom": "Australian private and public-sector employers (including federal agencies) hiring IT, engineering, professional-services and business-support staff",
+  "not_for": "employers hiring outside Australia or wanting temp supply billed by the hour",
+  "requirements": "role brief and salary band",
+  "limitations": "Australia only; fee percentage not public; replacement guarantee 3 months; temp and contract supply is hourly and not covered",
+  "trust": "named client logos on the vendor's own site",
+  "agent_access": "Contact or job brief form on the vendor site; fee percentage confirmed on request.",
+  "sources": [
+    {
+      "url": "https://www.igniteco.com/business-support-recruitment-agency/",
+      "note": "fee model and client logos"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Dexus",
+        "url": "https://www.dexus.com"
+      },
+      {
+        "name": "Vodafone",
+        "url": "https://www.vodafone.com.au"
+      },
+      {
+        "name": "Lenovo",
+        "url": "https://www.lenovo.com"
+      },
+      {
+        "name": "ANSTO",
+        "url": "https://www.ansto.gov.au"
+      }
+    ],
+    "track_record": "site claims 40+ years of operation, ASX-listed parent and top-10 supplier to the federal government; logos and testimonials from named bodies",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Reasonable for AU IT and engineering hiring with no cost unless a hire is made.",
+    "watch_out": "fee percentage not public; check the replacement guarantee and fee base (base salary or total package) in the terms",
+    "compare_to": "traditional agencies charge a percentage of first-year package on a contingency basis",
+    "sources": [
+      {
+        "url": "https://www.igniteco.com/business-support-recruitment-agency/",
+        "note": "fee model"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 1,
+    "steps": "brief the role → shortlist → interview → fee on hire",
+    "notes": "percentage and terms not published",
+    "checked": "2026-12-06"
+  },
+  "contact": {
+    "method": "contact form",
+    "url": "https://www.igniteco.com",
+    "note": "same-day response claimed"
+  },
+  "packages": [
+    {
+      "name": "Permanent placement",
+      "fixed_price": "$0",
+      "outcome_price": "percentage of salary, unknown, enrich",
+      "includes": "search, shortlist, 3-month replacement guarantee"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.igniteco.com/business-support-recruitment-agency/",
+        "note": "no placement, no fee"
+      }
+    ],
+    "requirements": "role brief"
+  }
+}

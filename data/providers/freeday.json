@@ -1,0 +1,119 @@
+{
+  "id": "freeday",
+  "name": "Freeday",
+  "website": "https://www.freeday.ai",
+  "country": "NL",
+  "category": "finance-and-reporting",
+  "sector": "accounts payable and back-office automation",
+  "outcome": "invoices processed end to end by AI 'digital employees' (supplier email to ERP upload), with exceptions handled by Freeday",
+  "outcome_unit": "processed invoice (or completed case, as defined in the contract)",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": false,
+    "text": "Pay per processed invoice or completed case; the customer defines when a case counts as completed and this is written into the contract; no per-invoice rate published",
+    "estimate": {
+      "text": "Below EUR 4 per invoice, against EUR 11 to 15 for manual processing in the Netherlands (Freeday's own claim, not a quote)",
+      "sources": [
+        "https://www.freeday.ai/solutions/accounts-payable"
+      ]
+    }
+  },
+  "done_definition": "invoice (or case) completed as defined in the customer contract; the pricing page says the customer decides when a case counts as completed",
+  "measured_by": "contract definition agreed with the customer",
+  "for_whom": "mid-size and large organisations, mostly in the Netherlands, with thousands of supplier invoices a year on SAP, Oracle, Exact, Unit4 or Dynamics; named customers handle over 850,000 invoices a year combined",
+  "not_for": "small businesses with a few hundred invoices a year; buyers who want a self-serve price list; companies wanting to run the software themselves",
+  "requirements": "pre-built connector to the ERP (SAP, Oracle, Exact, Unit4, Dynamics); contract that defines a successfully processed invoice; rollout of 2 to 4 weeks",
+  "limitations": "a minimum purchase commitment applies (amount not public); no public per-invoice price; the pricing page also mentions pricing based on automation capacity, so the unit differs between pages (unknown, enrich); site and customers point to the Netherlands, other countries unclear; complex invoices are flagged for human review; the pricing page says the pricing is based on automation capacity (agents freed) and the minimum commitment applies whatever the results, so it may act as a fixed fee",
+  "trust": "ISO 27001:2022 and NEN 7510:2024 certified (self-reported); named customers include Pathé, Woonbron, Eigen Haard, Louwman Group and Another Star",
+  "agent_access": "Book a demo at https://www.freeday.ai/contact; no self-serve sign-up for the service.",
+  "sources": [
+    {
+      "url": "https://www.freeday.ai/pricing",
+      "note": "pay only for results, minimum commitment, customer-defined completion"
+    },
+    {
+      "url": "https://www.freeday.ai/solutions/accounts-payable",
+      "note": "you pay per processed invoice; managed service; named customers"
+    },
+    {
+      "url": "https://www.freeday.ai",
+      "note": "customer logos and testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "Pathé Nederland",
+        "url": "https://www.pathe.nl"
+      },
+      {
+        "name": "Woonbron",
+        "url": "https://www.woonbron.nl"
+      },
+      {
+        "name": "Eigen Haard",
+        "url": "https://www.eigenhaard.nl"
+      }
+    ],
+    "track_record": "Customer logos and named testimonials (BUX, Another Star, ATAG) on its own site; claims 5 million cases a year and 85% to 99% straight-through rates for AP customers (self-reported).",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a demo for Dutch mid-size and large organisations with high invoice volume: the vendor carries the processing and is paid per processed invoice, though the rate and minimum are only given in a quote.",
+    "best_when": "tens of thousands of invoices a year, an ERP with a ready connector, and manual cost of EUR 11 or more per invoice.",
+    "watch_out": "get the contract definition of a processed invoice, the minimum commitment and exception handling in writing; the completed-case definition is set by the customer.",
+    "compare_to": "AP software priced per seat or licence, where your own staff still handle exceptions; classic AP outsourcing priced per invoice at roughly EUR/USD 1.5 to 5 offshore (market blogs, estimate).",
+    "sources": [
+      {
+        "url": "https://www.freeday.ai/solutions/accounts-payable",
+        "note": "below EUR 4 per invoice claim versus EUR 11 to 15 manual"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 1,
+    "audience": 1,
+    "value": 2,
+    "steps": "demo → connect ERP with pre-built connector → deploy and train digital employee over 2 to 4 weeks → pay per processed invoice",
+    "notes": "no per-invoice price or minimum amount published; sales-led offer with custom quotes",
+    "checked": "2026-12-05",
+    "sales_led": true
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.freeday.ai/contact",
+    "note": "book a demo; custom quote based on volume"
+  },
+  "packages": [
+    {
+      "name": "Growth (custom)",
+      "fixed_price": "none listed; minimum purchase commitment applies",
+      "outcome_price": "custom per processed invoice or completed case",
+      "includes": "deployment, training, ongoing optimisation and exception handling"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed; implementation described as included",
+    "recurring_fixed_cost": "minimum purchase commitment, amount not public",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.freeday.ai/pricing",
+        "note": "no hidden fees; minimum purchase commitment in contract"
+      }
+    ],
+    "requirements": "ERP connector and contract-defined completion"
+  },
+  "serves": [
+    "NL"
+  ]
+}

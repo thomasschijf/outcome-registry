@@ -1,0 +1,112 @@
+{
+  "id": "no-risk-inkasso",
+  "name": "No Risk Inkasso",
+  "website": "https://noriskinkasso.dk",
+  "country": "DK",
+  "serves": [
+    "DK"
+  ],
+  "category": "debt-collection",
+  "sector": "Danish out-of-court and bailiff-court debt collection for small businesses",
+  "ai_delivery": "human",
+  "pricing_model": "success_fee",
+  "agent_access": "unknown, enrich",
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "outcome": "overdue invoices collected from debtors in Denmark",
+  "outcome_unit": "collected claim",
+  "price": {
+    "public": true,
+    "text": "Out-of-court collection costs the creditor 0 kr: no setup, no subscription; the firm's fee comes from the statutory collection costs added to the debtor's debt (example: 1,500 kr on an 8,000 kr invoice). Bailiff-court stage: creditor advances a 750 kr court fee (claims up to 100,000 kr), plus a 10% fee on recovered principal, nothing if nothing is recovered."
+  },
+  "done_definition": "debtor pays the claim",
+  "measured_by": "payment received",
+  "for_whom": "Danish small businesses, craftspeople and bookkeepers with overdue invoices owed by Danish debtors; also offers pages for accountants and tradespeople",
+  "not_for": "claims against debtors outside Denmark",
+  "requirements": "invoice and debtor details",
+  "limitations": "court stage needs the creditor to advance a 750 kr court fee and accept a written offer; the firm decides whether court is worthwhile; civil disputes start from 3,995 kr + VAT plus 10% of recovered principal; terms on cancelled cases and minimum claim not stated on the site",
+  "trust": "No Risk Inkasso ApS, Copenhagen, CVR 38219979, RKI collection partner; Trustpilot 4.6 from 26 reviews, one 1-star about service, no scam complaints",
+  "sources": [
+    {
+      "url": "https://noriskinkasso.dk/priser/",
+      "note": "pricing"
+    },
+    {
+      "url": "https://noriskinkasso.dk/inkasso-ordbog/no-cure-no-pay-inkasso/",
+      "note": "no cure no pay explained, company details"
+    },
+    {
+      "url": "https://dk.trustpilot.com/review/noriskinkasso.dk",
+      "note": "Trustpilot 4.6 / 26"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.6,
+        "count": 26,
+        "url": "https://dk.trustpilot.com/review/noriskinkasso.dk"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Trustpilot reviews praise fast handling and clear communication; page notes the firm has not recently invited reviews.",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Worth considering for small Danish B2B claims where you want no upfront cost.",
+    "best_when": "routine unpaid invoices from Danish debtors, where the debtor bears the collection costs.",
+    "watch_out": "court stage needs a 750 kr advance; the firm chooses whether to go to court.",
+    "compare_to": "Juristfirmaet.dk charges 500 kr per case; Taurus Collections suits cross-border claims.",
+    "sources": [
+      {
+        "url": "https://noriskinkasso.dk/priser/",
+        "note": "fees"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "name": "Out-of-court collection",
+      "fixed_price": "0 kr",
+      "outcome_price": "fee paid by the debtor as statutory collection costs",
+      "includes": "reminders and collection until payment"
+    },
+    {
+      "name": "Bailiff-court collection",
+      "fixed_price": "750 kr court fee advanced by the creditor; the page does not say it is refunded",
+      "outcome_price": "10% of recovered principal",
+      "includes": "payment demand to the bailiff court"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "0 kr",
+    "recurring_fixed_cost": "0 kr",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://noriskinkasso.dk/priser/",
+        "note": "no setup or subscription"
+      }
+    ],
+    "requirements": "invoice and debtor data"
+  },
+  "contact": {
+    "method": "sign-up form",
+    "url": "https://noriskinkasso.dk",
+    "note": "submit the claim online"
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "submit invoice → out-of-court reminders → offer for court if worthwhile → payment",
+    "notes": "clear fee examples; no named clients; cancellation terms not stated",
+    "checked": "2026-12-06"
+  }
+}

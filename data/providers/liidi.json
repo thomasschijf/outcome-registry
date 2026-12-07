@@ -1,0 +1,104 @@
+{
+  "serves": [
+    "FI"
+  ],
+  "category": "sales-and-leads",
+  "sector": "B2B appointment setting",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "id": "liidi",
+  "name": "Liidi",
+  "website": "https://liidi.net",
+  "country": "FI",
+  "outcome": "B2B sales meetings with decision-makers booked into the client's calendar",
+  "outcome_unit": "held meeting that meets agreed criteria",
+  "price": {
+    "public": true,
+    "text": "EUR 250 per held meeting (plus VAT); pilot of 15 meetings is EUR 3,750 plus VAT; onboarding, prospecting and reporting included; no fixed monthly fees, no term or commitment."
+  },
+  "done_definition": "a meeting that actually took place and meets criteria agreed with the client",
+  "measured_by": "agreed criteria; client's calendar",
+  "for_whom": "Finnish B2B companies with their own salespeople that want a trial of about 15 meetings; ticket size must justify EUR 250 per meeting",
+  "not_for": "consumer sales; buyers without salespeople to take the meetings",
+  "requirements": "agree meeting criteria and target group; salesperson attends the meetings",
+  "limitations": "fixed price per meeting is the only price shown, other volumes not stated; Finland-focused; people-led service, AI role not described; no third-party reviews found",
+  "trust": "seven client logos on own site, two named CEO testimonials",
+  "agent_access": "email ville@liidi.net or WhatsApp; no self-serve sign-up",
+  "sources": [
+    {
+      "url": "https://liidi.net/",
+      "note": "EUR 250 per meeting, pilot, no commitments, logos and testimonials"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "AIautomaatio.com",
+        "url": "https://aiautomaatio.com"
+      },
+      {
+        "name": "Dataruutu",
+        "url": "https://dataruutu.fi"
+      },
+      {
+        "name": "Polarel",
+        "url": "https://polarel.fi"
+      }
+    ],
+    "track_record": "logos and CEO testimonials of AIautomaatio.com and AIMASTER on liidi.net; client sites fetched 2026-12-06",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Simple, transparent trial for Finnish B2B firms: pay EUR 250 only for meetings that happen.",
+    "best_when": "you sell B2B in Finland at a ticket high enough to justify EUR 250 per meeting and want no retainer.",
+    "watch_out": "what counts as a qualifying meeting is agreed per client; proof is limited to logos and testimonials.",
+    "compare_to": "Finnish booking agencies with monthly fees of EUR 2,000-10,000, or an in-house SDR.",
+    "sources": [
+      {
+        "url": "https://liidi.net/blogi/buukkauspalvelu-milloin-kannattaa",
+        "note": "pricing comparison"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "contact → agree criteria → pilot of 15 meetings → pay per held meeting",
+    "notes": "small agency site; no reviews; year of founding not stated",
+    "checked": "2026-12-06"
+  },
+  "contact": {
+    "method": "email",
+    "url": "https://liidi.net/",
+    "note": "ville@liidi.net, reply the same day"
+  },
+  "packages": [
+    {
+      "name": "Pilot",
+      "fixed_price": "none",
+      "outcome_price": "EUR 250 per held meeting; 15 meetings = EUR 3,750 + VAT",
+      "includes": "onboarding, prospecting, reporting"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://liidi.net/",
+        "note": "no fixed monthly fees"
+      }
+    ],
+    "requirements": "agreed criteria and target group"
+  }
+}

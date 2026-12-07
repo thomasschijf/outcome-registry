@@ -1,0 +1,113 @@
+{
+  "id": "shipscience",
+  "name": "ShipScience",
+  "website": "https://www.shipscience.com",
+  "country": "US",
+  "category": "revenue-recovery",
+  "sector": "parcel shipping",
+  "outcome": "parcel loss and damage claims filed and recovered from carriers",
+  "outcome_unit": "paid carrier claim",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_native",
+  "price": {
+    "public": true,
+    "text": "SimpleClaims: 35% of verified, paid loss and damage claims; invoiced monthly only after the carrier has paid or credited; no platform fee, no default minimum"
+  },
+  "done_definition": "carrier pays or credits the claim",
+  "measured_by": "carrier payout or invoice credit",
+  "for_whom": "US e-commerce and logistics shippers with UPS, FedEx, USPS, DHL or regional carrier volume and regular lost or damaged parcels; no Canadian carriers listed",
+  "not_for": "shippers mainly using Canada Post or Purolator; shippers who want a flat fee instead of a share of claims",
+  "requirements": "carrier account or invoice data access so claims can be filed with documentation",
+  "limitations": "35% of recovered amount (older pages said 25%); the separate ActiveAudit product costs $0.08 per shipment and is not per-result; enterprise deals can include optional minimums or paid 30-90 day pilots; Canadian carriers not listed",
+  "trust": "G2 4.7 (16 reviews); GetApp 4.9 (43); named customers on its own site",
+  "agent_access": "Sales-led: book a demo via the site; no public ordering API found.",
+  "sources": [
+    {
+      "url": "https://www.shipscience.com/pricing/",
+      "note": "35% of paid claims, no recovery no fee, billed after carrier funds"
+    },
+    {
+      "url": "https://www.shipscience.com/",
+      "note": "software files claims automatically; exception queue worked by ops team"
+    },
+    {
+      "url": "https://www.g2.com/products/shipscience/reviews",
+      "note": "4.7 from 16 reviews (via search snippet)"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "G2",
+        "rating": 4.7,
+        "count": 16,
+        "url": "https://www.g2.com/products/shipscience/reviews",
+        "checked": "2026-12-06"
+      }
+    ],
+    "clients_or_partners": [],
+    "track_record": "Own site lists 25+ named shippers (e.g. Purple Carrot, Bed Bath & Beyond); client URLs not fetched, so proof rests on G2.",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Worth a look for US parcel shippers who lose money on lost and damaged packages and have nobody filing claims; the fee only applies once the carrier pays.",
+    "best_when": "thousands of parcels a month on UPS or FedEx with a steady stream of claims nobody has time to file",
+    "watch_out": "35% is a large share; claims are handled mostly by software, so check what the exception queue covers; not aimed at Canadian carriers",
+    "compare_to": "filing claims in-house or with other parcel audit firms at 25-50% of refunds",
+    "sources": [
+      {
+        "url": "https://www.shipscience.com/pricing/",
+        "note": "pricing"
+      }
+    ]
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://www.shipscience.com/",
+    "note": "demo request on the site"
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 1,
+    "pricing": 2,
+    "audience": 1,
+    "value": 1,
+    "steps": "book a demo → connect carrier data → claims filed automatically → fee billed monthly after carrier pays",
+    "notes": "pricing is clear; onboarding steps and audience size not spelled out",
+    "checked": "2026-12-06"
+  },
+  "packages": [
+    {
+      "name": "SimpleClaims",
+      "fixed_price": "$0",
+      "outcome_price": "35% of paid claims",
+      "includes": "automatic filing of loss and damage claims, documentation, carrier follow-up, payout reconciliation"
+    },
+    {
+      "name": "ActiveAudit",
+      "fixed_price": "$0.08 per shipment",
+      "outcome_price": "none",
+      "includes": "shipment monitoring (not per-result, not counted)"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none listed",
+    "recurring_fixed_cost": "none for SimpleClaims",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://www.shipscience.com/pricing/",
+        "note": "no platform fee"
+      }
+    ],
+    "requirements": "carrier account or invoice access"
+  },
+  "serves": [
+    "US"
+  ]
+}

@@ -1,13 +1,16 @@
 {
   "id": "vlucht-vertraagd",
-  "name": "Vlucht-Vertraagd (Yource)",
+  "name": "Yource (Vlucht-Vertraagd, EUclaim, Air Indemnité and country sites)",
   "website": "https://www.vlucht-vertraagd.be",
   "country": "NL",
   "serves": [
     "BE",
     "NL",
     "EU",
-    "GB"
+    "GB",
+    "FR",
+    "TR",
+    "RO"
   ],
   "category": "claims-and-disputes",
   "sector": "air passenger rights (EU261)",
@@ -21,10 +24,10 @@
   },
   "done_definition": "airline pays the compensation",
   "measured_by": "payment received from the airline",
-  "for_whom": "consumers in Belgium (Dutch-language site; sister sites in many countries) with flights delayed 3+ hours or cancelled on EU airlines or departing from the EU, EUR 250-600 per passenger",
+  "for_whom": "consumers in the EU, UK and Turkey with flights delayed 3+ hours, cancelled or overbooked under EU261/UK261, EUR 250-600 per passenger; Yource B.V. (NL) runs one claim operation behind country brands: Vlucht-Vertraagd (NL/BE), EUclaim (NL), Air Indemnité (FR), Zbor-Intarziat (RO), Uçak-Rötar (TR)",
   "not_for": "flights outside EU261 scope (non-EU airline arriving in the EU), delays caused by extraordinary circumstances, people wanting to keep more than about two thirds of the payout",
   "requirements": "flight details and booking proof submitted online",
-  "limitations": "fee is high compared with some competitors (35%, plus 15% for legal proceedings); EU261 only; the site names the operator as Yource B.V. without a street address; some Trustpilot reviewers complain of slow contact and the high cut",
+  "limitations": "fee is high compared with some competitors (35%, plus 15% for legal proceedings); EU261 only; the site names the operator as Yource B.V. without a street address; some Trustpilot reviewers complain of slow contact and the high cut; fees differ per brand: 35% plus 15% in court on most country sites, Air Indemnité 35% VAT included, EUclaim 31% including VAT plus EUR 33 file costs per claimant (see sources); EUclaim B.V. was declared bankrupt in August 2026 and continues under Yource B.V.; Trustpilot counts on the brand profiles overlap (network-wide)",
   "trust": "claims to defend passenger rights since 2010 with legal teams in 9 countries; Trustpilot (as Yource) 4.4 from about 37,250 reviews",
   "agent_access": "Yes: public online claim form at https://www.vlucht-vertraagd.be/vlucht-vertraagd; an agent supplies flight number, date, booking reference and passenger details.",
   "sources": [
@@ -35,6 +38,58 @@
     {
       "url": "https://www.trustpilot.com/review/www.vlucht-vertraagd.nl",
       "note": "Trustpilot profile under Yource"
+    },
+    {
+      "url": "https://www.air-indemnite.com/fr/grille-tarifaire",
+      "note": "[Air Indemnité] 35% VAT incl., +15% in court, nothing on failure, 14-day withdrawal rule"
+    },
+    {
+      "url": "https://www.air-indemnite.com/fr/faq/service-voyageurs/commission-au-succes",
+      "note": "[Air Indemnité] no win no fee, commission taken from the compensation"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/air-indemnite.com",
+      "note": "[Air Indemnité] Trustpilot about 4.5, 800+ reviews"
+    },
+    {
+      "url": "https://www.euclaim.nl/pricing",
+      "note": "[EUclaim] vendor pricing page"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/euclaim.nl",
+      "note": "[EUclaim] Trustpilot reviews"
+    },
+    {
+      "url": "https://www.euclaim.nl/nieuws/euclaim-yource",
+      "note": "[EUclaim] vendor news: continuation under Yource"
+    },
+    {
+      "url": "https://reisbizz.nl/nieuws/euclaim-maakt-doorstart-na-faillissement/",
+      "note": "[EUclaim] trade press: bankruptcy and restart"
+    },
+    {
+      "url": "https://www.consumentenbond.nl/acties-claims/claims/vluchtclaimservice",
+      "note": "[EUclaim] Consumentenbond on the bankruptcy"
+    },
+    {
+      "url": "https://www.ucak-rotar.tr/ucus-gecikmesi",
+      "note": "[Uçak-Rötar.tr (Yource)] 35% fee, +15% for legal proceedings, no win no fee, owner Yource B.V."
+    },
+    {
+      "url": "https://www.trustpilot.com/review/flight-delayed.com",
+      "note": "[Uçak-Rötar.tr (Yource)] Trustpilot profile under Yource, 4.4 from 36,932 reviews (via search snippet)"
+    },
+    {
+      "url": "https://www.zbor-intarziat.ro/lista-de-preturi",
+      "note": "[Zbor-Intarziat.ro (Yource)] 35% fee, +15% legal, no upfront payment, cancellation terms, price list valid from 2024-01-02"
+    },
+    {
+      "url": "https://www.zbor-intarziat.ro/",
+      "note": "[Zbor-Intarziat.ro (Yource)] Yource B.V., 'no compensation, no fee'"
+    },
+    {
+      "url": "https://www.trustpilot.com/review/your-ce.com",
+      "note": "[Zbor-Intarziat.ro (Yource)] Trustpilot profile of Yource"
     }
   ],
   "verified": {
@@ -49,10 +104,22 @@
         "rating": 4.4,
         "count": 37250,
         "url": "https://www.trustpilot.com/review/www.vlucht-vertraagd.nl"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 4.2,
+        "count": 1235,
+        "url": "https://www.trustpilot.com/review/air-indemnite.com"
+      },
+      {
+        "platform": "Trustpilot",
+        "rating": 4.5,
+        "count": 15713,
+        "url": "https://www.trustpilot.com/review/euclaim.nl"
       }
     ],
     "clients_or_partners": [],
-    "track_record": "Self-reported: 1 million passengers helped and a 98% court success rate (https://www.vlucht-vertraagd.be/vlucht-vertraagd).",
+    "track_record": "Self-reported: 1 million passengers helped and a 98% court success rate (https://www.vlucht-vertraagd.be/vlucht-vertraagd). Merged 2026-12-06 from the Yource brand entries air-indemnite, euclaim, ucak-rotar and zbor-intarziat (same company).",
     "checked": "2026-12-03"
   },
   "worth_it": {

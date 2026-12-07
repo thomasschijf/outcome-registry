@@ -1,0 +1,117 @@
+{
+  "sector": "B2B appointment setting for IT and tech firms",
+  "outcome": "held qualified sales appointment with a decision maker",
+  "outcome_unit": "held qualified appointment",
+  "pricing_model": "fixed_price_per_result",
+  "ai_delivery": "human",
+  "measured_by": "vendor and buyer (appointment takes place)",
+  "verified": {
+    "date": "2026-12-05",
+    "level": "vendor_page"
+  },
+  "category": "sales-and-leads",
+  "id": "doppelweiss",
+  "name": "Doppelweiss GmbH",
+  "website": "https://vertrieb.doppelweiss.com",
+  "country": "DE",
+  "serves": [
+    "DE",
+    "AT",
+    "CH"
+  ],
+  "price": {
+    "public": false,
+    "text": "billed per appointment that took place ('kein Termin, keine Rechnung'), booked in packages of 10; no amount published",
+    "estimate": {
+      "text": "about 150-400 EUR per qualified appointment for professional agencies in the DACH market",
+      "sources": [
+        "https://www.call4you.at/",
+        "https://www.krauss-gmbh.com/blog/alles-rund-um-b2b-leadgenerierung-strategien-tools-und-best-practices"
+      ]
+    }
+  },
+  "done_definition": "the appointment with a decision maker has taken place; qualification criteria are set in the free kick-off call (not published)",
+  "for_whom": "IT and tech companies in the DACH region with an average order value of about 30,000 EUR or more and a tested sales pitch",
+  "not_for": "low-ticket products; buyers without a proven sales strategy; buyers wanting a public price list",
+  "requirements": "worked-out and tested sales strategy, target list and script agreed in the kick-off",
+  "limitations": "price per appointment, invoice timing, definition of qualified, no-show handling and contract term are not public; the separate strategy consulting costs 2,900 EUR plus VAT and the site does not say whether it is a prerequisite; Austrian B2B cold calls need prior consent under TKG 174",
+  "trust": "Hamburg GmbH with 7 listed team members; about 9 client logos on own site; no independent reviews found",
+  "agent_access": "phone +49 40 309 28884 or vertrieb@doppelweiss.com",
+  "sources": [
+    {
+      "url": "https://vertrieb.doppelweiss.com/",
+      "note": "pay per held appointment, packages of 10, no retainer, logos"
+    },
+    {
+      "url": "https://vertrieb.doppelweiss.com/ai-notice/abrechnung-pro-termin/",
+      "note": "billing page: no fixed fees for the success model, strategy consulting 2,900 EUR"
+    }
+  ],
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [],
+    "clients_or_partners": [
+      {
+        "name": "takevalue Consulting",
+        "url": "https://takevalue.de"
+      },
+      {
+        "name": "AllCloud",
+        "url": "https://www.allcloud.io"
+      },
+      {
+        "name": "asioso",
+        "url": "https://asioso.com"
+      }
+    ],
+    "track_record": "9 client logos on the vendor homepage ('more than 15 companies'); takevalue, AllCloud and asioso sites fetched and confirmed 2026-12-05; no case studies",
+    "checked": "2026-12-05"
+  },
+  "worth_it": {
+    "verdict": "Worth a kick-off call for DACH IT firms with high-value deals that want to pay only for held meetings.",
+    "best_when": "average deal size is 30,000 EUR or more and you have a tested pitch but no outbound team",
+    "watch_out": "ask for the price per appointment, the exact definition of qualified, no-show handling and whether the 2,900 EUR strategy work is required",
+    "compare_to": "an in-house SDR (roughly 80-200 EUR per appointment per market sources) or a retainer agency",
+    "sources": [
+      {
+        "url": "https://www.call4you.at/",
+        "note": "market price ranges quoted in search results"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 1,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "free 20-30 min kick-off call → script and target list → calls → held appointments billed per package of 10",
+    "notes": "no prices or case figures; logos only",
+    "checked": "2026-12-05"
+  },
+  "contact": {
+    "method": "book a call",
+    "url": "https://vertrieb.doppelweiss.com/",
+    "note": "free kick-off call, +49 40 309 28884"
+  },
+  "packages": [
+    {
+      "name": "Appointment package",
+      "fixed_price": "none stated",
+      "outcome_price": "price per held appointment, packages of 10 (amount agreed in kick-off)",
+      "includes": "outreach, qualification, calendar booking with decision makers"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none stated for the success model",
+    "recurring_fixed_cost": "none stated",
+    "is_estimate": true,
+    "sources": [
+      {
+        "url": "https://vertrieb.doppelweiss.com/ai-notice/abrechnung-pro-termin/",
+        "note": "no fixed fees named for the success model"
+      }
+    ],
+    "requirements": "tested sales strategy"
+  }
+}

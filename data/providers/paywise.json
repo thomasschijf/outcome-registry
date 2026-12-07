@@ -1,0 +1,112 @@
+{
+  "id": "paywise",
+  "name": "paywise",
+  "website": "https://paywise.de",
+  "country": "DE",
+  "category": "debt-collection",
+  "sector": "B2B receivables",
+  "outcome": "collection of overdue B2B invoices",
+  "outcome_unit": "collected claim",
+  "pricing_model": "success_fee",
+  "ai_delivery": "ai_assisted",
+  "price": {
+    "public": true,
+    "text": "No fee to the creditor for the collection service: the debtor bears the collection costs, and when a claim is collected in full the creditor receives 100% and paywise keeps the statutory default interest; paywise is paid only when money comes in; no subscription or membership fees. Court dunning and enforcement advances (for example 38 EUR for claims up to 1,000 EUR, roughly 40 to 140 EUR per enforcement measure) fall to the creditor first and are reimbursed by the debtor."
+  },
+  "done_definition": "debtor pays the claim in whole or in part (including instalments and direct payments)",
+  "measured_by": "payment received from the debtor",
+  "for_whom": "German businesses and freelancers with undisputed overdue invoices, from very small amounts upwards; claims can be sent by PDF upload, e-mail, CSV or API, with integrations for DATEV, Lexware Office, sevdesk, FastBill, Sage Active and Xentral",
+  "not_for": "disputed claims (debtor denies the contract or alleges defects); private creditors (only businesses can submit); creditors who cannot front court advances",
+  "requirements": "undisputed claim with invoice and proof of the contract; creditor account (app.paywise.de); willingness to see the process through",
+  "limitations": "court dunning and enforcement advances are due from the creditor and only recovered if the debtor can pay; early cancellation (for example not paying court advances) lets paywise bill expenses and fees incurred so far; if the debtor is insolvent the cost-reimbursement claim can be assigned to paywise; German-language service, countries other than Germany not stated; some reviewers complain about unexpected costs and offsetting of collected money",
+  "trust": "BDIU member; registered legal-services provider (Amtsgericht Muenchen); court proceedings via partner law firm; Trustpilot 4.7",
+  "agent_access": "Self-serve at https://app.paywise.de/starten/ with batch ordering, CSV/Excel import and a REST API; test account at https://app.paywise.de/account/testen/",
+  "sources": [
+    {
+      "url": "https://paywise.de/inkasso-beauftragen/",
+      "note": "vendor page on costs, success fee and advances"
+    },
+    {
+      "url": "https://paywise.de/",
+      "note": "vendor homepage: BDIU, integrations, AI invoice reading, testimonials"
+    }
+  ],
+  "verified": {
+    "date": "2026-12-06",
+    "level": "vendor_page"
+  },
+  "proof": {
+    "in_business_since": "unknown, enrich",
+    "reviews": [
+      {
+        "platform": "Trustpilot",
+        "rating": 4.7,
+        "count": 1137,
+        "url": "https://de.trustpilot.com/review/paywise.de",
+        "checked": "2026-12-06"
+      }
+    ],
+    "clients_or_partners": [
+      {
+        "name": "Raidboxes",
+        "url": "https://raidboxes.io"
+      }
+    ],
+    "track_record": "Trustpilot (de) shows 1,137 reviews, 91% five-star (about 4.7 average per a Traders Union summary; some pages show lower counts from earlier captures); homepage testimonials from sofortBuero, Raidboxes, Topchef and igetnow.",
+    "checked": "2026-12-06"
+  },
+  "worth_it": {
+    "verdict": "Worth it for German SMEs with a steady flow of small undisputed B2B invoices and no collection staff; the creditor pays nothing for the service itself.",
+    "best_when": "many small unpaid invoices where in-house dunning costs more than the claim is worth.",
+    "watch_out": "court advances are paid first by the creditor; reviewers mention unexpected costs, offsetting of open items and unclear settlement.",
+    "compare_to": "Classic collection agencies charge a commission of roughly 15 to 30% of collected amounts; here the debtor carries the costs and paywise takes the default interest.",
+    "sources": [
+      {
+        "url": "https://paywise.de/inkasso-beauftragen/",
+        "note": "cost model"
+      },
+      {
+        "url": "https://www.trustpilot.com/review/paywise.de",
+        "note": "reviews"
+      }
+    ]
+  },
+  "clarity": {
+    "onboarding": 2,
+    "next_steps": 2,
+    "pricing": 1,
+    "audience": 2,
+    "value": 1,
+    "steps": "create account or upload invoice PDF → paywise reads data and starts dunning → court dunning procedure and enforcement if needed (advances) → payout of collected amount",
+    "notes": "cost page with full advance table returned 404 when checked; founding year not stated on the homepage",
+    "checked": "2026-12-06"
+  },
+  "contact": {
+    "method": "sign-up",
+    "url": "https://app.paywise.de/starten/",
+    "note": "self-serve; test account at https://app.paywise.de/account/testen/"
+  },
+  "packages": [
+    {
+      "name": "Standard",
+      "fixed_price": "0 EUR (court and enforcement advances reimbursed by the debtor)",
+      "outcome_price": "paywise keeps the statutory default interest on collected claims; creditor gets 100% of the principal",
+      "includes": "dunning, court dunning procedure via partner law firm, enforcement, portal and API"
+    }
+  ],
+  "implementation": {
+    "setup_cost": "none",
+    "recurring_fixed_cost": "none",
+    "is_estimate": false,
+    "sources": [
+      {
+        "url": "https://paywise.de/inkasso-beauftragen/",
+        "note": "no subscription or membership fees"
+      }
+    ],
+    "requirements": "upload claim and invoice via portal, e-mail, CSV or API"
+  },
+  "serves": [
+    "DE"
+  ]
+}
